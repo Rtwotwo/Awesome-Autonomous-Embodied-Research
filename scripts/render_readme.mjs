@@ -24,7 +24,10 @@ const benchmarkCategories = [
   'Manipulation and Generalization',
   'Long-Horizon and Memory',
   'Embodied Navigation',
-  'Simulation and Robustness'
+  'Simulation and Robustness',
+  'Humanoid and Whole-Body Control',
+  'Household and Mobile Manipulation',
+  'Real-World Evaluation'
 ];
 const anchor = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const iconText = {
@@ -70,32 +73,23 @@ readme += '<p align="center"><strong>A research map for embodied intelligence.</
 readme += `<p align="center"><strong>${papers.length}</strong> papers &nbsp;·&nbsp; <strong>${datasets.length}</strong> datasets &nbsp;·&nbsp; <strong>${benchmarks.length}</strong> benchmarks<br><sub>Updated ${reviewDate} · Primary metadata checked · Source-linked model notes</sub></p>\n\n`;
 readme += '<p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>\n\n';
 readme += '## Industry Research News\n\n';
-readme += '[2026 company research timeline](News/README.md) · [Model analysis](docs/model-landscape-2026.md) · Blogs are discovery sources, not research entries.\n\n';
-const projectPreviews = industryNews.projectPreviews ?? [];
-const previewCount = projectPreviews.length ? ` · ${projectPreviews.length} project preview${projectPreviews.length === 1 ? '' : 's'}` : '';
-const reportCount = industryNews.entries.filter(item => item.publicationType === 'company-technical-report').length;
-const seriesCount = industryNews.entries.length - reportCount;
-const seriesLabel = seriesCount ? ` · ${seriesCount} research paper${seriesCount === 1 ? '' : 's'}` : '';
-readme += `<details open>\n<summary><strong>Company research</strong> · ${reportCount} reports${seriesLabel}${previewCount}</summary>\n\n`;
+readme += '[2026 company technical reports](News/README.md) · [Model analysis](docs/model-landscape-2026.md) · Blogs are discovery sources, not research entries.\n\n';
+readme += `<details open>\n<summary><strong>Company technical reports</strong> · ${industryNews.entries.length} complete reports</summary>\n\n`;
 readme += '**On our radar** · ' + industryNews.watchlist.map(html).join(' · ') + '\n\n';
-readme += `<sub>Since ${html(industryNews.coverageStart)} · Reports and series papers link to a research track. Dates use the first arXiv submission or the labeled official release date.</sub>\n\n`;
+readme += `<sub>Since ${html(industryNews.coverageStart)} · Complete official reports link to a research track. Ordinary method papers remain in the catalog. Dates use the first arXiv submission or the labeled official release date.</sub>\n\n`;
 const newsPapers = new Map(papers.map(p => [p.id, p]));
-const newsItems = [...industryNews.entries, ...projectPreviews]
+const newsItems = [...industryNews.entries]
   .sort((a, b) => b.date.localeCompare(a.date) || (a.paperId ?? a.name).localeCompare(b.paperId ?? b.name));
 const newsTable = (items) => {
   let table = '| Date | Company | Research highlight | Links |\n|:---|:---|:---|:---:|\n';
   for (const item of items) {
     const companies = item.companies.map(html).join(' · ');
-    if (item.publicationType === 'company-project-preview') {
-      table += `| ${item.date}<br><sub>Announcement</sub> | **${companies}** | **${html(item.name)}**<br><sub>Project preview · Report pending · ${html(item.highlight)}</sub> | ${resourceIcon('project', item.project, 'Official project preview')} |\n`;
-      continue;
-    }
     const paper = newsPapers.get(item.paperId);
     if (!paper) throw new Error(`Industry news references unknown paper: ${item.paperId}`);
     const trackTitle = tracks.find(([id]) => id === paper.track)?.[1];
     if (!trackTitle) throw new Error(`Industry news references unknown track: ${paper.track}`);
     const dateLabel = item.dateType === 'official-report-release' ? '<br><sub>Report release</sub>' : '';
-    const seriesLabel = item.publicationType === 'company-series-paper' ? 'Series paper · ' : '';
+    const seriesLabel = item.reportEvidence?.kind ? `${html(item.reportEvidence.kind)} · ` : '';
     table += `| ${item.date}${dateLabel} | **${companies}** | [**${html(paper.name)}**](#${trackAnchor(trackTitle)})<br><sub>${seriesLabel}${html(item.highlight)}</sub> | ${paperResources(paper)} |\n`;
   }
   return table + '\n';
@@ -158,7 +152,7 @@ for (const category of datasetCategories) {
 }
 
 readme += '## Public Evaluation Benchmarks\n\n';
-readme += 'Benchmarks are grouped by evaluation protocol and research task; scores from different protocols remain separate.\n\n';
+readme += 'Benchmarks are grouped by evaluation protocol and research task; scores from different protocols remain separate. See the [benchmark guide](benchmark/README.md) for task scales, protocol boundaries, and source-linked limitations.\n\n';
 for (const category of benchmarkCategories) {
   const items = benchmarks.filter((item) => item.category === category);
   if (!items.length) continue;

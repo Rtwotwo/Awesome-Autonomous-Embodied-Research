@@ -1,31 +1,44 @@
-# Daily update policy / 每日更新规范
+# Daily Update Policy
 
-每天北京时间 12:06 在本聊天运行一次更新。先运行 `npm run collect`，再逐一检索 ADFeed、具身智能之心、物理AI之心、量子位、智驾具身数据挖掘（含旧名智驾数据挖掘）和机器之心。公开镜像可能延迟、限流或缺页，必须在日报中报告覆盖范围。脚本分页上限是运行保护，触顶不得标记全量完成；需要继续分页或保留补查窗口。
+Run daily at 12:06 Asia/Shanghai in this chat. All repository content must be in English: summaries, News, technical analysis, benchmark notes, UI labels, documentation, and daily audits. Translate discoveries before publication while preserving exact identifiers, URLs, scores, dates, and evidence status. User-facing chat reports may remain in Chinese.
 
-## 收录与核验
+Run `npm run collect`, then search ADFeed, Heart of Embodied Intelligence, Heart of Physical AI, QbitAI, Intelligent Driving and Embodied Data Mining (including its former name), and Synced (Jiqizhixin). Public mirrors may lag, throttle requests, or omit pages; report actual coverage. A pagination cap is an execution limit, not proof of complete coverage. Continue pagination or retain the unfinished retry window. Multilingual query keywords may be stored as Unicode escapes in source configuration or code.
 
-- 媒体用于发现线索，正式目录只收论文、正式技术报告或带完整报告正文的白皮书。
-- 以 arXiv、会议、作者项目及正式报告核对标题、完整作者、初投和修订日期。媒体日期、发现日期分别保存。
-- 使用 arXiv ID / DOI / 规范标题去重，历史补录明确标注。旧记录不能因新运行失败被删除。
-- 只有摘要证据时标记 `evidenceLevel: abstract`，不声称全文精读或实验复现。公司归属与正式报告属性分别取证。
-- 代码链接经作者页面确认后方可作为官方链接；只有检查到实现代码才标记 released。文档占位仓库不是已开源实现。
-- 数据集、指标、榜单分数不得猜测；不同本体、任务划分、仿真/真机及测试预算不得混排。
+## Catalog verification
 
-## 状态与发布
+- Media supply discovery leads. Promote papers, formal technical reports, and complete research white papers only after primary-source checks.
+- Verify titles, full author lists, initial submissions, and revisions through arXiv, venues, author projects, or formal reports. Store media and discovery dates separately.
+- Deduplicate by arXiv ID, DOI, or canonical title. Label historical backfill. Failed collection must never delete existing records.
+- Mark abstract-only evidence as `evidenceLevel: abstract`; do not claim full-text review or experiment reproduction. Verify company attribution separately from report eligibility.
+- Confirm official code links through author sources. Mark code released only after inspecting implementation files; documentation placeholders do not qualify.
+- Never infer datasets, metrics, or scores. Separate embodiments, splits, simulation/real-world settings, sensors, and test budgets.
 
-首次回看 14 天，每次在上次成功日期前重叠 7 天。失败或部分覆盖不推进成功水位。候选只进 `data/candidates.json`，核验后才编辑 `data/papers.json` / `data/news.json`，并把处理结论记入当日审计。
+## Company News: complete technical reports only
 
-每次更新写 `News/YYYY-MM-DD.md`，记录查询、页数、候选数、新增/修订/排除/重复数、来源限制及尚待补查项。维护 News 索引；当天重复运行合并内容，保留历史审计。
+News covers 2026-01-01 through the run date. Include complete reports formally released by major technology companies or established embodied-AI companies, including full model, system, platform, and safety technical reports. A qualifying document must have an official organizational release, accessible report body, substantive technical methods/system description, and evaluation or measured evidence with conditions. Record these checks in `reportEvidence`.
 
-运行 `npm run readme`、`npm run validate`、`npm test`，检查差异后仅提交相关变更。正常推送 origin/main，不强推。远端前进则先合并并复验；遇到无法安全处理的冲突，保留本地成果并报告。没有变化不创建空提交。
+An arXiv upload, company affiliation, collaboration credit, implementation note, blog, model card, product announcement, or isolated research-method paper is insufficient by itself. Do not infer authors' employment or internship status. Ordinary method papers, academic collaborations, and benchmark papers remain in the paper catalog; exclusion from News does not imply a quality judgment. Preserve the decision and sources in the News audit.
 
+`data/industry-news.json` is authoritative; `data/news.json` must match it entry for entry. General paper discovery belongs in the catalog and `paper-updates.json`, never as a replacement for company News. Use initial publication by default; distinguish formal-report release dates and preserve month/year precision. Never substitute media dates or PDF creation dates for unverified first-release dates. Reports without a verified release window remain catalog-only.
 
-## Company News 与三榜维护（2026-12-07 起）
+## Benchmark coverage and model analysis
 
-News 固定覆盖 2026-01-01 至运行日的公司论文、正式技术报告和研究白皮书。`industry-news.json` 是 News 的权威清单，`news.json` 必须与它逐条对应；一般论文更新保存在论文目录和 `paper-updates.json`，不要再次用一般历史论文覆盖 Company News。原始首发为默认日期；正式报告发布另记 dateType；只有月份/年份时保留实际精度，不能用媒体日期或 PDF 创建日伪造首发日。无法确定首发窗口的报告先仅列目录。
+Maintain both the benchmark resource catalog and the three model indexes. Each benchmark needs a primary paper, official project/code where available, task scale, metric, evaluation protocol, limitations, and sources. Distinguish benchmarks from simulators, datasets, and leaderboard indexes. Cover manipulation/generalization, long-horizon memory and household tasks, navigation/mobile manipulation, humanoid control, and robustness where primary evidence is available.
 
-每日运行 `npm run collect:benchmarks`，在 `.local/leaderboard-candidates` 获取 RoboDojo / RoboTwin 候选。成功取回并不自动发布；对照源页审核更新日期、protocol、Agent、官方星标、单任务/共同训练、传感器及附加输入，再更新正式快照、成绩和 `model-registry.json`。失败保留上一份已发布快照。LIBERO 官方项目用于协议定义，社区榜单用于发现；分数只有回到原论文表格才可标 primary-table-checked，继续保留其训练配方，不建立跨配方排名。
+Run `npm run collect:benchmarks` to stage RoboDojo and RoboTwin candidates under `.local/leaderboard-candidates`. Successful collection does not publish them. Review source dates, protocols, Agent tracks, official stars, single-task/cotraining, sensors, and extra inputs before updating snapshots, scores, and the registry. Retain the last published snapshot on failure.
 
-模型论文按精确版本、系列参考、checkpoint待核验分别记录。每篇重点模型更新 analysis 的 approach、limits、sources 和 reviewedAt；检验潜在预测/显式视频生成、训练监督/推理输入、模型权重更新/工具系统更新的区别。重点补查 registry 未解决项，不把前代报告或同名论文自动挂到新模型。对照 arXiv 原始元数据检查 ID 与题名，避免 Awomo/PatchWAM 一类引用错误。
+Use the official LIBERO project to define protocols; use community indexes only to discover papers. Mark scores `primary-table-checked` only after inspecting original tables, retaining training recipes, suite coverage, and model counts. Four-suite, three-suite, Long-only, and LIBERO-Plus results remain distinct. Never construct a ranking across incompatible recipes.
 
-`npm run readme` 同时生成 README、完整 News 时间线、逐篇模型笔记和榜单索引。保持手写技术综述与实际数据同步，并在提交前检查这些生成文件无漂移。
+Record exact-paper mappings, family references, and unresolved checkpoints separately. Prioritize unresolved registry entries; do not assign a predecessor's report to a new model version. Cross-check arXiv titles and identifiers to prevent errors such as the Awomo/PatchWAM misattribution.
+
+For each substantive model update, maintain `analysis.approach`, `limits`, `sources`, and `reviewedAt`. Distinguish latent prediction from explicit video generation, training supervision from inference inputs, and weight learning from tool/instruction edits. Keep `benchmarkEvidence`, the model landscape, and the benchmark guide consistent with structured data.
+
+## State, audit, and publication
+
+Start with a 14-day lookback and overlap seven days before the last successful date. Partial or failed coverage must not advance the success watermark. Stage candidates in `data/candidates.json`; only verified records enter the published catalog.
+
+Update `News/YYYY-MM-DD.md` with queries, pages, candidate counts, additions, revisions, exclusions, duplicates, source limitations, and remaining checks. Merge same-day reruns while preserving the audit history.
+
+Run `npm run readme`, `npm run validate`, `npm test`, and relevant syntax/UI checks. The generator updates README, the full News timeline, model notes, and benchmark indexes. Check generated files for drift and public content for untranslated Chinese. Preserve the reference AutoDrive layout.
+
+Review the diff and commit only relevant changes. Push normally to `origin/main`, never force-push. If the remote advances, integrate and revalidate; preserve local results and report conflicts that cannot be resolved safely. Do not create empty commits. Verify the remote SHA and CI outcome, then report changes and remaining evidence gaps accurately.

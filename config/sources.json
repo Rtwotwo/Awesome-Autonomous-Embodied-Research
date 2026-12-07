@@ -27,29 +27,29 @@
     },
     {
       "id": "embodied-heart",
-      "name": "具身智能之心",
+      "name": "Heart of Embodied Intelligence",
       "kind": "html",
       "url": "https://www.x-techcon.com/author/189.html?page={page}",
       "maxPages": 3
     },
     {
       "id": "physical-ai-heart",
-      "name": "物理AI之心",
+      "name": "Heart of Physical AI",
       "kind": "html",
       "url": "https://www.jintiankansha.com/column/KoaJGso2E0?page={page}",
       "maxPages": 3
     },
     {
       "id": "qbitai",
-      "name": "量子位",
+      "name": "QbitAI",
       "kind": "html",
       "url": "https://www.qbitai.com/",
       "maxPages": 1
     }
   ],
   "supplementalSearchSources": [
-    "智驾具身数据挖掘（含智驾数据挖掘）",
-    "机器之心"
+    "Intelligent Driving and Embodied Data Mining (formerly Intelligent Driving Data Mining)",
+    "Synced (Jiqizhixin)"
   ],
   "mediaPolicy": "Public archives are discovery leads, not authoritative full-coverage WeChat feeds. Never bypass access controls."
 }

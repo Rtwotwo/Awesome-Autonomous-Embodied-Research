@@ -19,4 +19,4 @@ jobs:
       - run: npm run readme
       - run: npm run validate
       - run: npm test
-      - run: git diff --exit-code -- README.md News/README.md docs/model-notes.md benchmark/leaderboard.md
+      - run: git diff --exit-code -- README.md News/README.md docs/model-notes.md benchmark/leaderboard.md benchmark/README.md data/news.json data/papers.json

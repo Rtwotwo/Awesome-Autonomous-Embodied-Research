@@ -15,7 +15,10 @@ const benchmarkCategories = [
   'Manipulation and Generalization',
   'Long-Horizon and Memory',
   'Embodied Navigation',
-  'Simulation and Robustness'
+  'Simulation and Robustness',
+  'Humanoid and Whole-Body Control',
+  'Household and Mobile Manipulation',
+  'Real-World Evaluation'
 ];
 const $ = (selector) => document.querySelector(selector);
 const escapeHTML = (value) => String(value ?? '').replace(/[&<>"']/g, (character) => ({
@@ -107,6 +110,7 @@ function benchmarkCard(item) {
     <div class="benchmark-top"><span class="benchmark-track">${escapeHTML(item.track)}</span><span class="access ${item.access === 'Open' ? 'open' : ''}">${escapeHTML(item.access)}</span></div>
     <h3>${escapeHTML(item.name)}</h3><p>${escapeHTML(item.description)}</p>
     <dl><div><dt>SETTING</dt><dd>${escapeHTML(item.setting)}</dd></div><div><dt>PRIMARY METRIC</dt><dd>${escapeHTML(item.primaryMetric)}</dd></div><div><dt>SCALE</dt><dd>${escapeHTML(item.scale)}</dd></div></dl>
+    <details><summary>Protocol and limitations</summary><p>${escapeHTML(item.limitations || "See the original evaluation protocol.")}</p>${(item.protocolSources || []).map((url, i) => `<a href="${escapeHTML(url)}" target="_blank" rel="noopener">Source ${i+1} ↗</a>`).join(" · ")}</details>
     <div class="benchmark-links"><a href="${item.homepage}" target="_blank" rel="noopener">Homepage ↗</a>${item.paper ? `<a href="${item.paper}" target="_blank" rel="noopener">Paper ↗</a>` : ''}${item.code ? `<a href="${item.code}" target="_blank" rel="noopener">Code ↗</a>` : ''}</div>
   </article>`;
 }
@@ -140,7 +144,7 @@ function renderLeaderboard() {
   if (!entries.length) {
     $('#leaderboardBody').innerHTML = '<tr><td colspan="7" class="no-results">No reviewed results for this protocol.</td></tr>'; return;
   }
-  const labels = {'official-snapshot':'官方快照', 'submitter-reported':'提交者报告', 'primary-table-checked':'原文表格已核对', 'community-unverified':'社区数值待核验', 'source-conflict':'来源数值冲突'};
+  const labels = {'official-snapshot':'Official snapshot', 'submitter-reported':'Submitter reported', 'primary-table-checked':'Primary table checked', 'community-unverified':'Community score unverified', 'source-conflict':'Source score conflict'};
   $('#leaderboardBody').innerHTML = entries.map(entry => {
     const paper = state.papers.find(p => p.id === entry.paperId);
     const detail = entry.benchmarkId === 'robotwin'
@@ -149,11 +153,11 @@ function renderLeaderboard() {
       : Object.entries(entry.details || {}).map(([k,v])=>`${k}: ${v}%`).join(' / ');
     return `<tr>
       <td><span class="rank">${entry.officialRank ?? '—'}</span></td>
-      <td><strong>${escapeHTML(entry.method)}</strong><small>${escapeHTML(entry.date)}</small>${paper ? `<a href="#paper/${encodeURIComponent(paper.id)}">${entry.paperRelation === 'family_report' ? '系列参考论文' : '论文分析'} ↗</a>` : '<small>精确版本论文待核验</small>'}</td>
-      <td>${escapeHTML(entry.team)}</td><td>${escapeHTML(entry.split)}<details><summary>评测条件</summary><p>${escapeHTML(entry.protocol)}</p><p>${escapeHTML(entry.notes || '')}</p></details></td>
+      <td><strong>${escapeHTML(entry.method)}</strong><small>${escapeHTML(entry.date)}</small>${paper ? `<a href="#paper/${encodeURIComponent(paper.id)}">${entry.paperRelation === 'family_report' ? 'Family reference' : 'Paper analysis'} ↗</a>` : '<small>Exact-version paper unverified</small>'}</td>
+      <td>${escapeHTML(entry.team)}</td><td>${escapeHTML(entry.split)}<details><summary>Evaluation conditions</summary><p>${escapeHTML(entry.protocol)}</p><p>${escapeHTML(entry.notes || '')}</p></details></td>
       <td><strong>${entry.score}</strong><small>${escapeHTML(detail)}</small></td>
       <td>${escapeHTML(labels[entry.status] || entry.status)}</td>
-      <td><a href="${escapeHTML(entry.evidence)}" target="_blank" rel="noopener noreferrer">原始结果 ↗</a></td></tr>`;
+      <td><a href="${escapeHTML(entry.evidence)}" target="_blank" rel="noopener noreferrer">Original results ↗</a></td></tr>`;
   }).join('');
 }
 

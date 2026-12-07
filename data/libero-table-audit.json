@@ -1,0 +1,396 @@
+{
+  "checkedAt": "2026-12-07",
+  "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
+  "entries": [
+    {
+      "resultId": "libero:lara-vla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2602.01166v3",
+      "location": "Table 2; Section 4.1",
+      "score": 97.9,
+      "details": {
+        "spatial": 96.4,
+        "goal": 98.6,
+        "object": 99.8,
+        "long": 96.6
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Generated multimodal reasoning annotations; four suites, ten tasks per suite and 50 rollouts per task. This is not action-only supervision."
+    },
+    {
+      "resultId": "libero:realtime-vla-flash-pi0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2605.13778",
+      "location": "Section 4.2 simulation table",
+      "score": 93.8,
+      "details": {
+        "spatial": 96.8,
+        "object": 99.2,
+        "goal": 94.4,
+        "long": 84.6
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "FLASH+Triton-pi0 configuration, not FLASH alone; the table reports 19.1 ms average latency and 3.04x speedup. This is an inference-system configuration."
+    },
+    {
+      "resultId": "libero:mixture_of_horizons",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2511.19433v1",
+      "location": "Tables 1 and 2; Section 4.1",
+      "score": 99,
+      "details": {
+        "goal": 98.8,
+        "long": 98.4,
+        "object": 100,
+        "spatial": 98.8
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "One jointly trained four-suite policy, 30k iterations, batch 32, one training seed, horizons 3 through 30 in increments of 3; 500 trials per suite and first-five-action execution. Its seven-task RoboTwin study is separate."
+    },
+    {
+      "resultId": "libero:saivla-0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2603.08124",
+      "location": "Tables 3 and 7",
+      "score": 99.0,
+      "details": {
+        "goal": 98.2,
+        "long": 97.8,
+        "object": 100,
+        "spatial": 99.8
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Tripartite + ParaCAT, N=1, K=16, no ROI; 500 episodes per suite. The paper prints 99.0%, while the community reports the unrounded 98.95% mean."
+    },
+    {
+      "resultId": "libero:vla-adapter-pro",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2509.09372",
+      "location": "Main LIBERO table; Appendix I Table I1",
+      "score": 98.5,
+      "details": {
+        "goal": 98.2,
+        "long": 96.4,
+        "object": 99.6,
+        "spatial": 99.6
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Pro with Qwen2.5-0.5B, separate projections and RoPE; batch 16, up to 150k steps. Original VLA-Adapter reports 97.3%, not this Pro result."
+    },
+    {
+      "resultId": "libero:pi0.5(Flow-Noise)",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2510.25889",
+      "location": "Table 1; Appendix C",
+      "score": 98.3,
+      "details": {
+        "goal": 99.6,
+        "long": 94,
+        "object": 100,
+        "spatial": 99.6
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "One-trajectory SFT followed by online RL of the action expert with the VLM frozen. Additional reward-driven interaction is part of the recipe."
+    },
+    {
+      "resultId": "libero:x-vla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2510.10274v1",
+      "location": "Table 13; main benchmark table",
+      "score": 98.1,
+      "details": {
+        "goal": 97.8,
+        "long": 97.6,
+        "object": 98.6,
+        "spatial": 98.2
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Full X-VLA configuration, distinct from the separately reported PEFT/LoRA setting."
+    },
+    {
+      "resultId": "libero:flower",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2509.04996v1",
+      "location": "Appendix B.1.1 Table 13",
+      "score": 96.9,
+      "details": {
+        "goal": 96.1,
+        "long": 94.9,
+        "object": 99.1,
+        "spatial": 97.5
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Four-suite mean excludes LIBERO-90. Fine-tuning uses 30k steps per setting and 50 rollouts per task. Table Long=94.9 differs from surrounding prose mentioning 93.5; the explicit table is used."
+    },
+    {
+      "resultId": "libero:smolvla-0.45b",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2506.01844v1",
+      "location": "Table 2; Section 4.5",
+      "score": 87.3,
+      "details": {
+        "goal": 92,
+        "long": 71,
+        "object": 96,
+        "spatial": 90
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "0.45B model, multitask simulation training, initialized from the VLM without robotics pretraining for this experiment. RoboDojo Single Task conditions do not apply to this row."
+    },
+    {
+      "resultId": "libero:vla-0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2510.13054v1",
+      "location": "Table I; Section IV-A",
+      "score": 94.7,
+      "details": {
+        "goal": 96.2,
+        "long": 87.6,
+        "object": 97.8,
+        "spatial": 97
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "No large-scale action pretraining; third-person and wrist images. Ten tasks per suite, 50 episodes per task."
+    },
+    {
+      "resultId": "libero:thinkact",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2507.16815v1",
+      "location": "Robot manipulation table; Appendix A.3",
+      "score": 84.4,
+      "details": {
+        "goal": 87.1,
+        "long": 70.9,
+        "object": 91.4,
+        "spatial": 88.3
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Reinforced visual latent planning followed by reasoning-enhanced action adaptation; 500 trials per suite and three random seeds."
+    },
+    {
+      "resultId": "libero:openvla-oft",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2502.19645v1",
+      "location": "Table I; Section V-A",
+      "score": 97.1,
+      "details": {
+        "goal": 97.9,
+        "long": 94.5,
+        "object": 98.4,
+        "spatial": 97.6
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Separate suite-specific LoRA fine-tuning, unsuccessful demonstrations filtered, best evaluated checkpoint selected. Third-person/wrist images, proprioception, language, continuous L1 actions, chunk length eight, full-chunk execution; 500 trials per suite."
+    },
+    {
+      "resultId": "libero:rotvla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2605.13403",
+      "location": "Table 1; Section 4.2",
+      "score": 98.2,
+      "details": {
+        "spatial": 98.2,
+        "object": 99.6,
+        "goal": 98.4,
+        "long": 96.4
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "One multitask model jointly fine-tuned on four suites for 80k steps; about 1.7B parameters. Its author RoboTwin settings are separate from Clean50."
+    },
+    {
+      "resultId": "libero:predvla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2608.26673",
+      "location": "Table 3; Section 5.1",
+      "score": 75.35,
+      "details": {
+        "spatial": 83.19,
+        "goal": 88.4,
+        "object": 89.24,
+        "long": 40.57
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Fourteen independently trained seeds; 675,732 trainable parameters excluding frozen frontend, no robot-data pretraining. Four-suite mean 75.35 differs from the three-suite mean 86.94; retain seed variability."
+    },
+    {
+      "resultId": "libero:seal",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2510.16281",
+      "location": "Table II",
+      "score": 96,
+      "details": {
+        "long": 96
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "LIBERO-10-trained SEAL, Long only, 50 trials per task; GPT-4o runtime verification. Other training datasets yield separate results of 94 and 97."
+    },
+    {
+      "resultId": "libero:oat-l-siglip",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2604.03191v1",
+      "location": "Table 1; Section 3.3",
+      "score": 58.4,
+      "details": {
+        "long": 58.4
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "OAT L with SigLIP; LIBERO-10 only, 300 epochs, evaluation every 50 epochs with 500 rollouts. Reported score is the peak; multiseed variance is left to future work."
+    },
+    {
+      "resultId": "libero:pi0-pld",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2511.00091",
+      "location": "Table 1; Section 4.2",
+      "score": 97.2,
+      "details": {
+        "spatial": 97.7,
+        "object": 98.5,
+        "goal": 95.3
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Three suites excluding Long; pi0 fine-tuned using residual-RL-generated data; 50 test episodes per task. Additional online experience is part of the recipe."
+    },
+    {
+      "resultId": "libero:sv-vla",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2604.02965v1",
+      "location": "Table 1; Section 4.3",
+      "score": 90.9,
+      "details": {
+        "goal": 94.4,
+        "object": 95.3,
+        "spatial": 83
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Three suites excluding Long; macro-action chunk 64 with online speculative verification. The 2.17x speedup is relative to a K=8 baseline with 96.0% success in this setup."
+    },
+    {
+      "resultId": "libero:pi0",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2502.19645v1",
+      "location": "Table I",
+      "score": 94.15,
+      "details": {
+        "goal": 95.8,
+        "long": 85.2,
+        "object": 98.8,
+        "spatial": 96.8
+      },
+      "checkedAt": "2026-12-07",
+      "printedScore": 94.2,
+      "protocol": "Fine-tuned pi0 baseline in the OFT evaluation paper, with third-person/wrist images, proprioception and language. The paper prints 94.2%; 94.15% is the unrounded mean. Model-introduction and score sources are different."
+    },
+    {
+      "resultId": "libero:pi0fast",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2502.19645v1",
+      "location": "Table I",
+      "score": 85.5,
+      "details": {
+        "goal": 88.6,
+        "long": 60.2,
+        "object": 96.8,
+        "spatial": 96.4
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Fine-tuned pi0+FAST comparison in the OFT evaluation paper. Model-introduction and score sources differ; this is not the weaker VLM-initialized FAST setting."
+    },
+    {
+      "resultId": "libero:pi0.5",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2510.25889",
+      "location": "Appendix C full-dataset SFT baseline",
+      "score": 96.85,
+      "details": {
+        "goal": 98,
+        "long": 92.4,
+        "object": 98.2,
+        "spatial": 98.8
+      },
+      "checkedAt": "2026-12-07",
+      "printedScore": 96.9,
+      "protocol": "Full-dataset SFT baseline in the pi_RL evaluation paper, not Flow-Noise online RL or the original pi0.5 introduction. The paper prints 96.9%; 96.85% is the unrounded mean."
+    },
+    {
+      "resultId": "libero:behavior-prompting-policy",
+      "outcome": "corrected-from-primary-table",
+      "source": "https://arxiv.org/html/2606.30457v2",
+      "location": "Appendix C Table 1",
+      "score": 97.48,
+      "details": {
+        "goal": 98.33,
+        "long": 95.27,
+        "object": 98.93,
+        "spatial": 97.4
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Three seeds; a joint checkpoint per seed trained on the listed LIBERO splits including LIBERO-90. The pi0.5 comparator excludes LIBERO-90.",
+      "correction": "Appendix C Table 1 reports Spatial=97.40, not the community 98.93. The curated row is corrected; the original community values remain in communityReported and the immutable source snapshot. The paper aggregate is 97.48."
+    },
+    {
+      "resultId": "libero:cot-vla",
+      "outcome": "source-conflict",
+      "source": "https://arxiv.org/html/2503.22020v1",
+      "location": "Table 1",
+      "observed": {
+        "printedAverage": 81.13,
+        "arithmeticMean": 83.925
+      },
+      "checkedAt": "2026-12-07",
+      "note": "The original paper itself prints 81.13 although its four suite values average 83.925; the community repeats this inconsistency. Preserve the printed value and do not silently substitute ThinkAct's later 83.9 baseline. Three seeds; 500 episodes per suite."
+    },
+    {
+      "resultId": "libero:OpenVLA-OFT (RLinf-GRPO)",
+      "outcome": "source-conflict",
+      "source": "https://arxiv.org/html/2510.06710",
+      "location": "LIBERO evaluation table (b)",
+      "observed": {
+        "object": 99.67,
+        "spatial": 98.93,
+        "goal": 98.32,
+        "long": 93.55,
+        "libero90": 98.12,
+        "printedAverage": 98.11
+      },
+      "checkedAt": "2026-12-07",
+      "note": "Current paper values differ from the community four-suite row and include LIBERO-90. Preserve the original community record; its exact version remains unresolved. Do not average the five displayed suite values as if all suites contained equal task counts."
+    },
+    {
+      "resultId": "libero:gr00tn1.6",
+      "outcome": "source-conflict",
+      "source": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md",
+      "location": "LIBERO evaluation benchmark result",
+      "observed": {
+        "spatial": 97.65,
+        "object": 98.45,
+        "goal": 97.5,
+        "long": 94.35,
+        "derivedMean": 96.9875
+      },
+      "checkedAt": "2026-12-07",
+      "note": "The official N1.6 branch percentages match the community row after rounding, but its Spatial 195/200, Object 197/200 and Long 189/200 counts disagree with those percentages. No aggregate or formal paper is supplied. Keep the version-specific official source and expose the inconsistency."
+    },
+    {
+      "resultId": "libero:octo",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2406.09246v3",
+      "location": "Appendix E.1-E.2, Table 12",
+      "score": 75.1,
+      "details": {
+        "goal": 84.6,
+        "long": 51.1,
+        "object": 85.7,
+        "spatial": 78.9
+      },
+      "standardError": {
+        "spatial": 1.0,
+        "object": 0.9,
+        "goal": 0.9,
+        "long": 1.3,
+        "average": 0.6
+      },
+      "checkedAt": "2026-12-07",
+      "protocol": "Independent suite-specific fine-tuning; static third-person camera only; 256x256 replay, 180-degree image rotation, no-op and failed-demo filtering. Ten tasks per suite, 500 trials per seed, three seeds."
+    }
+  ]
+}

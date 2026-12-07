@@ -32,15 +32,19 @@ GitHub Actions validates every main push and pull request. A manual Pages workfl
 
 ## Data limitations
 
-The initial catalog is an abstract-level index, not a systematic review. Official code release states and company affiliations require separate checks. No PDF or translated PDF from the personal collection is published. The leaderboard starts empty until protocol-compatible, sourced results are reviewed.
+The initial catalog is an abstract-level index, not a systematic review. Official code release states and company affiliations require separate checks. No PDF or translated PDF from the personal collection is published. Published leaderboard records distinguish official snapshots, primary-table checks, community leads, and unresolved source conflicts.
 
 
 ## Research curation and benchmark ingestion
 
-- `data/industry-news.json`: dated company research with primary paper and affiliation provenance; `data/news.json` is its homepage projection.
+- `data/industry-news.json`: complete official company technical reports with document, release, section, and scope evidence; `data/news.json` is its homepage projection.
 - `data/model-registry.json`: benchmark model/checkpoint identities with exact, family-reference and unresolved mappings.
 - `data/leaderboard.json`: protocol-separated scores; unknown seeds remain null with a note; source-reported numbers are never described as locally reproduced.
 - `data/leaderboard-sources/`: normalized factual snapshots with origin and retrieval date. Narrative annotations stay linked to the source.
 - `papers[].analysis`: reviewed approach, limitations, evidence scope and source links; `benchmarkEvidence` binds paper notes to the corresponding result records.
 - `refresh_leaderboards.py` uses bounded network calls, input validation and atomic candidate writes. It does not promote external data directly to published results.
 - `render_research.mjs` deterministically generates the News timeline, model notes and complete benchmark registry from JSON. No runtime framework or npm dependencies are required.
+
+The benchmark guide is generated from resource protocols and limitations. Validation enforces English publication content and formal-report News evidence; raw discovery candidates are retained separately from reader-facing content. News scope decisions are auditable in `data/news-scope-audit.json`.
+
+`sync_research.mjs` derives News cards and paper-level benchmark evidence before rendering. `render_benchmarks.mjs` generates the protocol guide. CI verifies all derived documents and data projections remain deterministic.

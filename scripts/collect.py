@@ -61,7 +61,7 @@ def parse_atom(raw):
     return entries,int(total) if total is not None else None
 
 def relevant(text):
-    return bool(re.search(r'robot|embodi|manipulat|humanoid|locomotion|vision.language.action|world.action|具身|机器人|机械臂|灵巧|世界模型|VLA|WAM',text,re.I))
+    return bool(re.search(r'robot|embodi|manipulat|humanoid|locomotion|vision.language.action|world.action|\u5177\u8eab|\u673a\u5668\u4eba|\u673a\u68b0\u81c2|\u7075\u5de7|\u4e16\u754c\u6a21\u578b|VLA|WAM',text,re.I))
 
 class Links(HTMLParser):
     def __init__(self,base):

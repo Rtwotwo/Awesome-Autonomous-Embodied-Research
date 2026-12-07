@@ -5,10 +5,12 @@
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 4
+    "libero-primary-tables": 27,
+    "benchmark-resources": 26,
+    "unresolved-model-reports": 34
   },
   "knownIssues": [
-    "LIBERO community scores include mixed recipes; four selected rows checked against primary tables, remainder clearly unverified.",
+    "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
     "Awomo adapter incorrectly cites PatchWAM arXiv 2609.25961; use its official report PDF.",
     "Family references do not establish exact checkpoint identity.",
     "Official board inclusion does not imply independent reproduction by this repository."
@@ -21,5 +23,365 @@
       "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
     },
     "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
+  ],
+  "resolvedMappings": [
+    {
+      "model": "EmbodiedEvo",
+      "paperId": "2610-18867",
+      "paper": "https://arxiv.org/abs/2610.18867",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2610.18867",
+        "https://lab.einsia.ai/embodiedevo/"
+      ],
+      "scope": "The paper reports 44.48 Score / 37.82% success; the December Agent snapshot reports 43.40 / 36.38 under a different aggregation. Do not confuse similarly named projects. The public repository had not selected a project-wide license when checked."
+    },
+    {
+      "model": "GalaxeaVLA (G0)",
+      "paperId": "2509-00576",
+      "paper": "https://arxiv.org/abs/2509.00576",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GalaxeaVLA/README.md",
+        "https://arxiv.org/abs/2509.00576"
+      ],
+      "scope": "This report resolves the explicitly named RoboDojo G0 model. Unversioned RoboTwin GalaxeaVLA still needs checkpoint confirmation; G0 is not G0.5. First published in 2025."
+    },
+    {
+      "model": "DM0",
+      "paperId": "2602-14974",
+      "paper": "https://arxiv.org/abs/2602.14974",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexbotic_DM0/README.md",
+        "https://arxiv.org/abs/2602.14974"
+      ],
+      "scope": "This is DM0, not an exact DM0.5 report. Table30 Specialist and Generalist evaluations are separate from RoboDojo scores."
+    },
+    {
+      "model": "HexaShell-Preview",
+      "paperId": "2610-23479",
+      "paper": "https://arxiv.org/abs/2610.23479v2",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2610.23479v2",
+        "https://arxiv.org/abs/2610.23479",
+        "https://hexafuture.ai/blog/hexashell-universal/"
+      ],
+      "scope": "The v2 Preview and v3 Universal designs share one arXiv identity but differ materially. Preview paper aggregation includes five groups, unlike the official Agent average without Open. Keep version-specific report links and original board scores."
+    },
+    {
+      "model": "PyRUA-Lean",
+      "paperId": "2610-01939",
+      "paper": "https://arxiv.org/abs/2610.01939",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2610.01939",
+        "https://dagroup-pku.github.io/PyRUA-Lean/"
+      ],
+      "scope": "The reported 65% token saving applies to jointly solved instances in a matched comparison. Paper evaluations and the current Agent-without-Open board row are separate observations."
+    },
+    {
+      "model": "SOLVE",
+      "paperId": "2611-34750",
+      "paper": "https://arxiv.org/abs/2611.34750",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2611.34750",
+        "https://serenos.github.io/solve-website/"
+      ],
+      "scope": "Paper headline 74.5% differs from the current official 74.96% without-Open result. Retain guidance, self-evolution and interaction budgets; company affiliation alone does not establish a company release report."
+    },
+    {
+      "model": "Agent-as-Policy",
+      "paperId": "2609-12541",
+      "paper": "https://arxiv.org/abs/2609.12541",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2609.12541"
+      ],
+      "scope": "Paper identity is resolved; exact deployment configuration and the official Agent exception flag still matter. Current arXiv authorship is used rather than older secondary lists."
+    },
+    {
+      "model": "HexaShell",
+      "paperId": "2610-23479",
+      "paper": "https://arxiv.org/abs/2610.23479v3",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2610.23479v3",
+        "https://arxiv.org/abs/2610.23479",
+        "https://hexafuture.ai/blog/hexashell-universal/"
+      ],
+      "scope": "The v2 Preview and v3 Universal designs share one arXiv identity but differ materially. Preview paper aggregation includes five groups, unlike the official Agent average without Open. Keep version-specific report links and original board scores."
+    },
+    {
+      "model": "BennuFork",
+      "paperId": "2612-07080",
+      "paper": "https://arxiv.org/abs/2612.07080",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2612.07080"
+      ],
+      "scope": "The author self-test on public seed 2 reports 86.4 Score / 81.0% success. Preserve the distinct official hidden-seed Agent exception row of 80.09 / 73.38."
+    },
+    {
+      "model": "PyRUA-REAL",
+      "paperId": "2611-06768",
+      "paper": "https://arxiv.org/abs/2611.06768",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://arxiv.org/abs/2611.06768",
+        "https://dagroup-pku.github.io/PyRUA-Lean/real/"
+      ],
+      "scope": "The paper reports 91.1% across eight real tasks and 84.4% across 42 simulated tasks. These are not the December official simulation Agent row. The model name does not make that row real-world."
+    }
+  ],
+  "remainingMappings": [
+    {
+      "benchmark": "robodojo",
+      "model": "GO-3 Nano Preview",
+      "relation": "unresolved",
+      "reason": "The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "WALL-OSS-1.0-lite",
+      "relation": "unresolved",
+      "reason": "Official reports were verified for WALL-OSS and WALL-OSS-0.5, but not for 1.0-lite. The 0.5 report must not be presented as a 1.0 report."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "PhysicalRSI",
+      "relation": "unresolved",
+      "reason": "The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Simate-beta",
+      "relation": "unresolved",
+      "reason": "The official adapter README does not provide a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Rex-M1 Preview",
+      "relation": "unresolved",
+      "reason": "The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "VPP2-Preview",
+      "relation": "family_report",
+      "reason": null
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Liber-0 Preview",
+      "relation": "unresolved",
+      "reason": "The official adapter README marks the paper as pending."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Liber-0 Lite",
+      "relation": "unresolved",
+      "reason": "The official adapter README marks the paper as pending."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "GPT-6-Astra",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "DM0.5",
+      "relation": "unresolved",
+      "reason": "DM0 has a verified report (2602.14974), but no exact DM0.5 report was established. Do not assign the predecessor to this checkpoint."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "HWM-CogWAM",
+      "relation": "unresolved",
+      "reason": "The official adapter README states that arXiv is not yet public; weights and implementation can be checked."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "StarVLA-PI_v3",
+      "relation": "family_report",
+      "reason": null
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "VLAct",
+      "relation": "family_report",
+      "reason": "The adapter belongs to the StarVLA method family; no independent paper for this exact board checkpoint has been verified."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "StarVLA-GR00T",
+      "relation": "family_report",
+      "reason": null
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "StarVLA-OFT",
+      "relation": "family_report",
+      "reason": null
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "DeepSeek-Flash",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "GROOT-N1.7",
+      "relation": "unresolved",
+      "reason": "The current official README's Paper link points to GR00T N1 (2503.14734), not a dedicated N1.7 report."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "GPT-5.5",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Spirit v1.5",
+      "relation": "unresolved",
+      "reason": "The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "WorldScape-R²SI",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "HWM-0 Preview",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Q0-Preview",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Era0-Preview",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "SenseNova-RoboRSI",
+      "relation": "unresolved",
+      "reason": "The official repository distinguishes the 27B model release from a forthcoming RoboRSI technical report. The cited 2610.22471 empirical study does not establish an exact report for the later checkpoint."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "JoyAI-VL",
+      "relation": "unresolved",
+      "reason": "The official adapter README provides no paper. A RoboDojo implementation based on HexaShell is not an independent report."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Bagel-Robotics-1",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Mibot-RUA",
+      "relation": "unresolved",
+      "reason": "The official adapter README contains implementation/task-knowledge files only; no formal report was verified."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "WorldScape Policy 2.5-Preview",
+      "relation": "unresolved",
+      "reason": "The public adapter verifies Policy 2 (2607.18840), but not an exact report for Policy 2.5-Preview."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Era0",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "ME_Brain_RSI",
+      "relation": "unresolved",
+      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "GalaxeaVLA",
+      "relation": "unresolved",
+      "reason": "The board does not identify G0 versus G0.5. The upstream project now uses G0.5, which does not establish the identity of an older board checkpoint."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "OLA-Geo",
+      "relation": "unresolved",
+      "reason": "No public paper or official report matching this exact model name was located."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "PatchWAM",
+      "relation": "paper_found_checkpoint_pending",
+      "reason": "Formal PatchWAM paper found; board checkpoint vs published configuration still requires verification."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "CloudRobo-WM-Preview",
+      "relation": "unresolved",
+      "reason": "A formal CloudRobo-WM PDF with November 13 in its filename was found, but its correspondence to the Preview checkpoint remains uncertain; the entries stay separate."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "WorldLA",
+      "relation": "unresolved",
+      "reason": "The adapter states that arXiv is unavailable. Its 20K cached frame anchors are derived supervision, not additional demonstrations; this is not an independently verified public paper."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "GO-3 Nano Preview",
+      "relation": "unresolved",
+      "reason": "The adapter cites GE-Act 2.0 (2609.05588) only as a method reference; no evidence establishes it as the formal report for GO-3 Nano Preview."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "Awomo-0.6",
+      "relation": "unresolved",
+      "reason": "Only the formal Awomo-0.5 report was located. Its report or results must not be presented as Awomo-0.6; the exact 0.6 report remains unverified."
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "Motubrain 2.0",
+      "relation": "report_link",
+      "reason": null
+    },
+    {
+      "benchmark": "robotwin",
+      "model": "Noe-0-Preview",
+      "relation": "unresolved",
+      "reason": "No formal PDF or arXiv paper was located, and the blog does not establish an exact match to the December leaderboard version. Treat this as a research preview awaiting a paper, not formal paper News."
+    },
+    {
+      "benchmark": "libero",
+      "model": "GR00TN1.6",
+      "relation": "unresolved",
+      "reason": "No exact formal paper verified; do not infer company affiliation from community metadata"
+    },
+    {
+      "benchmark": "libero",
+      "model": "3DWMT-ABC (Full)",
+      "relation": "unresolved",
+      "reason": "No exact formal paper verified; do not infer company affiliation from community metadata"
+    }
   ]
 }

@@ -1,0 +1,1259 @@
+{
+  "checkedAt": "2026-12-07",
+  "previousEntryCount": 58,
+  "includedCount": 41,
+  "catalogOnlyCount": 17,
+  "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
+  "identityPolicy": "No inference about authors' internship or employment status is used.",
+  "entries": [
+    {
+      "paperId": "far-1-2026",
+      "name": "FAR-1",
+      "paper": "https://far.amazon/FAR_1_tech_report.pdf",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://far.amazon/FAR_1_tech_report.pdf",
+        "https://far.amazon/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://far.amazon/",
+        "documentUrl": "https://far.amazon/FAR_1_tech_report.pdf",
+        "sections": [
+          "The FAR-1 Model",
+          "Training and Inference",
+          "Experiments"
+        ],
+        "scope": "Robotics-native multimodal foundation model; primarily perception, understanding and generation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2612-01730",
+      "name": "Xiaomi-Robotics-U1",
+      "paper": "https://arxiv.org/abs/2612.01730",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2612.01730",
+        "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+        "documentUrl": "https://arxiv.org/pdf/2612.01730",
+        "sections": [
+          "Method",
+          "Unified Co-Training with General T2I and X2I",
+          "Experiments"
+        ],
+        "scope": "U1 multiview model, training, inference and policy augmentation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-39194",
+      "name": "ATLAS",
+      "paper": "https://arxiv.org/abs/2611.39194",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2611.39194",
+        "https://atlas-humanoid.github.io/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Academic collaboration on an agentic harness; no institutional NVIDIA model/platform release established."
+    },
+    {
+      "paperId": "2611-37948",
+      "name": "CogACT2",
+      "paper": "https://arxiv.org/abs/2611.37948",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2611.37948",
+        "https://microsoft.github.io/CogACT2/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://microsoft.github.io/CogACT2/",
+        "documentUrl": "https://arxiv.org/pdf/2611.37948",
+        "sections": [
+          "Model",
+          "Scaling Diverse Action Supervision",
+          "Experimental Results"
+        ],
+        "scope": "CogACT2 foundation-policy architecture, heterogeneous data, training and deployment evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-36099",
+      "name": "LingBot-Map 2.0",
+      "paper": "https://arxiv.org/abs/2611.36099",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2611.36099",
+        "https://technology.robbyant.com/lingbot-map-v2"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-map-v2",
+        "documentUrl": "https://arxiv.org/pdf/2611.36099",
+        "sections": [
+          "Method",
+          "Training & Inference",
+          "Evaluation Benchmark",
+          "Experiments"
+        ],
+        "scope": "Streaming reconstruction component; not a complete manipulation policy.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-35914",
+      "name": "LingBot-Navi",
+      "paper": "https://arxiv.org/abs/2611.35914",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2611.35914",
+        "https://technology.robbyant.com/lingbot-navi"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-navi",
+        "documentUrl": "https://arxiv.org/pdf/2611.35914",
+        "sections": [
+          "Approach",
+          "The LingBot-Navi Dataset",
+          "Inference time and memory footprint"
+        ],
+        "scope": "Navigation model, spatial memory, dataset and evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-33390",
+      "name": "RoboARC",
+      "paper": "https://arxiv.org/abs/2611.33390",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2611.33390",
+        "https://www.microsoft.com/en-us/research/publication/roboarc-physical-puzzles-for-robotic-manipulation-under-spatial-constraints/",
+        "https://roboarc.embodied-first-exam.ai"
+      ],
+      "decision": "catalog-only",
+      "reason": "Physical-puzzle benchmark and model evaluation, not a company model/system release report."
+    },
+    {
+      "paperId": "gr00t-2-2026",
+      "name": "GR00T 2",
+      "paper": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+        "https://research.nvidia.com/labs/gear/gr00t-2/",
+        "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.nvidia.com/labs/gear/gr00t-2/",
+        "documentUrl": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+        "sections": [
+          "Introduction",
+          "GR00T 2 Overview",
+          "GR00T 2 Capabilities"
+        ],
+        "scope": "Full foundation-model white paper covering pretraining, adaptation, agentic control and whole-body deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-12806",
+      "name": "LingBot-Touch",
+      "paper": "https://arxiv.org/abs/2611.12806",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2611.12806",
+        "https://technology.robbyant.com/lingbot-touch"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-touch",
+        "documentUrl": "https://arxiv.org/pdf/2611.12806",
+        "sections": [
+          "Model formulation and architecture (Section 3, page 4)",
+          "Pretraining corpus (Section 3.1, page 5)",
+          "Evaluation methodology (Section 4, page 8)"
+        ],
+        "scope": "Tactile foundation-model component. Section topics are paraphrased from the complete 27-page v1 report; page numbers are one-based.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction.",
+        "sectionEvidence": [
+          {
+            "section": "3",
+            "page": 4,
+            "topic": "Model architecture, canonical sensor geometry and shared Haptic Transformer."
+          },
+          {
+            "section": "3.1",
+            "page": 5,
+            "topic": "Heterogeneous tactile pretraining corpus and collection."
+          },
+          {
+            "section": "3.2",
+            "page": 5,
+            "topic": "Tactile-JEPA masked latent prediction."
+          },
+          {
+            "section": "4 / 4.1",
+            "page": 8,
+            "topic": "Frozen-encoder probes, platforms and transfer evaluation."
+          },
+          {
+            "section": "4.2-4.4",
+            "pages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "topic": "Contact physics, scaling, cross-sensor transfer and ablations."
+          }
+        ]
+      }
+    },
+    {
+      "paperId": "2611-08577",
+      "name": "Meituan-Robotics-0",
+      "paper": "https://arxiv.org/abs/2611.08577",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2611.08577",
+        "https://github.com/Meituan-Robotics/Meituan-Robotics-0"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/Meituan-Robotics/Meituan-Robotics-0",
+        "documentUrl": "https://arxiv.org/pdf/2611.08577",
+        "sections": [
+          "Data Curation",
+          "Meituan-Robotics-0",
+          "Embodied Manipulation System",
+          "Experiments"
+        ],
+        "scope": "Foundation-policy architecture, progressive training, data and asynchronous deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-06627",
+      "name": "Cosmos Simulation",
+      "paper": "https://arxiv.org/abs/2611.06627",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2611.06627",
+        "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "platform-report",
+        "officialUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
+        "documentUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/technical-report.pdf",
+        "sections": [
+          "Cosmos3-Nano-Sim-Bimanual: Additional Details",
+          "Cosmos3-Nano-Sim-Transfer: Additional Details",
+          "Cosmos3-Nano-Transfer/Sim-Auto: Additional Details"
+        ],
+        "scope": "119-page interactive world-simulation report covering robot manipulation, visual transfer and driving. Listed sections are technical appendices.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2610-34356",
+      "name": "RynnVLA-Latent",
+      "paper": "https://arxiv.org/abs/2610.34356",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2610.34356",
+        "https://github.com/alibaba-damo-academy/RynnVLA-Latent"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/alibaba-damo-academy/RynnVLA-Latent",
+        "documentUrl": "https://arxiv.org/pdf/2610.34356",
+        "sections": [
+          "RynnVLA-Latent",
+          "Pretraining Data",
+          "Experiments"
+        ],
+        "scope": "RynnLAM and VLA architecture, pretraining and post-training; Stage-1 weights alone are not executable closed-loop policies.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2610-32965",
+      "name": "RynnUnify",
+      "paper": "https://arxiv.org/abs/2610.32965",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2610.32965",
+        "https://alibaba-damo-academy.github.io/RynnUnify.github.io/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://alibaba-damo-academy.github.io/RynnUnify.github.io/",
+        "documentUrl": "https://arxiv.org/pdf/2610.32965",
+        "sections": [
+          "Model Architecture",
+          "Data",
+          "General Understanding Data"
+        ],
+        "scope": "Complete 41-page unified embodied reasoner/generator report; the PDF supplements truncated HTML.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2610-03391",
+      "name": "NAVA-WAM",
+      "paper": "https://arxiv.org/abs/2610.03391",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2610.03391",
+        "https://zhaochongan.github.io/projects/NAVA-WAM/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Native action-prior method paper; affiliation alone does not establish an institutional report."
+    },
+    {
+      "paperId": "2610-02508",
+      "name": "ProWAM",
+      "paper": "https://arxiv.org/abs/2610.02508",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2610.02508",
+        "https://sii-ferenas.github.io/ProWAM-page/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Progressive visual-planning method and university/industry collaboration; no institutional model release established."
+    },
+    {
+      "paperId": "2609-27308",
+      "name": "EmbodiedSWE",
+      "paper": "https://arxiv.org/abs/2609.27308",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2609.27308",
+        "https://embodiedswe.github.io/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Coding-agent benchmark and method study, not a ByteDance foundation-model/system release report."
+    },
+    {
+      "paperId": "2609-21449",
+      "name": "ME-Dex-1.0",
+      "paper": "https://arxiv.org/abs/2609.21449",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2609.21449",
+        "https://arxiv.org/html/2609.21449v2"
+      ],
+      "decision": "catalog-only",
+      "reason": "Corporate manuscript authorship and a complete ME-Dex report are known, but a separate official company release has not been verified. Keep catalog-only pending institutional release evidence."
+    },
+    {
+      "paperId": "gemini-robotics-2-safety-2026",
+      "name": "Gemini Robotics 2 Safety",
+      "paper": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+        "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "safety-report",
+        "officialUrl": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+        "documentUrl": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+        "sections": [
+          "Introduction",
+          "Agentic Safety and Uncertainty Resolution Benchmark",
+          "Unsafe Task Refusal and Safety Constraint Following"
+        ],
+        "scope": "Complete safety-evaluation report; not a full architecture report or functional-safety certification.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-27180",
+      "name": "HumanCLAW",
+      "paper": "https://arxiv.org/abs/2607.27180",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.27180",
+        "https://arxiv.org/html/2607.27180v2",
+        "https://human-claw.github.io"
+      ],
+      "decision": "catalog-only",
+      "reason": "Human-body interface and benchmark paper, not a Meta model-family technical report."
+    },
+    {
+      "paperId": "2607-17977",
+      "name": "RynnBrain 1.1",
+      "paper": "https://arxiv.org/abs/2607.17977",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.17977",
+        "https://github.com/alibaba-damo-academy/RynnBrain"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/alibaba-damo-academy/RynnBrain",
+        "documentUrl": "https://arxiv.org/pdf/2607.17977",
+        "sections": [
+          "Overview",
+          "Pretraining",
+          "Post-training for Vision-Language-Action Model",
+          "Evaluation"
+        ],
+        "scope": "RynnBrain 1.1 foundation model and action adaptations.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-15330",
+      "name": "Xiaomi-Robotics-1",
+      "paper": "https://arxiv.org/abs/2607.15330",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.15330",
+        "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+        "documentUrl": "https://arxiv.org/pdf/2607.15330",
+        "sections": [
+          "Xiaomi-Robotics-1",
+          "Training & Data",
+          "Experiments"
+        ],
+        "scope": "Large-scale robot foundation-policy release.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-15275",
+      "name": "RoboTTT",
+      "paper": "https://arxiv.org/abs/2607.15275",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.15275",
+        "https://research.nvidia.com/labs/gear/robottt/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Context-scaling/test-time-training method study, not a foundation-model release report."
+    },
+    {
+      "paperId": "2607-12894",
+      "name": "Hy-Embodied-VLM 1.0",
+      "paper": "https://arxiv.org/abs/2607.12894",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.12894",
+        "https://github.com/Tencent-Hunyuan/HY-Embodied"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/HY-Embodied",
+        "documentUrl": "https://arxiv.org/pdf/2607.12894",
+        "sections": [
+          "Data and Taxonomy",
+          "Model Architecture",
+          "Training",
+          "Evaluation"
+        ],
+        "scope": "Hy-Embodied-VLM 1.0 foundation-model report.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-11643",
+      "name": "Xiaomi-Robotics-U0",
+      "paper": "https://arxiv.org/abs/2607.11643",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.11643",
+        "https://robotics.xiaomi.com/xiaomi-robotics-u0.html"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-u0.html",
+        "documentUrl": "https://arxiv.org/pdf/2607.11643",
+        "sections": [
+          "Model Architecture",
+          "Dataset",
+          "Training",
+          "Experiments"
+        ],
+        "scope": "U0 world-foundation-model architecture, data, inference and synthesis evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-08877",
+      "name": "FlowDAgger",
+      "paper": "https://arxiv.org/abs/2607.08877",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.08877",
+        "https://microsoft.github.io/FlowDAgger/",
+        "https://github.com/microsoft/FlowDAgger"
+      ],
+      "decision": "catalog-only",
+      "reason": "Human-in-the-loop adaptation method for existing policies, not a company model-family release report."
+    },
+    {
+      "paperId": "2607-08639",
+      "name": "LingBot-VA 2.0",
+      "paper": "https://arxiv.org/abs/2607.08639",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.08639",
+        "https://technology.robbyant.com/lingbot-va-v2"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-va-v2",
+        "documentUrl": "https://arxiv.org/pdf/2607.08639",
+        "sections": [
+          "Native Video-Action Model",
+          "Data Recipe",
+          "Experiments"
+        ],
+        "scope": "LingBot-VA 2.0 model, native pretraining, dataset recipe and deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-07675",
+      "name": "LingBot-Video",
+      "paper": "https://arxiv.org/abs/2607.07675",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.07675",
+        "https://technology.robbyant.com/lingbot-video"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-video",
+        "documentUrl": "https://arxiv.org/pdf/2607.07675",
+        "sections": [
+          "Method",
+          "Data",
+          "Infrastructure"
+        ],
+        "scope": "MoE video foundation model, data engine, training infrastructure and evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-07534",
+      "name": "LingBot-World 2.0",
+      "paper": "https://arxiv.org/abs/2607.07534",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.07534",
+        "https://technology.robbyant.com/lingbot-world-v2"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-world-v2",
+        "documentUrl": "https://arxiv.org/pdf/2607.07534",
+        "sections": [
+          "Data pipeline",
+          "LingBot-World-Infinity",
+          "Deployment",
+          "Results"
+        ],
+        "scope": "LingBot-World 2.0 interactive world model and serving system.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-06403",
+      "name": "LingBot-VLA 2.0",
+      "paper": "https://arxiv.org/abs/2607.06403",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.06403",
+        "https://technology.robbyant.com/lingbot-vla-v2"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-vla-v2",
+        "documentUrl": "https://arxiv.org/pdf/2607.06403",
+        "sections": [
+          "Pre-training Dataset",
+          "Method",
+          "Experiments",
+          "Ablation Studies"
+        ],
+        "scope": "LingBot-VLA 2.0 model-family report with bimanual and mobile-manipulation evaluations.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-05247",
+      "name": "LingBot-Vision",
+      "paper": "https://arxiv.org/abs/2607.05247",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2607.05247",
+        "https://technology.robbyant.com/lingbot-vision"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-vision",
+        "documentUrl": "https://arxiv.org/pdf/2607.05247",
+        "sections": [
+          "Boundary-centric Masked Representation Modeling",
+          "Training Data Curation",
+          "Distributed Training and Efficiency",
+          "Results"
+        ],
+        "scope": "Vision foundation-model component, not a complete action policy.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2607-00678",
+      "name": "ABot-M0.5",
+      "paper": "https://arxiv.org/abs/2607.00678",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2607.00678",
+        "https://github.com/amap-cvlab/ABot-Manipulation"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/amap-cvlab/ABot-Manipulation",
+        "documentUrl": "https://arxiv.org/pdf/2607.00678",
+        "sections": [
+          "The ABot-M0.5 Model",
+          "Training Paradigm",
+          "Experiments"
+        ],
+        "scope": "ABot-M0.5 mobility-and-manipulation world-action model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2606-19531",
+      "name": "ImageWAM",
+      "paper": "https://arxiv.org/abs/2606.19531",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2606.19531",
+        "https://arxiv.org/html/2606.19531"
+      ],
+      "decision": "catalog-only",
+      "reason": "Image-editing WAM method study; Tencent collaboration alone does not establish an institutional report."
+    },
+    {
+      "paperId": "2606-18112",
+      "name": "Qwen-RobotNav",
+      "paper": "https://arxiv.org/abs/2606.18112",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2606.18112",
+        "https://github.com/QwenLM/Qwen-RobotNav"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/QwenLM/Qwen-RobotNav",
+        "documentUrl": "https://arxiv.org/pdf/2606.18112",
+        "sections": [
+          "Navigation Model",
+          "Data",
+          "Experiments"
+        ],
+        "scope": "Navigation foundation model, deployment and agentic interface.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2606-17846",
+      "name": "Qwen-RobotManip",
+      "paper": "https://arxiv.org/abs/2606.17846",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2606.17846",
+        "https://github.com/QwenLM/Qwen-RobotManip"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/QwenLM/Qwen-RobotManip",
+        "documentUrl": "https://arxiv.org/pdf/2606.17846",
+        "sections": [
+          "Data Sources for Robotic Manipulation",
+          "Training",
+          "Deployment",
+          "Experiments"
+        ],
+        "scope": "Manipulation model alignment, data, architecture, training and deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2606-17030",
+      "name": "Qwen-RobotWorld",
+      "paper": "https://arxiv.org/abs/2606.17030",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2606.17030",
+        "https://qwen.ai/blog?id=qwen-robotworld"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://qwen.ai/blog?id=qwen-robotworld",
+        "documentUrl": "https://arxiv.org/pdf/2606.17030",
+        "sections": [
+          "Data",
+          "Model",
+          "Training",
+          "Experiments"
+        ],
+        "scope": "Language-conditioned embodied world foundation model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2606-14409",
+      "name": "Hy-Embodied-0.5-VLA",
+      "paper": "https://arxiv.org/abs/2606.14409",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2606.14409",
+        "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA",
+        "documentUrl": "https://arxiv.org/pdf/2606.14409",
+        "sections": [
+          "Model Architecture",
+          "Pre-training and Supervised Fine-tuning",
+          "Reinforcement Learning Post-Training",
+          "Deployment"
+        ],
+        "scope": "Full robot-learning stack: data collection, model, training, RL post-training and execution.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2606-02800",
+      "name": "Cosmos 3",
+      "paper": "https://arxiv.org/abs/2606.02800",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2606.02800",
+        "https://research.nvidia.com/labs/cosmos-lab/cosmos3/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
+        "documentUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/technical-report.pdf",
+        "sections": [
+          "Model Architecture",
+          "Data",
+          "Training",
+          "Infrastructure",
+          "Results"
+        ],
+        "scope": "Cosmos 3 omnimodal foundation-model family; PDF revision dates do not replace initial submission.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2605-30280",
+      "name": "Qwen-VLA",
+      "paper": "https://arxiv.org/abs/2605.30280",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2605.30280",
+        "https://github.com/QwenLM/Qwen-VLA"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/QwenLM/Qwen-VLA",
+        "documentUrl": "https://arxiv.org/pdf/2605.30280",
+        "sections": [
+          "Unified Embodied Model",
+          "Large-Scale Joint Pretraining",
+          "Post-Training",
+          "Experiments"
+        ],
+        "scope": "Unified manipulation, navigation and action foundation model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2605-15178",
+      "name": "SANA-WM",
+      "paper": "https://arxiv.org/abs/2605.15178",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2605.15178",
+        "https://nvlabs.github.io/Sana/WM/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://nvlabs.github.io/Sana/WM/",
+        "documentUrl": "https://arxiv.org/pdf/2605.15178",
+        "sections": [
+          "Method",
+          "Data Pipeline",
+          "Experiments"
+        ],
+        "scope": "SANA-WM foundation video model; camera-controlled generation rather than an action policy.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2605-11381",
+      "name": "Kairos",
+      "paper": "https://arxiv.org/abs/2605.11381",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2605.11381",
+        "https://www.microsoft.com/en-us/research/publication/kairos-a-scalable-serving-system-for-physical-ai/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Systems research paper in the official publication catalog; no institutional platform release or MSR technical-report designation established."
+    },
+    {
+      "paperId": "2604-19734",
+      "name": "UniT",
+      "paper": "https://arxiv.org/abs/2604.19734",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2604.19734",
+        "https://xpeng-robotics.github.io/unit/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Latent representation/tokenizer method and variants; a full institutional release report was not established."
+    },
+    {
+      "paperId": "2604-15483",
+      "name": "π0.7",
+      "paper": "https://arxiv.org/abs/2604.15483",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2604.15483",
+        "https://www.pi.website/download/pi07.pdf",
+        "https://www.pi.website/pi07"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://www.pi.website/blog/pi07",
+        "documentUrl": "https://www.pi.website/download/pi07.pdf",
+        "sections": [
+          "The pi0.7 Model and Training Recipe",
+          "Robot system details",
+          "Experimental Evaluation"
+        ],
+        "scope": "Generalist robot foundation model and full training recipe.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2604-14141",
+      "name": "LingBot-Map",
+      "paper": "https://arxiv.org/abs/2604.14141",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2604.14141",
+        "https://technology.robbyant.com/lingbot-map"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-map",
+        "documentUrl": "https://arxiv.org/pdf/2604.14141",
+        "sections": [
+          "Method",
+          "Training & Inference",
+          "Evaluation Benchmark",
+          "Experiments"
+        ],
+        "scope": "Streaming geometry model and training/inference pipeline.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2604-07430",
+      "name": "HY-Embodied 0.5",
+      "paper": "https://arxiv.org/abs/2604.07430",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2604.07430",
+        "https://github.com/Tencent-Hunyuan/HY-Embodied"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/HY-Embodied",
+        "documentUrl": "https://arxiv.org/pdf/2604.07430",
+        "sections": [
+          "Model Architecture",
+          "Pre-training",
+          "Post-training",
+          "Evaluation"
+        ],
+        "scope": "HY-Embodied 0.5 foundation-model family.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2604-23073",
+      "name": "RLT",
+      "paper": "https://arxiv.org/abs/2604.23073",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2604.23073",
+        "https://www.pi.website/research/rlt",
+        "https://www.pi.website/download/rlt.pdf"
+      ],
+      "decision": "catalog-only",
+      "reason": "RL-token adaptation method for existing VLAs, not a foundation-model release report."
+    },
+    {
+      "paperId": "mem-2026",
+      "name": "MEM",
+      "paper": "https://www.pi.website/download/Mem.pdf",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://www.pi.website/download/Mem.pdf",
+        "https://www.pi.website/research/memory"
+      ],
+      "decision": "catalog-only",
+      "reason": "Complete memory-method paper integrated into pi0.6, not a pi model-family release report."
+    },
+    {
+      "paperId": "offload-or-overload-2026",
+      "name": "Offload or Overload",
+      "paper": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
+        "https://www.microsoft.com/en-us/research/publication/offload-or-overload-a-platform-measurement-study-of-mobile-robotic-manipulation-workloads/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "platform-report",
+        "officialUrl": "https://www.microsoft.com/en-us/research/publication/offload-or-overload-a-platform-measurement-study-of-mobile-robotic-manipulation-workloads/",
+        "documentUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
+        "sections": [
+          "Experimental Setup",
+          "Workloads Under Study and Methodology",
+          "Analysis of Offloading Options"
+        ],
+        "scope": "Complete platform measurement technical report MSR-TR-2026-14, published by Microsoft in March 2026; not a new foundation model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2602-15922",
+      "name": "DreamZero",
+      "paper": "https://arxiv.org/abs/2602.15922",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2602.15922",
+        "https://research.nvidia.com/labs/gear/publications/",
+        "https://dreamzero0.github.io/"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.nvidia.com/labs/gear/publications/",
+        "documentUrl": "https://arxiv.org/pdf/2602.15922",
+        "sections": [
+          "DreamZero",
+          "Experimental Setup",
+          "Experimental Results"
+        ],
+        "scope": "DreamZero foundation policy, data, training and serving system.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2602-14979",
+      "name": "RynnBrain",
+      "paper": "https://arxiv.org/abs/2602.14979",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2602.14979",
+        "https://github.com/alibaba-damo-academy/RynnBrain"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/alibaba-damo-academy/RynnBrain",
+        "documentUrl": "https://arxiv.org/pdf/2602.14979",
+        "sections": [
+          "Overview",
+          "Physics-Aware Spatio-temporal Pretraining",
+          "Post-training for Embodied Tasks",
+          "Evaluation"
+        ],
+        "scope": "RynnBrain embodied foundation-model family.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2602-12684",
+      "name": "Xiaomi-Robotics-0",
+      "paper": "https://arxiv.org/abs/2602.12684",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2602.12684",
+        "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-0.html",
+        "documentUrl": "https://arxiv.org/pdf/2602.12684",
+        "sections": [
+          "Data",
+          "Model & Training",
+          "Deployment",
+          "Experiments"
+        ],
+        "scope": "Xiaomi-Robotics-0 policy architecture, data and real-time execution.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2602-11236",
+      "name": "Abot-M0",
+      "paper": "https://arxiv.org/abs/2602.11236",
+      "previousPublicationType": "company-technical-report",
+      "sources": [
+        "https://arxiv.org/abs/2602.11236",
+        "https://github.com/amap-cvlab/ABot-Manipulation"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/amap-cvlab/ABot-Manipulation",
+        "documentUrl": "https://arxiv.org/pdf/2602.11236",
+        "sections": [
+          "Dataset",
+          "The ABot-M0 Model",
+          "Pre-Training",
+          "Evaluation"
+        ],
+        "scope": "ABot-M0 model, data processing, training and evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2602-07050",
+      "name": "Interpreting Physics",
+      "paper": "https://arxiv.org/abs/2602.07050",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2602.07050",
+        "https://www.soniajoseph.ai/interpreting-ph/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Interpretability/probing study of existing video encoders, not a Meta foundation-model technical report."
+    },
+    {
+      "paperId": "2601-21998",
+      "name": "LingBot-VA",
+      "paper": "https://arxiv.org/abs/2601.21998",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2601.21998",
+        "https://technology.robbyant.com/lingbot-va"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-va",
+        "documentUrl": "https://arxiv.org/pdf/2601.21998",
+        "sections": [
+          "Method",
+          "Experiments",
+          "Dataset Curation and Preprocessing"
+        ],
+        "scope": "LingBot-VA joint video/action model, training and asynchronous execution.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2601-20540",
+      "name": "LingBot-World",
+      "paper": "https://arxiv.org/abs/2601.20540",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2601.20540",
+        "https://technology.robbyant.com/lingbot-world"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-world",
+        "documentUrl": "https://arxiv.org/pdf/2601.20540",
+        "sections": [
+          "Data Engine",
+          "LingBot-World",
+          "Evaluation",
+          "Applications"
+        ],
+        "scope": "Interactive world-model family, data engine and training stages.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2601-18692",
+      "name": "LingBot-VLA",
+      "paper": "https://arxiv.org/abs/2601.18692",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2601.18692",
+        "https://technology.robbyant.com/lingbot-vla"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-vla",
+        "documentUrl": "https://arxiv.org/pdf/2601.18692",
+        "sections": [
+          "Pre-training Dataset",
+          "Model Training",
+          "Experiments"
+        ],
+        "scope": "LingBot-VLA foundation model, data, training efficiency and robot evaluations.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2601-17895",
+      "name": "LingBot-Depth",
+      "paper": "https://arxiv.org/abs/2601.17895",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2601.17895",
+        "https://technology.robbyant.com/lingbot-depth"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-depth",
+        "documentUrl": "https://arxiv.org/pdf/2601.17895",
+        "sections": [
+          "Masked Depth Modeling",
+          "Data Curation Pipelines",
+          "Experiments",
+          "Extensions and Applications"
+        ],
+        "scope": "Depth foundation-model component for sensor completion and spatial perception.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2601-16163",
+      "name": "Cosmos Policy",
+      "paper": "https://arxiv.org/abs/2601.16163",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2601.16163",
+        "https://research.nvidia.com/labs/dir/cosmos-policy/",
+        "https://github.com/NVlabs/cosmos-policy"
+      ],
+      "decision": "catalog-only",
+      "reason": "Control/planning fine-tuning method built on Cosmos-Predict2; distinct from complete Cosmos foundation-model release reports."
+    },
+    {
+      "paperId": "2601-03782",
+      "name": "PointWorld",
+      "paper": "https://arxiv.org/abs/2601.03782",
+      "previousPublicationType": "company-paper",
+      "sources": [
+        "https://arxiv.org/abs/2601.03782",
+        "https://point-world.github.io/"
+      ],
+      "decision": "catalog-only",
+      "reason": "Academic/industry 3D world-model method study; partial company affiliation is insufficient release evidence."
+    }
+  ]
+}

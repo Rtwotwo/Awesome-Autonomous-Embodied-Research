@@ -1,1583 +1,1903 @@
 # Model Reading Notes
 
-每条记录区分方法、评测条件和解释边界。来源为原始摘要、项目及注明的论文表格；这不是独立实验复现。
+Each record separates methods, evaluation conditions, and interpretation limits. Sources include original abstracts, project pages, and explicitly identified paper tables; these notes do not claim independent reproduction.
 
-[技术路线综述](model-landscape-2026.md) · [完整论文目录](../README.md#papers)
+[Model landscape](model-landscape-2026.md) · [Complete paper catalog](../README.md#papers)
 
 ## FAR-1
 
-[FAR-1: a robotics-native omni-model](https://far.amazon/FAR_1_tech_report.pdf) · 2026-12-04 · 已核查报告与官方说明中的方法及评测范围；未独立复现
+[FAR-1: a robotics-native omni-model](https://far.amazon/FAR_1_tech_report.pdf) · 2026-12-04 · Methods and evaluation scope were checked against the report and official descriptions; results were not independently reproduced.
 
-采用多模态MoE变换器、视觉编码器和多种解码器，覆盖几何、分割、视觉推理和生成评测。
+Uses a multimodal MoE Transformer, visual encoders, and multiple decoders, evaluated on geometry, segmentation, visual reasoning, and generation.
 
-**解释边界。** 报告主要验证感知/理解/生成，明确更广泛机器人能力留待后续；不能写成已经验证通用闭环操作SOTA。
+**Interpretation limits.** The report primarily evaluates perception, understanding, and generation, explicitly leaving broader robotics capabilities to future work; it does not establish general closed-loop manipulation SOTA.
 
 
-[来源 1](https://far.amazon/FAR_1_tech_report.pdf) · [来源 2](https://far.amazon/)
+[Source 1](https://far.amazon/FAR_1_tech_report.pdf) · [Source 2](https://far.amazon/)
+
+## BennuFork
+
+[BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](https://arxiv.org/abs/2612.07080) · 2026-12-04 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Forks coding-agent sessions from frozen task controllers at development time and merges improvements using predefined paired evaluation gates; deployed controllers make no LLM/VLM calls.
+
+**Interpretation limits.** The author self-test on public seed 2 reports 86.4 Score / 81.0% success. Preserve the distinct official hidden-seed Agent exception row of 80.09 / 73.38.
+
+- **robodojo / BennuFork**: 80.09 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 73.38%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2612.07080)
 
 ## Xiaomi-Robotics-U1
 
-[Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence](https://arxiv.org/abs/2612.01730) · 2026-12-01 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence](https://arxiv.org/abs/2612.01730) · 2026-12-01 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-面向具身场景进行可控多视角生成和编辑，将场景变化与跨视角关系纳入合成。
+Generates and edits controllable multiple views for embodied scenarios, modeling scene changes and relationships across views.
 
-**解释边界。** 应归入世界模型与数据合成；不能把视频编辑演示写成真实机器人操作成功率。
+**Interpretation limits.** Classify this under world models and data synthesis; video-editing demonstrations are not real-robot manipulation success rates.
 
 
-[来源 1](https://arxiv.org/abs/2612.01730) · [来源 2](https://robotics.xiaomi.com/xiaomi-robotics-u1.html)
+[Source 1](https://arxiv.org/abs/2612.01730) · [Source 2](https://robotics.xiaomi.com/xiaomi-robotics-u1.html)
+
+## HUMANO / HUMANO-Plus
+
+[HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.41337) · 2026-11-30 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Generalist humanoid loco-manipulation with spatial, object, goal, movement, long-horizon, and conditional tasks. Shared SONIC execution; separate per-suite and joint training, ID and seven OOD shifts
+
+**Interpretation limits.** OOD adds 30K demonstrations and 17.5K evaluation episodes; report whether OOD data is used in training. Results depend on a shared low-level controller and are not direct-joint policy scores.
+
+
+[Source 1](https://arxiv.org/abs/2611.41337) · [Source 2](https://symbiosis-robotics.github.io/HUMANO/)
 
 ## ATLAS
 
-[ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194) · 2026-11-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194) · 2026-11-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-agent 将单个人类视频分成导航与交互阶段，编辑动作参考交给冻结全身跟踪器，并在执行时学习纠偏。
+An agent divides a human demonstration video into navigation and interaction phases, edits motion references for a frozen whole-body tracker, and learns execution corrections online.
 
-**解释边界。** 项目注明工作在 Berkeley 完成、与 NVIDIA 学术合作；SIMPLE 三任务和实机拾取结果不代表所有全身任务。
+**Interpretation limits.** The project identifies work conducted at Berkeley with NVIDIA academic collaboration; results on three SIMPLE tasks and real-world picking do not cover all whole-body tasks.
 
 
-[来源 1](https://arxiv.org/abs/2611.39194) · [来源 2](https://atlas-humanoid.github.io/)
+[Source 1](https://arxiv.org/abs/2611.39194) · [Source 2](https://atlas-humanoid.github.io/)
 
 ## CogACT2
 
-[CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948) · 2026-11-27 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948) · 2026-11-27 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-标定异构示范并统一到相机坐标动作空间；ImageAct把静态图像几何转成机器人运动目标，扩展预训练监督。
+Calibrates heterogeneous demonstrations into a shared camera-coordinate action space; ImageAct converts static-image geometry into robot motion targets to expand pretraining supervision.
 
-**解释边界。** 在仿真与三个实机平台评估；跨数据、动作坐标与后训练预算的数字不能当统一排行榜。
-
-
-[来源 1](https://arxiv.org/abs/2611.37948) · [来源 2](https://microsoft.github.io/CogACT2/)
-
-## LingBot-Navi
-
-[Scene-aware Navigation with Spatial Memory](https://arxiv.org/abs/2611.35914) · 2026-11-26 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-利用带空间记忆的场景表示支持导航，在跨时间观测中维持环境结构和行动上下文。
-
-**解释边界。** 需要区分导航基准中的感知、记忆与规划贡献，并保留传感器和路径评测条件。
+**Interpretation limits.** Evaluated in simulation and on three real-robot platforms; results with different data, action coordinates, and post-training budgets do not form a single comparable ranking.
 
 
-[来源 1](https://arxiv.org/abs/2611.35914) · [来源 2](https://technology.robbyant.com/lingbot-navi)
+[Source 1](https://arxiv.org/abs/2611.37948) · [Source 2](https://microsoft.github.io/CogACT2/)
 
 ## LingBot-Map 2.0
 
-[Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/abs/2611.36099) · 2026-11-26 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Reconsolidatable Streaming 3D Reconstruction](https://arxiv.org/abs/2611.36099) · 2026-11-26 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-下层保持流式处理，上层在因果与双向注意力之间切换，重新处理关键帧并更新缓存以校正累计漂移。
+Lower layers retain streaming processing; upper layers switch between causal and bidirectional attention, reprocess keyframes, and refresh the cache to correct accumulated drift.
 
-**解释边界。** 重整关键帧会增加计算，需比较同等序列长度、触发频率与内存预算。
+**Interpretation limits.** Keyframe reorganization adds computation; compare equal sequence lengths, trigger frequencies, and memory budgets.
 
 
-[来源 1](https://arxiv.org/abs/2611.36099) · [来源 2](https://technology.robbyant.com/lingbot-map-v2)
+[Source 1](https://arxiv.org/abs/2611.36099) · [Source 2](https://technology.robbyant.com/lingbot-map-v2)
+
+## LingBot-Navi
+
+[Scene-aware Navigation with Spatial Memory](https://arxiv.org/abs/2611.35914) · 2026-11-26 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Uses scene representations with spatial memory to support navigation, maintaining environmental structure and action context across observations.
+
+**Interpretation limits.** Separate perception, memory, and planning contributions in navigation benchmarks, retaining sensor and path-evaluation conditions.
+
+
+[Source 1](https://arxiv.org/abs/2611.35914) · [Source 2](https://technology.robbyant.com/lingbot-navi)
+
+## SOLVE
+
+[SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator](https://arxiv.org/abs/2611.34750) · 2026-11-25 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Generates sparse ordered 6-DoF end-effector keyposes and interpolates them with motion planning, using geometry queries and execution feedback for correction.
+
+**Interpretation limits.** Paper headline 74.5% differs from the current official 74.96% without-Open result. Retain guidance, self-evolution and interaction budgets; company affiliation alone does not establish a company release report.
+
+- **robodojo / SOLVE**: 79.5 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 74.96%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2611.34750) · [Source 2](https://serenos.github.io/solve-website/)
 
 ## RoboARC
 
-[RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390) · 2026-11-24 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390) · 2026-11-24 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-MuJoCo内6类约束、3种机器人，冻结场景、物理评分器和可逐比特复现的参考解。
+Uses six constraint types and three robot types in MuJoCo, with frozen scenes, physics-based scorers, and bitwise-reproducible reference solutions.
 
-**解释边界。** 特权86%与标准43%属于不同信息条件不能横比；四个VLA零成功只针对18个单臂零样本题，不能泛化为所有操作任务。
+**Interpretation limits.** The privileged 86% and standard 43% results use different information conditions and are not directly comparable. Zero success for four VLAs applies only to 18 single-arm zero-shot problems, not all manipulation tasks.
 
 
-[来源 1](https://arxiv.org/abs/2611.33390) · [来源 2](https://www.microsoft.com/en-us/research/publication/roboarc-physical-puzzles-for-robotic-manipulation-under-spatial-constraints/) · [来源 3](https://roboarc.embodied-first-exam.ai)
+[Source 1](https://arxiv.org/abs/2611.33390) · [Source 2](https://www.microsoft.com/en-us/research/publication/roboarc-physical-puzzles-for-robotic-manipulation-under-spatial-constraints/) · [Source 3](https://roboarc.embodied-first-exam.ai)
 
 ## SANA-Robot
 
-[SANA-Robot: Efficient World Action Model with Hybrid Memory](https://arxiv.org/abs/2611.28943) · 2026-11-21 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[SANA-Robot: Efficient World Action Model with Hybrid Memory](https://arxiv.org/abs/2611.28943) · 2026-11-21 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-将线性全局记忆与滑动窗口注意力结合，用历史状态服务长时序世界与动作建模。
+Combines linear global memory with sliding-window attention, using historical state for long-horizon world and action modeling.
 
-**解释边界。** 作者报告的记忆消融 48.8% 不是官方 Memory 栏；硬件相关延迟不能泛化至其他设备。
+**Interpretation limits.** The authors' 48.8% memory-ablation result is not the official Memory-column value. Hardware-specific latency does not generalize to other devices.
 
-- **robodojo / SANA-Robot**：34.31 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 27.09%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / SANA-Robot**: 34.31 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 27.09%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2611.28943) · [来源 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [来源 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/SANA_Robot/README.md) · [来源 4](https://nvlabs.github.io/Sana/Robot/)
+[Source 1](https://arxiv.org/abs/2611.28943) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/SANA_Robot/README.md) · [Source 4](https://nvlabs.github.io/Sana/Robot/)
 
 ## MWA-Phoenix
 
-[Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models](https://arxiv.org/abs/2611.24938) · 2026-11-18 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models](https://arxiv.org/abs/2611.24938) · 2026-11-18 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-双教师向DINOv3蒸馏几何和时空知识；因果语义VAE压缩场景结构，与外观latent和动作联合预测。
+Distills geometric and spatiotemporal knowledge from two teachers into DINOv3; a causal semantic VAE compresses scene structure for joint prediction with appearance latents and actions.
 
-**解释边界。** 约39k有效小时用于表示学习，WAM预训练使用机器人子集；每个benchmark分别后训练。
+**Interpretation limits.** Approximately 39K effective hours are used for representation learning; WAM pretraining uses the robot subset, with separate post-training for each benchmark.
 
-- **robodojo / MWA-Phoenix**：41.61 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 30%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
-- **robotwin / MWA-Phoenix**：79.48 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 86.54%，C2R 72.42%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / MWA-Phoenix**: 41.61 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 30%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robotwin / MWA-Phoenix**: 79.48 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 86.54%, C2R 72.42%. Approximately 39K effective hours are used for representation learning; WAM pretraining uses the robot subset, with separate post-training for each benchmark. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2611.24938) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MWA_Phoenix/README.md) · [来源 3](https://openphoenix-team.github.io/Phoenix-pages/)
+[Source 1](https://arxiv.org/abs/2611.24938) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MWA_Phoenix/README.md) · [Source 3](https://openphoenix-team.github.io/Phoenix-pages/)
 
 ## ResWAM
 
-[ResWAM: Learning What Changes, Not What Stays, for World-Action Models](https://arxiv.org/abs/2611.19559) · 2026-11-14 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[ResWAM: Learning What Changes, Not What Stays, for World-Action Models](https://arxiv.org/abs/2611.19559) · 2026-11-14 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-在冻结视觉编码器的潜空间学习未来相对当前的变化量，联合动作流匹配减少静态背景建模负担。
+Learns future changes relative to the current observation in a frozen visual encoder's latent space, jointly with action flow matching to reduce the burden of modeling static backgrounds.
 
-**解释边界。** 作者报告 RoboDojo 13.41 Score / 9.40% SR 与本次官方 12.67 / 8.87 不同，必须分别注明来源；本条依据摘要/官方模型页，未完成全文逐表审计。
+**Interpretation limits.** The authors report RoboDojo 13.41 Score / 9.40% SR, whereas this official snapshot shows 12.67 / 8.87; the sources must be distinguished. This note uses the abstract and official model page, without a full table-by-table paper audit.
 
-- **robodojo / ResWAM**：12.67 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 8.87%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / ResWAM**: 12.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.87%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2611.19559) · [来源 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [来源 3](https://github.com/OPTML-Group/ResWAM)
-
-## LingBot-Touch
-
-[Learning Heterogeneous Tactile Representation for General Dexterous Manipulation](https://arxiv.org/abs/2611.12806) · 2026-11-09 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-将压阻、磁性和视觉触觉传感器编码为统一 tactile token，再接入扩散策略或 VLA 增强接触操作。
-
-**解释边界。** 触觉传感器覆盖和策略适配应分开评测；多传感器共享表示不意味着无需校准的新硬件迁移。
-
-
-[来源 1](https://arxiv.org/abs/2611.12806) · [来源 2](https://technology.robbyant.com/lingbot-touch)
+[Source 1](https://arxiv.org/abs/2611.19559) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/OPTML-Group/ResWAM)
 
 ## GR00T 2
 
-[GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · 2026-11-09 · 已核查报告与官方说明中的方法及评测范围；未独立复现
+[GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · 2026-11-09 · Methods and evaluation scope were checked against the report and official descriptions; results were not independently reproduced.
 
-单一扩散变换器联合去噪视频与动作，按本体配置小型动作头；Turbo 通过紧凑表征和小模型支持全身移动操作。
+A single diffusion Transformer jointly denoises video and actions with small embodiment-specific action heads; Turbo uses compact representations and a smaller model for whole-body mobile manipulation.
 
-**解释边界。** 50任务中40%为zero-shot试次成功率；40/50为至少成功一次的任务数，不能混同。五示范95%来自 LoRA 适配后评测。项目目前仍标注 Code Available in December。
+**Interpretation limits.** The 40% result across 50 tasks is a zero-shot trial success rate, whereas 40/50 counts tasks with at least one success. The 95% five-demonstration result follows LoRA adaptation. The project still states Code Available in December.
 
 
-[来源 1](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · [来源 2](https://research.nvidia.com/labs/gear/gr00t-2/) · [来源 3](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/)
+[Source 1](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) · [Source 2](https://research.nvidia.com/labs/gear/gr00t-2/) · [Source 3](https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/)
 
-## SLA
+## LingBot-Touch
 
-[SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](https://arxiv.org/abs/2611.08373) · 2026-11-05 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Learning Heterogeneous Tactile Representation for General Dexterous Manipulation](https://arxiv.org/abs/2611.12806) · 2026-11-09 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-从pi0.5继续预训练，特征门控聚合多层视觉表征以对齐3D教师；保留后训练空间监督及概率状态dropout。
+Encodes piezoresistive, magnetic, and visuotactile sensors into shared tactile tokens, then integrates them with diffusion policies or VLAs for contact-rich manipulation.
 
-**解释边界。** 辅助几何模块仅用于训练，推理沿用原VLA；不是实测深度输入模型。
+**Interpretation limits.** Evaluate tactile-sensor coverage separately from policy adaptation; shared representations across sensors do not imply calibration-free transfer to new hardware.
 
-- **robodojo / SLA-Preview**：42.33 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 33.89%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
-- **robotwin / SLA**：79.15 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 85.96%，C2R 72.34%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2611.08373) · [来源 2](https://sla.github.io/)
+[Source 1](https://arxiv.org/abs/2611.12806) · [Source 2](https://technology.robbyant.com/lingbot-touch)
 
 ## Meituan-Robotics-0
 
-[Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation](https://arxiv.org/abs/2611.08577) · 2026-11-05 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation](https://arxiv.org/abs/2611.08577) · 2026-11-05 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-离散动作预训练连接多模态语义，再转为连续流匹配控制；Rollback 将被替换策略与人类纠正配对用于后训练。
+Discrete-action pretraining connects multimodal semantics to continuous flow-matching control; Rollback pairs replaced policy segments with human corrections for post-training.
 
-**解释边界。** 作者 RoboTwin 实验与 Clean50 官方快照条件可能不同；部署视频含加速播放。
+**Interpretation limits.** The authors' RoboTwin experiments may differ from the official Clean50 snapshot; deployment videos include accelerated playback.
 
-- **robodojo / Meituan-Robotics-0**：21.68 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 15.73%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Meituan-Robotics-0**: 21.68 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 15.73%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2611.08577)
+[Source 1](https://arxiv.org/abs/2611.08577)
+
+## SLA
+
+[SLA: Scaling Spatial-Language-Action Model via Continual Pre-training](https://arxiv.org/abs/2611.08373) · 2026-11-05 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Continues pretraining from pi0.5, using feature gating to aggregate visual layers for 3D-teacher alignment while retaining spatial supervision and probabilistic state dropout during post-training.
+
+**Interpretation limits.** Auxiliary geometric modules are used only in training; inference retains the original VLA and does not require measured depth input.
+
+- **robodojo / SLA-Preview**: 42.33 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 33.89%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robotwin / SLA**: 79.15 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 85.96%, C2R 72.34%. Auxiliary geometric modules are used only in training; inference retains the original VLA and does not require measured depth input. [Original results](https://robotwin-platform.github.io/leaderboard)
+
+[Source 1](https://arxiv.org/abs/2611.08373) · [Source 2](https://sla.github.io/)
 
 ## HumanWAM-Goal
 
-[Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models](https://arxiv.org/abs/2611.06817) · 2026-11-04 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models](https://arxiv.org/abs/2611.06817) · 2026-11-04 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-50k小时第一视角数据配套手运动/语言标注；Goal版本混合人类与机器人数据，以视觉目标条件联合世界—动作生成。
+Pairs 50,000 hours of egocentric data with hand-motion and language annotations; the Goal variant mixes human and robot data for visual-goal-conditioned joint world-action generation.
 
-**解释边界。** 榜单版本推理用GPT Image2.5外部目标图像及任务级agent参考标注；paper92.70/84.60与board92.66/86.50不是同一记录。
+**Interpretation limits.** The leaderboard version uses external GPT Image2.5 goal images and task-level agent reference annotations at inference; paper scores of 92.70/84.60 and board scores of 92.66/86.50 are distinct records.
 
-- **robotwin / HumanWAM-Goal**：89.58 Mean success (%)；cotrain · RGB · external goal；submitter-reported；快照 2026-12-02。C2C 92.66%，C2R 86.5%。 [原始结果](https://github.com/XPolicyLab/XPolicyLab/pull/232)
+- **robotwin / HumanWAM-Goal**: 89.58 Mean success (%); cotrain · RGB · external goal; submitter-reported; board update 2026-12-02. C2C 92.66%, C2R 86.5%. The board configuration uses external goal images from GPT Image 2.5 at inference and task-specific agent-generated reference annotations. The paper's 92.70/84.60 and the board's 92.66/86.50 are separate records. [Original results](https://github.com/XPolicyLab/XPolicyLab/pull/232)
 
-[来源 1](https://arxiv.org/abs/2611.06817) · [来源 2](https://dagroup-pku.github.io/open-humanwam/)
+[Source 1](https://arxiv.org/abs/2611.06817) · [Source 2](https://dagroup-pku.github.io/open-humanwam/)
+
+## PyRUA-REAL
+
+[PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World](https://arxiv.org/abs/2611.06768) · 2026-11-04 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Uses physical exploration and program refinement to accumulate persistent memory and reusable skills, then deploys programs with reduced or absent online agent reasoning.
+
+**Interpretation limits.** The paper reports 91.1% across eight real tasks and 84.4% across 42 simulated tasks. These are not the December official simulation Agent row. The model name does not make that row real-world.
+
+- **robodojo / PyRUA-REAL**: 81.41 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 76.75%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2611.06768) · [Source 2](https://dagroup-pku.github.io/PyRUA-Lean/real/)
 
 ## Cosmos Simulation
 
-[Interactive World Simulation with Cosmos for Physical AI](https://arxiv.org/abs/2611.06627) · 2026-11-04 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Interactive World Simulation with Cosmos for Physical AI](https://arxiv.org/abs/2611.06627) · 2026-11-04 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-既支持直接预测动作视觉后果，也支持根据外部物理模拟器维护的状态生成观测。
+Supports both direct prediction of actions' visual consequences and observation generation from states maintained by an external physics simulator.
 
-**解释边界。** 报告同时覆盖驾驶和机器人；具身目录应突出导航/操作部分。视觉交互一致性不自动等于经过验证的接触物理精确性。
+**Interpretation limits.** The report covers both driving and robotics; this catalog emphasizes navigation and manipulation. Visual interaction consistency does not establish accurate contact physics.
 
 
-[来源 1](https://arxiv.org/abs/2611.06627) · [来源 2](https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/)
+[Source 1](https://arxiv.org/abs/2611.06627) · [Source 2](https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/)
 
 ## RynnVLA-Latent
 
-[RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](https://arxiv.org/abs/2610.34356) · 2026-10-25 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions](https://arxiv.org/abs/2610.34356) · 2026-10-25 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-借助三维运动线索与相机运动补偿学习潜在动作，扩大人类视频向机器人控制的预训练迁移。
+Learns latent actions from 3D motion cues and camera-motion compensation, scaling the transfer of human-video pretraining to robot control.
 
-**解释边界。** 需要区分动作 tokenizer、视频数据规模与后训练的贡献；LIBERO 与 LIBERO-Plus 各自保留。
+**Interpretation limits.** Separate contributions from the action tokenizer, video-data scale, and post-training; retain LIBERO and LIBERO-Plus as distinct evaluations.
 
 
-[来源 1](https://arxiv.org/abs/2610.34356) · [来源 2](https://github.com/alibaba-damo-academy/RynnVLA-Latent)
+[Source 1](https://arxiv.org/abs/2610.34356) · [Source 2](https://github.com/alibaba-damo-academy/RynnVLA-Latent)
 
 ## RynnUnify
 
-[RynnUnify: Towards Unified Embodied Brain](https://arxiv.org/abs/2610.32965) · 2026-10-23 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RynnUnify: Towards Unified Embodied Brain](https://arxiv.org/abs/2610.32965) · 2026-10-23 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-交错视频语言推理连接空间理解与长时视觉规划，再扩展 agent 决策和世界动作模型。
+Interleaved video-language reasoning connects spatial understanding to long-horizon visual planning, with extensions for agent decisions and world-action modeling.
 
-**解释边界。** 世界动作结果来自选定 RoboCasa 复合任务和三项实机任务，不是整个 RoboCasa 或通用家务评测。
+**Interpretation limits.** World-action results cover selected RoboCasa composite tasks and three real-robot tasks, not the entire RoboCasa benchmark or general household evaluation.
 
 
-[来源 1](https://arxiv.org/abs/2610.32965) · [来源 2](https://alibaba-damo-academy.github.io/RynnUnify.github.io/)
-
-## PrismWAM
-
-[PrismWAM: Decoupling State Representations in World Action Models](https://arxiv.org/abs/2610.26564) · 2026-10-19 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-语义RGB规划、物理深度rollout和动作解码解耦；未来RGB仅训练目标，推理联合生成深度与动作。
-
-**解释边界。** 本榜需要实测深度；不要将初始RGB的摘要描述误解为完全RGB-only。
-
-- **robotwin / PrismWAM**：70.57 Mean success (%)；cotrain · RGB-D；official-snapshot；快照 2026-12-02。C2C 87.98%，C2R 53.16%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
-- **robotwin / PrismWAM***：83.67 Mean success (%)；cotrain · RGB-D；official-snapshot；快照 2026-12-02。C2C 91.84%，C2R 75.5%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
-
-[来源 1](https://arxiv.org/abs/2610.26564) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PrismWAM/README.md) · [来源 3](https://prism-wam.github.io/)
+[Source 1](https://arxiv.org/abs/2610.32965) · [Source 2](https://alibaba-damo-academy.github.io/RynnUnify.github.io/)
 
 ## PICA-WAM
 
-[PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models](https://arxiv.org/abs/2610.26813) · 2026-10-19 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models](https://arxiv.org/abs/2610.26813) · 2026-10-19 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-EMA教师在原始视图提供深层目标，在线模型在扰动视图对齐浅层动作特征，强化任务无关外观不变性。
+An EMA teacher provides deep targets from original views while an online model aligns shallow action features from perturbed views, strengthening invariance to task-irrelevant appearance.
 
-**解释边界。** 是一种可搭载多个WAM的训练框架；本榜adapter以InternW0-Delta为骨干，不能将所有骨干结果混用。
+**Interpretation limits.** A training framework applicable to multiple WAMs. This board's adapter uses InternW0-Delta as its backbone; results from different backbones are not interchangeable.
 
-- **robotwin / PICA-WAM**：82.69 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 90.68%，C2R 74.7%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / PICA-WAM**: 82.69 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 90.68%, C2R 74.7%. A training framework applicable to multiple WAMs. This board's adapter uses InternW0-Delta as its backbone; results from different backbones are not interchangeable. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2610.26813) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PICA_WAM/README.md) · [来源 3](https://github.com/YudeZou/PICA-WAM-release)
+[Source 1](https://arxiv.org/abs/2610.26813) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PICA_WAM/README.md) · [Source 3](https://github.com/YudeZou/PICA-WAM-release)
+
+## PrismWAM
+
+[PrismWAM: Decoupling State Representations in World Action Models](https://arxiv.org/abs/2610.26564) · 2026-10-19 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Decouples semantic RGB planning, physical depth rollouts, and action decoding; future RGB is a training target, while inference jointly generates depth and actions.
+
+**Interpretation limits.** This board configuration requires measured depth. The abstract's description of initial RGB observations does not establish an RGB-only input protocol.
+
+- **robotwin / PrismWAM**: 70.57 Mean success (%); cotrain · RGB-D; official-snapshot; board update 2026-12-02. C2C 87.98%, C2R 53.16%. This board configuration requires measured depth. The abstract's description of initial RGB observations does not establish an RGB-only input protocol. [Original results](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / PrismWAM***: 83.67 Mean success (%); cotrain · RGB-D; official-snapshot; board update 2026-12-02. C2C 91.84%, C2R 75.5%. The 15B model and additional video pretraining differ from standard PrismWAM. Both use measured depth; preserve the meaning of the asterisk. [Original results](https://robotwin-platform.github.io/leaderboard)
+
+[Source 1](https://arxiv.org/abs/2610.26564) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PrismWAM/README.md) · [Source 3](https://prism-wam.github.io/)
+
+## LIBERO-Pro2.0
+
+[LIBERO-Pro2.0: A Benchmark for Evaluating the Robustness of Embodied Foundation Models](https://arxiv.org/abs/2610.24587) · 2026-10-17 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Six robustness dimensions and 39,390 trajectories for robustness training. Separate static perturbations from runtime interventions and baseline from robustness-data training.
+
+**Interpretation limits.** The paper evaluates 17 policies under a distinct protocol, not standard four-suite LIBERO.
+
+
+[Source 1](https://arxiv.org/abs/2610.24587) · [Source 2](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0)
+
+## HexaShell
+
+[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) · 2026-10-16 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Exposes perception, motion and state tools through Python cells, connecting VLM reasoning with calibrated geometry and a common robot execution interface.
+
+**Interpretation limits.** The v2 Preview and v3 Universal designs share one arXiv identity but differ materially. Preview paper aggregation includes five groups, unlike the official Agent average without Open. Keep version-specific report links and original board scores.
+
+- **robodojo / HexaShell-Preview**: 51.98 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 44.75%. Version-specific report: https://arxiv.org/abs/2610.23479v2. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / HexaShell**: 89.8 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 87.52%. Version-specific report: https://arxiv.org/abs/2610.23479v3. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2610.23479) · [Source 2](https://hexafuture.ai/blog/hexashell-universal/)
+
+## EmbodiedEvo
+
+[EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence](https://arxiv.org/abs/2610.18867) · 2026-10-13 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Converts interaction feedback into reusable code skills and diagnostic lessons, freezes the accumulated experience, and transfers it to fresh agents without changing model weights.
+
+**Interpretation limits.** The paper reports 44.48 Score / 37.82% success; the December Agent snapshot reports 43.40 / 36.38 under a different aggregation. Do not confuse similarly named projects. The public repository had not selected a project-wide license when checked.
+
+- **robodojo / EmbodiedEvo**: 43.4 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 36.38%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2610.18867) · [Source 2](https://lab.einsia.ai/embodiedevo/)
 
 ## Being-M0.7
 
-[Being-M0.7: A Latent World-Action Model for Humanoid Robots](https://arxiv.org/abs/2610.11283) · 2026-10-08 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Being-M0.7: A Latent World-Action Model for Humanoid Robots](https://arxiv.org/abs/2610.11283) · 2026-10-08 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-混合视频、动作及配对人类数据学习视觉运动先验，经机器人中训后，用门控交叉注意力动作专家输出全身命令。
+Learns visuomotor priors from mixed video, action, and paired human data; after intermediate robot training, a gated cross-attention action expert outputs whole-body commands.
 
-**解释边界。** 人类动作不是可直接执行的关节指令；SIMPLE 与 Unitree G1 实机任务分别保留评测边界。
+**Interpretation limits.** Human actions are not directly executable joint commands; retain separate evaluation boundaries for SIMPLE and Unitree G1 real-robot tasks.
 
 
-[来源 1](https://arxiv.org/abs/2610.11283) · [来源 2](https://research.beingbeyond.com/being-m07)
+[Source 1](https://arxiv.org/abs/2610.11283) · [Source 2](https://research.beingbeyond.com/being-m07)
 
 ## VPP2
 
-[Video Prediction Policy 2: Predict Better, Act Better](https://arxiv.org/abs/2610.10270) · 2026-10-07 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Video Prediction Policy 2: Predict Better, Act Better](https://arxiv.org/abs/2610.10270) · 2026-10-07 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以预训练视频生成模型与动作分支联合学习，将视觉未来预测与机器人动作建模结合。
+Jointly trains a pretrained video generator and an action branch, combining visual-future prediction with robot-action modeling.
 
-**解释边界。** RoboDojo 标准/随机泛化、Open 与总体平均须分列；高标准场景分数不代表开放任务已解决。
+**Interpretation limits.** Separate RoboDojo standard/randomized generalization, Open, and overall averages. A high standard-scene score does not establish that open-ended tasks are solved.
 
-- **robodojo / VPP2**：39.26 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 32.26%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / VPP2-Preview**：31.4 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 25.62%。仅系列参考，不代表本论文精确 checkpoint。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / VPP2**: 39.26 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 32.26%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / VPP2-Preview**: 31.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 25.62%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2610.10270) · [来源 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [来源 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/VPP2/README.md) · [来源 4](https://github.com/roboterax/video-prediction-policy-2)
+[Source 1](https://arxiv.org/abs/2610.10270) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/VPP2/README.md) · [Source 4](https://github.com/roboterax/video-prediction-policy-2)
 
 ## NAVA-WAM
 
-[Native Action-Prior Learning from Videos for World Action Models](https://arxiv.org/abs/2610.03391) · 2026-10-02 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Native Action-Prior Learning from Videos for World Action Models](https://arxiv.org/abs/2610.03391) · 2026-10-02 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-冻结Video-DiT时以结构化跨流注意力训练Action-DiT；后训练使用非对称注意力并缓存视觉特征，仅对动作迭代去噪。
+Trains Action-DiT with structured cross-stream attention while freezing Video-DiT; post-training uses asymmetric attention and cached visual features, iteratively denoising actions only.
 
-**解释边界。** 实机93.3%仅3项任务各5次共15次；379.2ms为单H100服务端每次调用，15.8ms为按执行动作数归一化，不能混作闭环调用延迟。
+**Interpretation limits.** The 93.3% real-robot result covers only three tasks with five trials each. The 379.2 ms figure is per server call on one H100; 15.8 ms is normalized by executed actions and is not closed-loop call latency.
 
 
-[来源 1](https://arxiv.org/abs/2610.03391) · [来源 2](https://zhaochongan.github.io/projects/NAVA-WAM/)
-
-## ViGAR
-
-[Rethinking World-Action Model for Compositional and In-Context Robotic Manipulation](https://arxiv.org/abs/2610.02368) · 2026-10-01 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-将任务分解为视觉子目标规划和子目标执行，执行器以子目标为条件共同生成未来视觉轨迹与动作。
-
-**解释边界。** 真实实验为有限组合/上下文任务；不能从目标图像条件模型推断开放式语言任务通用成功。
-
-- **robotwin / ViGAR**：74.51 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 82.0%，C2R 67.02%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
-
-[来源 1](https://arxiv.org/abs/2610.02368) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ViGAR/README.md) · [来源 3](https://github.com/DAGroup-PKU/ViGAR)
-
-## UniWAM
-
-[UniWAM: Unified World-Action Model](https://arxiv.org/abs/2610.02054) · 2026-10-01 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-联合物理推理、世界生成和动作预测；分别分配VQA、人类第一视角与机器人监督，结合历史动作初始化flow matching。
-
-**解释边界。** 模型预训练和当前榜单后训练要区分；论文首发晚于榜单首次挂分。
-
-- **robotwin / UniWAM**：71.34 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 75.12%，C2R 67.56%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
-
-[来源 1](https://arxiv.org/abs/2610.02054) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/UniWAM/README.md) · [来源 3](https://github.com/UniWAM/UniWAM)
+[Source 1](https://arxiv.org/abs/2610.03391) · [Source 2](https://zhaochongan.github.io/projects/NAVA-WAM/)
 
 ## ProWAM
 
-[World Action Modeling with Progressive Visual Planning](https://arxiv.org/abs/2610.02508) · 2026-10-01 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[World Action Modeling with Progressive Visual Planning](https://arxiv.org/abs/2610.02508) · 2026-10-01 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-无动作视频预训练子目标预测，联合动作训练；单次视频主干前向缓存子目标特征，闭环重规划仅进行轻量动作去噪。
+Pretrains subgoal prediction on action-free videos, then jointly trains actions; one video-backbone pass caches subgoal features, so closed-loop replanning requires only lightweight action denoising.
 
-**解释边界。** LIBERO-Plus85.8%、RoboTwin随机75.7%、实机新环境70%是不同协议；RoboTwin clean85.8%不得混作随机配置。
+**Interpretation limits.** LIBERO-Plus 85.8%, randomized RoboTwin 75.7%, and real-world novel-environment 70% use different protocols; the RoboTwin clean score of 85.8% must not be labeled randomized.
 
 
-[来源 1](https://arxiv.org/abs/2610.02508) · [来源 2](https://sii-ferenas.github.io/ProWAM-page/)
+[Source 1](https://arxiv.org/abs/2610.02508) · [Source 2](https://sii-ferenas.github.io/ProWAM-page/)
+
+## ViGAR
+
+[Rethinking World-Action Model for Compositional and In-Context Robotic Manipulation](https://arxiv.org/abs/2610.02368) · 2026-10-01 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Separates visual-subgoal planning from execution; the executor jointly generates future visual trajectories and actions conditioned on each subgoal.
+
+**Interpretation limits.** Real-world experiments cover a limited set of compositional and in-context tasks. A goal-image-conditioned model does not establish general success on open-ended language tasks.
+
+- **robotwin / ViGAR**: 74.51 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 82%, C2R 67.02%. Real-world experiments cover a limited set of compositional and in-context tasks. A goal-image-conditioned model does not establish general success on open-ended language tasks. [Original results](https://robotwin-platform.github.io/leaderboard)
+
+[Source 1](https://arxiv.org/abs/2610.02368) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ViGAR/README.md) · [Source 3](https://github.com/DAGroup-PKU/ViGAR)
+
+## UniWAM
+
+[UniWAM: Unified World-Action Model](https://arxiv.org/abs/2610.02054) · 2026-10-01 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Jointly models physical reasoning, world generation, and action prediction using VQA, human egocentric, and robot supervision, with historical actions initializing flow matching.
+
+**Interpretation limits.** Distinguish model pretraining from board-specific post-training. The paper's first release is later than the initial board entry.
+
+- **robotwin / UniWAM**: 71.34 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 75.12%, C2R 67.56%. Distinguish model pretraining from board-specific post-training. The paper's first release is later than the initial board entry. [Original results](https://robotwin-platform.github.io/leaderboard)
+
+[Source 1](https://arxiv.org/abs/2610.02054) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/UniWAM/README.md) · [Source 3](https://github.com/UniWAM/UniWAM)
+
+## PyRUA-Lean
+
+[Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens](https://arxiv.org/abs/2610.01939) · 2026-10-01 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Composes robot primitives and optional VLA policies in executable Python cells, with local checks, retries and requested observations.
+
+**Interpretation limits.** The reported 65% token saving applies to jointly solved instances in a matched comparison. Paper evaluations and the current Agent-without-Open board row are separate observations.
+
+- **robodojo / PyRUA-Lean**: 53.93 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 48.37%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2610.01939) · [Source 2](https://dagroup-pku.github.io/PyRUA-Lean/)
 
 ## EWAM
 
-[EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action](https://arxiv.org/abs/2609.39973) · 2026-09-30 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action](https://arxiv.org/abs/2609.39973) · 2026-09-30 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-非对称联合注意让动作token分层读取语义、当前/未来视觉和动作信息；无需层级标签即出现深度分工。
+Asymmetric joint attention lets action tokens read semantic, current/future visual, and action information at different depths; specialization emerges without hierarchical labels.
 
-**解释边界。** depth-wise意指网络层深度，不是深度传感输入；预训练机器人/人类视频两种regime要区分。
+**Interpretation limits.** Depth-wise refers to network depth, not depth-sensor input. Distinguish the robot-data and human-video pretraining regimes.
 
-- **robodojo / EWAM**：15.2 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 9.37%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / EWAM**：77.12 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 82.16%，C2R 72.08%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / EWAM**: 15.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 9.37%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / EWAM**: 77.12 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 82.16%, C2R 72.08%. Depth-wise refers to network depth, not depth-sensor input. Distinguish the robot-data and human-video pretraining regimes. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2609.39973) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EWAM/README.md) · [来源 3](https://github.com/Wanghao00pro/EWAM)
+[Source 1](https://arxiv.org/abs/2609.39973) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EWAM/README.md) · [Source 3](https://github.com/Wanghao00pro/EWAM)
 
 ## Discrete Forcing
 
-[Discrete Forcing: Infusing Discrete Guidance into Continuous Denoising for Few-Step Action Experts](https://arxiv.org/abs/2609.39526) · 2026-09-30 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Discrete Forcing: Infusing Discrete Guidance into Continuous Denoising for Few-Step Action Experts](https://arxiv.org/abs/2609.39526) · 2026-09-30 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-先预测离散粗动作结构，再指导连续动作细化；两个分支共享DiT，各执行一次前向。
+Predicts a discrete coarse action structure before continuous refinement; both branches share a DiT and each performs one forward pass.
 
-**解释边界。** 少步优势不能等同于任意平台延迟优势；本榜随机场景仍明显弱于干净场景。
+**Interpretation limits.** Fewer inference steps do not guarantee the same latency benefit on every platform. Randomized-scene performance remains substantially below clean-scene performance on this board.
 
-- **robotwin / Discrete Forcing**：35.26 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 59.32%，C2R 11.2%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / Discrete Forcing**: 35.26 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 59.32%, C2R 11.2%. Fewer inference steps do not guarantee the same latency benefit on every platform. Randomized-scene performance remains substantially below clean-scene performance on this board. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2609.39526) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Discrete_Forcing/README.md) · [来源 3](https://discrete-forcing.github.io/index.html)
+[Source 1](https://arxiv.org/abs/2609.39526) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Discrete_Forcing/README.md) · [Source 3](https://discrete-forcing.github.io/index.html)
 
 ## InternW0-Δ
 
-[InternW0-$Δ$: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394) · 2026-09-25 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[InternW0-$Δ$: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data](https://arxiv.org/abs/2609.31394) · 2026-09-25 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-将视频、语义和四维几何先验通过 MoT 汇入动作学习，以训练期未来监督形成可直接驱动动作的潜在表示。
+Integrates video, semantic, and 4D geometric priors into action learning through MoT, using future supervision during training to form action-ready latent representations.
 
-**解释边界。** 几何教师和未来监督用于训练；部署无需每步生成未来视频。
+**Interpretation limits.** Geometric teachers and future supervision are used during training; deployment does not require generating future video at every step.
 
-- **robodojo / InternW0-Δ**：30.77 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 23.91%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / InternW0-Δ**：38.9 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 31.7%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robodojo / InternW0-Δ**: 30.77 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 23.91%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / InternW0-Δ**: 38.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 31.7%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
-[来源 1](https://arxiv.org/abs/2609.31394)
+[Source 1](https://arxiv.org/abs/2609.31394)
 
 ## EmbodiedSWE
 
-[EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics](https://arxiv.org/abs/2609.27308) · 2026-09-23 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics](https://arxiv.org/abs/2609.27308) · 2026-09-23 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-让编码 agent 在物理仿真中写程序、执行和调试长时灵巧任务，再把验证过的方案扩增为策略训练示范。
+Coding agents write, execute, and debug programs for long-horizon dexterous tasks in simulation; verified solutions are expanded into policy-training demonstrations.
 
-**解释边界。** 方案可能依赖任务实例和大量交互预算；实机迁移示例的覆盖有限，需同时报告成本与成功率。
+**Interpretation limits.** The approach may depend on task instances and substantial interaction budgets; real-world transfer examples have limited coverage, so costs and success rates should be reported together.
 
 
-[来源 1](https://arxiv.org/abs/2609.27308) · [来源 2](https://embodiedswe.github.io/)
+[Source 1](https://arxiv.org/abs/2609.27308) · [Source 2](https://embodiedswe.github.io/)
 
 ## PatchWAM
 
-[An Action Is Worth One Patch: Unified World-Action Modeling with PatchWAM](https://arxiv.org/abs/2609.25961) · 2026-09-22 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[An Action Is Worth One Patch: Unified World-Action Modeling with PatchWAM](https://arxiv.org/abs/2609.25961) · 2026-09-22 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-将连续动作通过固定映射写成视觉 patch，由同一个生成主干联合预测动作与未来，无需独立动作专家。
+Maps continuous actions into visual patches through a fixed mapping, using one generative backbone to jointly predict actions and futures without a separate action expert.
 
-**解释边界。** 正式论文题名为 PatchWAM，不能将该 arXiv 号误挂到 Awomo；全数据实验含增广示范。
+**Interpretation limits.** The formal paper is titled PatchWAM; its arXiv identifier must not be assigned to Awomo. Full-data experiments include augmented demonstrations.
 
-- **robotwin / PatchWAM**：79.14 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 91.56%，C2R 66.72%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / PatchWAM**: 79.14 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 91.56%, C2R 66.72%. The adapter originally marked the technical report as forthcoming and arXiv as unavailable. The correspondence between the board's PatchWAM and the Lite checkpoint still needs verification. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2609.25961)
+[Source 1](https://arxiv.org/abs/2609.25961)
 
 ## MachEmbodied-U0
 
-[MachEmbodied-U0: Unified Understanding and Generation Model for Embodied Intelligence](https://arxiv.org/abs/2609.25627) · 2026-09-22 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[MachEmbodied-U0: Unified Understanding and Generation Model for Embodied Intelligence](https://arxiv.org/abs/2609.25627) · 2026-09-22 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-理解专家通过子任务和交互位置引导视觉动态与动作联合生成，借助多速率位置编码对齐不同频率。
+An understanding expert guides joint visual-dynamics and action generation through subtasks and interaction locations, with multirate positional encoding aligning different frequencies.
 
-**解释边界。** RGB、深度、法线和光流监督按数据可用性配置，不代表各基准输入相同。
+**Interpretation limits.** RGB, depth, normals, and optical-flow supervision vary with data availability; benchmark inputs are not necessarily identical.
 
-- **robodojo / MachEmbodied-U0**：17.78 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 11.51%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / MachEmbodied-U0**: 17.78 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 11.51%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2609.25627)
+[Source 1](https://arxiv.org/abs/2609.25627)
 
 ## ME-Brain-1.0
 
-[ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence](https://arxiv.org/abs/2609.24271) · 2026-09-21 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence](https://arxiv.org/abs/2609.24271) · 2026-09-21 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-分层记忆、认知核心与事件驱动动作/世界预测组成系统，利用经验更新支持持续改进。
+Combines hierarchical memory, a cognitive core, and event-driven action/world prediction, using experience updates for continued improvement.
 
-**解释边界。** 当前公开实现以 Action Model 训练/推理为主，不能将规划中的整套认知/机器人系统称为全部开源。
+**Interpretation limits.** The public implementation mainly covers action-model training and inference. The planned full cognitive/robotic system must not be described as entirely open source.
 
-- **robodojo / ME-Brain-1.0**：21.67 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 15.99%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / ME-Brain-1.0**: 21.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 15.99%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2609.24271) · [来源 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [来源 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Brain_1/README.md) · [来源 4](https://github.com/MachEmbodied/Focus-VLWA)
+[Source 1](https://arxiv.org/abs/2609.24271) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Brain_1/README.md) · [Source 4](https://github.com/MachEmbodied/Focus-VLWA)
 
 ## ME-Dex-1.0
 
-[ME-Dex 1.0: Bringing Heterogeneous Tactile Sensing into World Action Modeling](https://arxiv.org/abs/2609.21449) · 2026-09-18 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[ME-Dex 1.0: Bringing Heterogeneous Tactile Sensing into World Action Modeling](https://arxiv.org/abs/2609.21449) · 2026-09-18 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-视频、触觉和动作三个专家通过MoT共同flow matching；统一手模型/触觉编码器兼容异构触觉。
+Video, tactile, and action experts use joint flow matching within a MoT; a canonical hand model and tactile encoder accommodate heterogeneous sensors.
 
-**解释边界。** Clean50训练额外收集触觉回放；榜单推理无实测触觉，置零并保留sensor mask。upstream新AE/VAE80.4/82.5不能覆盖官方78.85。
+**Interpretation limits.** Clean50 training includes additional tactile replay. Board inference has no measured tactile input: values are zeroed while retaining the sensor mask. New upstream AE/VAE results of 80.4/82.5 must not overwrite the official 78.85.
 
-- **robotwin / ME-Dex-1.0**：78.85 Mean success (%)；cotrain · RGB · tactile replay；official-snapshot；快照 2026-12-02。C2C 89.58%，C2R 68.12%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / ME-Dex-1.0**: 78.85 Mean success (%); cotrain · RGB · tactile replay; official-snapshot; board update 2026-12-02. C2C 89.58%, C2R 68.12%. Clean50 training includes additional tactile replay. Board inference has no measured tactile input: values are zeroed while retaining the sensor mask. New upstream AE/VAE results of 80.4/82.5 must not overwrite the official 78.85. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2609.21449) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Dex_1_0/README.md) · [来源 3](https://github.com/MachEmbodied/ME-Dex-1.0)
+[Source 1](https://arxiv.org/abs/2609.21449) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Dex_1_0/README.md) · [Source 3](https://github.com/MachEmbodied/ME-Dex-1.0)
+
+## Agent-as-Policy
+
+[Agent as Policy for Robotic Manipulation](https://arxiv.org/abs/2609.12541) · 2026-09-11 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Places visual interpretation, planning, program generation and feedback adaptation inside a general coding agent's robot-control loop.
+
+**Interpretation limits.** Paper identity is resolved; exact deployment configuration and the official Agent exception flag still matter. Current arXiv authorship is used rather than older secondary lists.
+
+- **robodojo / Agent-as-Policy**: 63.46 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 54.42%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2609.12541)
 
 ## OpenWAM-α
 
-[OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining](https://arxiv.org/abs/2609.07398) · 2026-09-07 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining](https://arxiv.org/abs/2609.07398) · 2026-09-07 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-模块化世界—动作预训练路线，公开模型与训练实现用于对比视频/动作建模设计。
+A modular world-action pretraining approach with public models and training implementations for comparing video/action modeling designs.
 
-**解释边界。** α 模型和框架论文对应；不能据同名方法替换后续版本的榜单值。
+**Interpretation limits.** The alpha model corresponds to the framework paper; shared naming does not justify substituting results from later versions.
 
-- **robodojo / OpenWAM-α**：17.18 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 11.92%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / OpenWAM-α**：37.6 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 24.4%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robodojo / OpenWAM-α**: 17.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 11.92%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / OpenWAM-α**: 37.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 24.4%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
-[来源 1](https://arxiv.org/abs/2609.07398) · [来源 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [来源 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/OpenWAM/README.md) · [来源 4](https://github.com/OpenWAM-Official/OpenWAM)
+[Source 1](https://arxiv.org/abs/2609.07398) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/OpenWAM/README.md) · [Source 4](https://github.com/OpenWAM-Official/OpenWAM)
 
 ## SimpleMemVLA
 
-[SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533) · 2026-09-02 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533) · 2026-09-02 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-直接保留带时间戳的视频历史作为 VLM 上下文，经子任务隐藏状态条件化动作头，执行期间预填相邻决策共享历史。
+Retains timestamped video history directly as VLM context, conditions the action head on subtask hidden states, and prefills shared history for adjacent decisions during execution.
 
-**解释边界。** 完整历史带来上下文与显存开销，速度依赖缓存复用；不能只以动作频率比较推理延迟。
+**Interpretation limits.** Full history adds context and memory costs, and speed depends on cache reuse; action frequency alone is insufficient to compare inference latency.
 
-- **robodojo / SimpleMemVLA**：12.58 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 9.27%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / SimpleMemVLA**: 12.58 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 9.27%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2609.05533)
+[Source 1](https://arxiv.org/abs/2609.05533)
 
 ## PredVLA
 
-[PredVLA: Predictive Sensorimotor Modeling for Sub-Million-Parameter Robot Manipulation](https://arxiv.org/abs/2608.26673) · 2026-08-27 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[PredVLA: Predictive Sensorimotor Modeling for Sub-Million-Parameter Robot Manipulation](https://arxiv.org/abs/2608.26673) · 2026-08-27 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-采用分层递归预测编码，用预测误差在线修正潜在状态，在少量可训练参数下实现语言条件操作。
+Uses hierarchical recursive predictive coding to update latent states online from prediction errors, enabling language-conditioned manipulation with few trainable parameters.
 
-**解释边界。** 0.68M 指可训练部分而非全部冻结前端；三套均值 86.9 与四套均值 75.4 必须分开。
+**Interpretation limits.** 0.68M refers to trainable parameters, excluding the frozen frontend. Keep the three-suite mean of 86.9 and four-suite mean of 75.4 separate.
 
-- **libero / PredVLA**：75.35 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / PredVLA**: 75.35 Success (%); Primary · PredVLA; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Fourteen independently trained seeds; 675,732 trainable parameters excluding frozen frontend, no robot-data pretraining. Four-suite mean 75.35 differs from the three-suite mean 86.94; retain seed variability. [Original results](https://arxiv.org/html/2608.26673)
 
-[来源 1](https://arxiv.org/abs/2608.26673)
+[Source 1](https://arxiv.org/abs/2608.26673)
 
 ## τ0-VLA
 
-[$τ_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation](https://arxiv.org/abs/2608.16885) · 2026-08-17 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[$τ_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation](https://arxiv.org/abs/2608.16885) · 2026-08-17 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-上层根据执行记忆生成子任务，并在困难决策时通过世界模型搜索候选；下层执行动作，推理算力可随难度扩展。
+A high-level module generates subtasks from execution memory and searches world-model candidates for difficult decisions; a low-level module executes actions, allowing inference compute to scale with difficulty.
 
-**解释边界。** 增加搜索会增加延迟；子任务预测改善和闭环任务成功需分别记录。
+**Interpretation limits.** More search adds latency; record improvements in subtask prediction separately from closed-loop task success.
 
 
-[来源 1](https://arxiv.org/abs/2608.16885) · [来源 2](https://tau0-vla.github.io/)
+[Source 1](https://arxiv.org/abs/2608.16885) · [Source 2](https://tau0-vla.github.io/)
 
 ## GigaBrain-0.7
 
-[GigaBrain-0.7: Scaling Embodied Foundation Models to Emergent Capabilities with a Three-System Architecture](https://arxiv.org/abs/2608.15875) · 2026-08-16 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[GigaBrain-0.7: Scaling Embodied Foundation Models to Emergent Capabilities with a Three-System Architecture](https://arxiv.org/abs/2608.15875) · 2026-08-16 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-三系统统一理解、预测和动作；37,000+小时异构具身数据，一阶段联合对齐。
+Unifies understanding, prediction, and action in three systems, jointly aligned in one stage using over 37,000 hours of heterogeneous embodied data.
 
-**解释边界。** 预训练量不与其他模型等同；官方榜单不是零样本结果。
+**Interpretation limits.** Pretraining budgets differ across models; official-board results are not zero-shot evaluations.
 
-- **robotwin / GigaBrain-0.7**：67.36 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 66.8%，C2R 67.92%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / GigaBrain-0.7**: 67.36 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 66.8%, C2R 67.92%. Pretraining budgets differ across models; official-board results are not zero-shot evaluations. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2608.15875) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GigaBrain_0_7/README.md) · [来源 3](https://github.com/open-gigaai/giga-brain-0)
+[Source 1](https://arxiv.org/abs/2608.15875) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GigaBrain_0_7/README.md) · [Source 3](https://github.com/open-gigaai/giga-brain-0)
 
 ## G0.5
 
-[G0.5: One Autoregressive Stream for Robot Reasoning and Action](https://arxiv.org/abs/2608.11739) · 2026-08-12 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[G0.5: One Autoregressive Stream for Robot Reasoning and Action](https://arxiv.org/abs/2608.11739) · 2026-08-12 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-用共享自回归解码器输出推理和动作 token，结合跨本体动作词表、原生思维链和视觉历史。
+Uses a shared autoregressive decoder for reasoning and action tokens, combining a cross-embodiment action vocabulary, native chain-of-thought, and visual history.
 
-**解释边界。** RoboTwin 中未注明版本的 GalaxeaVLA 不能自动映射为 G0.5。
+**Interpretation limits.** An unspecified GalaxeaVLA version on RoboTwin cannot automatically be mapped to G0.5.
 
-- **robodojo / GalaxeaVLA (G0.5)**：20.23 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 14.88%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GalaxeaVLA (G0.5)**: 20.23 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 14.88%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2608.11739)
+[Source 1](https://arxiv.org/abs/2608.11739)
 
 ## 4D-WAM
 
-[4D-WAM: Infusing Spatiotemporal Awareness into World Action Models through Trajectory Fields](https://arxiv.org/abs/2608.08023) · 2026-08-08 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[4D-WAM: Infusing Spatiotemporal Awareness into World Action Models through Trajectory Fields](https://arxiv.org/abs/2608.08023) · 2026-08-08 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-通过相邻帧运动对齐和最终目的地对齐，将3D轨迹场时空知识注入WAM特征。
+Injects spatiotemporal knowledge from 3D trajectory fields into WAM features through adjacent-frame motion alignment and final-destination alignment.
 
-**解释边界。** 不可误用同名自动驾驶论文2608.10107；本方法是训练对齐策略。
+**Interpretation limits.** Do not confuse this work with the similarly named autonomous-driving paper 2608.10107. This method uses alignment during training.
 
-- **robotwin / 4D-WAM**：61.65 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 81.5%，C2R 41.8%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / 4D-WAM**: 61.65 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 81.5%, C2R 41.8%. Do not confuse this work with the similarly named autonomous-driving paper 2608.10107. This method uses alignment during training. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2608.08023)
-
-## KinRT
-
-[Route by Kinematics, Act by Observation: Kinematics-Supervised Expert Routing in MoE-Augmented VLA](https://arxiv.org/abs/2607.26807) · 2026-07-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-利用运动学信息选择路径，并以实时视觉观测预测动作。
-
-**解释边界。** 适配器中少量任务/双配置实验不等同于 35 任务全量结果。
-
-- **robodojo / KinRT**：13.02 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 8.8%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-
-[来源 1](https://arxiv.org/abs/2607.26807) · [来源 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [来源 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/KinRT/README.md) · [来源 4](https://github.com/gleeacast/KinRT)
-
-## HumanCLAW
-
-[HumanCLAW: Can Vision-Language Models Act Through a Body?](https://arxiv.org/abs/2607.27180) · 2026-07-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-原子技能命令转换成亚秒全身连续动作；1218个第一视角长时寻找-导航-交互情节覆盖41室内场景。
-
-**解释边界。** 9个VLM最佳16.8%来自这一仿真评测协议；低层执行误差被人为分离，不代表端到端实机系统可靠性。
-
-
-[来源 1](https://arxiv.org/abs/2607.27180) · [来源 2](https://arxiv.org/html/2607.27180v2) · [来源 3](https://human-claw.github.io)
+[Source 1](https://arxiv.org/abs/2608.08023)
 
 ## Gemini Robotics 2 Safety
 
-[Gemini Robotics 2: Safety Evaluations](https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf) · 2026-07-29 · 已核查报告与官方说明中的方法及评测范围；未独立复现
+[Gemini Robotics 2: Safety Evaluations](https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf) · 2026-07-29 · Methods and evaluation scope were checked against the report and official descriptions; results were not independently reproduced.
 
-提出 ASIMOV-Agentic，包含离线单步、多轮 VLA 工具仿真及 Apollo2 人形机器人停止行为评估。
+Introduces ASIMOV-Agentic with offline single-step evaluation, multiround VLA-tool simulation, and stopping-behavior evaluation on the Apollo2 humanoid.
 
-**解释边界。** 报告明确聚焦高层语义安全与调度，不评估底层功能安全硬件、冗余机制或实时保障；不能作为完整模型架构报告或安全认证。
+**Interpretation limits.** The report explicitly focuses on high-level semantic safety and orchestration, not low-level functional-safety hardware, redundancy, or real-time guarantees; it is neither a complete architecture report nor safety certification.
 
 
-[来源 1](https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf) · [来源 2](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)
+[Source 1](https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf) · [Source 2](https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/)
+
+## HumanCLAW
+
+[HumanCLAW: Can Vision-Language Models Act Through a Body?](https://arxiv.org/abs/2607.27180) · 2026-07-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Converts atomic skill commands into subsecond continuous whole-body actions; 1,218 egocentric long-horizon search-navigation-interaction episodes cover 41 indoor scenes.
+
+**Interpretation limits.** The best result of 16.8% across nine VLMs belongs to this simulation protocol. Low-level execution errors are deliberately separated, so it does not measure end-to-end real-robot reliability.
+
+
+[Source 1](https://arxiv.org/abs/2607.27180) · [Source 2](https://arxiv.org/html/2607.27180v2) · [Source 3](https://human-claw.github.io)
+
+## KinRT
+
+[Route by Kinematics, Act by Observation: Kinematics-Supervised Expert Routing in MoE-Augmented VLA](https://arxiv.org/abs/2607.26807) · 2026-07-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Uses kinematic information for expert routing and current visual observations for action prediction.
+
+**Interpretation limits.** The adapter's limited-task or dual-configuration experiments are not equivalent to a complete 35-task evaluation.
+
+- **robodojo / KinRT**: 13.02 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+
+[Source 1](https://arxiv.org/abs/2607.26807) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/KinRT/README.md) · [Source 4](https://github.com/gleeacast/KinRT)
 
 ## WorldScape Policy 2.0
 
-[WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning](https://arxiv.org/abs/2607.18840) · 2026-07-21 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[WorldScape Policy 2.0: Empowering Steerable World Action Modeling with Reasoning-Augmented Memory and In-Context Learning](https://arxiv.org/abs/2607.18840) · 2026-07-21 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-因果短时视觉记忆加事件级长期记忆，检索历史增强规划；ManipEvent-5M支持文本、目标图像和视频上下文控制。
+Combines causal short-term visual memory with event-level long-term memory for retrieval-augmented planning; ManipEvent-5M supports text, goal-image, and video-context control.
 
-**解释边界。** 自动模式和交互式视觉目标模式需单独比较；此模型维护有版本更新。
+**Interpretation limits.** Autonomous and interactive visual-goal modes require separate comparisons; this model has version updates.
 
-- **robotwin / WorldScape Policy 2.0**：61.71 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 84.92%，C2R 38.5%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / WorldScape Policy 2.0**: 61.71 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 84.92%, C2R 38.5%. Autonomous and interactive visual-goal modes require separate comparisons; this model has version updates. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2607.18840) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WorldScape_Policy_2/README.md) · [来源 3](https://manifoldai-research.github.io/WorldScape-Policy/)
+[Source 1](https://arxiv.org/abs/2607.18840) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WorldScape_Policy_2/README.md) · [Source 3](https://manifoldai-research.github.io/WorldScape-Policy/)
 
 ## RynnBrain 1.1
 
-[RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model](https://arxiv.org/abs/2607.17977) · 2026-07-20 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model](https://arxiv.org/abs/2607.17977) · 2026-07-20 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-进一步加入接触点预测、三维 grounding 和跨本体动作掩码，连接具身理解与可执行动作。
+Adds contact-point prediction, 3D grounding, and cross-embodiment action masks to connect embodied understanding with executable actions.
 
-**解释边界。** 122B-A10B 与较小模型的原生能力配置不同；VLM 与 VLA 的评测不得混排。
+**Interpretation limits.** The 122B-A10B and smaller models have different native capability configurations; VLM and VLA evaluations must remain separate.
 
 
-[来源 1](https://arxiv.org/abs/2607.17977) · [来源 2](https://github.com/alibaba-damo-academy/RynnBrain)
+[Source 1](https://arxiv.org/abs/2607.17977) · [Source 2](https://github.com/alibaba-damo-academy/RynnBrain)
 
 ## Xiaomi-Robotics-1
 
-[Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](https://arxiv.org/abs/2607.15330) · 2026-07-16 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories](https://arxiv.org/abs/2607.15330) · 2026-07-16 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-把真实机器人轨迹扩展至十万小时以上，研究数据规模增长对视觉语言动作策略与泛化能力的影响。
+Scales real-robot trajectories beyond 100,000 hours to study how data growth affects VLA policy performance and generalization.
 
-**解释边界。** 需同时核对预训练覆盖、下游适配量和实际控制频率，不能仅按数据小时数判断能力。
+**Interpretation limits.** Check pretraining coverage, downstream adaptation volume, and actual control frequency together; data hours alone do not establish capability.
 
-- **robodojo / Xiaomi-Robotics-1**：20.07 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 13.93%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Xiaomi-Robotics-1**: 20.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 13.93%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2607.15330) · [来源 2](https://robotics.xiaomi.com/xiaomi-robotics-1.html)
+[Source 1](https://arxiv.org/abs/2607.15330) · [Source 2](https://robotics.xiaomi.com/xiaomi-robotics-1.html)
 
 ## RoboTTT
 
-[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275) · 2026-07-16 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RoboTTT: Context Scaling for Robot Policies](https://arxiv.org/abs/2607.15275) · 2026-07-16 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-递归快速权重状态配合 sequence action forcing 和截断反向传播；探索视频示范上下文模仿与在线策略改善。
+Combines recurrent fast-weight states with sequence action forcing and truncated backpropagation to explore video-demonstration in-context imitation and online policy improvement.
 
-**解释边界。** 87% 是相对于单步上下文基线的相对性能改善，不是绝对成功率；长时组装结论限定于作者任务和试验数。
+**Interpretation limits.** The 87% figure is a relative performance improvement over a single-step-context baseline, not an absolute success rate; long-horizon assembly conclusions apply to the authors' tasks and trial counts.
 
 
-[来源 1](https://arxiv.org/abs/2607.15275) · [来源 2](https://research.nvidia.com/labs/gear/robottt/)
+[Source 1](https://arxiv.org/abs/2607.15275) · [Source 2](https://research.nvidia.com/labs/gear/robottt/)
 
 ## Hy-Embodied-VLM 1.0
 
-[Hy-Embodied-VLM-1.0: Efficient Physical-World Agents](https://arxiv.org/abs/2607.12894) · 2026-07-14 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Hy-Embodied-VLM-1.0: Efficient Physical-World Agents](https://arxiv.org/abs/2607.12894) · 2026-07-14 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-围绕状态理解、动作转移与序列决策组织具身推理能力，支持物理世界 agent。
+Organizes embodied reasoning around state understanding, action transitions, and sequential decisions for physical-world agents.
 
-**解释边界。** VLM 推理能力与低层动作执行分开；静态问答提升不能证明闭环成功率提升。
+**Interpretation limits.** Separate VLM reasoning from low-level action execution; improved static question answering does not demonstrate better closed-loop success.
 
 
-[来源 1](https://arxiv.org/abs/2607.12894) · [来源 2](https://github.com/Tencent-Hunyuan/HY-Embodied)
+[Source 1](https://arxiv.org/abs/2607.12894) · [Source 2](https://github.com/Tencent-Hunyuan/HY-Embodied)
 
 ## Xiaomi-Robotics-U0
 
-[Xiaomi-Robotics-U0: Unified Embodied Synthesis with World Foundation Model](https://arxiv.org/abs/2607.11643) · 2026-07-13 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Xiaomi-Robotics-U0: Unified Embodied Synthesis with World Foundation Model](https://arxiv.org/abs/2607.11643) · 2026-07-13 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以统一多模态世界模型合成机器人场景，强调多视角一致性、几何关系与机器人本体约束。
+Synthesizes robot scenarios with a unified multimodal world model, emphasizing multiview consistency, geometry, and embodiment constraints.
 
-**解释边界。** 合成质量与策略训练收益是两层证据；该模型本身不等于闭环动作策略。
-
-
-[来源 1](https://arxiv.org/abs/2607.11643) · [来源 2](https://robotics.xiaomi.com/xiaomi-robotics-u0.html)
-
-## LingBot-VA 2.0
-
-[Native Video-Action Pretraining for Generalizable Robot Control](https://arxiv.org/abs/2607.08639) · 2026-07-09 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-从头进行因果视频动作预训练，使用语义动作 tokenizer、稀疏 MoE 和异步未来推理，并以最新观察重新校准。
-
-**解释边界。** 上下文示范和已有任务后训练不能混同无训练的新任务能力；推理服务频率与动作执行频率分别记录。
+**Interpretation limits.** Synthesis quality and benefits to policy training are separate evidence levels; this model is not itself a closed-loop action policy.
 
 
-[来源 1](https://arxiv.org/abs/2607.08639) · [来源 2](https://technology.robbyant.com/lingbot-va-v2)
+[Source 1](https://arxiv.org/abs/2607.11643) · [Source 2](https://robotics.xiaomi.com/xiaomi-robotics-u0.html)
 
 ## FlowDAgger
 
-[FlowDAgger: Human-in-the-Loop Adaptation of Generative Robot Policies in Latent Space](https://arxiv.org/abs/2607.08877) · 2026-07-09 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[FlowDAgger: Human-in-the-Loop Adaptation of Generative Robot Policies in Latent Space](https://arxiv.org/abs/2607.08877) · 2026-07-09 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-逆时间积分加局部优化求解 action inversion，潜在策略回归噪声目标以引导流匹配/扩散策略。
+Solves action inversion through reverse-time integration and local optimization; a latent policy regresses noise targets to guide flow-matching or diffusion policies.
 
-**解释边界。** 仿真与单臂/双臂实机的少量干预协议；需要人类及时纠正，保留能力结论限定于所测held-out任务。
-
-
-[来源 1](https://arxiv.org/abs/2607.08877) · [来源 2](https://microsoft.github.io/FlowDAgger/) · [来源 3](https://github.com/microsoft/FlowDAgger)
-
-## LingBot-World 2.0
-
-[Infinite Worlds with Versatile Interactions](https://arxiv.org/abs/2607.07534) · 2026-07-08 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-用因果预训练与蒸馏扩大交互时长和响应速度，并通过 agent 调度角色行为与环境元素。
-
-**解释边界。** 开放式视觉世界的交互能力与真实机器人可执行动作空间不同。
+**Interpretation limits.** Uses limited-intervention protocols in simulation and on single-arm and bimanual robots. Timely human correction is required, and capability-retention conclusions are limited to the tested held-out tasks.
 
 
-[来源 1](https://arxiv.org/abs/2607.07534) · [来源 2](https://technology.robbyant.com/lingbot-world-v2)
+[Source 1](https://arxiv.org/abs/2607.08877) · [Source 2](https://microsoft.github.io/FlowDAgger/) · [Source 3](https://github.com/microsoft/FlowDAgger)
+
+## LingBot-VA 2.0
+
+[Native Video-Action Pretraining for Generalizable Robot Control](https://arxiv.org/abs/2607.08639) · 2026-07-09 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Trains a causal video-action model from scratch with a semantic action tokenizer, sparse MoE, and asynchronous foresight, regrounding predictions in the latest observations.
+
+**Interpretation limits.** In-context demonstrations and prior task-specific post-training do not establish training-free capability on new tasks; record inference-serving and action-execution frequencies separately.
+
+
+[Source 1](https://arxiv.org/abs/2607.08639) · [Source 2](https://technology.robbyant.com/lingbot-va-v2)
 
 ## LingBot-Video
 
-[Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence](https://arxiv.org/abs/2607.07675) · 2026-07-08 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Scaling Mixture-of-Experts Video Pretraining for Embodied Intelligence](https://arxiv.org/abs/2607.07675) · 2026-07-08 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-采用稀疏 MoE 视频主干、机器人导向的数据筛选和物理合理性奖励，将生成预训练向具身任务靠拢。
+Combines a sparse MoE video backbone, robot-oriented data curation, and physical-reasoning rewards to adapt generative pretraining to embodied tasks.
 
-**解释边界。** 视频基础模型的生成指标不能替代下游控制成功率；需要单独验证适配收益。
+**Interpretation limits.** Video-foundation-model generation metrics cannot substitute for downstream control success; adaptation benefits require separate evaluation.
 
 
-[来源 1](https://arxiv.org/abs/2607.07675) · [来源 2](https://technology.robbyant.com/lingbot-video)
+[Source 1](https://arxiv.org/abs/2607.07675) · [Source 2](https://technology.robbyant.com/lingbot-video)
+
+## LingBot-World 2.0
+
+[Infinite Worlds with Versatile Interactions](https://arxiv.org/abs/2607.07534) · 2026-07-08 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Uses causal pretraining and distillation to extend interaction duration and improve responsiveness, with agents coordinating character behavior and environmental elements.
+
+**Interpretation limits.** Interaction in an open-ended visual world differs from the executable action space of a real robot.
+
+
+[Source 1](https://arxiv.org/abs/2607.07534) · [Source 2](https://technology.robbyant.com/lingbot-world-v2)
 
 ## LingBot-VLA 2.0
 
-[From Foundation to Application: Improving VLA Models in Practice](https://arxiv.org/abs/2607.06403) · 2026-07-07 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[From Foundation to Application: Improving VLA Models in Practice](https://arxiv.org/abs/2607.06403) · 2026-07-07 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-扩大到机器人与人类视频混合训练，扩展头腰底盘与灵巧手动作空间，用未来语义和深度辅助学习动态。
+Expands robot and human-video training, adds head, waist, base, and dexterous-hand action dimensions, and uses future semantics and depth as auxiliary dynamics supervision.
 
-**解释边界。** GM-100 的具体评测子集和 generalist 设置需要与前代区分；行动自由度增加不自动证明跨本体零样本。
+**Interpretation limits.** Distinguish GM-100 evaluation subsets and generalist settings from previous versions; more action degrees of freedom do not establish zero-shot cross-embodiment transfer.
 
 
-[来源 1](https://arxiv.org/abs/2607.06403) · [来源 2](https://technology.robbyant.com/lingbot-vla-v2)
+[Source 1](https://arxiv.org/abs/2607.06403) · [Source 2](https://technology.robbyant.com/lingbot-vla-v2)
 
 ## LingBot-Vision
 
-[Vision Pretraining for Dense Spatial Perception](https://arxiv.org/abs/2607.05247) · 2026-07-06 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Vision Pretraining for Dense Spatial Perception](https://arxiv.org/abs/2607.05247) · 2026-07-06 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-通过自监督边界建模学习稠密空间视觉 token，使表征保留几何细节并服务深度、分割等任务。
+Learns dense spatial visual tokens through self-supervised boundary modeling, preserving geometric detail for depth, segmentation, and related tasks.
 
-**解释边界。** 发布的视觉骨干与下游任务头不是同一产物；需分别检查各任务适配与权重。
+**Interpretation limits.** Released visual backbones and downstream task heads are different artifacts; inspect task adaptations and weights separately.
 
 
-[来源 1](https://arxiv.org/abs/2607.05247) · [来源 2](https://technology.robbyant.com/lingbot-vision)
+[Source 1](https://arxiv.org/abs/2607.05247) · [Source 2](https://technology.robbyant.com/lingbot-vision)
 
 ## InternVLA-A1.5
 
-[InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization](https://arxiv.org/abs/2607.04988) · 2026-07-06 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization](https://arxiv.org/abs/2607.04988) · 2026-07-06 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-理解、潜在未来预测和动作联合训练；通过视频教师蒸馏潜在预见能力，推理时移除视频分支。
+Jointly trains understanding, latent foresight, and action, distilling predictive knowledge from a video teacher and removing the video branch at inference.
 
-**解释边界。** 教师蒸馏与在线生成视频不同；不能把训练时视频监督描述为每步部署视频 rollout。
+**Interpretation limits.** Teacher distillation differs from online video generation. Training-time video supervision must not be described as a video rollout at every deployed step.
 
-- **robodojo / InternVLA-A1.5**：11.15 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 7.14%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / InternVLA-A1.5**: 11.15 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.14%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2607.04988) · [来源 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [来源 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/InternVLA_A1_5/README.md) · [来源 4](https://github.com/InternRobotics/InternVLA-A-series)
+[Source 1](https://arxiv.org/abs/2607.04988) · [Source 2](https://robodojo-benchmark.com/data/leaderboard.generated.json) · [Source 3](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/InternVLA_A1_5/README.md) · [Source 4](https://github.com/InternRobotics/InternVLA-A-series)
 
 ## RoboDojo
 
-[RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434) · 2026-07-05 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies](https://arxiv.org/abs/2607.04434) · 2026-07-05 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-统一仿真与真实机器人评测，覆盖泛化、精度、长时任务、记忆与开放词汇，并提供统一策略接口。
+Unifies simulation and real-robot evaluation across generalization, precision, long-horizon tasks, memory, and open vocabulary, with a shared policy interface.
 
-**解释边界。** 仿真、真实、Agent 和不同平均方式不可混排；榜单快照与原论文试验日期不同。
+**Interpretation limits.** Keep simulation, real-world, Agent tracks, and aggregation methods separate; leaderboard snapshots and original-paper experiments have different dates.
 
 
-[来源 1](https://arxiv.org/abs/2607.04434) · [来源 2](https://robodojo-benchmark.com/)
+[Source 1](https://arxiv.org/abs/2607.04434) · [Source 2](https://robodojo-benchmark.com/)
 
 ## ABot-M0.5
 
-[ABot-M0.5: Unified Mobility-and-Manipulation World Action Model](https://arxiv.org/abs/2607.00678) · 2026-07-01 · 原始摘要及官方技术报告发布说明；未独立复现
+[ABot-M0.5: Unified Mobility-and-Manipulation World Action Model](https://arxiv.org/abs/2607.00678) · 2026-07-01 · Based on the original abstract and official technical-report announcement; not independently reproduced.
 
-用中间潜在动作对齐局部视觉变化，以双层 MoT 分离底盘与机械臂控制，并通过 dream-forcing 在模型预测的视频上训练逆动力学。
+Uses intermediate latent actions to align local visual transitions, a two-level MoT to separate base and arm control, and dream-forcing to train inverse dynamics on model-predicted videos.
 
-**解释边界。** 移动和操作子空间、训练与推理分布均需对齐。作者全数据基准结果不能替换 Clean50 榜单中的 ABot-M0 前代成绩。
+**Interpretation limits.** Align locomotion and manipulation subspaces as well as training and inference distributions. Full-data author results cannot replace the earlier ABot-M0's Clean50 leaderboard scores.
 
 
-[来源 1](https://arxiv.org/abs/2607.00678) · [来源 2](https://github.com/amap-cvlab/ABot-Manipulation)
+[Source 1](https://arxiv.org/abs/2607.00678) · [Source 2](https://github.com/amap-cvlab/ABot-Manipulation)
 
 ## Behavior Prompting Policy
 
-[What Enables In-Context Behavior Prompting for Manipulation?](https://arxiv.org/abs/2606.30457) · 2026-06-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[What Enables In-Context Behavior Prompting for Manipulation?](https://arxiv.org/abs/2606.30457) · 2026-06-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-把带动作的机器人示范作为上下文提示，分析任务多样性和细粒度示范对新任务适应的作用。
+Uses action-labeled robot demonstrations as context prompts, studying how task diversity and fine-grained examples affect adaptation to new tasks.
 
-**解释边界。** 任务多样性不足时提示可能弱于语言条件；LIBERO-90 训练与普通四套训练不同。
+**Interpretation limits.** With insufficient task diversity, prompting may underperform language conditioning; LIBERO-90 training differs from the standard four-suite setting.
 
-- **libero / Behavior Prompting Policy (BPP)**：97.48 Success (%)；Community · 4 suites · verification pending；source-conflict；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / Behavior Prompting Policy (BPP)**: 97.48 Success (%); Primary · BPP; primary-table-checked; index snapshot 2026-11-30. Appendix C Table 1 reports Spatial=97.40, not the community 98.93. The curated row is corrected; the original community values remain in communityReported and the immutable source snapshot. The paper aggregate is 97.48. [Original results](https://arxiv.org/html/2606.30457v2)
 
-[来源 1](https://arxiv.org/abs/2606.30457)
+[Source 1](https://arxiv.org/abs/2606.30457)
 
 ## EventVLA
 
-[EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies](https://arxiv.org/abs/2606.20092) · 2026-06-18 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[EventVLA: Event-Driven Visual Evidence Memory for Long-Horizon Vision-Language-Action Policies](https://arxiv.org/abs/2606.20092) · 2026-06-18 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-用基础视觉锚点和未来关键帧概率建立稀疏证据记忆，保留随后可能被遮挡的任务线索。
+Builds sparse evidence memory using foundational visual anchors and future-keyframe probabilities, preserving task cues that may later become occluded.
 
-**解释边界。** RoboTwin-MeM记忆任务和普通50任务榜单不同。
+**Interpretation limits.** RoboTwin-MeM memory tasks differ from the standard 50-task benchmark.
 
-- **robodojo / EventVLA**：4.97 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 2.81%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / EventVLA**：40.66 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 65.58%，C2R 15.74%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / EventVLA**: 4.97 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.81%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / EventVLA**: 40.66 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 65.58%, C2R 15.74%. RoboTwin-MeM memory tasks differ from the standard 50-task benchmark. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2606.20092) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EventVLA/README.md) · [来源 3](https://ganlin-yang.github.io/EventVLA.github.io/)
+[Source 1](https://arxiv.org/abs/2606.20092) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EventVLA/README.md) · [Source 3](https://ganlin-yang.github.io/EventVLA.github.io/)
 
 ## ImageWAM
 
-[ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?](https://arxiv.org/abs/2606.19531) · 2026-06-17 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?](https://arxiv.org/abs/2606.19531) · 2026-06-17 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-从图像编辑主干取得当前到目标变化的 KV 特征，供流匹配动作专家使用，推理时不解码目标图像。
+Extracts current-to-target transformation features from an image-editing backbone's KV cache to condition a flow-matching action expert, without decoding the target image at inference.
 
-**解释边界。** 论文 RoboTwin 主结果含随机训练数据；不能和只用 clean 示范的官方榜单比较。LIBERO-Plus 与原始 LIBERO 分开。
+**Interpretation limits.** The paper's main RoboTwin results include randomized training data and cannot be compared directly with the clean-demonstration-only official board. LIBERO-Plus remains separate from original LIBERO.
 
-- **libero / ImageWAM**：98.4 Success (%)；Primary · ImageWAM；primary-table-checked；快照 2026-11-30。 [原始结果](https://arxiv.org/html/2606.19531#S4.T2)
+- **libero / ImageWAM**: 98.4 Success (%); Primary · ImageWAM; primary-table-checked; index snapshot 2026-11-30. The paper's main RoboTwin results include randomized training data and cannot be compared directly with the clean-demonstration-only official board. LIBERO-Plus remains separate from original LIBERO. [Original results](https://arxiv.org/html/2606.19531#S4.T2)
 
-[来源 1](https://arxiv.org/abs/2606.19531) · [来源 2](https://arxiv.org/html/2606.19531)
+[Source 1](https://arxiv.org/abs/2606.19531) · [Source 2](https://arxiv.org/html/2606.19531)
 
 ## Qwen-RobotNav
 
-[Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System](https://arxiv.org/abs/2606.18112) · 2026-06-16 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Qwen-RobotNav Technical Report: A Scalable Navigation Model Designed for an Agentic Navigation System](https://arxiv.org/abs/2606.18112) · 2026-06-16 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-为上层 agent 暴露任务模式、视觉历史和相机预算接口，以共享导航主干支持指令、找物与跟随。
+Exposes task modes, visual-history settings, and camera budgets to a higher-level agent, using a shared navigation backbone for instruction following, object search, and tracking.
 
-**解释边界。** 参数化观察策略与高层规划器共同影响结果；导航成功率与机器人操作成功率不同。
+**Interpretation limits.** Parameterized observation policies and high-level planners jointly affect results; navigation success and manipulation success are different metrics.
 
 
-[来源 1](https://arxiv.org/abs/2606.18112) · [来源 2](https://github.com/QwenLM/Qwen-RobotNav)
+[Source 1](https://arxiv.org/abs/2606.18112) · [Source 2](https://github.com/QwenLM/Qwen-RobotNav)
 
 ## Qwen-RobotManip
 
-[Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models](https://arxiv.org/abs/2606.17846) · 2026-06-16 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Qwen-RobotManip Technical Report: Alignment Unlocks Scale for Robotic Manipulation Foundation Models](https://arxiv.org/abs/2606.17846) · 2026-06-16 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-对齐表示、运动和行为，将公开机器人数据与人类手部视频合成为多本体轨迹，扩大可一致学习的训练语料。
+Aligns representations, motion, and behavior, combining public robot data with human hand-video synthesis into multi-embodiment trajectories suitable for joint training.
 
-**解释边界。** 报告重点为 OOD 泛化；公开报告和演示不等于已发布完整权重，不能把作者 OOD 数字替代官方榜单。
+**Interpretation limits.** The report emphasizes OOD generalization. Public reports and demonstrations do not imply complete weight releases, and author-reported OOD scores cannot replace official leaderboard results.
 
 
-[来源 1](https://arxiv.org/abs/2606.17846) · [来源 2](https://github.com/QwenLM/Qwen-RobotManip)
+[Source 1](https://arxiv.org/abs/2606.17846) · [Source 2](https://github.com/QwenLM/Qwen-RobotManip)
 
 ## Qwen-RobotWorld
 
-[Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation](https://arxiv.org/abs/2606.17030) · 2026-06-15 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Qwen-RobotWorld Technical Report: Unifying Embodied World Modeling through Language-Conditioned Video Generation](https://arxiv.org/abs/2606.17030) · 2026-06-15 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以语言作为动作接口，通过双流扩散主干耦合视觉语言语义与视频潜变量，统一多类具身未来生成。
+Uses language as an action interface and a two-stream diffusion backbone to couple vision-language semantics with video latents for embodied future generation.
 
-**解释边界。** 生成模型的榜单成绩不能直接解释为控制成绩；策略训练、虚拟评估和规划应用需要分别验证。
+**Interpretation limits.** Generative-model leaderboard scores are not control scores; policy training, virtual evaluation, and planning applications require separate validation.
 
 
-[来源 1](https://arxiv.org/abs/2606.17030) · [来源 2](https://qwen.ai/blog?id=qwen-robotworld)
+[Source 1](https://arxiv.org/abs/2606.17030) · [Source 2](https://qwen.ai/blog?id=qwen-robotworld)
 
 ## Hy-Embodied-0.5-VLA
 
-[Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack](https://arxiv.org/abs/2606.14409) · 2026-06-12 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Hy-Embodied-0.5-VLA: From Vision-Language-Action Models to a Real-World Robot Learning Stack](https://arxiv.org/abs/2606.14409) · 2026-06-12 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-把 VLA 放入包含数据采集、训练、记忆和实机部署的机器人学习流程，强调完整系统可用性。
+Places VLA policies within a complete robot-learning workflow covering data collection, training, memory, and physical deployment.
 
-**解释边界。** UMI 数据与部署栈配置会影响成绩；不能用模型名替代执行频率和输入配置。
+**Interpretation limits.** UMI data and deployment-stack settings affect results; model names cannot substitute for execution-frequency and input specifications.
 
-- **robodojo / Hy-Embodied-0.5-VLA**：13.07 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 8.8%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Hy-Embodied-0.5-VLA**: 13.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2606.14409) · [来源 2](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA)
+[Source 1](https://arxiv.org/abs/2606.14409) · [Source 2](https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA)
 
 ## AHA-WAM
 
-[AHA-WAM:Asynchronous Horizon-Adaptive World-Action Modeling with Observation-Guided Context Routing](https://arxiv.org/abs/2606.09811) · 2026-06-08 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[AHA-WAM:Asynchronous Horizon-Adaptive World-Action Modeling with Observation-Guided Context Routing](https://arxiv.org/abs/2606.09811) · 2026-06-08 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-低频视频规划器保留滚动KV记忆，高频动作DiT查询上下文；偏移训练和观察引导路由支持异步执行。
+A low-frequency video planner maintains rolling KV memory while a high-frequency action DiT queries context; offset training and observation-guided routing support asynchronous execution.
 
-**解释边界。** 论文92.8%不是本榜Clean50协议结果；当前clean64.32/random3.2呈大幅外观泛化落差。
+**Interpretation limits.** The paper's 92.8% is not a result under this board's Clean50 protocol. The current 64.32% clean / 3.2% randomized result shows a large appearance-generalization gap.
 
-- **robodojo / AHA-WAM**：4.82 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 2.39%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / AHA-WAM**：33.76 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 64.32%，C2R 3.2%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / AHA-WAM**: 4.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.39%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / AHA-WAM**: 33.76 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 64.32%, C2R 3.2%. The paper's 92.8% is not a result under this board's Clean50 protocol. The current 64.32% clean / 3.2% randomized result shows a large appearance-generalization gap. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2606.09811) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md) · [来源 3](https://github.com/serene-sivy/AHA-WAM)
+[Source 1](https://arxiv.org/abs/2606.09811) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md) · [Source 3](https://github.com/serene-sivy/AHA-WAM)
 
 ## Cosmos 3
 
-[Cosmos 3: Omnimodal World Models for Physical AI](https://arxiv.org/abs/2606.02800) · 2026-06-01 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Cosmos 3: Omnimodal World Models for Physical AI](https://arxiv.org/abs/2606.02800) · 2026-06-01 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-共享全模态主干支撑理解、生成、仿真和动作任务；发布多种模态能力与机器人策略评测。
+A shared all-modality backbone supports understanding, generation, simulation, and action, with evaluations across modalities and robot policies.
 
-**解释边界。** 不同任务有不同后训练与评估协议；开放模型榜单表述应注明报告时间及基准范围，不能直接概括真实机器人通用可靠性。
+**Interpretation limits.** Tasks use different post-training and evaluation protocols. Open-model ranking claims need report dates and benchmark scope; they do not establish general real-robot reliability.
 
 
-[来源 1](https://arxiv.org/abs/2606.02800) · [来源 2](https://research.nvidia.com/labs/cosmos-lab/cosmos3/)
+[Source 1](https://arxiv.org/abs/2606.02800) · [Source 2](https://research.nvidia.com/labs/cosmos-lab/cosmos3/)
 
 ## Qwen-VLA
 
-[Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](https://arxiv.org/abs/2605.30280) · 2026-05-28 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments](https://arxiv.org/abs/2605.30280) · 2026-05-28 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-通过本体提示、统一动作布局和分阶段训练，将操作、导航与语言理解统一在一个通用模型中。
+Combines embodiment prompts, a unified action layout, and staged training to integrate manipulation, navigation, and language understanding in one generalist model.
 
-**解释边界。** LIBERO 97.9 为跨本体联合训练后的 Instruct 模型，不是各套独立微调；没有四套分项就保留为空。
+**Interpretation limits.** The 97.9 LIBERO result is for the jointly trained cross-embodiment Instruct model, not separately fine-tuned suite-specific models. Missing per-suite values remain empty.
 
-- **libero / Qwen-VLA-Instruct**：97.9 Success (%)；Primary · Qwen-VLA-Instruct；primary-table-checked；快照 2026-11-30。 [原始结果](https://arxiv.org/html/2605.30280v1#S5.T4)
+- **libero / Qwen-VLA-Instruct**: 97.9 Success (%); Primary · Qwen-VLA-Instruct; primary-table-checked; index snapshot 2026-11-30. The 97.9 LIBERO result is for the jointly trained cross-embodiment Instruct model, not separately fine-tuned suite-specific models. Missing per-suite values remain empty. [Original results](https://arxiv.org/html/2605.30280v1#S5.T4)
 
-[来源 1](https://arxiv.org/abs/2605.30280) · [来源 2](https://github.com/QwenLM/Qwen-VLA)
+[Source 1](https://arxiv.org/abs/2605.30280) · [Source 2](https://github.com/QwenLM/Qwen-VLA)
 
 ## Dexora
 
-[Dexora: Open-source VLA for High-DoF Bimanual Dexterity](https://arxiv.org/abs/2605.18722) · 2026-05-18 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Dexora: Open-source VLA for High-DoF Bimanual Dexterity](https://arxiv.org/abs/2605.18722) · 2026-05-18 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-结合双臂双手遥操作、匹配本体的仿真数据与示范质量判别，对高自由度扩散策略进行加权训练。
+Combines bimanual dexterous teleoperation, embodiment-matched simulation data, and demonstration-quality discrimination for weighted training of high-DoF diffusion policies.
 
-**解释边界。** 灵巧双手与低维夹爪任务复杂度不同；仿真与实机数据贡献需要独立消融。
+**Interpretation limits.** Dexterous two-hand and low-dimensional gripper tasks differ in complexity; simulation and real-world data contributions need independent ablations.
 
-- **robodojo / Dexora-1B**：0.38 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 0.02%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Dexora-1B**: 0.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2605.18722)
+[Source 1](https://arxiv.org/abs/2605.18722)
 
 ## SANA-WM
 
-[SANA-WM: Efficient Minute-Scale World Modeling with Hybrid Linear Diffusion Transformer](https://arxiv.org/abs/2605.15178) · 2026-05-14 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[SANA-WM: Efficient Minute-Scale World Modeling with Hybrid Linear Diffusion Transformer](https://arxiv.org/abs/2605.15178) · 2026-05-14 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-Gated DeltaNet 与 softmax 注意力结合；从公开视频恢复尺度一致的 6-DoF 相机姿态，配合长视频精修和蒸馏。
+Combines Gated DeltaNet with softmax attention, recovering scale-consistent 6-DoF camera poses from public videos and adding long-video refinement and distillation.
 
-**解释边界。** 核心验证为相机控制和视觉生成；相机轨迹遵循不等于已验证机器人接触动力学或闭环操作成功率。
+**Interpretation limits.** The core evaluations concern camera control and visual generation; camera-trajectory adherence does not verify robot contact dynamics or closed-loop manipulation success.
 
 
-[来源 1](https://arxiv.org/abs/2605.15178) · [来源 2](https://nvlabs.github.io/Sana/WM/)
-
-## RotVLA
-
-[RotVLA: Rotational Latent Action for Vision-Language-Action Model](https://arxiv.org/abs/2605.13403) · 2026-05-13 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-通过旋转潜在动作表示将视频中的变化与机器人策略学习联系起来，探索动作抽象的迁移。
-
-**解释边界。** 四套共同微调与数据过滤影响结果，需保持原文训练协议。
-
-- **libero / RotVLA**：98.2 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
-
-[来源 1](https://arxiv.org/abs/2605.13403)
+[Source 1](https://arxiv.org/abs/2605.15178) · [Source 2](https://nvlabs.github.io/Sana/WM/)
 
 ## Realtime-VLA FLASH
 
-[Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs](https://arxiv.org/abs/2605.13778) · 2026-05-13 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs](https://arxiv.org/abs/2605.13778) · 2026-05-13 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-利用动作推测与高效推理实现加速，减少扩散类 VLA 的动作生成等待。
+Uses action speculation and efficient inference to reduce action-generation latency in diffusion-based VLAs.
 
-**解释边界。** 这是推理系统变体；平均延迟、硬件和动作执行长度需一起比较。
+**Interpretation limits.** An inference-system variant: compare average latency together with hardware and the number of actions executed per call.
 
-- **libero / FLASH + Triton-π0**：93.8 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / FLASH + Triton-π0**: 93.8 Success (%); Primary · FLASH + Triton-π0; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. FLASH+Triton-pi0 configuration, not FLASH alone; the table reports 19.1 ms average latency and 3.04x speedup. This is an inference-system configuration. [Original results](https://arxiv.org/html/2605.13778)
 
-[来源 1](https://arxiv.org/abs/2605.13778) · [来源 2](https://dexmal.github.io/realtime-vla-flash)
+[Source 1](https://arxiv.org/abs/2605.13778) · [Source 2](https://dexmal.github.io/realtime-vla-flash)
+
+## RotVLA
+
+[RotVLA: Rotational Latent Action for Vision-Language-Action Model](https://arxiv.org/abs/2605.13403) · 2026-05-13 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Uses rotated latent action representations to connect changes in video with robot policy learning and study transferable action abstractions.
+
+**Interpretation limits.** Joint fine-tuning across four suites and data filtering affect results; preserve the paper's training protocol.
+
+- **libero / RotVLA**: 98.2 Success (%); Primary · RotVLA; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. One multitask model jointly fine-tuned on four suites for 80k steps; about 1.7B parameters. Its author RoboTwin settings are separate from Clean50. [Original results](https://arxiv.org/html/2605.13403)
+
+[Source 1](https://arxiv.org/abs/2605.13403)
 
 ## Kairos
 
-[Kairos: A Scalable Serving System for Physical AI](https://arxiv.org/abs/2605.11381) · 2026-05-12 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Kairos: A Scalable Serving System for Physical AI](https://arxiv.org/abs/2605.11381) · 2026-05-12 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-服务系统主动参与执行阶段，利用机器人执行期间的推理安排和集群资源共享。
+The serving system actively participates in execution, scheduling inference during robot motion and sharing cluster resources.
 
-**解释边界。** 31.8–66.5%是作者负载下相对既有数字AI服务方案的延迟下降，不代表策略成功率增幅。
+**Interpretation limits.** The 31.8–66.5% figure is latency reduction relative to existing digital-AI serving approaches under the authors' workloads, not an increase in policy success.
 
 
-[来源 1](https://arxiv.org/abs/2605.11381) · [来源 2](https://www.microsoft.com/en-us/research/publication/kairos-a-scalable-serving-system-for-physical-ai/)
+[Source 1](https://arxiv.org/abs/2605.11381) · [Source 2](https://www.microsoft.com/en-us/research/publication/kairos-a-scalable-serving-system-for-physical-ai/)
 
 ## MolmoAct2
 
-[MolmoAct2: Action Reasoning Models for Real-world Deployment](https://arxiv.org/abs/2605.02881) · 2026-05-04 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[MolmoAct2: Action Reasoning Models for Real-world Deployment](https://arxiv.org/abs/2605.02881) · 2026-05-04 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以具身推理骨干、开放动作 tokenizer 和 KV 条件化连续动作专家组织控制，并增量更新发生变化区域的深度推理。
+Organizes control around an embodied-reasoning backbone, an open action tokenizer, and a KV-conditioned continuous-action expert, incrementally updating depth reasoning in changed regions.
 
-**解释边界。** 开放数据、模型和训练栈要分别核对；几何推理时间与动作专家时间不能相互替代。
+**Interpretation limits.** Verify open data, models, and training stacks separately; geometric-reasoning time and action-expert time are not interchangeable.
 
-- **robodojo / MolmoAct2**：8.99 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 5.03%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / MolmoAct2**: 8.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 5.03%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2605.02881)
+[Source 1](https://arxiv.org/abs/2605.02881)
 
 ## Being-H0.7
 
-[Being-H0.7: A Latent World-Action Model from Egocentric Videos](https://arxiv.org/abs/2605.00078) · 2026-04-30 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Being-H0.7: A Latent World-Action Model from Egocentric Videos](https://arxiv.org/abs/2605.00078) · 2026-04-30 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-训练时用未来观测后验分支监督当前观测先验的潜在推理 token，部署仅保留先验而不生成未来帧。
+During training, a future-observation posterior supervises latent-reasoning tokens in a current-observation prior; deployment retains only the prior without generating future frames.
 
-**解释边界。** 要检验收益来自未来对齐还是数据与主干扩展；低成本潜在推理不等于已证明正确的物理动力学。
+**Interpretation limits.** Test whether gains come from future alignment or data and backbone scaling; inexpensive latent reasoning does not establish accurate physical dynamics.
 
 
-[来源 1](https://arxiv.org/abs/2605.00078) · [来源 2](https://beingbeyond.com/research/being-h07/)
+[Source 1](https://arxiv.org/abs/2605.00078) · [Source 2](https://beingbeyond.com/research/being-h07/)
 
 ## X-WAM
 
-[Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising](https://arxiv.org/abs/2604.26694) · 2026-04-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising](https://arxiv.org/abs/2604.26694) · 2026-04-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-联合多视角RGB-D未来和动作；异步去噪让动作分支少步输出、视频分支保留更多采样。
+Jointly predicts multiview RGB-D futures and actions; asynchronous denoising uses fewer steps for actions while retaining more sampling steps for video.
 
-**解释边界。** 论文原始RoboTwin分数和当前Clean50榜单不应互换；深度预测并不等于实测深度输入。
+**Interpretation limits.** The paper's original RoboTwin results and the current Clean50 board are not interchangeable. Predicting depth does not imply measured depth input.
 
-- **robodojo / X-WAM**：7.69 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 3.83%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / X-WAM**：47.91 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 69.98%，C2R 25.84%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / X-WAM**: 7.69 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.83%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / X-WAM**: 47.91 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 69.98%, C2R 25.84%. The paper's original RoboTwin results and the current Clean50 board are not interchangeable. Predicting depth does not imply measured depth input. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2604.26694) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_WAM/README.md) · [来源 3](https://sharinka0715.github.io/X-WAM/)
+[Source 1](https://arxiv.org/abs/2604.26694) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_WAM/README.md) · [Source 3](https://sharinka0715.github.io/X-WAM/)
 
 ## RLT
 
-[RL Token: Bootstrapping Online RL with Vision-Language-Action Models](https://arxiv.org/abs/2604.23073) · 2026-04-24 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RL Token: Bootstrapping Online RL with Vision-Language-Action Models](https://arxiv.org/abs/2604.23073) · 2026-04-24 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-先训练编码器解码器瓶颈，冻结后用小策略头改写 VLA 参考动作块并约束探索。
+First trains an encoder-decoder bottleneck, then freezes it and uses a small policy head to modify VLA reference action chunks while constraining exploration.
 
-**解释边界。** 四项实机接触密集任务的关键阶段加速最高3倍；15分钟指实际机器人数据，示例总训练含复位开销约2小时。官方PDF本轮web解析失败，正式题名由arXiv核验。
+**Interpretation limits.** Reports up to 3x acceleration in key stages of four contact-rich real-robot tasks. The 15-minute figure is actual robot data; an example includes about two hours of total training with resets. Web parsing of the official PDF failed in this audit; the formal title was verified through arXiv.
 
 
-[来源 1](https://arxiv.org/abs/2604.23073) · [来源 2](https://www.pi.website/research/rlt) · [来源 3](https://www.pi.website/download/rlt.pdf)
+[Source 1](https://arxiv.org/abs/2604.23073) · [Source 2](https://www.pi.website/research/rlt) · [Source 3](https://www.pi.website/download/rlt.pdf)
 
 ## UniT
 
-[UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling](https://arxiv.org/abs/2604.19734) · 2026-04-21 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling](https://arxiv.org/abs/2604.19734) · 2026-04-21 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-探索统一物理语言，将人类动作、机器人策略学习和世界建模连接起来以支持人形控制。
+Explores a unified physical language connecting human motion, robot policy learning, and world modeling for humanoid control.
 
-**解释边界。** 人类到机器人映射依赖本体与动作表示，需区分运动先验和直接可执行的控制命令。
+**Interpretation limits.** Human-to-robot mappings depend on embodiment and action representation; distinguish motion priors from directly executable control commands.
 
 
-[来源 1](https://arxiv.org/abs/2604.19734) · [来源 2](https://xpeng-robotics.github.io/unit/)
+[Source 1](https://arxiv.org/abs/2604.19734) · [Source 2](https://xpeng-robotics.github.io/unit/)
 
 ## π0.7
 
-[$π_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities](https://arxiv.org/abs/2604.15483) · 2026-04-16 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[$π_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities](https://arxiv.org/abs/2604.15483) · 2026-04-16 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以详细语言、子目标图像、策略/质量元数据消解混合数据歧义，同时学习示范、自主成功和失败轨迹、人类视频与网络多模态数据。
+Uses detailed language, subgoal images, and policy/quality metadata to disambiguate mixed data, jointly learning from demonstrations, autonomous successes and failures, human video, and web multimodal data.
 
-**解释边界。** 论文多机器人与灵巧、语言遵循、组合泛化任务表现不能等同所有家务零样本解决；应区分外部高层策略/世界模型提供的引导与底层自主能力。
+**Interpretation limits.** Results across robots, dexterous tasks, language following, and compositional generalization do not imply zero-shot solutions to all household tasks. Distinguish guidance from external high-level policies or world models from low-level autonomous capability.
 
 
-[来源 1](https://arxiv.org/abs/2604.15483) · [来源 2](https://www.pi.website/download/pi07.pdf) · [来源 3](https://www.pi.website/pi07)
+[Source 1](https://arxiv.org/abs/2604.15483) · [Source 2](https://www.pi.website/download/pi07.pdf) · [Source 3](https://www.pi.website/pi07)
 
 ## LingBot-Map
 
-[LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction](https://arxiv.org/abs/2604.14141) · 2026-04-15 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction](https://arxiv.org/abs/2604.14141) · 2026-04-15 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-用几何上下文变换器持续聚合视频，进行流式三维重建，为空间记忆与具身定位提供地图。
+Uses a geometric-context Transformer to aggregate video for streaming 3D reconstruction, supporting spatial memory and embodied localization.
 
-**解释边界。** 长序列漂移和在线延迟是部署约束；重建结果不能作为导航到达率。
+**Interpretation limits.** Long-sequence drift and online latency constrain deployment; reconstruction quality is not a navigation arrival rate.
 
 
-[来源 1](https://arxiv.org/abs/2604.14141) · [来源 2](https://technology.robbyant.com/lingbot-map)
+[Source 1](https://arxiv.org/abs/2604.14141) · [Source 2](https://technology.robbyant.com/lingbot-map)
+
+## RoboLab-120
+
+[RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies](https://arxiv.org/abs/2604.09860) · 2026-04-10 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Photorealistic simulation testing visual, relational and procedural capabilities. Record instructions, simulator version, prior simulation exposure, modalities and episode count.
+
+**Interpretation limits.** The official board also reports motion and latency metrics; policy and agent interfaces require separate conditions.
+
+
+[Source 1](https://arxiv.org/abs/2604.09860) · [Source 2](https://research.nvidia.com/labs/srl/projects/robolab/) · [Source 3](https://research.nvidia.com/labs/srl/projects/robolab/leaderboard.html)
 
 ## HY-Embodied 0.5
 
-[HY-Embodied-0.5: Embodied Foundation Models for Real-World Agents](https://arxiv.org/abs/2604.07430) · 2026-04-08 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[HY-Embodied-0.5: Embodied Foundation Models for Real-World Agents](https://arxiv.org/abs/2604.07430) · 2026-04-08 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-训练面向物理世界的多模态基础模型，强化空间、时间与具身推理，作为机器人 agent 的认知组件。
+Trains multimodal foundation models for spatial, temporal, and embodied reasoning as cognitive components of physical-world agents.
 
-**解释边界。** 这篇基础模型报告不是随后发布的 0.5-VLA 控制策略报告。
+**Interpretation limits.** This foundation-model report is distinct from the subsequently released 0.5-VLA control-policy report.
 
 
-[来源 1](https://arxiv.org/abs/2604.07430) · [来源 2](https://github.com/Tencent-Hunyuan/HY-Embodied)
+[Source 1](https://arxiv.org/abs/2604.07430) · [Source 2](https://github.com/Tencent-Hunyuan/HY-Embodied)
 
 ## A1
 
-[A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model](https://arxiv.org/abs/2604.05672) · 2026-04-07 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model](https://arxiv.org/abs/2604.05672) · 2026-04-07 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-根据中间层动作一致性提前停止视觉语言计算，并跨层复用流匹配去噪过程以降低端到端推理成本。
+Stops vision-language computation early based on intermediate-layer action consistency and reuses flow-matching denoising across layers to reduce end-to-end inference cost.
 
-**解释边界。** 提前停止策略和硬件改变速度成功率权衡，不能将最大加速值视为所有任务常数。
+**Interpretation limits.** Early-exit policies and hardware alter the speed-success tradeoff; maximum acceleration is not a constant across tasks.
 
-- **robodojo / A1**：0.28 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 0.02%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / A1**: 0.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2604.05672)
+[Source 1](https://arxiv.org/abs/2604.05672)
 
 ## starVLA
 
-[StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing](https://arxiv.org/abs/2604.05014) · 2026-04-06 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing](https://arxiv.org/abs/2604.05014) · 2026-04-06 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-模块化骨干—动作头基础设施，可组合VLM/WAM与不同动作解码及跨本体训练方案。
+Provides modular backbone and action-head infrastructure for combining VLMs or WAMs with different action decoders and cross-embodiment training recipes.
 
-**解释边界。** 技术报告描述框架；榜单未明确OFT/GR00T/pi分支，不能按某个分支解释全部成绩。
+**Interpretation limits.** The technical report describes a framework. The board does not identify the OFT, GR00T, or pi branch, so one branch cannot explain every reported result.
 
-- **robodojo / StarVLA-PI_v3**：10.81 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 7.51%。仅系列参考，不代表本论文精确 checkpoint。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / VLAct**：10.65 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 7.58%。仅系列参考，不代表本论文精确 checkpoint。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / StarVLA-GR00T**：8.25 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 4.67%。仅系列参考，不代表本论文精确 checkpoint。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / StarVLA-OFT**：8.18 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 4.82%。仅系列参考，不代表本论文精确 checkpoint。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / StarVLA**：6.4 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 3.24%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / StarVLA**：4.1 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 1.7%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
-- **robotwin / starVLA**：24.84 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 46.52%，C2R 3.16%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / StarVLA-PI_v3**: 10.81 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.51%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / VLAct**: 10.65 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.58%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA-GR00T**: 8.25 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.67%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA-OFT**: 8.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.82%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA**: 6.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.24%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / StarVLA**: 4.1 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.7%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robotwin / starVLA**: 24.84 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 46.52%, C2R 3.16%. The technical report describes a framework. The board does not identify the OFT, GR00T, or pi branch, so one branch cannot explain every reported result. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2604.05014) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md) · [来源 3](https://github.com/starVLA/starVLA)
+[Source 1](https://arxiv.org/abs/2604.05014) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md) · [Source 3](https://github.com/starVLA/starVLA)
 
 ## The Compression Gap
 
-[The Compression Gap: Why Discrete Tokenization Limits Vision-Language-Action Model Scaling](https://arxiv.org/abs/2604.03191) · 2026-04-03 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[The Compression Gap: Why Discrete Tokenization Limits Vision-Language-Action Model Scaling](https://arxiv.org/abs/2604.03191) · 2026-04-03 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-研究离散动作压缩如何限制 VLA 扩展，比较不同动作表示与模型配置的训练和控制表现。
+Studies how discrete action compression constrains VLA scaling by comparing training and control across action representations and model configurations.
 
-**解释边界。** OAT-L-SigLIP 的 LIBERO-10 峰值不是四套平均，也不是整个方法所有配置的代表。
+**Interpretation limits.** The OAT-L-SigLIP LIBERO-10 peak is neither a four-suite mean nor a representative result for all method configurations.
 
-- **libero / OAT (L, SigLIP)**：58.4 Success (%)；Community · 1 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / OAT (L, SigLIP)**: 58.4 Success (%); Primary · OAT (L, SigLIP); primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. OAT L with SigLIP; LIBERO-10 only, 300 epochs, evaluation every 50 epochs with 500 rollouts. Reported score is the peak; multiseed variance is left to future work. [Original results](https://arxiv.org/html/2604.03191v1)
 
-[来源 1](https://arxiv.org/abs/2604.03191) · [来源 2](https://shibattic.github.io/compression-gap)
+[Source 1](https://arxiv.org/abs/2604.03191) · [Source 2](https://shibattic.github.io/compression-gap)
 
 ## SV-VLA
 
-[Open-Loop Planning, Closed-Loop Verification: Speculative Verification for VLA](https://arxiv.org/abs/2604.02965) · 2026-04-03 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Open-Loop Planning, Closed-Loop Verification: Speculative Verification for VLA](https://arxiv.org/abs/2604.02965) · 2026-04-03 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-让重模型生成较长动作块，再用轻量验证器闭环检查并在需要时修正，以平衡反应性与计算开销。
+Uses a large model for long action chunks and a lightweight verifier for closed-loop checking and correction, balancing responsiveness and compute.
 
-**解释边界。** 仅报告三套 LIBERO 的该行不能放进四套均值排名；验证器调用频率影响速度。
+**Interpretation limits.** This row reports only three LIBERO suites and cannot enter a four-suite ranking. Verifier call frequency affects speed.
 
-- **libero / SV-VLA**：90.9 Success (%)；Community · 3 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / SV-VLA**: 90.9 Success (%); Primary · SV-VLA; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Three suites excluding Long; macro-action chunk 64 with online speculative verification. The 2.17x speedup is relative to a K=8 baseline with 96.0% success in this setup. [Original results](https://arxiv.org/html/2604.02965v1)
 
-[来源 1](https://arxiv.org/abs/2604.02965) · [来源 2](https://github.com/edsad122/SV-VLA)
+[Source 1](https://arxiv.org/abs/2604.02965) · [Source 2](https://github.com/edsad122/SV-VLA)
 
 ## GigaWorld-Policy
 
-[GigaWorld-Policy: An Efficient Action-Centered World--Action Model](https://arxiv.org/abs/2603.17240) · 2026-03-18 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[GigaWorld-Policy: An Efficient Action-Centered World--Action Model](https://arxiv.org/abs/2603.17240) · 2026-03-18 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-围绕动作组织世界动作模型，把未来视觉信息用于动作预测并降低控制推理开销。
+Organizes world-action modeling around actions, using future visual information for action prediction while reducing control-inference cost.
 
-**解释边界。** 动作中心结构的效率收益要与视频主干、采样步数和硬件共同评估。
+**Interpretation limits.** Evaluate action-centric efficiency gains alongside the video backbone, sampling steps, and hardware.
 
-- **robodojo / GigaWorld-Policy-0**：6.2 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 3.27%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GigaWorld-Policy-0**: 6.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.27%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2603.17240)
+[Source 1](https://arxiv.org/abs/2603.17240)
 
 ## FastWAM
 
-[Fast-WAM: Do World Action Models Need Test-time Future Imagination?](https://arxiv.org/abs/2603.16666) · 2026-03-17 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Fast-WAM: Do World Action Models Need Test-time Future Imagination?](https://arxiv.org/abs/2603.16666) · 2026-03-17 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-训练保留视频共同建模，推理省去未来视频生成，研究世界表示与显式想象的作用。
+Retains joint video modeling during training but omits future-video generation at inference to study the roles of world representations and explicit imagination.
 
-**解释边界。** 本榜clean77.76/random1.92，干净场景强不代表随机外观鲁棒；190ms来自论文条件。
+**Interpretation limits.** This board reports 77.76% clean / 1.92% randomized. Strong clean-scene performance does not establish robustness to randomized appearance; 190 ms refers to the paper's setup.
 
-- **robodojo / Fast-WAM**：3.48 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 2.03%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / FastWAM**：39.84 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 77.76%，C2R 1.92%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / Fast-WAM**: 3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.03%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / FastWAM**: 39.84 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 77.76%, C2R 1.92%. This board reports 77.76% clean / 1.92% randomized. Strong clean-scene performance does not establish robustness to randomized appearance; 190 ms refers to the paper's setup. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2603.16666) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/FastWAM/README.md) · [来源 3](https://github.com/yuantianyuan01/FastWAM)
+[Source 1](https://arxiv.org/abs/2603.16666) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/FastWAM/README.md) · [Source 3](https://github.com/yuantianyuan01/FastWAM)
 
 ## SaiVLA-0
 
-[SaiVLA-0: Cerebrum--Pons--Cerebellum Tripartite Architecture for Compute-Aware Vision-Language-Action](https://arxiv.org/abs/2603.08124) · 2026-03-09 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[SaiVLA-0: Cerebrum--Pons--Cerebellum Tripartite Architecture for Compute-Aware Vision-Language-Action](https://arxiv.org/abs/2603.08124) · 2026-03-09 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-用分层架构协调理解、传递和动作执行，并考虑机器人控制的计算预算。
+Uses a hierarchical architecture to coordinate understanding, communication, and action execution within robot-control compute budgets.
 
-**解释边界。** 榜单模型身份由原始论文核对，具体实现与独立复现仍分开。
+**Interpretation limits.** Model identity was checked against the original paper; implementation verification and independent reproduction remain separate.
 
-- **libero / SaiVLA-0**：98.95 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / SaiVLA-0**: 99 Success (%); Primary · SaiVLA-0; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Tripartite + ParaCAT, N=1, K=16, no ROI; 500 episodes per suite. The paper prints 99.0%, while the community reports the unrounded 98.95% mean. [Original results](https://arxiv.org/html/2603.08124)
 
-[来源 1](https://arxiv.org/abs/2603.08124)
+[Source 1](https://arxiv.org/abs/2603.08124)
+
+## RoboCasa365
+
+[RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots](https://arxiv.org/abs/2603.04356) · 2026-03-04 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Household mobile manipulation with atomic tasks and novel task compositions. Board: 18 Atomic-Seen, 16 Composite-Seen, 16 Composite-Unseen; Human300 pretraining and specified kitchens.
+
+**Interpretation limits.** Pin simulator version, horizon, extra data and agent metadata. Version 1.0.1 raises horizons by 1.5x. The 365-task resource is not the 50-task board.
+
+
+[Source 1](https://arxiv.org/abs/2603.04356) · [Source 2](https://robocasa.ai/) · [Source 3](https://robocasa.ai/leaderboard.html) · [Source 4](https://github.com/robocasa-benchmark/leaderboard/blob/main/README.md)
 
 ## MEM
 
-[MEM: Multi-Scale Embodied Memory for Vision Language Action Models](https://www.pi.website/download/Mem.pdf) · 2026-03-03 · 已核查报告与官方说明中的方法及评测范围；未独立复现
+[MEM: Multi-Scale Embodied Memory for Vision Language Action Models](https://www.pi.website/download/Mem.pdf) · 2026-03-03 · Methods and evaluation scope were checked against the report and official descriptions; results were not independently reproduced.
 
-短时视频编码器保留精细动态，语言记忆压缩语义事件；集成 π0.6，结合机器人与非机器人数据训练。
+A short-term video encoder preserves detailed dynamics while language memory compresses semantic events; integrated with pi0.6 and trained on robot and non-robot data.
 
-**解释边界。** 展示最长约15分钟任务的记忆需求；不能把视频演示理解为无限长期可靠性或跨家庭统一评测。
+**Interpretation limits.** Demonstrates memory requirements in tasks lasting approximately 15 minutes; videos do not establish unlimited long-term reliability or a unified cross-household evaluation.
 
 
-[来源 1](https://www.pi.website/download/Mem.pdf) · [来源 2](https://www.pi.website/research/memory)
+[Source 1](https://www.pi.website/download/Mem.pdf) · [Source 2](https://www.pi.website/research/memory)
 
 ## Offload or Overload
 
-[Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf) · 2026-03 · 已核查报告与官方说明中的方法及评测范围；未独立复现
+[Offload or Overload: A Platform Measurement Study of Mobile Robotic Manipulation Workloads](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf) · 2026-03 · Methods and evaluation scope were checked against the report and official descriptions; results were not independently reproduced.
 
-使用SO-101、TurtleBot4、Stretch3及多种GPU/无线连接，覆盖感知、规划、导航和操作工作负载。
+Uses SO-101, TurtleBot4, Stretch3, and several GPU/wireless configurations across perception, planning, navigation, and manipulation workloads.
 
-**解释边界。** 硬件与网络选择必须结合负载；报告只有公开月份不能虚构首发日。DreamZero计算评估部分使用视频仿真而非完整机载运行。
+**Interpretation limits.** Hardware and network choices must be assessed against workloads. The report gives only a release month, so an exact day must not be invented. Part of DreamZero's compute evaluation uses video simulation rather than a complete onboard deployment.
 
 
-[来源 1](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf) · [来源 2](https://www.microsoft.com/en-us/research/publication/offload-or-overload-a-platform-measurement-study-of-mobile-robotic-manipulation-workloads/)
+[Source 1](https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf) · [Source 2](https://www.microsoft.com/en-us/research/publication/offload-or-overload-a-platform-measurement-study-of-mobile-robotic-manipulation-workloads/)
 
 ## DreamZero
 
-[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) · 2026-02-17 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[World Action Models are Zero-shot Policies](https://arxiv.org/abs/2602.15922) · 2026-02-17 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-14B 自回归视频扩散模型经模型与系统优化进行闭环控制，利用异构机器人数据和少量跨本体视频适配。
+Optimizes a 14B autoregressive video-diffusion model and its serving system for closed-loop control, using heterogeneous robot data and small amounts of cross-embodiment video adaptation.
 
-**解释边界。** 7 Hz 与跨本体收益来自论文特定系统和任务；zero-shot 指目标任务/环境协议，不等于无机器人训练数据。
+**Interpretation limits.** The 7 Hz rate and cross-embodiment gains apply to the paper's specific system and tasks; zero-shot refers to the target task/environment protocol, not absence of robot training data.
 
 
-[来源 1](https://arxiv.org/abs/2602.15922) · [来源 2](https://research.nvidia.com/labs/gear/publications/) · [来源 3](https://dreamzero0.github.io/)
+[Source 1](https://arxiv.org/abs/2602.15922) · [Source 2](https://research.nvidia.com/labs/gear/publications/) · [Source 3](https://dreamzero0.github.io/)
 
-## Xiaomi-Robotics-0
+## DM0
 
-[Xiaomi-Robotics-0: An Open-Sourced Vision-Language-Action Model with Real-Time Execution](https://arxiv.org/abs/2602.12684) · 2026-02-13 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[DM0: An Embodied-Native Vision-Language-Action Model towards Physical AI](https://arxiv.org/abs/2602.14974) · 2026-02-16 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
 
-视觉语言与跨本体机器人数据共同预训练，后训练适配异步动作块，再对齐连续块的执行时刻以减少等待与抖动。
+Combines embodied, web and driving data in pretraining, with a flow-matching action expert, selective gradient flow and spatial reasoning supervision.
 
-**解释边界。** 实时性来自训练和部署共同设计；两项实机精细双臂任务不等于所有任务都能零样本完成。
+**Interpretation limits.** This is DM0, not an exact DM0.5 report. Table30 Specialist and Generalist evaluations are separate from RoboDojo scores.
 
-- **robodojo / Xiaomi-Robotics-0**：6.93 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 4.18%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / Xiaomi-Robotics-0**：7.9 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 3.9%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
-- **robotwin / Xiaomi Robotics-0**：40.54 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 62.86%，C2R 18.22%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / DM0**: 0.45 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.05%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / DM0**: 0 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
-[来源 1](https://arxiv.org/abs/2602.12684) · [来源 2](https://robotics.xiaomi.com/xiaomi-robotics-0.html)
+[Source 1](https://arxiv.org/abs/2602.14974)
 
 ## RynnBrain
 
-[RynnBrain: Open Embodied Foundation Models](https://arxiv.org/abs/2602.14979) · 2026-02-13 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RynnBrain: Open Embodied Foundation Models](https://arxiv.org/abs/2602.14979) · 2026-02-13 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-把第一视角理解、时空定位、物理推理和规划汇入具身基础模型，再适配导航、规划或 VLA。
+Unifies egocentric understanding, spatiotemporal localization, physical reasoning, and planning in an embodied foundation model, then adapts it to navigation, planning, or VLA tasks.
 
-**解释边界。** 基础模型的认知成绩与动作版本的机器人结果应分别标记，避免把整个系列当同一策略。
+**Interpretation limits.** Label foundation-model cognitive scores separately from robot results of action variants; the entire family is not one policy.
 
 
-[来源 1](https://arxiv.org/abs/2602.14979) · [来源 2](https://github.com/alibaba-damo-academy/RynnBrain)
+[Source 1](https://arxiv.org/abs/2602.14979) · [Source 2](https://github.com/alibaba-damo-academy/RynnBrain)
+
+## Xiaomi-Robotics-0
+
+[Xiaomi-Robotics-0: An Open-Sourced Vision-Language-Action Model with Real-Time Execution](https://arxiv.org/abs/2602.12684) · 2026-02-13 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Jointly pretrains on vision-language and cross-embodiment robot data, adapts to asynchronous action chunks during post-training, and aligns consecutive chunks to reduce waiting and jitter.
+
+**Interpretation limits.** Real-time execution relies on joint training and deployment design; two precise bimanual real-robot tasks do not establish zero-shot performance on every task.
+
+- **robodojo / Xiaomi-Robotics-0**: 6.93 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.18%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Xiaomi-Robotics-0**: 7.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.9%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robotwin / Xiaomi Robotics-0**: 40.54 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 62.86%, C2R 18.22%. Runtime depends on hardware and deployment settings; this board evaluates success rate only. [Original results](https://robotwin-platform.github.io/leaderboard)
+
+[Source 1](https://arxiv.org/abs/2602.12684) · [Source 2](https://robotics.xiaomi.com/xiaomi-robotics-0.html)
 
 ## Abot-M0
 
-[ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning](https://arxiv.org/abs/2602.11236) · 2026-02-11 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning](https://arxiv.org/abs/2602.11236) · 2026-02-11 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-统一六个数据源构建UniACT；动作流形学习用DiT直接预测干净连续动作，并结合语义与几何感知。
+Unifies six data sources into UniACT; action-manifold learning uses a DiT to predict clean continuous actions while combining semantic and geometric perception.
 
-**解释边界。** ABot-M0和后续M0.5应分别记载；当前模型非M0.5。
+**Interpretation limits.** ABot-M0 and the subsequent M0.5 must be recorded separately; this row is not M0.5.
 
-- **robodojo / ABot-M0**：3.67 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 1.73%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / Abot-M0**：43.88 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 57.4%，C2R 30.36%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / ABot-M0**: 3.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.73%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / Abot-M0**: 43.88 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 57.4%, C2R 30.36%. ABot-M0 and the subsequent M0.5 must be recorded separately; this row is not M0.5. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2602.11236) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Abot_M0/README.md) · [来源 3](https://github.com/amap-cvlab/ABot-Manipulation)
+[Source 1](https://arxiv.org/abs/2602.11236) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Abot_M0/README.md) · [Source 3](https://github.com/amap-cvlab/ABot-Manipulation)
 
 ## Interpreting Physics
 
-[Interpreting Physics in Video World Models](https://arxiv.org/abs/2602.07050) · 2026-02-04 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Interpreting Physics in Video World Models](https://arxiv.org/abs/2602.07050) · 2026-02-04 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-逐层探针、子空间几何、图块解码与定向注意力消融分析大型视频编码器。
+Analyzes large video encoders with layerwise probes, subspace geometry, patch decoding, and targeted attention ablations.
 
-**解释边界。** 可解码和可干预的物理表征不等于真实机器人控制能力；观察到的是特定架构/任务分布的机制。
+**Interpretation limits.** Decodable and intervenable physical representations do not establish real-robot control capability; observed mechanisms belong to particular architectures and task distributions.
 
 
-[来源 1](https://arxiv.org/abs/2602.07050) · [来源 2](https://www.soniajoseph.ai/interpreting-ph/)
+[Source 1](https://arxiv.org/abs/2602.07050) · [Source 2](https://www.soniajoseph.ai/interpreting-ph/)
 
 ## LaRA-VLA
 
-[Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models](https://arxiv.org/abs/2602.01166) · 2026-02-01 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models](https://arxiv.org/abs/2602.01166) · 2026-02-01 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-在 VLA 中加入潜在思考与未来预测，以隐藏状态承载与动作有关的推理。
+Adds latent thinking and future prediction to a VLA, using hidden states to carry action-relevant reasoning.
 
-**解释边界。** 使用论文定义的 LIBERO-LaRA 数据，不能默认为与基础 LIBERO 配方完全相同。
+**Interpretation limits.** Uses the paper-defined LIBERO-LaRA data; do not assume the recipe matches standard LIBERO training.
 
-- **libero / LaRA-VLA**：97.9 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / LaRA-VLA**: 97.9 Success (%); Primary · LaRA-VLA; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Generated multimodal reasoning annotations; four suites, ten tasks per suite and 50 rollouts per task. This is not action-only supervision. [Original results](https://arxiv.org/html/2602.01166v3)
 
-[来源 1](https://arxiv.org/abs/2602.01166) · [来源 2](https://loveju1y.github.io/Latent-Reasoning-VLA/)
+[Source 1](https://arxiv.org/abs/2602.01166) · [Source 2](https://loveju1y.github.io/Latent-Reasoning-VLA/)
 
 ## LingBot-VA
 
-[Causal World Modeling for Robot Control](https://arxiv.org/abs/2601.21998) · 2026-01-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Causal World Modeling for Robot Control](https://arxiv.org/abs/2601.21998) · 2026-01-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-视频和动作通过混合变换器联合建模，闭环持续引入真实观察，并并行执行动作预测和机器人运动。
+A mixture of Transformers jointly models video and actions, continually incorporates real observations, and overlaps action prediction with robot execution.
 
-**解释边界。** 视频生成的误差会影响动作；必须区分作者实验与统一榜单重新训练的模型。
+**Interpretation limits.** Video-generation errors can affect actions; distinguish author experiments from models retrained for a unified leaderboard.
 
 
-[来源 1](https://arxiv.org/abs/2601.21998) · [来源 2](https://technology.robbyant.com/lingbot-va)
+[Source 1](https://arxiv.org/abs/2601.21998) · [Source 2](https://technology.robbyant.com/lingbot-va)
 
 ## LingBot-World
 
-[Advancing Open-source World Models](https://arxiv.org/abs/2601.20540) · 2026-01-28 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Advancing Open-source World Models](https://arxiv.org/abs/2601.20540) · 2026-01-28 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-从视频生成构建可交互世界模拟器，支持连续场景生成、上下文保持与实时用户控制。
+Builds an interactive world simulator from video generation, supporting continuous scenes, persistent context, and real-time user control.
 
-**解释边界。** 画面连贯和交互速度并不证明接触动力学准确，不能直接作为机器人策略排名。
+**Interpretation limits.** Visual coherence and interaction speed do not establish accurate contact dynamics and cannot directly rank robot policies.
 
 
-[来源 1](https://arxiv.org/abs/2601.20540) · [来源 2](https://technology.robbyant.com/lingbot-world)
+[Source 1](https://arxiv.org/abs/2601.20540) · [Source 2](https://technology.robbyant.com/lingbot-world)
 
 ## LingBot-VLA
 
-[A Pragmatic VLA Foundation Model](https://arxiv.org/abs/2601.18692) · 2026-01-26 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[A Pragmatic VLA Foundation Model](https://arxiv.org/abs/2601.18692) · 2026-01-26 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-用约两万小时、多种双臂配置的真实数据预训练通用策略，并配套面向适配效率的训练框架。
+Pretrains a generalist policy on roughly 20,000 hours of real data from multiple bimanual configurations, with a training framework designed for efficient adaptation.
 
-**解释边界。** 摘要与项目版本的实机平台数量存在差异；下游每任务有后训练示范，不能当作完全零样本。
+**Interpretation limits.** The abstract and project page differ in the number of real-robot platforms. Downstream tasks use post-training demonstrations and are not fully zero-shot.
 
-- **robodojo / LingBot-VLA**：5.5 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 2.96%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / LingBot-VLA**: 5.5 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2601.18692) · [来源 2](https://technology.robbyant.com/lingbot-vla)
+[Source 1](https://arxiv.org/abs/2601.18692) · [Source 2](https://technology.robbyant.com/lingbot-vla)
 
 ## LingBot-Depth
 
-[Masked Depth Modeling for Spatial Perception](https://arxiv.org/abs/2601.17895) · 2026-01-25 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Masked Depth Modeling for Spatial Perception](https://arxiv.org/abs/2601.17895) · 2026-01-25 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-把深度传感器缺失与误差建模为掩码，用 RGB 上下文补全深度，并建立真实和仿真 RGB-D 数据流程。
+Treats depth-sensor gaps and errors as masked signals, using RGB context for depth completion and a real/simulated RGB-D data pipeline.
 
-**解释边界。** 深度补全依赖传感器与场景分布，不能据感知指标直接宣称操作策略更优。
+**Interpretation limits.** Depth completion depends on sensor and scene distributions; perception metrics alone do not establish a superior manipulation policy.
 
 
-[来源 1](https://arxiv.org/abs/2601.17895) · [来源 2](https://technology.robbyant.com/lingbot-depth)
+[Source 1](https://arxiv.org/abs/2601.17895) · [Source 2](https://technology.robbyant.com/lingbot-depth)
 
 ## Cosmos Policy
 
-[Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/abs/2601.16163) · 2026-01-22 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning](https://arxiv.org/abs/2601.16163) · 2026-01-22 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-不修改 Cosmos-Predict2 架构；目标机器人示范训练后可用 rollout 数据改进世界模型和值函数并做测试时规划。
+Retains the Cosmos-Predict2 architecture; after training on target-robot demonstrations, rollout data can improve the world model and value function for test-time planning.
 
-**解释边界。** 作者报告 LIBERO 98.5%、RoboCasa 67.1%；须保留具体基准和微调协议，不能直接与其它数据预算或 LIBERO-Plus 分数横比。
-
-
-[来源 1](https://arxiv.org/abs/2601.16163) · [来源 2](https://research.nvidia.com/labs/dir/cosmos-policy/) · [来源 3](https://github.com/NVlabs/cosmos-policy)
-
-## PointWorld
-
-[PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation](https://arxiv.org/abs/2601.03782) · 2026-01-07 · 原始摘要、项目说明及注明的评测章节；未独立复现
-
-约 200 万条、500 小时真实和仿真轨迹训练；通过几何动作表示减少对特定关节空间的依赖。
-
-**解释边界。** 论文展示推物、可变形/关节物体及工具操作；MPC 依赖观测与目标定义，不能据此视作自然语言通用策略。0.1 秒推理是作者设置下的数值。
+**Interpretation limits.** The authors report LIBERO 98.5% and RoboCasa 67.1%. Retain the exact benchmarks and fine-tuning protocols; results are not directly comparable with different data budgets or LIBERO-Plus scores.
 
 
-[来源 1](https://arxiv.org/abs/2601.03782) · [来源 2](https://point-world.github.io/)
+[Source 1](https://arxiv.org/abs/2601.16163) · [Source 2](https://research.nvidia.com/labs/dir/cosmos-policy/) · [Source 3](https://github.com/NVlabs/cosmos-policy)
 
 ## CLAP
 
-[CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos](https://arxiv.org/abs/2601.04061) · 2026-01-07 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[CLAP: Contrastive Latent Action Pretraining for Learning Vision-Language-Action Models from Human Videos](https://arxiv.org/abs/2601.04061) · 2026-01-07 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-用对比潜在动作预训练对齐人类视频与动作，再通过流匹配动作头和 Knowledge Matching 适配机器人控制。
+Aligns human video and actions through contrastive latent-action pretraining, then adapts to robot control with a flow-matching action head and Knowledge Matching.
 
-**解释边界。** 97.2 是四套共同训练的单策略成绩，不能无条件与每套专用模型比较。
+**Interpretation limits.** 97.2 is the result of one policy jointly trained across all four suites; it is not unconditionally comparable with suite-specific expert models.
 
-- **libero / CLAP-RF**：97.2 Success (%)；Primary · CLAP-RF；primary-table-checked；快照 2026-11-30。 [原始结果](https://arxiv.org/html/2601.04061v2#S5.T4)
+- **libero / CLAP-RF**: 97.2 Success (%); Primary · CLAP-RF; primary-table-checked; index snapshot 2026-11-30. 97.2 is the result of one policy jointly trained across all four suites; it is not unconditionally comparable with suite-specific expert models. [Original results](https://arxiv.org/html/2601.04061v2#S5.T4)
 
-[来源 1](https://arxiv.org/abs/2601.04061) · [来源 2](https://lin-shan.com/CLAP/)
+[Source 1](https://arxiv.org/abs/2601.04061) · [Source 2](https://lin-shan.com/CLAP/)
+
+## PointWorld
+
+[PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation](https://arxiv.org/abs/2601.03782) · 2026-01-07 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Trained on about two million real and simulated trajectories totaling 500 hours; geometric action representations reduce dependence on a specific joint space.
+
+**Interpretation limits.** The paper demonstrates pushing, deformable/articulated objects, and tool use. MPC depends on observations and goal definitions, so this is not a general natural-language policy. The 0.1-second inference figure applies to the authors' setup.
+
+
+[Source 1](https://arxiv.org/abs/2601.03782) · [Source 2](https://point-world.github.io/)
 
 ## InternVLA-A1
 
-[InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation](https://arxiv.org/abs/2601.02456) · 2026-01-05 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[InternVLA-A1: Unifying Understanding, Generation and Action for Robotic Manipulation](https://arxiv.org/abs/2601.02456) · 2026-01-05 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-协调场景理解、视觉未来和动作三个专家，以共享掩码注意力结合语义与动态先验。
+Coordinates scene-understanding, visual-future, and action experts through shared masked attention combining semantic and dynamic priors.
 
-**解释边界。** 联合预测不意味着所有专家在各阶段都使用相同数据；静态、动态与仿真评测分开。
+**Interpretation limits.** Joint prediction does not mean every expert uses identical data at every stage; keep static, dynamic, and simulation evaluations separate.
 
-- **robodojo / InternVLA-A1**：2.48 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 1.08%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / InternVLA-A1**：12 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 7.2%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robodojo / InternVLA-A1**: 2.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.08%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / InternVLA-A1**: 12 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.2%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
 
-[来源 1](https://arxiv.org/abs/2601.02456)
+[Source 1](https://arxiv.org/abs/2601.02456)
 
 ## Motubrain 2.0
 
-[Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf) · 2026 · 已核查正式 PDF 摘要、方法概述与对应评测条件；非全文精读或独立复现
+[Motubrain 2.0: An Agentic World Action Model with Aligned and Scaled Data](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf) · 2026 · The formal PDF abstract, method overview, and corresponding evaluation conditions were checked; this is not a full-text review or independent reproduction.
 
-将文本、视频、动作和几何联合建模，通过多源动作对齐、四步蒸馏与可编辑 agent 工具层连接控制和长期任务。
+Jointly models text, video, actions, and geometry, linking control to long-horizon tasks through multisource action alignment, four-step distillation, and an editable agent-tool layer.
 
-**解释边界。** 所谓自改进主要修改工具、技能与指令，WAM 权重保持冻结。PDF 署名 GensPI Technology，与仓库组织名不同；首发日期尚待核验，暂不进入公司 News。
+**Interpretation limits.** Self-improvement primarily changes tools, skills, and instructions while WAM weights remain frozen. The PDF credits GensPI Technology, which differs from the repository organization. The initial release date remains unverified, so it is excluded from company News for now.
 
-- **robodojo / Motubrain 2.0**：41.28 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 33.91%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / Motubrain 2.0**：87.29 Mean success (%)；cotrain · RGB-D；official-snapshot；快照 2026-12-02。C2C 91.42%，C2R 83.16%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / Motubrain 2.0**: 41.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 33.91%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / Motubrain 2.0**: 87.29 Mean success (%); cotrain · RGB-D; official-snapshot; board update 2026-12-02. C2C 91.42%, C2R 83.16%. The board uses the DMD variant at 91.42/83.16; do not substitute the teacher's 90.66/80.30. Self-improvement edits orchestration while weights remain fixed. Preserve the board's measured-depth setting. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf) · [来源 2](https://github.com/shengshu-ai/Motubrain-2.0)
+[Source 1](https://www.motubrain.com/assets/motubrain-2-tech-report.pdf) · [Source 2](https://github.com/shengshu-ai/Motubrain-2.0)
 
 ## CloudRobo-WM
 
-[CloudRobo-WM: A Simple Multi-Modal World Model for Robotic Manipulation](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) · 2026 · 已核查正式 PDF 摘要、方法概述与对应评测条件；非全文精读或独立复现
+[CloudRobo-WM: A Simple Multi-Modal World Model for Robotic Manipulation](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) · 2026 · The formal PDF abstract, method overview, and corresponding evaluation conditions were checked; this is not a full-text review or independent reproduction.
 
-共享生成器预测 RGB、几何、语义与原生动作，用缺失模态掩码容纳异构数据；可选动作专家提供第二种动作路径。
+A shared generator predicts RGB, geometry, semantics, and native actions, using missing-modality masks for heterogeneous data; an optional action expert offers a second action pathway.
 
-**解释边界。** 报告的全数据训练与 Clean-only 结果分别保留；95.28/82.68 对应榜单 Clean50，不能用全数据 95.64/94.44 替代。机构和首发日期仍待核验。
+**Interpretation limits.** Full-data and Clean-only results are kept separately. The 95.28/82.68 scores belong to the leaderboard's Clean50 setting and must not be replaced with the full-data 95.64/94.44 results. Affiliation and initial release date remain unverified.
 
-- **robotwin / CloudRobo-WM**：88.98 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 95.28%，C2R 82.68%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / CloudRobo-WM**: 88.98 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 95.28%, C2R 82.68%. A formal PDF was found, but affiliation and method had not yet been checked in full. The official board ID is CloudRobo_WM_1_2, distinct from Preview. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) · [来源 2](https://github.com/Barry-Liang/CloudRobo-WM)
+[Source 1](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) · [Source 2](https://github.com/Barry-Liang/CloudRobo-WM)
 
 ## Awomo-0.5
 
-[Awomo-0.5 Technical Report](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) · 2026 · 已核查正式 PDF 摘要、方法概述与对应评测条件；非全文精读或独立复现
+[Awomo-0.5 Technical Report](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) · 2026 · The formal PDF abstract, method overview, and corresponding evaluation conditions were checked; this is not a full-text review or independent reproduction.
 
-将动作写成图像 patch，直接复用图像生成主干的输入输出接口联合预测未来与动作；另有视频变体。
+Encodes actions as image patches, directly reusing an image-generation backbone's input/output interface to jointly predict futures and actions; a video variant is also provided.
 
-**解释边界。** 按原子技能组织跨来源数据，各基准分别后训练；Awomo-0.6 不能挂到这份 0.5 报告。原仓库误引的 2609.25961 属于 PatchWAM。
+**Interpretation limits.** Organizes multisource data by atomic skills and post-trains separately for each benchmark. Awomo-0.6 must not be linked to this 0.5 report. The previously misattributed arXiv identifier 2609.25961 belongs to PatchWAM.
 
-- **robodojo / Awomo-0.5**：35.34 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 29.64%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Awomo-0.5**: 35.34 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 29.64%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) · [来源 2](https://awomo-westlakedi.github.io/Awomo-0.5-page/)
+[Source 1](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) · [Source 2](https://awomo-westlakedi.github.io/Awomo-0.5-page/)
 
 ## Mixture of Horizons
 
-[Mixture of Horizons in Action Chunking](https://arxiv.org/abs/2511.19433) · 2025-11-24 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Mixture of Horizons in Action Chunking](https://arxiv.org/abs/2511.19433) · 2025-11-24 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-通过组合不同动作块时域平衡长段规划效率与及时反馈，改善动作序列控制。
+Combines action chunks with different horizons to balance long-horizon planning efficiency and timely feedback.
 
-**解释边界。** 动作块长度与执行步数直接影响评测结果，必须保留。
+**Interpretation limits.** Action-chunk length and execution horizon directly affect results and must be retained.
 
-- **libero / Mixture of Horizons**：99 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / Mixture of Horizons**: 99 Success (%); Primary · Mixture of Horizons; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. One jointly trained four-suite policy, 30k iterations, batch 32, one training seed, horizons 3 through 30 in increments of 3; 500 trials per suite and first-five-action execution. Its seven-task RoboTwin study is separate. [Original results](https://arxiv.org/html/2511.19433v1)
 
-[来源 1](https://arxiv.org/abs/2511.19433)
+[Source 1](https://arxiv.org/abs/2511.19433)
 
 ## Probe, Learn, Distill
 
-[Self-Improving Vision-Language-Action Models with Data Generation via Residual RL](https://arxiv.org/abs/2511.00091) · 2025-10-30 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Self-Improving Vision-Language-Action Models with Data Generation via Residual RL](https://arxiv.org/abs/2511.00091) · 2025-10-30 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-先通过残差强化学习探索，再把有效经验蒸馏回 VLA，用新生成数据改善策略。
+Explores with residual reinforcement learning, then distills useful experience back into the VLA to improve the policy using newly generated data.
 
-**解释边界。** 三套 LIBERO 的平均不含 Long，且在线交互数据预算不同。
+**Interpretation limits.** The three-suite LIBERO average excludes Long, and the online interaction-data budget differs.
 
-- **libero / π0-PLD**：97.2 Success (%)；Community · 3 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / π0-PLD**: 97.2 Success (%); Primary · π0-PLD; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Three suites excluding Long; pi0 fine-tuned using residual-RL-generated data; 50 test episodes per task. Additional online experience is part of the recipe. [Original results](https://arxiv.org/html/2511.00091)
 
-[来源 1](https://arxiv.org/abs/2511.00091)
+[Source 1](https://arxiv.org/abs/2511.00091)
 
 ## π-RL
 
-[$π_\texttt{RL}$: Online RL Fine-tuning for Flow-based Vision-Language-Action Models](https://arxiv.org/abs/2510.25889) · 2025-10-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[$π_\texttt{RL}$: Online RL Fine-tuning for Flow-based Vision-Language-Action Models](https://arxiv.org/abs/2510.25889) · 2025-10-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-研究流匹配动作策略的在线强化学习微调，构造适合连续生成动作的随机探索与优化方式。
+Studies online reinforcement-learning fine-tuning of flow-matching policies, including stochastic exploration and optimization for continuous action generation.
 
-**解释边界。** Flow-Noise 和 Flow-SDE 是不同训练配置，应分别记录。
+**Interpretation limits.** Flow-Noise and Flow-SDE are different training configurations and should be recorded separately.
 
-- **libero / pi0.5(Flow-Noise)**：98.3 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / pi0.5(Flow-Noise)**: 98.3 Success (%); Primary · pi0.5(Flow-Noise); primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. One-trajectory SFT followed by online RL of the action expert with the VLM frozen. Additional reward-driven interaction is part of the recipe. [Original results](https://arxiv.org/html/2510.25889)
 
-[来源 1](https://arxiv.org/abs/2510.25889)
+[Source 1](https://arxiv.org/abs/2510.25889)
 
 ## SEAL
 
-[Do What You Say: Steering Vision-Language-Action Models via Runtime Reasoning-Action Alignment Verification](https://arxiv.org/abs/2510.16281) · 2025-10-18 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Do What You Say: Steering Vision-Language-Action Models via Runtime Reasoning-Action Alignment Verification](https://arxiv.org/abs/2510.16281) · 2025-10-18 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-在运行时检查推理与动作的一致性，并据此调整已有 VLA 的执行过程。
+Checks reasoning-action consistency at runtime and adjusts execution of an existing VLA accordingly.
 
-**解释边界。** LIBERO-10 单套成功率不能当作四套均值。
+**Interpretation limits.** A single-suite LIBERO-10 success rate is not a four-suite average.
 
-- **libero / SEAL**：96 Success (%)；Community · 1 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / SEAL**: 96 Success (%); Primary · SEAL; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. LIBERO-10-trained SEAL, Long only, 50 trials per task; GPT-4o runtime verification. Other training datasets yield separate results of 94 and 97. [Original results](https://arxiv.org/html/2510.16281)
 
-[来源 1](https://arxiv.org/abs/2510.16281)
+[Source 1](https://arxiv.org/abs/2510.16281)
+
+## LIBERO-Plus
+
+[LIBERO-Plus: In-depth Robustness Analysis of Vision-Language-Action Models](https://arxiv.org/abs/2510.13626) · 2025-10-15 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Object layout, viewpoint, robot state, language, lighting, background and sensor-noise shifts. Pin repository/paper version and scenario set; repository protocol uses one trial per perturbed task.
+
+**Interpretation limits.** The 10,030 and 56K counts refer to different versions. Neither is the standard LIBERO four-suite evaluation.
+
+
+[Source 1](https://arxiv.org/abs/2510.13626) · [Source 2](https://github.com/sylvestf/LIBERO-plus) · [Source 3](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html) · [Source 4](https://sylvestf.github.io/LIBERO-plus/)
 
 ## VLA-0
 
-[VLA-0: Building State-of-the-Art VLAs with Zero Modification](https://arxiv.org/abs/2510.13054) · 2025-10-15 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[VLA-0: Building State-of-the-Art VLAs with Zero Modification](https://arxiv.org/abs/2510.13054) · 2025-10-15 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-研究尽量保持基础视觉语言架构的动作学习配方，减少专用模型结构修改。
+Studies action-learning recipes that retain the base vision-language architecture with minimal specialized structural changes.
 
-**解释边界。** 较少架构修改不代表不需要机器人数据和任务微调。
+**Interpretation limits.** Fewer architecture changes do not remove the need for robot data and task adaptation.
 
-- **libero / VLA-0**：94.7 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / VLA-0**: 94.7 Success (%); Primary · VLA-0; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. No large-scale action pretraining; third-person and wrist images. Ten tasks per suite, 50 episodes per task. [Original results](https://arxiv.org/html/2510.13054v1)
 
-[来源 1](https://arxiv.org/abs/2510.13054)
+[Source 1](https://arxiv.org/abs/2510.13054)
 
 ## Spatial Forcing
 
-[Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model](https://arxiv.org/abs/2510.12276) · 2025-10-14 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model](https://arxiv.org/abs/2510.12276) · 2025-10-14 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-训练时将VLA中间视觉特征对齐冻结3D模型的几何表示，推理无需显式3D输入。
+Aligns intermediate VLA visual features with a frozen 3D model's geometric representations during training, without requiring explicit 3D input at inference.
 
-**解释边界。** 首发2025；training-only深度/几何监督不能标为推理depth=true。
+**Interpretation limits.** First released in 2025. Training-only depth/geometric supervision must not be labeled as measured depth input at inference.
 
-- **robodojo / Spatial Forcing**：12.38 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 8.04%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / Spatial Forcing**：51.96 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 77.18%，C2R 26.74%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / Spatial Forcing**: 12.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.04%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / Spatial Forcing**: 51.96 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 77.18%, C2R 26.74%. First released in 2025. Training-only depth/geometric supervision must not be labeled as measured depth input at inference. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2510.12276) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spatial_Forcing/README.md) · [来源 3](https://spatial-forcing.github.io/)
+[Source 1](https://arxiv.org/abs/2510.12276) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spatial_Forcing/README.md) · [Source 3](https://spatial-forcing.github.io/)
 
 ## X-VLA
 
-[X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model](https://arxiv.org/abs/2510.10274) · 2025-10-11 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model](https://arxiv.org/abs/2510.10274) · 2025-10-11 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-各数据源使用可学习软提示，以标准Transformer和flow matching建模跨本体动作。
+Uses learnable soft prompts for each data source, with standard Transformers and flow matching for cross-embodiment actions.
 
-**解释边界。** 2025年首发；跨本体能力不能仅由单一Aloha榜单证明。
+**Interpretation limits.** First released in 2025; a single ALOHA benchmark cannot establish cross-embodiment capability by itself.
 
-- **robodojo / X-VLA**：10.13 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 6.52%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / X-VLA**：7.6 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 3.3%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
-- **robotwin / X-VLA**：44.45 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 67.96%，C2R 20.95%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
-- **libero / x-VLA**：98.1 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **robodojo / X-VLA**: 10.13 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 6.52%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / X-VLA**: 7.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.3%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robotwin / X-VLA**: 44.45 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 67.96%, C2R 20.95%. First released in 2025; a single ALOHA benchmark cannot establish cross-embodiment capability by itself. [Original results](https://robotwin-platform.github.io/leaderboard)
+- **libero / x-VLA**: 98.1 Success (%); Primary · x-VLA; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Full X-VLA configuration, distinct from the separately reported PEFT/LoRA setting. [Original results](https://arxiv.org/html/2510.10274v1)
 
-[来源 1](https://arxiv.org/abs/2510.10274) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_VLA/README.md) · [来源 3](https://thu-air-dream.github.io/X-VLA/)
+[Source 1](https://arxiv.org/abs/2510.10274) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_VLA/README.md) · [Source 3](https://thu-air-dream.github.io/X-VLA/)
 
 ## RLinf-VLA
 
-[RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models](https://arxiv.org/abs/2510.06710) · 2025-10-08 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models](https://arxiv.org/abs/2510.06710) · 2025-10-08 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-将 VLA 的交互采样、训练和分布式执行整合为统一强化学习框架。
+Integrates VLA interaction sampling, training, and distributed execution into a unified reinforcement-learning framework.
 
-**解释边界。** 框架成绩依赖所用基础策略、奖励和交互预算，不能当作固定模型分数。
+**Interpretation limits.** Framework results depend on the base policy, reward, and interaction budget; they are not a fixed model score.
 
-- **libero / OpenVLA-OFT (RLinf-GRPO)**：98.1 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / OpenVLA-OFT (RLinf-GRPO)**: 98.1 Success (%); Conflict · OpenVLA-OFT (RLinf-GRPO); source-conflict; index snapshot 2026-11-30. Current paper values differ from the community four-suite row and include LIBERO-90. Preserve the original community record; its exact version remains unresolved. Do not average the five displayed suite values as if all suites contained equal task counts. [Original results](https://vlaleaderboard.com/benchmark/libero)
 
-[来源 1](https://arxiv.org/abs/2510.06710)
+[Source 1](https://arxiv.org/abs/2510.06710)
 
-## VLA-Adapter
+## LIBERO-PRO
 
-[VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model](https://arxiv.org/abs/2509.09372) · 2025-09-11 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization](https://arxiv.org/abs/2510.03827) · 2025-10-04 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
 
-通过轻量适配结构连接视觉语言表征与动作学习，研究小规模模型的控制能力。
+Distinguishes task adaptation from memorized manipulation trajectories. Record perturbation identity, severity, suite and model training recipe.
 
-**解释边界。** Adapter-Pro 是榜单变体，论文与权重版本的对应需明确。
+**Interpretation limits.** Extreme failure in a particular setting does not imply failure on all tasks; keep separate from Pro2.0.
 
-- **libero / vla-adapter pro**：98.5 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
 
-[来源 1](https://arxiv.org/abs/2509.09372)
+[Source 1](https://arxiv.org/abs/2510.03827) · [Source 2](https://github.com/Zxy-MLlab/LIBERO-PRO)
 
 ## SimpleVLA-RL
 
-[SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning](https://arxiv.org/abs/2509.09674) · 2025-09-11 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning](https://arxiv.org/abs/2509.09674) · 2025-09-11 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以可交互环境与结果奖励对 VLA 做强化学习，结合探索和训练设计从示范初始化继续提升成功率。
+Applies reinforcement learning to VLAs using interactive environments and outcome rewards, improving on demonstration initialization through exploration and training design.
 
-**解释边界。** 99.1 是特定四套 LIBERO 均值；在线环境交互预算与只用示范的行为克隆不同。
+**Interpretation limits.** 99.1 is a mean under a particular four-suite LIBERO protocol; online environment interaction adds a different budget from demonstration-only behavior cloning.
 
-- **libero / SimpleVLA-RL (OpenVLA-OFT)**：99.1 Success (%)；Primary · SimpleVLA-RL (OpenVLA-OFT)；primary-table-checked；快照 2026-11-30。 [原始结果](https://arxiv.org/html/2509.09674v1#S4.T2)
+- **libero / SimpleVLA-RL (OpenVLA-OFT)**: 99.1 Success (%); Primary · SimpleVLA-RL (OpenVLA-OFT); primary-table-checked; index snapshot 2026-11-30. 99.1 is a mean under a particular four-suite LIBERO protocol; online environment interaction adds a different budget from demonstration-only behavior cloning. [Original results](https://arxiv.org/html/2509.09674v1#S4.T2)
 
-[来源 1](https://arxiv.org/abs/2509.09674) · [来源 2](https://github.com/PRIME-RL/SimpleVLA-RL)
+[Source 1](https://arxiv.org/abs/2509.09674) · [Source 2](https://github.com/PRIME-RL/SimpleVLA-RL)
+
+## VLA-Adapter
+
+[VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model](https://arxiv.org/abs/2509.09372) · 2025-09-11 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
+
+Connects vision-language representations and action learning through lightweight adapters, studying the control capabilities of small models.
+
+**Interpretation limits.** Adapter-Pro is a board variant; its correspondence to the paper and checkpoint version must be explicit.
+
+- **libero / vla-adapter pro**: 98.5 Success (%); Primary · vla-adapter pro; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Pro with Qwen2.5-0.5B, separate projections and RoPE; batch 16, up to 150k steps. Original VLA-Adapter reports 97.3%, not this Pro result. [Original results](https://arxiv.org/html/2509.09372)
+
+[Source 1](https://arxiv.org/abs/2509.09372)
 
 ## FLOWER
 
-[FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Action Flow Policies](https://arxiv.org/abs/2509.04996) · 2025-09-05 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[FLOWER: Democratizing Generalist Robot Policies with Efficient Vision-Language-Action Flow Policies](https://arxiv.org/abs/2509.04996) · 2025-09-05 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以高效视觉语言动作流策略降低通用机器人学习的训练与部署成本。
+Uses an efficient vision-language-action flow policy to lower the training and deployment costs of general-purpose robot learning.
 
-**解释边界。** 具体效率受模型尺寸与评估平台影响。
+**Interpretation limits.** Efficiency depends on model size and the evaluation platform.
 
-- **libero / Flower**：96.9 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / Flower**: 96.9 Success (%); Primary · Flower; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Four-suite mean excludes LIBERO-90. Fine-tuning uses 30k steps per setting and 50 rollouts per task. Table Long=94.9 differs from surrounding prose mentioning 93.5; the explicit table is used. [Original results](https://arxiv.org/html/2509.04996v1)
 
-[来源 1](https://arxiv.org/abs/2509.04996)
+[Source 1](https://arxiv.org/abs/2509.04996)
+
+## Galaxea G0
+
+[Galaxea Open-World Dataset and G0 Dual-System VLA Model](https://arxiv.org/abs/2509.00576) · 2025-08-30 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Combines a cross-embodiment open-world dataset with a dual-system vision-language-action model for robot control.
+
+**Interpretation limits.** This report resolves the explicitly named RoboDojo G0 model. Unversioned RoboTwin GalaxeaVLA still needs checkpoint confirmation; G0 is not G0.5. First published in 2025.
+
+- **robodojo / GalaxeaVLA (G0)**: 5.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GalaxeaVLA (G0)**: 9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.4%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+
+[Source 1](https://arxiv.org/abs/2509.00576)
 
 ## H-RDT
 
-[H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation](https://arxiv.org/abs/2507.23523) · 2025-07-31 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[H-RDT: Human Manipulation Enhanced Bimanual Robotic Manipulation](https://arxiv.org/abs/2507.23523) · 2025-07-31 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-将人类操作经验用于双臂机器人扩散策略学习，以人类数据补充昂贵的机器人示范。
+Uses human manipulation experience to learn bimanual diffusion policies, supplementing costly robot demonstrations with human data.
 
-**解释边界。** 人类和机器人动作之间的映射及后训练量需要保持可追溯。
+**Interpretation limits.** Keep human-to-robot action mappings and post-training data volume traceable.
 
-- **robodojo / H-RDT**：0.67 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 0.12%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / H-RDT**: 0.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.12%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2507.23523)
+[Source 1](https://arxiv.org/abs/2507.23523)
 
 ## ThinkAct
 
-[ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning](https://arxiv.org/abs/2507.16815) · 2025-07-22 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[ThinkAct: Vision-Language-Action Reasoning via Reinforced Visual Latent Planning](https://arxiv.org/abs/2507.16815) · 2025-07-22 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-用强化学习支持视觉潜在规划，将高层推理与机器人动作生成联系起来。
+Uses reinforcement learning for visual latent planning, connecting high-level reasoning with robot action generation.
 
-**解释边界。** 推理质量、执行成功率和计算成本是不同指标。
+**Interpretation limits.** Reasoning quality, execution success, and computational cost are distinct metrics.
 
-- **libero / ThinkAct**：84.4 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / ThinkAct**: 84.4 Success (%); Primary · ThinkAct; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Reinforced visual latent planning followed by reasoning-enhanced action adaptation; 500 trials per suite and three random seeds. [Original results](https://arxiv.org/html/2507.16815v1)
 
-[来源 1](https://arxiv.org/abs/2507.16815)
+[Source 1](https://arxiv.org/abs/2507.16815)
+
+## RoboArena
+
+[RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies](https://arxiv.org/abs/2506.18123) · 2025-06-22 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Double-blind paired physical evaluations on the DROID platform. Each pair shares task and environment; retain sample counts, uncertainty and evaluation period.
+
+**Interpretation limits.** Evaluator-selected tasks and preference ratings are not fixed-suite success percentages.
+
+
+[Source 1](https://arxiv.org/abs/2506.18123) · [Source 2](https://robo-arena.github.io/)
 
 ## SmolVLA
 
-[SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics](https://arxiv.org/abs/2506.01844) · 2025-06-02 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics](https://arxiv.org/abs/2506.01844) · 2025-06-02 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-探索紧凑、易训练的视觉语言动作策略与异步执行，用较低部署门槛支持机器人学习。
+Explores compact, accessible vision-language-action policies and asynchronous execution to lower the barrier to robot learning.
 
-**解释边界。** RoboDojo Single Task 行需与多任务策略分开。
+**Interpretation limits.** RoboDojo Single Task rows must be separated from multitask policies.
 
-- **robodojo / SmolVLA (Single Task)**：1.82 Task progress score；sim · Policy · task-specific；official-snapshot；快照 2026-12-05。完整成功率 0.85%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **libero / smolVLA(0.45b)**：87.3 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **robodojo / SmolVLA (Single Task)**: 1.82 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-05. Full success rate: 0.85%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **libero / smolVLA(0.45b)**: 87.3 Success (%); Primary · smolVLA(0.45b); primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. 0.45B model, multitask simulation training, initialized from the VLM without robotics pretraining for this experiment. RoboDojo Single Task conditions do not apply to this row. [Original results](https://arxiv.org/html/2506.01844v1)
 
-[来源 1](https://arxiv.org/abs/2506.01844)
+[Source 1](https://arxiv.org/abs/2506.01844)
 
 ## Knowledge Insulation
 
-[Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better](https://arxiv.org/abs/2505.23705) · 2025-05-29 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better](https://arxiv.org/abs/2505.23705) · 2025-05-29 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-在视觉语言骨干和动作专家之间控制训练梯度，降低动作学习对已有视觉语义知识的破坏。
+Controls training gradients between the vision-language backbone and action expert to reduce damage to existing visual-semantic knowledge during action learning.
 
-**解释边界。** 首发为 2025 年，作为基础论文补录，不计入 2026 News。
+**Interpretation limits.** First released in 2025; included as a foundational paper, outside 2026 News.
 
 
-[来源 1](https://arxiv.org/abs/2505.23705) · [来源 2](https://www.pi.website/download/pi05_KI.pdf)
+[Source 1](https://arxiv.org/abs/2505.23705) · [Source 2](https://www.pi.website/download/pi05_KI.pdf)
 
 ## π0.5
 
-[$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054) · 2025-04-22 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[$π_{0.5}$: a Vision-Language-Action Model with Open-World Generalization](https://arxiv.org/abs/2504.16054) · 2025-04-22 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-异构机器人、网络和高层语义任务共同训练，兼顾子任务语义预测与连续动作。
+Jointly trains on heterogeneous robot, web, and high-level semantic tasks to predict subtask semantics and continuous actions.
 
-**解释边界。** 2025年首发；不作为2026新论文。
+**Interpretation limits.** First released in 2025; not classified as a new 2026 paper.
 
-- **robodojo / Pi-05**：11.44 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 6.93%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / Pi-05**：22.9 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 12.8%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
-- **robotwin / π0.5**：58.33 Mean success (%)；cotrain · RGB；official-snapshot；快照 2026-12-02。C2C 70.66%，C2R 46.0%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
-- **libero / Pi0.5**：96.85 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **robodojo / Pi-05**: 11.44 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 6.93%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Pi-05**: 22.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 12.8%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robotwin / π0.5**: 58.33 Mean success (%); cotrain · RGB; official-snapshot; board update 2026-12-02. C2C 70.66%, C2R 46%. First released in 2025; not classified as a new 2026 paper. [Original results](https://robotwin-platform.github.io/leaderboard)
+- **libero / Pi0.5**: 96.85 Success (%); Primary · Pi0.5; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Full-dataset SFT baseline in the pi_RL evaluation paper, not Flow-Noise online RL or the original pi0.5 introduction. The paper prints 96.9%; 96.85% is the unrounded mean. [Original results](https://arxiv.org/html/2510.25889)
 
-[来源 1](https://arxiv.org/abs/2504.16054) · [来源 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Pi_05/README.md) · [来源 3](https://github.com/Physical-Intelligence/openpi)
+[Source 1](https://arxiv.org/abs/2504.16054) · [Source 2](https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Pi_05/README.md) · [Source 3](https://github.com/Physical-Intelligence/openpi)
 
 ## CoT-VLA
 
-[CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2503.22020) · 2025-03-27 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2503.22020) · 2025-03-27 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-以视觉未来作为链式推理中间步骤，连接当前观察和后续动作生成。
+Uses visual futures as intermediate chain-of-thought steps connecting current observations with subsequent action generation.
 
-**解释边界。** 视觉子目标正确性和闭环控制表现需分别验证。
+**Interpretation limits.** Visual-subgoal accuracy and closed-loop control performance require separate verification.
 
-- **libero / CoT-VLA**：81.13 Success (%)；Community · 4 suites · verification pending；source-conflict；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **libero / CoT-VLA**: 81.13 Success (%); Conflict · CoT-VLA; source-conflict; index snapshot 2026-11-30. The original paper itself prints 81.13 although its four suite values average 83.925; the community repeats this inconsistency. Preserve the printed value and do not silently substitute ThinkAct's later 83.9 baseline. Three seeds; 500 episodes per suite. [Original results](https://vlaleaderboard.com/benchmark/libero)
 
-[来源 1](https://arxiv.org/abs/2503.22020)
+[Source 1](https://arxiv.org/abs/2503.22020)
 
 ## AgiBot World / GO-1
 
-[AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems](https://arxiv.org/abs/2503.06669) · 2025-03-09 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[AgiBot World Colosseo: A Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems](https://arxiv.org/abs/2503.06669) · 2025-03-09 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-构建大规模机器人操作数据和训练评测平台，研究跨任务和跨场景的通用操作学习。
+Builds large-scale robot manipulation data and a training/evaluation platform for general manipulation across tasks and environments.
 
-**解释边界。** GO-3 Nano 引用 GE-Act 方法也不能反推其独立报告；各版本单独登记。
+**Interpretation limits.** GO-3 Nano's reference to GE-Act does not establish a separate report for Nano; register each version independently.
 
-- **robodojo / GO-1**：0.99 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 0.53%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / GO-1**: 0.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.53%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2503.06669)
+[Source 1](https://arxiv.org/abs/2503.06669)
 
 ## OpenVLA-OFT
 
-[Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success](https://arxiv.org/abs/2502.19645) · 2025-02-27 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success](https://arxiv.org/abs/2502.19645) · 2025-02-27 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-围绕动作表示、输出头与训练方式优化 OpenVLA 的推理速度和任务成功率，形成高效微调配方。
+Optimizes OpenVLA's action representations, output heads, and training recipe for faster inference and higher task success rates.
 
-**解释边界。** 后续 RL 方法基于同一模型但重新训练，不能把所有 OpenVLA-OFT 成绩视为同一个 checkpoint。
+**Interpretation limits.** Subsequent RL methods retrain the same base model; not all OpenVLA-OFT results correspond to the same checkpoint.
 
-- **robodojo / OpenVLA-OFT**：0.21 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 0.02%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **libero / OpenVLA-OFT**：97.1 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **robodojo / OpenVLA-OFT**: 0.21 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **libero / OpenVLA-OFT**: 97.1 Success (%); Primary · OpenVLA-OFT; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Separate suite-specific LoRA fine-tuning, unsuccessful demonstrations filtered, best evaluated checkpoint selected. Third-person/wrist images, proprioception, language, continuous L1 actions, chunk length eight, full-chunk execution; 500 trials per suite. [Original results](https://arxiv.org/html/2502.19645v1)
 
-[来源 1](https://arxiv.org/abs/2502.19645) · [来源 2](https://openvla-oft.github.io/)
+[Source 1](https://arxiv.org/abs/2502.19645) · [Source 2](https://openvla-oft.github.io/)
+
+## EmbodiedBench
+
+[EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents](https://arxiv.org/abs/2502.09560) · 2025-02-13 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Tests vision-driven agent perception, reasoning, spatial grounding, instructions, and long-horizon planning. EB-ALFRED, EB-Habitat, EB-Navigation and EB-Manipulation; high- and low-level action interfaces
+
+**Interpretation limits.** High-level skill calls and low-level control expose different action spaces. Agent prompting and executable action budgets must accompany scores.
+
+
+[Source 1](https://arxiv.org/abs/2502.09560) · [Source 2](https://proceedings.mlr.press/v267/yang25f.html) · [Source 3](https://embodiedbench.github.io/)
+
+## VLABench
+
+[VLABench: A Large-Scale Benchmark for Language-Conditioned Robotics Manipulation with Long-Horizon Reasoning Tasks](https://arxiv.org/abs/2412.18194) · 2024-12-24 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Implicit intentions, commonsense transfer and multistep manipulation reasoning. Keep task categories, seen/unseen objects, randomization and training-data budgets explicit.
+
+**Interpretation limits.** Interactive policy evaluation and non-interactive VLM evaluation measure different capabilities.
+
+
+[Source 1](https://arxiv.org/abs/2412.18194) · [Source 2](https://vlabench.github.io/)
 
 ## π0
 
-[$π_0$: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164) · 2024-10-31 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[$π_0$: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164) · 2024-10-31 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-在预训练VLM上增加flow matching动作生成，跨机器人数据训练后可按任务微调。
+Adds flow-matching action generation to a pretrained VLM, with cross-robot training followed by task-specific fine-tuning.
 
-**解释边界。** 首发2024；2026修订不能自动当作2026新模型。榜单是每任务独立SFT。
+**Interpretation limits.** First released in 2024; a 2026 revision does not make it a new 2026 model. This board uses task-specific SFT.
 
-- **robodojo / Pi-0**：3.48 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 1.53%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robodojo / Pi-0**：5.8 Task progress score；realworld · Policy；official-snapshot；快照 2026-12-05。完整成功率 1.7%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=realworld)
-- **robotwin / π0**：31.38 Mean success (%)；sft · RGB；official-snapshot；快照 2026-12-02。C2C 46.42%，C2R 16.34%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
-- **libero / Pi0**：94.15 Success (%)；Community · 4 suites · verification pending；community-unverified；快照 2026-11-30。 [原始结果](https://vlaleaderboard.com/benchmark/libero)
+- **robodojo / Pi-0**: 3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.53%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / Pi-0**: 5.8 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.7%. [Original results](https://robodojo-benchmark.com/leaderboard?bench=realworld)
+- **robotwin / π0**: 31.38 Mean success (%); sft · RGB; official-snapshot; board update 2026-12-02. C2C 46.42%, C2R 16.34%. First released in 2024; a 2026 revision does not make it a new 2026 model. This board uses task-specific SFT. [Original results](https://robotwin-platform.github.io/leaderboard)
+- **libero / Pi0**: 94.15 Success (%); Primary · Pi0; primary-table-checked; index snapshot 2026-11-30. Original evaluation table checked on 2026-12-07. Fine-tuned pi0 baseline in the OFT evaluation paper, with third-person/wrist images, proprioception and language. The paper prints 94.2%; 94.15% is the unrounded mean. Model-introduction and score sources are different. [Original results](https://arxiv.org/html/2502.19645v1)
 
-[来源 1](https://arxiv.org/abs/2410.24164) · [来源 2](https://github.com/Physical-Intelligence/openpi)
+[Source 1](https://arxiv.org/abs/2410.24164) · [Source 2](https://github.com/Physical-Intelligence/openpi)
 
 ## RDT
 
-[RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation](https://arxiv.org/abs/2410.07864) · 2024-10-10 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation](https://arxiv.org/abs/2410.07864) · 2024-10-10 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-扩散Transformer和物理可解释统一动作空间融合异构机器人数据，建模双臂多模态动作分布。
+Combines a diffusion Transformer with a physically interpretable unified action space to integrate heterogeneous robot data and model multimodal bimanual actions.
 
-**解释边界。** 当前榜单为每任务单独SFT checkpoint，应与cotrain分开。
+**Interpretation limits.** This board row uses a separately fine-tuned checkpoint for each task and must be separated from cotrain results.
 
-- **robodojo / RDT**：0.51 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 0.13%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / RDT**：24.11 Mean success (%)；sft · RGB；official-snapshot；快照 2026-12-02。C2C 34.5%，C2R 13.72%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / RDT**: 0.51 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.13%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / RDT**: 24.11 Mean success (%); sft · RGB; official-snapshot; board update 2026-12-02. C2C 34.5%, C2R 13.72%. This board row uses a separately fine-tuned checkpoint for each task and must be separated from cotrain results. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2410.07864) · [来源 2](https://rdt-robotics.github.io/rdt-robotics/)
+[Source 1](https://arxiv.org/abs/2410.07864) · [Source 2](https://rdt-robotics.github.io/rdt-robotics/)
+
+## ManiSkill3
+
+[ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI](https://arxiv.org/abs/2410.00425) · 2024-10-01 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Simulation and rendering platform with documented task cards and multiple embodiments. Pin environment ID/version, robot, state or visual observations, control mode and horizon.
+
+**Interpretation limits.** A platform of suites, not one universal ranking. State inputs can expose privileged information absent from visual modes.
+
+
+[Source 1](https://arxiv.org/abs/2410.00425) · [Source 2](https://maniskill.readthedocs.io/en/latest/tasks/index.html) · [Source 3](https://www.maniskill.ai/)
 
 ## TinyVLA
 
-[TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation](https://arxiv.org/abs/2409.12514) · 2024-09-19 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation](https://arxiv.org/abs/2409.12514) · 2024-09-19 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-通过紧凑视觉语言动作设计研究低延迟、少数据的机器人操作策略。
+Studies low-latency, data-efficient robot manipulation through a compact vision-language-action design.
 
-**解释边界。** 小模型的速度与数据效率不能脱离任务、硬件和预训练量比较。
+**Interpretation limits.** Compare small-model speed and data efficiency with task, hardware, and pretraining volume held in view.
 
-- **robodojo / TinyVLA**：0.22 Task progress score；sim · Policy；official-snapshot；快照 2026-12-05。完整成功率 0.07%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robodojo / TinyVLA**: 0.22 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.07%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[来源 1](https://arxiv.org/abs/2409.12514)
+[Source 1](https://arxiv.org/abs/2409.12514)
+
+## SIMPLER
+
+[Evaluating Real-World Robot Manipulation Policies in Simulation](https://arxiv.org/abs/2405.05941) · 2024-05-09 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Matches visual and control properties to evaluate real-trained policies in simulation. Separate robot setup, task variants, visual matching and variant aggregation.
+
+**Interpretation limits.** Correlation in tested setups does not make simulation a universal replacement for physical evaluation.
+
+
+[Source 1](https://arxiv.org/abs/2405.05941) · [Source 2](https://simpler-env.github.io/)
+
+## HumanoidBench
+
+[HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation](https://arxiv.org/abs/2403.10506) · 2024-03-15 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Whole-body coordination with locomotion and dexterous manipulation; the reference experiments use H1 with Shadow Hands. MuJoCo; specify robot, hands, state/vision/touch observations, task variant, and flat or hierarchical policy
+
+**Interpretation limits.** Privileged-state and visual/tactile observations differ. Repository task variants exceed the 27 core tasks; simulation returns are not real-robot success rates.
+
+
+[Source 1](https://arxiv.org/abs/2403.10506) · [Source 2](https://humanoid-bench.github.io/) · [Source 3](https://github.com/carlosferrazza/humanoid-bench)
+
+## BEHAVIOR-1K / 2026 Challenge
+
+[BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities and Realistic Simulation](https://arxiv.org/abs/2403.09227) · 2024-03-14 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+House-scale navigation, manipulation and object-state changes in OmniGibson. 2026 challenge: RGB, depth and proprioception; 20,000 demonstrations totaling 1,950 hours.
+
+**Interpretation limits.** Separate challenge year/subset, robot and simulator version. Partial goal credit differs from binary complete-task success.
+
+
+[Source 1](https://arxiv.org/abs/2403.09227) · [Source 2](https://behavior.stanford.edu/challenge/index.html) · [Source 3](https://behavior.stanford.edu/)
 
 ## DP3
 
-[3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations](https://arxiv.org/abs/2403.03954) · 2024-03-06 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[3D Diffusion Policy: Generalizable Visuomotor Policy Learning via Simple 3D Representations](https://arxiv.org/abs/2403.03954) · 2024-03-06 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-高效点编码器从稀疏点云得到紧凑3D表征，再条件生成扩散动作。
+Encodes sparse point clouds into compact 3D representations that condition diffusion-based action generation.
 
-**解释边界。** 本榜depth=true且每任务SFT，不能和纯RGB cotrain混排名。
+**Interpretation limits.** This row uses measured depth and task-specific SFT; it must not share a ranking with RGB-only cotrain policies.
 
-- **robotwin / DP3**：30.1 Mean success (%)；sft · RGB-D；official-snapshot；快照 2026-12-02。C2C 55.24%，C2R 4.96%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / DP3**: 30.1 Mean success (%); sft · RGB-D; official-snapshot; board update 2026-12-02. C2C 55.24%, C2R 4.96%. This row uses measured depth and task-specific SFT; it must not share a ranking with RGB-only cotrain policies. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2403.03954) · [来源 2](https://3d-diffusion-policy.github.io/)
+[Source 1](https://arxiv.org/abs/2403.03954) · [Source 2](https://3d-diffusion-policy.github.io/)
+
+## HomeRobot OVMM
+
+[HomeRobot: Open-Vocabulary Mobile Manipulation](https://arxiv.org/abs/2306.11565) · 2023-06-20 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Open-vocabulary mobile manipulation connects navigation with picking and placing in unfamiliar homes. Find, grasp, transport and place novel objects; simulation and real Stretch evaluations kept separate
+
+**Interpretation limits.** Challenge edition, object split, perception inputs, grasp controller, and scene assets affect comparability. Real-world trials are a separate evaluation.
+
+
+[Source 1](https://arxiv.org/abs/2306.11565) · [Source 2](https://ovmm.github.io/) · [Source 3](https://github.com/facebookresearch/home-robot)
 
 ## ACT
 
-[Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware](https://arxiv.org/abs/2304.13705) · 2023-04-23 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware](https://arxiv.org/abs/2304.13705) · 2023-04-23 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-Transformer生成动作序列块，以模仿学习减轻高精度长序列误差累积。
+Uses a Transformer to generate action chunks, reducing accumulated errors in long, precise sequences through imitation learning.
 
-**解释边界。** 2023基线；本榜每任务独立训练，与多任务基础模型协议分开。
+**Interpretation limits.** A 2023 baseline trained separately for each task on this board; separate it from multitask foundation-model protocols.
 
-- **robodojo / ACT (Single Task)**：1.08 Task progress score；sim · Policy · task-specific；official-snapshot；快照 2026-12-05。完整成功率 0.47%。 [原始结果](https://robodojo-benchmark.com/leaderboard?bench=sim)
-- **robotwin / ACT**：15.74 Mean success (%)；sft · RGB；official-snapshot；快照 2026-12-02。C2C 29.74%，C2R 1.74%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robodojo / ACT (Single Task)**: 1.08 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-05. Full success rate: 0.47%. Score measures task progress; SR measures complete-task success. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
+- **robotwin / ACT**: 15.74 Mean success (%); sft · RGB; official-snapshot; board update 2026-12-02. C2C 29.74%, C2R 1.74%. A 2023 baseline trained separately for each task on this board; separate it from multitask foundation-model protocols. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2304.13705) · [来源 2](https://tonyzhaozh.github.io/aloha/)
+[Source 1](https://arxiv.org/abs/2304.13705) · [Source 2](https://tonyzhaozh.github.io/aloha/)
 
 ## DP
 
-[Diffusion Policy: Visuomotor Policy Learning via Action Diffusion](https://arxiv.org/abs/2303.04137) · 2023-03-07 · 原始摘要、项目说明及注明的评测章节；未独立复现
+[Diffusion Policy: Visuomotor Policy Learning via Action Diffusion](https://arxiv.org/abs/2303.04137) · 2023-03-07 · Based on the original abstract, project descriptions, and specified evaluation sections; not independently reproduced.
 
-条件去噪扩散生成动作序列，并结合滚动时域控制与视觉条件。
+Generates action sequences with conditional denoising diffusion, visual conditioning, and receding-horizon control.
 
-**解释边界。** 2023基线；本榜每任务独立训练。
+**Interpretation limits.** A 2023 baseline trained separately for each task on this board.
 
-- **robotwin / DP**：14.34 Mean success (%)；sft · RGB；official-snapshot；快照 2026-12-02。C2C 28.04%，C2R 0.64%。 [原始结果](https://robotwin-platform.github.io/leaderboard)
+- **robotwin / DP**: 14.34 Mean success (%); sft · RGB; official-snapshot; board update 2026-12-02. C2C 28.04%, C2R 0.64%. A 2023 baseline trained separately for each task on this board. [Original results](https://robotwin-platform.github.io/leaderboard)
 
-[来源 1](https://arxiv.org/abs/2303.04137) · [来源 2](https://diffusion-policy.cs.columbia.edu/)
+[Source 1](https://arxiv.org/abs/2303.04137) · [Source 2](https://diffusion-policy.cs.columbia.edu/)
+
+## CALVIN
+
+[CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks](https://arxiv.org/abs/2112.03227) · 2021-12-06 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Compositional manipulation and transfer across instructions and environments. Specify training environments, held-out evaluation environment, cameras, language annotations and chain length.
+
+**Interpretation limits.** A single-task success rate is not average completed chain length. Retain reset and observation-history conditions.
+
+
+[Source 1](https://arxiv.org/abs/2112.03227) · [Source 2](https://github.com/mees/calvin)
+
+## VLN-CE
+
+[Beyond the Nav-Graph: Vision-and-Language Navigation in Continuous Environments](https://arxiv.org/abs/2004.02857) · 2020-04-06 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Instruction-guided continuous navigation in Matterport3D environments through Habitat. 3 m success radius, 500-step limit, 0.25 m forward steps, 15-degree turns and STOP; retain RGB/depth and instruction configuration.
+
+**Interpretation limits.** R2R-CE and multilingual RxR-CE are different suites. Version v1-3 changes initial headings; graph-based R2R results are not interchangeable.
+
+
+[Source 1](https://arxiv.org/abs/2004.02857) · [Source 2](https://jacobkrantz.github.io/vlnce/data) · [Source 3](https://arxiv.org/html/2004.02857v2) · [Source 4](https://raw.githubusercontent.com/jacobkrantz/VLN-CE/master/habitat_extensions/config/vlnce_task.yaml) · [Source 5](https://jacobkrantz.github.io/vlnce/)
+
+## ALFRED
+
+[ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks](https://arxiv.org/abs/1912.01734) · 2019-12-03 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Instruction following with household navigation, manipulation and irreversible state changes. Separate seen/unseen and validation/test. Official test inputs are RGB plus goal and step language; no privileged depth, masks or metadata.
+
+**Interpretation limits.** Retain AI2-THOR version, 1,000-step and 10-failure limits. Goal-condition credit differs from complete success. The former Ai2 board was deprecated in April 2025.
+
+
+[Source 1](https://arxiv.org/abs/1912.01734) · [Source 2](https://arxiv.org/html/1912.01734v2) · [Source 3](https://github.com/askforalfred/alfred) · [Source 4](https://askforalfred.com/leaderboard/leaderboard.html) · [Source 5](https://askforalfred.com/)
+
+## Meta-World
+
+[Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning](https://arxiv.org/abs/1910.10897) · 2019-10-24 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Multitask control and adaptation to held-out manipulation tasks. MT10/MT50 evaluate training tasks; ML10/ML45 adapt to five held-out tasks. Retain version, task IDs, adaptation budget and horizon.
+
+**Interpretation limits.** MT and ML measure different capabilities. Current MT evaluation uses 50 episodes per task; ML10/45 use three episodes per goal across 40 goals. Pin evaluator versions before comparing.
+
+
+[Source 1](https://arxiv.org/abs/1910.10897) · [Source 2](https://metaworld.farama.org/benchmark/benchmark_descriptions/) · [Source 3](https://metaworld.farama.org/evaluation/evaluation/) · [Source 4](https://metaworld.farama.org/)
+
+## RLBench
+
+[RLBench: The Robot Learning Benchmark & Learning Environment](https://arxiv.org/abs/1909.12271) · 2019-09-26 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+
+Manipulation tasks with generated demonstrations, language and multiple learning settings. Franka Panda; retain exact task subset, variations, demonstration budget, cameras and action representation.
+
+**Interpretation limits.** An 18-task study is not the full benchmark. Pin simulator and task-definition versions.
+
+
+[Source 1](https://arxiv.org/abs/1909.12271) · [Source 2](https://github.com/stepjam/RLBench)

@@ -35,4 +35,34 @@ class ResearchDataTests(unittest.TestCase):
         rows=load('leaderboard.json')
         cot=next(r for r in rows if r['id']=='libero:cot-vla')
         self.assertEqual(cot['status'],'source-conflict');self.assertEqual(cot['score'],81.13)
+    def test_news_requires_complete_report_evidence(self):
+        industry=load('industry-news.json');audit=load('news-scope-audit.json');papers={p['id'] for p in load('papers.json')}
+        self.assertEqual(audit['includedCount'],len(industry['entries']))
+        self.assertEqual(audit['previousEntryCount'],audit['includedCount']+audit['catalogOnlyCount'])
+        for e in industry['entries']:
+            self.assertEqual(e['publicationType'],'company-technical-report')
+            evidence=e['reportEvidence']
+            self.assertIn(evidence['kind'],{'model-report','system-report','platform-report','safety-report'})
+            self.assertTrue(evidence['documentUrl'].startswith('https://'))
+            self.assertNotIn('arxiv.org',evidence['officialUrl'])
+            self.assertGreaterEqual(len(evidence['sections']),3)
+        for e in audit['entries']:
+            if e['decision']=='catalog-only':self.assertIn(e['paperId'],papers)
+    def test_benchmark_resources_keep_protocol_boundaries(self):
+        for b in load('benchmarks.json'):
+            self.assertTrue(b['protocolSources']);self.assertTrue(b['limitations'])
+            self.assertNotEqual(b['scale'],'Protocol-specific')
+        categories={b['category'] for b in load('benchmarks.json')}
+        self.assertTrue({'Humanoid and Whole-Body Control','Real-World Evaluation','Embodied Navigation'}.issubset(categories))
+    def test_primary_correction_retains_community_values(self):
+        bpp=next(r for r in load('leaderboard.json') if r['id']=='libero:behavior-prompting-policy')
+        self.assertEqual(bpp['details']['spatial'],97.4)
+        self.assertEqual(bpp['communityReported']['details']['spatial'],98.93)
+        self.assertEqual(bpp['status'],'primary-table-checked')
+        self.assertIn('2606.30457',bpp['primaryObservation']['source'])
+    def test_hexashell_versions_share_canonical_identity(self):
+        models={m['model']:m for m in load('model-registry.json') if m['benchmarkId']=='robodojo'}
+        self.assertEqual(models['HexaShell']['paperId'],models['HexaShell-Preview']['paperId'])
+        self.assertTrue(models['HexaShell']['paper'].endswith('v3'))
+        self.assertTrue(models['HexaShell-Preview']['paper'].endswith('v2'))
 if __name__=='__main__':unittest.main()

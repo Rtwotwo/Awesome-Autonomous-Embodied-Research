@@ -36,6 +36,10 @@ for filename in ('datasets.json','benchmarks.json'):
     rows=load(filename)
     check(len({x['id'] for x in rows})==len(rows),f'Duplicate IDs in {filename}')
     for r in rows: check(url(r['homepage']) and url(r['paper']),f'Invalid resource source: {r["id"]}')
+for b in load('benchmarks.json'):
+    check(b.get('resourceType') in {'benchmark','challenge','benchmark-platform'}, 'Missing benchmark resource type')
+    check(bool(b.get('limitations')) and bool(b.get('protocolSources')) and all(url(u) for u in b.get('protocolSources',[])), 'Missing benchmark protocol evidence')
+    check(b.get('scale') not in {'Protocol-specific',''}, 'Benchmark scale needs a sourced description')
 benchmarks={r['id'] for r in load('benchmarks.json')}
 for row in load('leaderboard.json'):
     check(row.get('benchmarkId') in benchmarks,'Unknown leaderboard benchmark')
@@ -54,7 +58,11 @@ for e in industry['entries']:
     check(e['paperId'] in ids, 'Orphan company News')
     check(e['paperId'] not in news_ids, 'Duplicate company News'); news_ids.add(e['paperId'])
     check(industry['coverageStart'][:7]<=e['date']<=industry['coverageEnd'], 'Company News outside date window')
-    check(e['publicationType'] in {'company-paper','company-technical-report'}, 'Nonresearch company News')
+    check(e['publicationType']=='company-technical-report', 'News requires complete company technical reports')
+    evidence=e.get('reportEvidence',{})
+    check(evidence.get('kind') in {'model-report','system-report','platform-report','safety-report'}, 'Missing report type')
+    check(url(evidence.get('documentUrl')) and url(evidence.get('officialUrl')), 'Missing report body or official release source')
+    check(len(evidence.get('sections',[]))>=3 and bool(evidence.get('scope')), 'Incomplete report-body evidence')
     check(bool(e.get('companyEvidence')) and bool(e.get('companies')) and all(url(u) for u in e.get('sources',[])), 'Company provenance missing')
 check(news_ids=={e['paperId'] for e in load('news.json')}, 'Homepage and README News diverge')
 for m in load('model-registry.json'):
@@ -77,6 +85,12 @@ for p in ROOT.rglob('*'):
     if p.suffix in {'.json','.md','.html','.js','.mjs'} and not any(part in {'.git','.local','.cache','node_modules','__pycache__'} for part in p.parts):
         text=p.read_text(encoding='utf-8')
         check(not re.search(r'[A-Za-z]:\\(?:Users|DataAPPs)',text),f'Local path in public file: {p.relative_to(ROOT)}')
+        relative=p.relative_to(ROOT).as_posix()
+        curated_data={'papers.json','datasets.json','benchmarks.json','industry-news.json','news.json','paper-updates.json','leaderboard.json','model-registry.json','news-scope-audit.json','benchmark-audit.json','libero-table-audit.json'}
+        if p.suffix!='.json' or p.name in curated_data:
+            publication_text=json.dumps(json.loads(text),ensure_ascii=False) if p.suffix=='.json' else text
+            check(not re.search(r'[\u3400-\u9fff]',publication_text),f'English-only publication policy: {relative}')
+
 if errors:
     print('\n'.join(errors)); sys.exit(1)
 print(f'Validated {len(papers)} papers, provenance, news, resource links and local references.')

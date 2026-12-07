@@ -148,9 +148,9 @@ function relatedPapers(paper) {
 function curatedAnalysisMarkup(paper) {
   const a = paper.analysis;
   if (!a) return '';
-  const links = a.sources.map((url, i) => externalLink(url, `来源 ${i+1} ↗`)).join(' · ');
-  const evidence = (paper.benchmarkEvidence || []).map(row => `<li><strong>${escapeHTML(row.benchmark)} · ${escapeHTML(row.model)}</strong><p>${escapeHTML(row.context)}</p>${externalLink(row.source, '原始评测 ↗')}</li>`).join('');
-  return `<section class="analysis-card curated-analysis"><div class="analysis-section-label">MODEL ANALYSIS · ${escapeHTML(a.reviewedAt)}</div><h2>技术路线与适用边界</h2><p>${escapeHTML(a.approach)}</p><h3>如何解读证据</h3><p>${escapeHTML(a.limits)}</p>${evidence ? `<h3>公开评测记录</h3><ul class="reader-prompts">${evidence}</ul>` : ''}<p class="analysis-footnote">${escapeHTML(a.scope)}</p><p>${links}</p></section>`;
+  const links = a.sources.map((url, i) => externalLink(url, `Source ${i+1} ↗`)).join(' · ');
+  const evidence = (paper.benchmarkEvidence || []).map(row => `<li><strong>${escapeHTML(row.benchmark)} · ${escapeHTML(row.model)}</strong><p>${escapeHTML(row.context)}</p>${externalLink(row.source, 'Original evaluation ↗')}</li>`).join('');
+  return `<section class="analysis-card curated-analysis"><div class="analysis-section-label">MODEL ANALYSIS · ${escapeHTML(a.reviewedAt)}</div><h2>Method and scope</h2><p>${escapeHTML(a.approach)}</p><h3>Interpreting the evidence</h3><p>${escapeHTML(a.limits)}</p>${evidence ? `<h3>Public evaluation records</h3><ul class="reader-prompts">${evidence}</ul>` : ''}<p class="analysis-footnote">${escapeHTML(a.scope)}</p><p>${links}</p></section>`;
 }
 
 function analysisMarkup(paper) {

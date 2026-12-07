@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Source-linked embodied intelligence research catalog and daily discovery pipeline",
   "scripts": {
-    "readme": "node scripts/render_readme.mjs && node scripts/render_research.mjs",
+    "readme": "node scripts/sync_research.mjs && node scripts/render_readme.mjs && node scripts/render_research.mjs && node scripts/render_benchmarks.mjs",
     "validate": "python scripts/validate.py",
     "test": "python -m unittest discover -s tests -v",
     "collect": "python scripts/collect.py",

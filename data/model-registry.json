@@ -10,9 +10,9 @@
     "type": "agent-wam",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "适配器只列 GE-Act 2.0 为方法参考；未核到 GO-3 Nano 自身正式论文。Agent 入口有官方星标协议备注，应独立展示。",
-    "method": "榜单将该提交归为 Agent + WAM。",
-    "limits": "官方星标指出按 task_name 选择预编写完整流程；这不是纯端到端 WAM 的同协议成绩。",
+    "unresolvedReason": "The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately.",
+    "method": "The board classifies this submission as Agent + WAM.",
+    "limits": "The official asterisk notes that task_name selects a complete prewritten workflow; this is not a pure end-to-end WAM result under the same protocol.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GO_3_Nano_preview/README.md"
@@ -23,18 +23,20 @@
     "id": "robodojo:EmbodiedEvo",
     "benchmarkId": "robodojo",
     "model": "EmbodiedEvo",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2610-18867",
+    "paper": "https://arxiv.org/abs/2610.18867",
+    "paperRelation": "exact_model_report",
+    "project": "https://lab.einsia.ai/embodiedevo/",
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Converts interaction feedback into reusable code skills and diagnostic lessons, freezes the accumulated experience, and transfers it to fresh agents without changing model weights.",
+    "limits": "The paper reports 44.48 Score / 37.82% success; the December Agent snapshot reports 43.40 / 36.38 under a different aggregation. Do not confuse similarly named projects. The public repository had not selected a project-wide license when checked.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2610.18867",
+      "https://lab.einsia.ai/embodiedevo/"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -49,7 +51,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方可核报告为 WALL-OSS 与 WALL-OSS-0.5；未核到 1.0-lite 独立报告，不能将 0.5 直接冒充 1.0。",
+    "unresolvedReason": "Official reports were verified for WALL-OSS and WALL-OSS-0.5, but not for 1.0-lite. The 0.5 report must not be presented as a 1.0 report.",
     "method": null,
     "limits": null,
     "sources": [
@@ -71,8 +73,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "以预训练视频生成模型与动作分支联合学习，将视觉未来预测与机器人动作建模结合。",
-    "limits": "RoboDojo 标准/随机泛化、Open 与总体平均须分列；高标准场景分数不代表开放任务已解决。",
+    "method": "Jointly trains a pretrained video generator and an action branch, combining visual-future prediction with robot-action modeling.",
+    "limits": "Separate RoboDojo standard/randomized generalization, Open, and overall averages. A high standard-scene score does not establish that open-ended tasks are solved.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/VPP2/README.md",
@@ -92,7 +94,7 @@
     "type": "agent-vla",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "官方适配 README 论文 TBD；有原始代码与榜单，但未核正式报告。",
+    "unresolvedReason": "The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified.",
     "method": null,
     "limits": null,
     "sources": [
@@ -113,7 +115,7 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方正式 PDF 的题名与模型已核；尚未核到其专属 arXiv 标识。README 的 2609.25961 与 arXiv 原始元数据冲突，该编号实际属于 PatchWAM，已拒绝采用。",
+    "unresolvedReason": "The official PDF title and model identity were verified, but no dedicated arXiv identifier was confirmed. The README's 2609.25961 conflicts with primary arXiv metadata and actually identifies PatchWAM; that mapping was rejected.",
     "method": null,
     "limits": null,
     "sources": [
@@ -135,7 +137,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方适配 README 未提供论文。",
+    "unresolvedReason": "The official adapter README does not provide a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -156,7 +158,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方适配 README 写论文未发布；其引用 Xiaomi-Robotics-1 代码不等于自身论文。",
+    "unresolvedReason": "The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model.",
     "method": null,
     "limits": null,
     "sources": [
@@ -219,7 +221,7 @@
     "type": "vlm-wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方适配 README 论文 Pending。",
+    "unresolvedReason": "The official adapter README marks the paper as pending.",
     "method": null,
     "limits": null,
     "sources": [
@@ -239,7 +241,7 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方适配 README 论文 Pending。",
+    "unresolvedReason": "The official adapter README marks the paper as pending.",
     "method": null,
     "limits": null,
     "sources": [
@@ -259,7 +261,7 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -279,12 +281,13 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "适配源码目录同时存在 DM0 系列，未核到精确版本正式报告。",
+    "unresolvedReason": "DM0 has a verified report (2602.14974), but no exact DM0.5 report was established. Do not assign the predecessor to this checkpoint.",
     "method": null,
     "limits": null,
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexbotic_DM0/README.md"
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexbotic_DM0/README.md",
+      "https://arxiv.org/abs/2602.14974"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -300,8 +303,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "分层记忆、认知核心与事件驱动动作/世界预测组成系统，利用经验更新支持持续改进。",
-    "limits": "当前公开实现以 Action Model 训练/推理为主，不能将规划中的整套认知/机器人系统称为全部开源。",
+    "method": "Combines hierarchical memory, a cognitive core, and event-driven action/world prediction, using experience updates for continued improvement.",
+    "limits": "The public implementation mainly covers action-model training and inference. The planned full cognitive/robotic system must not be described as entirely open source.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Brain_1/README.md",
@@ -343,8 +346,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "规模化 UMI 数据、状态变化描述和分阶段对齐增强跨场景与跨本体动作学习。",
-    "limits": "发布时榜单领先的表述有时间边界；应以本次官方快照为准，不能外推为当前所有协议第一。",
+    "method": "Scales UMI data, state-change descriptions, and staged alignment to improve action learning across scenes and embodiments.",
+    "limits": "Claims of leading a board at release are time-specific. Use the current official snapshot rather than generalizing to first place across all current protocols.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Xiaomi_Robotics_1/README.md",
@@ -386,8 +389,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "模块化世界—动作预训练路线，公开模型与训练实现用于对比视频/动作建模设计。",
-    "limits": "α 模型和框架论文对应；不能据同名方法替换后续版本的榜单值。",
+    "method": "A modular world-action pretraining approach with public models and training implementations for comparing video/action modeling designs.",
+    "limits": "The alpha model corresponds to the framework paper; shared naming does not justify substituting results from later versions.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/OpenWAM/README.md",
@@ -428,7 +431,7 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方适配 README 标 arXiv not yet public；可核权重/实现。",
+    "unresolvedReason": "The official adapter README states that arXiv is not yet public; weights and implementation can be checked.",
     "method": null,
     "limits": null,
     "sources": [
@@ -450,8 +453,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "MoT 主干搭配流匹配动作专家，以紧凑多帧编码在固定 token 预算中保留时序信息。",
-    "limits": "RoboTwin clean/random 自报成功率与 RoboDojo Score/SR 属不同协议；不能并列排序。",
+    "method": "Combines a MoT backbone and a flow-matching action expert, using compact multiframe encoding to retain temporal information within a fixed token budget.",
+    "limits": "Self-reported RoboTwin clean/randomized success and RoboDojo Score/SR use different protocols and must not be ranked together.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Hy_Embodied_05_VLA/README.md",
@@ -472,8 +475,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "利用运动学信息选择路径，并以实时视觉观测预测动作。",
-    "limits": "适配器中少量任务/双配置实验不等同于 35 任务全量结果。",
+    "method": "Uses kinematic information for expert routing and current visual observations for action prediction.",
+    "limits": "The adapter's limited-task or dual-configuration experiments are not equivalent to a complete 35-task evaluation.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/KinRT/README.md",
@@ -558,8 +561,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "理解、潜在未来预测和动作联合训练；通过视频教师蒸馏潜在预见能力，推理时移除视频分支。",
-    "limits": "教师蒸馏与在线生成视频不同；不能把训练时视频监督描述为每步部署视频 rollout。",
+    "method": "Jointly trains understanding, latent foresight, and action, distilling predictive knowledge from a video teacher and removing the video branch at inference.",
+    "limits": "Teacher distillation differs from online video generation. Training-time video supervision must not be described as a video rollout at every deployed step.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/InternVLA_A1_5/README.md",
@@ -600,7 +603,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "适配器属于 StarVLA 方法集合；尚未核到此榜单 checkpoint 独立论文。",
+    "unresolvedReason": "The adapter belongs to the StarVLA method family; no independent paper for this exact board checkpoint has been verified.",
     "method": null,
     "limits": null,
     "sources": [
@@ -783,19 +786,20 @@
     "id": "robodojo:GalaxeaVLA (G0)",
     "benchmarkId": "robodojo",
     "model": "GalaxeaVLA (G0)",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
+    "paperId": "2509-00576",
+    "paper": "https://arxiv.org/abs/2509.00576",
+    "paperRelation": "exact_model_report",
     "project": null,
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "G0 适配 README 标 TBD；G0.5 的 2608.11739 不能直接当作 G0 原始报告。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Combines a cross-embodiment open-world dataset with a dual-system vision-language-action model for robot control.",
+    "limits": "This report resolves the explicitly named RoboDojo G0 model. Unversioned RoboTwin GalaxeaVLA still needs checkpoint confirmation; G0 is not G0.5. First published in 2025.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GalaxeaVLA/README.md"
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GalaxeaVLA/README.md",
+      "https://arxiv.org/abs/2509.00576"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -937,7 +941,7 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -956,7 +960,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方当前 README Paper 指向 GR00T N1（2503.14734）；不是 N1.7 专属报告。",
+    "unresolvedReason": "The current official README's Paper link points to GR00T N1 (2503.14734), not a dedicated N1.7 report.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1043,7 +1047,7 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1140,19 +1144,20 @@
     "id": "robodojo:DM0",
     "benchmarkId": "robodojo",
     "model": "DM0",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
+    "paperId": "2602-14974",
+    "paper": "https://arxiv.org/abs/2602.14974",
+    "paperRelation": "exact_model_report",
     "project": null,
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方适配 README 技术报告与 arXiv 均 TBD。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Combines embodied, web and driving data in pretraining, with a flow-matching action expert, selective gradient flow and spatial reasoning supervision.",
+    "limits": "This is DM0, not an exact DM0.5 report. Table30 Specialist and Generalist evaluations are separate from RoboDojo scores.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
-      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexbotic_DM0/README.md"
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexbotic_DM0/README.md",
+      "https://arxiv.org/abs/2602.14974"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1209,7 +1214,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "官方适配 README 论文 TBD；保留榜单行，待正式来源核验。",
+    "unresolvedReason": "The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1273,7 +1278,7 @@
     "type": "agent-wam",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1285,18 +1290,21 @@
     "id": "robodojo:HexaShell-Preview",
     "benchmarkId": "robodojo",
     "model": "HexaShell-Preview",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2610-23479",
+    "paper": "https://arxiv.org/abs/2610.23479v2",
+    "paperRelation": "exact_model_report",
+    "project": "https://hexafuture.ai/blog/hexashell/",
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Exposes perception, motion and state tools through Python cells, connecting VLM reasoning with calibrated geometry and a common robot execution interface.",
+    "limits": "The v2 Preview and v3 Universal designs share one arXiv identity but differ materially. Preview paper aggregation includes five groups, unlike the official Agent average without Open. Keep version-specific report links and original board scores.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2610.23479v2",
+      "https://arxiv.org/abs/2610.23479",
+      "https://hexafuture.ai/blog/hexashell-universal/"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1325,18 +1333,20 @@
     "id": "robodojo:PyRUA-Lean",
     "benchmarkId": "robodojo",
     "model": "PyRUA-Lean",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2610-01939",
+    "paper": "https://arxiv.org/abs/2610.01939",
+    "paperRelation": "exact_model_report",
+    "project": "https://dagroup-pku.github.io/PyRUA-Lean/",
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Composes robot primitives and optional VLA policies in executable Python cells, with local checks, retries and requested observations.",
+    "limits": "The reported 65% token saving applies to jointly solved instances in a matched comparison. Paper evaluations and the current Agent-without-Open board row are separate observations.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2610.01939",
+      "https://dagroup-pku.github.io/PyRUA-Lean/"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1351,7 +1361,7 @@
     "type": "vlm-wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1370,7 +1380,7 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1383,18 +1393,20 @@
     "id": "robodojo:SOLVE",
     "benchmarkId": "robodojo",
     "model": "SOLVE",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2611-34750",
+    "paper": "https://arxiv.org/abs/2611.34750",
+    "paperRelation": "exact_model_report",
+    "project": "https://serenos.github.io/solve-website/",
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Generates sparse ordered 6-DoF end-effector keyposes and interpolates them with motion planning, using geometry queries and execution feedback for correction.",
+    "limits": "Paper headline 74.5% differs from the current official 74.96% without-Open result. Retain guidance, self-evolution and interaction budgets; company affiliation alone does not establish a company release report.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2611.34750",
+      "https://serenos.github.io/solve-website/"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1402,18 +1414,19 @@
     "id": "robodojo:Agent-as-Policy",
     "benchmarkId": "robodojo",
     "model": "Agent-as-Policy",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
+    "paperId": "2609-12541",
+    "paper": "https://arxiv.org/abs/2609.12541",
+    "paperRelation": "exact_model_report",
     "project": null,
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Places visual interpretation, planning, program generation and feedback adaptation inside a general coding agent's robot-control loop.",
+    "limits": "Paper identity is resolved; exact deployment configuration and the official Agent exception flag still matter. Current arXiv authorship is used rather than older secondary lists.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2609.12541"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1428,7 +1441,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1447,11 +1460,13 @@
     "type": "agent-vla",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "The official repository distinguishes the 27B model release from a forthcoming RoboRSI technical report. The cited 2610.22471 empirical study does not establish an exact report for the later checkpoint.",
     "method": null,
     "limits": null,
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+      "https://github.com/OpenSenseNova/SenseNova-RoboRSI/blob/main/docs/sensenova-roborsi-27b.md"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1466,7 +1481,7 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "官方适配 README 无论文；基于 HexaShell 的 RoboDojo 实现不能当作独立报告。",
+    "unresolvedReason": "The official adapter README provides no paper. A RoboDojo implementation based on HexaShell is not an independent report.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1487,7 +1502,7 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1507,8 +1522,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "将线性全局记忆与滑动窗口注意力结合，用历史状态服务长时序世界与动作建模。",
-    "limits": "作者报告的记忆消融 48.8% 不是官方 Memory 栏；硬件相关延迟不能泛化至其他设备。",
+    "method": "Combines linear global memory with sliding-window attention, using historical state for long-horizon world and action modeling.",
+    "limits": "The authors' 48.8% memory-ablation result is not the official Memory-column value. Hardware-specific latency does not generalize to other devices.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/SANA_Robot/README.md",
@@ -1550,7 +1565,7 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "官方适配 README 仅实现/任务知识文件，未核正式报告。",
+    "unresolvedReason": "The official adapter README contains implementation/task-knowledge files only; no formal report was verified.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1571,7 +1586,7 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "公开适配器可核的是 Policy 2（2607.18840）；未核到 Policy 2.5-Preview 精确报告。",
+    "unresolvedReason": "The public adapter verifies Policy 2 (2607.18840), but not an exact report for Policy 2.5-Preview.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1584,18 +1599,21 @@
     "id": "robodojo:HexaShell",
     "benchmarkId": "robodojo",
     "model": "HexaShell",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2610-23479",
+    "paper": "https://arxiv.org/abs/2610.23479v3",
+    "paperRelation": "exact_model_report",
+    "project": "https://hexafuture.ai/blog/hexashell-universal/",
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Exposes perception, motion and state tools through Python cells, connecting VLM reasoning with calibrated geometry and a common robot execution interface.",
+    "limits": "The v2 Preview and v3 Universal designs share one arXiv identity but differ materially. Preview paper aggregation includes five groups, unlike the official Agent average without Open. Keep version-specific report links and original board scores.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2610.23479v3",
+      "https://arxiv.org/abs/2610.23479",
+      "https://hexafuture.ai/blog/hexashell-universal/"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1610,7 +1628,7 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1622,18 +1640,19 @@
     "id": "robodojo:BennuFork",
     "benchmarkId": "robodojo",
     "model": "BennuFork",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
+    "paperId": "2612-07080",
+    "paper": "https://arxiv.org/abs/2612.07080",
+    "paperRelation": "exact_model_report",
     "project": null,
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Forks coding-agent sessions from frozen task controllers at development time and merges improvements using predefined paired evaluation gates; deployed controllers make no LLM/VLM calls.",
+    "limits": "The author self-test on public seed 2 reports 86.4 Score / 81.0% success. Preserve the distinct official hidden-seed Agent exception row of 80.09 / 73.38.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2612.07080"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1648,7 +1667,7 @@
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
     "method": null,
     "limits": null,
     "sources": [
@@ -1668,8 +1687,8 @@
     "isAgent": false,
     "officialStarred": false,
     "unresolvedReason": null,
-    "method": "在冻结视觉编码器的潜空间学习未来相对当前的变化量，联合动作流匹配减少静态背景建模负担。",
-    "limits": "作者报告 RoboDojo 13.41 Score / 9.40% SR 与本次官方 12.67 / 8.87 不同，必须分别注明来源；本条依据摘要/官方模型页，未完成全文逐表审计。",
+    "method": "Learns future changes relative to the current observation in a frozen visual encoder's latent space, jointly with action flow matching to reduce the burden of modeling static backgrounds.",
+    "limits": "The authors report RoboDojo 13.41 Score / 9.40% SR, whereas this official snapshot shows 12.67 / 8.87; the sources must be distinguished. This note uses the abstract and official model page, without a full table-by-table paper audit.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://arxiv.org/abs/2611.19559",
@@ -1681,18 +1700,20 @@
     "id": "robodojo:PyRUA-REAL",
     "benchmarkId": "robodojo",
     "model": "PyRUA-REAL",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "2611-06768",
+    "paper": "https://arxiv.org/abs/2611.06768",
+    "paperRelation": "exact_model_report",
+    "project": "https://dagroup-pku.github.io/PyRUA-Lean/real/",
     "type": "agent",
     "isAgent": true,
     "officialStarred": true,
-    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
-    "method": null,
-    "limits": null,
+    "unresolvedReason": null,
+    "method": "Uses physical exploration and program refinement to accumulate persistent memory and reusable skills, then deploys programs with reduced or absent online agent reasoning.",
+    "limits": "The paper reports 91.1% across eight real tasks and 84.4% across 42 simulated tasks. These are not the December official simulation Agent row. The model name does not make that row real-world.",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2611.06768",
+      "https://dagroup-pku.github.io/PyRUA-Lean/real/"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -1746,8 +1767,8 @@
     "paper": "https://arxiv.org/abs/2608.15875",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/open-gigaai/giga-brain-0",
-    "method": "三系统统一理解、预测和动作；37,000+小时异构具身数据，一阶段联合对齐。",
-    "limits": "预训练量不与其他模型等同；官方榜单不是零样本结果。",
+    "method": "Unifies understanding, prediction, and action in three systems, jointly aligned in one stage using over 37,000 hours of heterogeneous embodied data.",
+    "limits": "Pretraining budgets differ across models; official-board results are not zero-shot evaluations.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GigaBrain_0_7/README.md",
@@ -1764,8 +1785,8 @@
     "paper": "https://arxiv.org/abs/2504.16054",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/Physical-Intelligence/openpi",
-    "method": "异构机器人、网络和高层语义任务共同训练，兼顾子任务语义预测与连续动作。",
-    "limits": "2025年首发；不作为2026新论文。",
+    "method": "Jointly trains on heterogeneous robot, web, and high-level semantic tasks to predict subtask semantics and continuous actions.",
+    "limits": "First released in 2025; not classified as a new 2026 paper.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Pi_05/README.md",
@@ -1782,8 +1803,8 @@
     "paper": "https://arxiv.org/abs/2604.26694",
     "paperRelation": "exact_model_report",
     "project": "https://sharinka0715.github.io/X-WAM/",
-    "method": "联合多视角RGB-D未来和动作；异步去噪让动作分支少步输出、视频分支保留更多采样。",
-    "limits": "论文原始RoboTwin分数和当前Clean50榜单不应互换；深度预测并不等于实测深度输入。",
+    "method": "Jointly predicts multiview RGB-D futures and actions; asynchronous denoising uses fewer steps for actions while retaining more sampling steps for video.",
+    "limits": "The paper's original RoboTwin results and the current Clean50 board are not interchangeable. Predicting depth does not imply measured depth input.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_WAM/README.md",
@@ -1800,8 +1821,8 @@
     "paper": "https://arxiv.org/abs/2510.10274",
     "paperRelation": "exact_model_report",
     "project": "https://thu-air-dream.github.io/X-VLA/",
-    "method": "各数据源使用可学习软提示，以标准Transformer和flow matching建模跨本体动作。",
-    "limits": "2025年首发；跨本体能力不能仅由单一Aloha榜单证明。",
+    "method": "Uses learnable soft prompts for each data source, with standard Transformers and flow matching for cross-embodiment actions.",
+    "limits": "First released in 2025; a single ALOHA benchmark cannot establish cross-embodiment capability by itself.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_VLA/README.md",
@@ -1818,8 +1839,8 @@
     "paper": "https://arxiv.org/abs/2602.12684",
     "paperRelation": "exact_model_report",
     "project": "https://xiaomi-robotics-0.github.io/",
-    "method": "机器人轨迹与视觉语言联合预训练；后训练面向异步执行，部署对齐相邻动作块时序。",
-    "limits": "实时速度依赖硬件与部署协议；榜单只评成功率。",
+    "method": "Jointly pretrains on robot trajectories and vision-language data, then post-trains for asynchronous execution with temporal alignment between adjacent action chunks.",
+    "limits": "Runtime depends on hardware and deployment settings; this board evaluates success rate only.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Xiaomi_Robotics_0/README.md",
@@ -1836,8 +1857,8 @@
     "paper": "https://arxiv.org/abs/2606.20092",
     "paperRelation": "exact_model_report",
     "project": "https://ganlin-yang.github.io/EventVLA.github.io/",
-    "method": "用基础视觉锚点和未来关键帧概率建立稀疏证据记忆，保留随后可能被遮挡的任务线索。",
-    "limits": "RoboTwin-MeM记忆任务和普通50任务榜单不同。",
+    "method": "Builds sparse evidence memory using foundational visual anchors and future-keyframe probabilities, preserving task cues that may later become occluded.",
+    "limits": "RoboTwin-MeM memory tasks differ from the standard 50-task benchmark.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EventVLA/README.md",
@@ -1854,8 +1875,8 @@
     "paper": "https://arxiv.org/abs/2606.09811",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/serene-sivy/AHA-WAM",
-    "method": "低频视频规划器保留滚动KV记忆，高频动作DiT查询上下文；偏移训练和观察引导路由支持异步执行。",
-    "limits": "论文92.8%不是本榜Clean50协议结果；当前clean64.32/random3.2呈大幅外观泛化落差。",
+    "method": "A low-frequency video planner maintains rolling KV memory while a high-frequency action DiT queries context; offset training and observation-guided routing support asynchronous execution.",
+    "limits": "The paper's 92.8% is not a result under this board's Clean50 protocol. The current 64.32% clean / 3.2% randomized result shows a large appearance-generalization gap.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md",
@@ -1872,8 +1893,8 @@
     "paper": "https://arxiv.org/abs/2603.16666",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/yuantianyuan01/FastWAM",
-    "method": "训练保留视频共同建模，推理省去未来视频生成，研究世界表示与显式想象的作用。",
-    "limits": "本榜clean77.76/random1.92，干净场景强不代表随机外观鲁棒；190ms来自论文条件。",
+    "method": "Retains joint video modeling during training but omits future-video generation at inference to study the roles of world representations and explicit imagination.",
+    "limits": "This board reports 77.76% clean / 1.92% randomized. Strong clean-scene performance does not establish robustness to randomized appearance; 190 ms refers to the paper's setup.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/FastWAM/README.md",
@@ -1890,8 +1911,8 @@
     "paper": "https://arxiv.org/abs/2510.12276",
     "paperRelation": "exact_model_report",
     "project": "https://spatial-forcing.github.io/",
-    "method": "训练时将VLA中间视觉特征对齐冻结3D模型的几何表示，推理无需显式3D输入。",
-    "limits": "首发2025；training-only深度/几何监督不能标为推理depth=true。",
+    "method": "Aligns intermediate VLA visual features with a frozen 3D model's geometric representations during training, without requiring explicit 3D input at inference.",
+    "limits": "First released in 2025. Training-only depth/geometric supervision must not be labeled as measured depth input at inference.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spatial_Forcing/README.md",
@@ -1908,8 +1929,8 @@
     "paper": "https://arxiv.org/abs/2604.05014",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/starVLA/starVLA",
-    "method": "模块化骨干—动作头基础设施，可组合VLM/WAM与不同动作解码及跨本体训练方案。",
-    "limits": "技术报告描述框架；榜单未明确OFT/GR00T/pi分支，不能按某个分支解释全部成绩。",
+    "method": "Provides modular backbone and action-head infrastructure for combining VLMs or WAMs with different action decoders and cross-embodiment training recipes.",
+    "limits": "The technical report describes a framework. The board does not identify the OFT, GR00T, or pi branch, so one branch cannot explain every reported result.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md",
@@ -1926,8 +1947,8 @@
     "paper": "https://arxiv.org/abs/2602.11236",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/amap-cvlab/ABot-Manipulation",
-    "method": "统一六个数据源构建UniACT；动作流形学习用DiT直接预测干净连续动作，并结合语义与几何感知。",
-    "limits": "ABot-M0和后续M0.5应分别记载；当前模型非M0.5。",
+    "method": "Unifies six data sources into UniACT; action-manifold learning uses a DiT to predict clean continuous actions while combining semantic and geometric perception.",
+    "limits": "ABot-M0 and the subsequent M0.5 must be recorded separately; this row is not M0.5.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Abot_M0/README.md",
@@ -1945,8 +1966,8 @@
     "paperRelation": "unresolved",
     "project": "https://github.com/OpenGalaxea/GalaxeaVLA",
     "method": null,
-    "limits": "榜单没有G0/G0.5版本标识；当前upstream已更新到G0.5，不能反推旧榜单checkpoint。",
-    "unresolvedReason": "榜单没有G0/G0.5版本标识；当前upstream已更新到G0.5，不能反推旧榜单checkpoint。",
+    "limits": "The board does not identify G0 versus G0.5. The upstream project now uses G0.5, which does not establish the identity of an older board checkpoint.",
+    "unresolvedReason": "The board does not identify G0 versus G0.5. The upstream project now uses G0.5, which does not establish the identity of an older board checkpoint.",
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GalaxeaVLA/README.md",
       "https://github.com/OpenGalaxea/GalaxeaVLA"
@@ -1961,8 +1982,8 @@
     "paper": "https://arxiv.org/abs/2608.08023",
     "paperRelation": "exact_model_report",
     "project": null,
-    "method": "通过相邻帧运动对齐和最终目的地对齐，将3D轨迹场时空知识注入WAM特征。",
-    "limits": "不可误用同名自动驾驶论文2608.10107；本方法是训练对齐策略。",
+    "method": "Injects spatiotemporal knowledge from 3D trajectory fields into WAM features through adjacent-frame motion alignment and final-destination alignment.",
+    "limits": "Do not confuse this work with the similarly named autonomous-driving paper 2608.10107. This method uses alignment during training.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2608.08023"
@@ -1978,8 +1999,8 @@
     "paperRelation": "unresolved",
     "project": null,
     "method": null,
-    "limits": "未定位到与此精确模型名对应的公开论文或官方报告。",
-    "unresolvedReason": "未定位到与此精确模型名对应的公开论文或官方报告。",
+    "limits": "No public paper or official report matching this exact model name was located.",
+    "unresolvedReason": "No public paper or official report matching this exact model name was located.",
     "sources": [],
     "verifiedAt": "2026-12-07"
   },
@@ -1991,8 +2012,8 @@
     "paper": "https://arxiv.org/abs/2610.02054",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/UniWAM/UniWAM",
-    "method": "联合物理推理、世界生成和动作预测；分别分配VQA、人类第一视角与机器人监督，结合历史动作初始化flow matching。",
-    "limits": "模型预训练和当前榜单后训练要区分；论文首发晚于榜单首次挂分。",
+    "method": "Jointly models physical reasoning, world generation, and action prediction using VQA, human egocentric, and robot supervision, with historical actions initializing flow matching.",
+    "limits": "Distinguish model pretraining from board-specific post-training. The paper's first release is later than the initial board entry.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/UniWAM/README.md",
@@ -2009,8 +2030,8 @@
     "paper": "https://arxiv.org/abs/2609.21449",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/MachEmbodied/ME-Dex-1.0",
-    "method": "视频、触觉和动作三个专家通过MoT共同flow matching；统一手模型/触觉编码器兼容异构触觉。",
-    "limits": "Clean50训练额外收集触觉回放；榜单推理无实测触觉，置零并保留sensor mask。upstream新AE/VAE80.4/82.5不能覆盖官方78.85。",
+    "method": "Video, tactile, and action experts use joint flow matching within a MoT; a canonical hand model and tactile encoder accommodate heterogeneous sensors.",
+    "limits": "Clean50 training includes additional tactile replay. Board inference has no measured tactile input: values are zeroed while retaining the sensor mask. New upstream AE/VAE results of 80.4/82.5 must not overwrite the official 78.85.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Dex_1_0/README.md",
@@ -2027,8 +2048,8 @@
     "paper": "https://arxiv.org/abs/2607.18840",
     "paperRelation": "exact_model_report",
     "project": "https://manifoldai-research.github.io/WorldScape-Policy/",
-    "method": "因果短时视觉记忆加事件级长期记忆，检索历史增强规划；ManipEvent-5M支持文本、目标图像和视频上下文控制。",
-    "limits": "自动模式和交互式视觉目标模式需单独比较；此模型维护有版本更新。",
+    "method": "Combines causal short-term visual memory with event-level long-term memory for retrieval-augmented planning; ManipEvent-5M supports text, goal-image, and video-context control.",
+    "limits": "Autonomous and interactive visual-goal modes require separate comparisons; this model has version updates.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WorldScape_Policy_2/README.md",
@@ -2045,8 +2066,8 @@
     "paper": "https://arxiv.org/abs/2609.25961",
     "paperRelation": "paper_found_checkpoint_pending",
     "project": null,
-    "method": "adapter的Lite方案将图像和动作作为FLUX.2共享流中的patch共同去噪。",
-    "limits": "adapter明示technical report forthcoming，arxiv尚未公开；board PatchWAM与Lite checkpoint对应待核验。",
+    "method": "The Lite variant of adapter jointly denoises image and action patches in a shared FLUX.2 stream.",
+    "limits": "The adapter originally marked the technical report as forthcoming and arXiv as unavailable. The correspondence between the board's PatchWAM and the Lite checkpoint still needs verification.",
     "unresolvedReason": "Formal PatchWAM paper found; board checkpoint vs published configuration still requires verification.",
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PatchWAM/README.md"
@@ -2061,8 +2082,8 @@
     "paper": "https://arxiv.org/abs/2609.39526",
     "paperRelation": "exact_model_report",
     "project": "https://discrete-forcing.github.io/index.html",
-    "method": "先预测离散粗动作结构，再指导连续动作细化；两个分支共享DiT，各执行一次前向。",
-    "limits": "少步优势不能等同于任意平台延迟优势；本榜随机场景仍明显弱于干净场景。",
+    "method": "Predicts a discrete coarse action structure before continuous refinement; both branches share a DiT and each performs one forward pass.",
+    "limits": "Fewer inference steps do not guarantee the same latency benefit on every platform. Randomized-scene performance remains substantially below clean-scene performance on this board.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Discrete_Forcing/README.md",
@@ -2079,8 +2100,8 @@
     "paper": "https://arxiv.org/abs/2610.02368",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/DAGroup-PKU/ViGAR",
-    "method": "将任务分解为视觉子目标规划和子目标执行，执行器以子目标为条件共同生成未来视觉轨迹与动作。",
-    "limits": "真实实验为有限组合/上下文任务；不能从目标图像条件模型推断开放式语言任务通用成功。",
+    "method": "Separates visual-subgoal planning from execution; the executor jointly generates future visual trajectories and actions conditioned on each subgoal.",
+    "limits": "Real-world experiments cover a limited set of compositional and in-context tasks. A goal-image-conditioned model does not establish general success on open-ended language tasks.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ViGAR/README.md",
@@ -2097,8 +2118,8 @@
     "paper": "https://arxiv.org/abs/2410.07864",
     "paperRelation": "exact_model_report",
     "project": "https://rdt-robotics.github.io/rdt-robotics/",
-    "method": "扩散Transformer和物理可解释统一动作空间融合异构机器人数据，建模双臂多模态动作分布。",
-    "limits": "当前榜单为每任务单独SFT checkpoint，应与cotrain分开。",
+    "method": "Combines a diffusion Transformer with a physically interpretable unified action space to integrate heterogeneous robot data and model multimodal bimanual actions.",
+    "limits": "This board row uses a separately fine-tuned checkpoint for each task and must be separated from cotrain results.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2410.07864",
@@ -2114,8 +2135,8 @@
     "paper": "https://arxiv.org/abs/2410.24164",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/Physical-Intelligence/openpi",
-    "method": "在预训练VLM上增加flow matching动作生成，跨机器人数据训练后可按任务微调。",
-    "limits": "首发2024；2026修订不能自动当作2026新模型。榜单是每任务独立SFT。",
+    "method": "Adds flow-matching action generation to a pretrained VLM, with cross-robot training followed by task-specific fine-tuning.",
+    "limits": "First released in 2024; a 2026 revision does not make it a new 2026 model. This board uses task-specific SFT.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2410.24164",
@@ -2131,8 +2152,8 @@
     "paper": "https://arxiv.org/abs/2304.13705",
     "paperRelation": "exact_model_report",
     "project": "https://tonyzhaozh.github.io/aloha/",
-    "method": "Transformer生成动作序列块，以模仿学习减轻高精度长序列误差累积。",
-    "limits": "2023基线；本榜每任务独立训练，与多任务基础模型协议分开。",
+    "method": "Uses a Transformer to generate action chunks, reducing accumulated errors in long, precise sequences through imitation learning.",
+    "limits": "A 2023 baseline trained separately for each task on this board; separate it from multitask foundation-model protocols.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2304.13705",
@@ -2148,8 +2169,8 @@
     "paper": "https://arxiv.org/abs/2303.04137",
     "paperRelation": "exact_model_report",
     "project": "https://diffusion-policy.cs.columbia.edu/",
-    "method": "条件去噪扩散生成动作序列，并结合滚动时域控制与视觉条件。",
-    "limits": "2023基线；本榜每任务独立训练。",
+    "method": "Generates action sequences with conditional denoising diffusion, visual conditioning, and receding-horizon control.",
+    "limits": "A 2023 baseline trained separately for each task on this board.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2303.04137",
@@ -2165,8 +2186,8 @@
     "paper": "https://arxiv.org/abs/2403.03954",
     "paperRelation": "exact_model_report",
     "project": "https://3d-diffusion-policy.github.io/",
-    "method": "高效点编码器从稀疏点云得到紧凑3D表征，再条件生成扩散动作。",
-    "limits": "本榜depth=true且每任务SFT，不能和纯RGB cotrain混排名。",
+    "method": "Encodes sparse point clouds into compact 3D representations that condition diffusion-based action generation.",
+    "limits": "This row uses measured depth and task-specific SFT; it must not share a ranking with RGB-only cotrain policies.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2403.03954",
@@ -2183,8 +2204,8 @@
     "paperRelation": "unresolved",
     "project": "https://github.com/Barry-Liang/CloudRobo-WM",
     "method": null,
-    "limits": "已找到11月13日CloudRobo-WM正式PDF，但Preview与最终报告版本对应尚不明确，保持单独条目。",
-    "unresolvedReason": "已找到11月13日CloudRobo-WM正式PDF，但Preview与最终报告版本对应尚不明确，保持单独条目。",
+    "limits": "A formal CloudRobo-WM PDF with November 13 in its filename was found, but its correspondence to the Preview checkpoint remains uncertain; the entries stay separate.",
+    "unresolvedReason": "A formal CloudRobo-WM PDF with November 13 in its filename was found, but its correspondence to the Preview checkpoint remains uncertain; the entries stay separate.",
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/CloudRobo_WM/README.md",
       "https://github.com/Barry-Liang/CloudRobo-WM"
@@ -2199,8 +2220,8 @@
     "paper": "https://arxiv.org/abs/2611.24938",
     "paperRelation": "exact_model_report",
     "project": "https://openphoenix-team.github.io/Phoenix-pages/",
-    "method": "双教师向DINOv3蒸馏几何和时空知识；因果语义VAE压缩场景结构，与外观latent和动作联合预测。",
-    "limits": "约39k有效小时用于表示学习，WAM预训练使用机器人子集；每个benchmark分别后训练。",
+    "method": "Distills geometric and spatiotemporal knowledge from two teachers into DINOv3; a causal semantic VAE compresses scene structure for joint prediction with appearance latents and actions.",
+    "limits": "Approximately 39K effective hours are used for representation learning; WAM pretraining uses the robot subset, with separate post-training for each benchmark.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MWA_Phoenix/README.md",
@@ -2217,8 +2238,8 @@
     "paper": "https://arxiv.org/abs/2610.26564",
     "paperRelation": "exact_model_report",
     "project": "https://prism-wam.github.io/",
-    "method": "语义RGB规划、物理深度rollout和动作解码解耦；未来RGB仅训练目标，推理联合生成深度与动作。",
-    "limits": "本榜需要实测深度；不要将初始RGB的摘要描述误解为完全RGB-only。",
+    "method": "Decouples semantic RGB planning, physical depth rollouts, and action decoding; future RGB is a training target, while inference jointly generates depth and actions.",
+    "limits": "This board configuration requires measured depth. The abstract's description of initial RGB observations does not establish an RGB-only input protocol.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PrismWAM/README.md",
@@ -2235,8 +2256,8 @@
     "paper": "https://arxiv.org/abs/2610.26564",
     "paperRelation": "exact_model_report",
     "project": "https://prism-wam.github.io/",
-    "method": "PrismWAM的15B探索变体，以WAN-2.1-14B初始化并额外video-only预训练。",
-    "limits": "15B和额外视频预训练不同于标准PrismWAM；两者都depth=true，须保留星号定义。",
+    "method": "An exploratory 15B PrismWAM variant initialized from WAN-2.1-14B with additional video-only pretraining.",
+    "limits": "The 15B model and additional video pretraining differ from standard PrismWAM. Both use measured depth; preserve the meaning of the asterisk.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PrismWAM/README.md",
@@ -2253,9 +2274,9 @@
     "paper": null,
     "paperRelation": "unresolved",
     "project": "https://github.com/18643638196xhx/WorldLA",
-    "method": "向pi0.5蒸馏缓存FastWAM动作到视觉的路由关系，重规划时融合旧计划尾部和新计划头部。",
-    "limits": "adapter明示arxiv not available；20k缓存帧锚点是派生监督、非额外示范；不能视作独立公开论文。",
-    "unresolvedReason": "adapter明示arxiv not available；20k缓存帧锚点是派生监督、非额外示范；不能视作独立公开论文。",
+    "method": "Distills cached action-to-vision routing relationships from FastWAM into pi0.5, blending the old plan's tail with the new plan's head during replanning.",
+    "limits": "The adapter states that arXiv is unavailable. Its 20K cached frame anchors are derived supervision, not additional demonstrations; this is not an independently verified public paper.",
+    "unresolvedReason": "The adapter states that arXiv is unavailable. Its 20K cached frame anchors are derived supervision, not additional demonstrations; this is not an independently verified public paper.",
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WorldLA/README.md",
       "https://github.com/18643638196xhx/WorldLA"
@@ -2271,8 +2292,8 @@
     "paperRelation": "unresolved",
     "project": null,
     "method": null,
-    "limits": "adapter只给GE-Act2.0 method reference（2609.05588），没有证据表明它就是GO-3 Nano Preview正式技术报告。",
-    "unresolvedReason": "adapter只给GE-Act2.0 method reference（2609.05588），没有证据表明它就是GO-3 Nano Preview正式技术报告。",
+    "limits": "The adapter cites GE-Act 2.0 (2609.05588) only as a method reference; no evidence establishes it as the formal report for GO-3 Nano Preview.",
+    "unresolvedReason": "The adapter cites GE-Act 2.0 (2609.05588) only as a method reference; no evidence establishes it as the formal report for GO-3 Nano Preview.",
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GO_3_Nano_preview/README.md"
     ],
@@ -2286,8 +2307,8 @@
     "paper": "https://arxiv.org/abs/2609.39973",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/Wanghao00pro/EWAM",
-    "method": "非对称联合注意让动作token分层读取语义、当前/未来视觉和动作信息；无需层级标签即出现深度分工。",
-    "limits": "depth-wise意指网络层深度，不是深度传感输入；预训练机器人/人类视频两种regime要区分。",
+    "method": "Asymmetric joint attention lets action tokens read semantic, current/future visual, and action information at different depths; specialization emerges without hierarchical labels.",
+    "limits": "Depth-wise refers to network depth, not depth-sensor input. Distinguish the robot-data and human-video pretraining regimes.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EWAM/README.md",
@@ -2304,8 +2325,8 @@
     "paper": "https://arxiv.org/abs/2610.26813",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/YudeZou/PICA-WAM-release",
-    "method": "EMA教师在原始视图提供深层目标，在线模型在扰动视图对齐浅层动作特征，强化任务无关外观不变性。",
-    "limits": "是一种可搭载多个WAM的训练框架；本榜adapter以InternW0-Delta为骨干，不能将所有骨干结果混用。",
+    "method": "An EMA teacher provides deep targets from original views while an online model aligns shallow action features from perturbed views, strengthening invariance to task-irrelevant appearance.",
+    "limits": "A training framework applicable to multiple WAMs. This board's adapter uses InternW0-Delta as its backbone; results from different backbones are not interchangeable.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PICA_WAM/README.md",
@@ -2322,8 +2343,8 @@
     "paper": "https://arxiv.org/abs/2611.08373",
     "paperRelation": "exact_model_report",
     "project": "https://sla.github.io/",
-    "method": "从pi0.5继续预训练，特征门控聚合多层视觉表征以对齐3D教师；保留后训练空间监督及概率状态dropout。",
-    "limits": "辅助几何模块仅用于训练，推理沿用原VLA；不是实测深度输入模型。",
+    "method": "Continues pretraining from pi0.5, using feature gating to aggregate visual layers for 3D-teacher alignment while retaining spatial supervision and probabilistic state dropout during post-training.",
+    "limits": "Auxiliary geometric modules are used only in training; inference retains the original VLA and does not require measured depth input.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2611.08373",
@@ -2340,8 +2361,8 @@
     "paperRelation": "unresolved",
     "project": "https://awomo-westlakedi.github.io/Awomo-0.5-page/",
     "method": null,
-    "limits": "检索到正式报告仅Awomo-0.5，不能将0.5的报告或分数冒充0.6；精确0.6报告待核验。",
-    "unresolvedReason": "检索到正式报告仅Awomo-0.5，不能将0.5的报告或分数冒充0.6；精确0.6报告待核验。",
+    "limits": "Only the formal Awomo-0.5 report was located. Its report or results must not be presented as Awomo-0.6; the exact 0.6 report remains unverified.",
+    "unresolvedReason": "Only the formal Awomo-0.5 report was located. Its report or results must not be presented as Awomo-0.6; the exact 0.6 report remains unverified.",
     "sources": [
       "https://awomo-westlakedi.github.io/Awomo-0.5-page/"
     ],
@@ -2355,8 +2376,8 @@
     "paper": "https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf",
     "paperRelation": "exact_model_report",
     "project": "https://github.com/Barry-Liang/CloudRobo-WM",
-    "method": "共享生成器预测 RGB、几何、语义与原生动作，用缺失模态掩码容纳异构数据；可选动作专家提供第二种动作路径。",
-    "limits": "报告的全数据训练与 Clean-only 结果分别保留；95.28/82.68 对应榜单 Clean50，不能用全数据 95.64/94.44 替代。机构和首发日期仍待核验。",
+    "method": "A shared generator predicts RGB, geometry, semantics, and native actions, using missing-modality masks for heterogeneous data; an optional action expert offers a second action pathway.",
+    "limits": "Full-data and Clean-only results are kept separately. The 95.28/82.68 scores belong to the leaderboard's Clean50 setting and must not be replaced with the full-data 95.64/94.44 results. Affiliation and initial release date remain unverified.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/CloudRobo_WM/README.md",
@@ -2373,8 +2394,8 @@
     "paper": "https://arxiv.org/abs/2611.06817",
     "paperRelation": "exact_model_report",
     "project": "https://dagroup-pku.github.io/open-humanwam/",
-    "method": "50k小时第一视角数据配套手运动/语言标注；Goal版本混合人类与机器人数据，以视觉目标条件联合世界—动作生成。",
-    "limits": "榜单版本推理用GPT Image2.5外部目标图像及任务级agent参考标注；paper92.70/84.60与board92.66/86.50不是同一记录。",
+    "method": "Pairs 50,000 hours of egocentric data with hand-motion and language annotations; the Goal variant mixes human and robot data for visual-goal-conditioned joint world-action generation.",
+    "limits": "The leaderboard version uses external GPT Image2.5 goal images and task-level agent reference annotations at inference; paper scores of 92.70/84.60 and board scores of 92.66/86.50 are distinct records.",
     "unresolvedReason": null,
     "sources": [
       "https://arxiv.org/abs/2611.06817",
@@ -2390,8 +2411,8 @@
     "paper": "https://www.motubrain.com/assets/motubrain-2-tech-report.pdf",
     "paperRelation": "report_link",
     "project": "https://github.com/shengshu-ai/Motubrain-2.0",
-    "method": "20B WAM联合文本/视频/动作/几何，统一Canonical55动作空间；代理编排层可编辑工具和指令，DMD蒸馏减少去噪步。",
-    "limits": "榜单对应DMD91.42/83.16；teacher90.66/80.30不可混用。所谓自改进是固定权重下改编排层；保留榜单depth=true。",
+    "method": "A 20B WAM jointly models text, video, actions, and geometry in a unified Canonical55 action space; an agent orchestration layer edits tools and instructions, while DMD distillation reduces denoising steps.",
+    "limits": "The board uses the DMD variant at 91.42/83.16; do not substitute the teacher's 90.66/80.30. Self-improvement edits orchestration while weights remain fixed. Preserve the board's measured-depth setting.",
     "unresolvedReason": null,
     "sources": [
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MotuBrain2_0/README.md",
@@ -2408,9 +2429,9 @@
     "paper": null,
     "paperRelation": "unresolved",
     "project": "https://lab.noematrix.ai/blog/1-noe-0-research-preview/",
-    "method": "官方研究概览称预训练与后训练沿用无本体采集，并在共享表示中联合隐式世界想象与动作规划。",
-    "limits": "未找到正式PDF或arxiv；博客缺少与12月榜单版本精确对应证据。只可列研究预览/待论文，不能充作正式论文News。",
-    "unresolvedReason": "未找到正式PDF或arxiv；博客缺少与12月榜单版本精确对应证据。只可列研究预览/待论文，不能充作正式论文News。",
+    "method": "The official research overview describes embodiment-free data collection for pretraining and post-training, with implicit world imagination and action planning in a shared representation.",
+    "limits": "No formal PDF or arXiv paper was located, and the blog does not establish an exact match to the December leaderboard version. Treat this as a research preview awaiting a paper, not formal paper News.",
+    "unresolvedReason": "No formal PDF or arXiv paper was located, and the blog does not establish an exact match to the December leaderboard version. Treat this as a research preview awaiting a paper, not formal paper News.",
     "sources": [
       "https://lab.noematrix.ai/blog/1-noe-0-research-preview/"
     ],
@@ -2424,12 +2445,13 @@
     "paper": "https://arxiv.org/abs/2602.01166",
     "paperRelation": "model_paper",
     "project": "https://loveju1y.github.io/Latent-Reasoning-VLA/",
-    "method": "在 VLA 中加入潜在思考与未来预测，以隐藏状态承载与动作有关的推理。",
-    "limits": "使用论文定义的 LIBERO-LaRA 数据，不能默认为与基础 LIBERO 配方完全相同。",
+    "method": "Adds latent thinking and future prediction to a VLA, using hidden states to carry action-relevant reasoning.",
+    "limits": "Original evaluation table checked on 2026-12-07. Generated multimodal reasoning annotations; four suites, ten tasks per suite and 50 rollouts per task. This is not action-only supervision.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2602.01166"
+      "https://arxiv.org/abs/2602.01166",
+      "https://arxiv.org/html/2602.01166v3"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2441,12 +2463,13 @@
     "paper": "https://arxiv.org/abs/2605.13778",
     "paperRelation": "model_paper",
     "project": "https://dexmal.github.io/realtime-vla-flash",
-    "method": "利用动作推测与高效推理实现加速，减少扩散类 VLA 的动作生成等待。",
-    "limits": "这是推理系统变体；平均延迟、硬件和动作执行长度需一起比较。",
+    "method": "Uses action speculation and efficient inference to reduce action-generation latency in diffusion-based VLAs.",
+    "limits": "Original evaluation table checked on 2026-12-07. FLASH+Triton-pi0 configuration, not FLASH alone; the table reports 19.1 ms average latency and 3.04x speedup. This is an inference-system configuration.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2605.13778"
+      "https://arxiv.org/abs/2605.13778",
+      "https://arxiv.org/html/2605.13778"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2458,12 +2481,13 @@
     "paper": "https://arxiv.org/abs/2511.19433",
     "paperRelation": "model_paper",
     "project": "https://github.com/Timsty1/MixtureOfHorizons",
-    "method": "通过组合不同动作块时域平衡长段规划效率与及时反馈，改善动作序列控制。",
-    "limits": "动作块长度与执行步数直接影响评测结果，必须保留。",
+    "method": "Combines action chunks with different horizons to balance long-horizon planning efficiency and timely feedback.",
+    "limits": "Original evaluation table checked on 2026-12-07. One jointly trained four-suite policy, 30k iterations, batch 32, one training seed, horizons 3 through 30 in increments of 3; 500 trials per suite and first-five-action execution. Its seven-task RoboTwin study is separate.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2511.19433"
+      "https://arxiv.org/abs/2511.19433",
+      "https://arxiv.org/html/2511.19433v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2475,12 +2499,13 @@
     "paper": "https://arxiv.org/abs/2603.08124",
     "paperRelation": "model_paper",
     "project": "https://github.com/saivla/saivla-0",
-    "method": "用分层架构协调理解、传递和动作执行，并考虑机器人控制的计算预算。",
-    "limits": "榜单模型身份由原始论文核对，具体实现与独立复现仍分开。",
+    "method": "Uses a hierarchical architecture to coordinate understanding, communication, and action execution within robot-control compute budgets.",
+    "limits": "Original evaluation table checked on 2026-12-07. Tripartite + ParaCAT, N=1, K=16, no ROI; 500 episodes per suite. The paper prints 99.0%, while the community reports the unrounded 98.95% mean.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2603.08124"
+      "https://arxiv.org/abs/2603.08124",
+      "https://arxiv.org/html/2603.08124"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2492,12 +2517,13 @@
     "paper": "https://arxiv.org/abs/2605.30280",
     "paperRelation": "model_paper",
     "project": "https://qwen.ai/blog?id=qwenvla",
-    "method": "通过本体提示、统一动作布局和分阶段训练，将操作、导航与语言理解统一在一个通用模型中。",
-    "limits": "LIBERO 97.9 为跨本体联合训练后的 Instruct 模型，不是各套独立微调；没有四套分项就保留为空。",
+    "method": "Combines embodiment prompts, a unified action layout, and staged training to integrate manipulation, navigation, and language understanding in one generalist model.",
+    "limits": "The 97.9 LIBERO result is for the jointly trained cross-embodiment Instruct model, not separately fine-tuned suite-specific models. Missing per-suite values remain empty.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2605.30280"
+      "https://arxiv.org/abs/2605.30280",
+      "https://arxiv.org/html/2605.30280v1#S5.T4"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2509,12 +2535,13 @@
     "paper": "https://arxiv.org/abs/2606.30457",
     "paperRelation": "model_paper",
     "project": "https://behavior-prompting.github.io/",
-    "method": "把带动作的机器人示范作为上下文提示，分析任务多样性和细粒度示范对新任务适应的作用。",
-    "limits": "任务多样性不足时提示可能弱于语言条件；LIBERO-90 训练与普通四套训练不同。",
+    "method": "Uses action-labeled robot demonstrations as context prompts, studying how task diversity and fine-grained examples affect adaptation to new tasks.",
+    "limits": "Appendix C Table 1 reports Spatial=97.40, not the community 98.93. The curated row is corrected; the original community values remain in communityReported and the immutable source snapshot. The paper aggregate is 97.48.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2606.30457"
+      "https://arxiv.org/abs/2606.30457",
+      "https://arxiv.org/html/2606.30457v2"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2526,12 +2553,13 @@
     "paper": "https://arxiv.org/abs/2509.09372",
     "paperRelation": "model_paper",
     "project": "https://github.com/OpenHelix-Team/VLA-Adapter",
-    "method": "通过轻量适配结构连接视觉语言表征与动作学习，研究小规模模型的控制能力。",
-    "limits": "Adapter-Pro 是榜单变体，论文与权重版本的对应需明确。",
+    "method": "Connects vision-language representations and action learning through lightweight adapters, studying the control capabilities of small models.",
+    "limits": "Original evaluation table checked on 2026-12-07. Pro with Qwen2.5-0.5B, separate projections and RoPE; batch 16, up to 150k steps. Original VLA-Adapter reports 97.3%, not this Pro result.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2509.09372"
+      "https://arxiv.org/abs/2509.09372",
+      "https://arxiv.org/html/2509.09372"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2543,12 +2571,13 @@
     "paper": "https://arxiv.org/abs/2510.25889",
     "paperRelation": "model_paper",
     "project": "https://github.com/RLinf/RLinf",
-    "method": "研究流匹配动作策略的在线强化学习微调，构造适合连续生成动作的随机探索与优化方式。",
-    "limits": "Flow-Noise 和 Flow-SDE 是不同训练配置，应分别记录。",
+    "method": "Studies online reinforcement-learning fine-tuning of flow-matching policies, including stochastic exploration and optimization for continuous action generation.",
+    "limits": "Original evaluation table checked on 2026-12-07. One-trajectory SFT followed by online RL of the action expert with the VLM frozen. Additional reward-driven interaction is part of the recipe.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2510.25889"
+      "https://arxiv.org/abs/2510.25889",
+      "https://arxiv.org/html/2510.25889"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2560,12 +2589,13 @@
     "paper": "https://arxiv.org/abs/2510.06710",
     "paperRelation": "model_paper",
     "project": "https://github.com/RLinf/RLinf",
-    "method": "将 VLA 的交互采样、训练和分布式执行整合为统一强化学习框架。",
-    "limits": "框架成绩依赖所用基础策略、奖励和交互预算，不能当作固定模型分数。",
+    "method": "Integrates VLA interaction sampling, training, and distributed execution into a unified reinforcement-learning framework.",
+    "limits": "Current paper values differ from the community four-suite row and include LIBERO-90. Preserve the original community record; its exact version remains unresolved. Do not average the five displayed suite values as if all suites contained equal task counts.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2510.06710"
+      "https://arxiv.org/abs/2510.06710",
+      "https://arxiv.org/html/2510.06710"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2577,12 +2607,13 @@
     "paper": "https://arxiv.org/abs/2510.10274",
     "paperRelation": "model_paper",
     "project": "https://github.com/2toinf/X-VLA",
-    "method": "各数据源使用可学习软提示，以标准Transformer和flow matching建模跨本体动作。",
-    "limits": "2025年首发；跨本体能力不能仅由单一Aloha榜单证明。",
+    "method": "Uses learnable soft prompts for each data source, with standard Transformers and flow matching for cross-embodiment actions.",
+    "limits": "Original evaluation table checked on 2026-12-07. Full X-VLA configuration, distinct from the separately reported PEFT/LoRA setting.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2510.10274"
+      "https://arxiv.org/abs/2510.10274",
+      "https://arxiv.org/html/2510.10274v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2594,12 +2625,13 @@
     "paper": "https://arxiv.org/abs/2509.04996",
     "paperRelation": "model_paper",
     "project": "https://github.com/intuitive-robots/flower_vla_pret",
-    "method": "以高效视觉语言动作流策略降低通用机器人学习的训练与部署成本。",
-    "limits": "具体效率受模型尺寸与评估平台影响。",
+    "method": "Uses an efficient vision-language-action flow policy to lower the training and deployment costs of general-purpose robot learning.",
+    "limits": "Original evaluation table checked on 2026-12-07. Four-suite mean excludes LIBERO-90. Fine-tuning uses 30k steps per setting and 50 rollouts per task. Table Long=94.9 differs from surrounding prose mentioning 93.5; the explicit table is used.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2509.04996"
+      "https://arxiv.org/abs/2509.04996",
+      "https://arxiv.org/html/2509.04996v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2611,12 +2643,13 @@
     "paper": "https://arxiv.org/abs/2504.16054",
     "paperRelation": "model_paper",
     "project": "https://github.com/Shiduo-zh/openpi",
-    "method": "异构机器人、网络和高层语义任务共同训练，兼顾子任务语义预测与连续动作。",
-    "limits": "2025年首发；不作为2026新论文。",
+    "method": "Jointly trains on heterogeneous robot, web, and high-level semantic tasks to predict subtask semantics and continuous actions.",
+    "limits": "Original evaluation table checked on 2026-12-07. Full-dataset SFT baseline in the pi_RL evaluation paper, not Flow-Noise online RL or the original pi0.5 introduction. The paper prints 96.9%; 96.85% is the unrounded mean.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2504.16054"
+      "https://arxiv.org/abs/2504.16054",
+      "https://arxiv.org/html/2510.25889"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2628,12 +2661,13 @@
     "paper": "https://arxiv.org/abs/2410.24164",
     "paperRelation": "model_paper",
     "project": "https://github.com/Shiduo-zh/openpi",
-    "method": "在预训练VLM上增加flow matching动作生成，跨机器人数据训练后可按任务微调。",
-    "limits": "首发2024；2026修订不能自动当作2026新模型。榜单是每任务独立SFT。",
+    "method": "Adds flow-matching action generation to a pretrained VLM, with cross-robot training followed by task-specific fine-tuning.",
+    "limits": "Original evaluation table checked on 2026-12-07. Fine-tuned pi0 baseline in the OFT evaluation paper, with third-person/wrist images, proprioception and language. The paper prints 94.2%; 94.15% is the unrounded mean. Model-introduction and score sources are different.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2410.24164"
+      "https://arxiv.org/abs/2410.24164",
+      "https://arxiv.org/html/2502.19645v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2645,12 +2679,13 @@
     "paper": "https://arxiv.org/abs/2506.01844",
     "paperRelation": "model_paper",
     "project": "https://github.com/huggingface/lerobot",
-    "method": "探索紧凑、易训练的视觉语言动作策略与异步执行，用较低部署门槛支持机器人学习。",
-    "limits": "RoboDojo Single Task 行需与多任务策略分开。",
+    "method": "Explores compact, accessible vision-language-action policies and asynchronous execution to lower the barrier to robot learning.",
+    "limits": "Original evaluation table checked on 2026-12-07. 0.45B model, multitask simulation training, initialized from the VLM without robotics pretraining for this experiment. RoboDojo Single Task conditions do not apply to this row.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2506.01844"
+      "https://arxiv.org/abs/2506.01844",
+      "https://arxiv.org/html/2506.01844v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2662,12 +2697,13 @@
     "paper": "https://arxiv.org/abs/2501.09747",
     "paperRelation": "model_paper",
     "project": "https://github.com/Physical-Intelligence/openpi",
-    "method": "通过高效动作 token 化压缩连续控制序列，支持自回归机器人策略。",
-    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "method": "Compresses continuous control sequences through efficient action tokenization for autoregressive robot policies.",
+    "limits": "Original evaluation table checked on 2026-12-07. Fine-tuned pi0+FAST comparison in the OFT evaluation paper. Model-introduction and score sources differ; this is not the weaker VLM-initialized FAST setting.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2501.09747"
+      "https://arxiv.org/abs/2501.09747",
+      "https://arxiv.org/html/2502.19645v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2679,12 +2715,13 @@
     "paper": "https://arxiv.org/abs/2405.12213",
     "paperRelation": "model_paper",
     "project": "https://github.com/octo-models/octo",
-    "method": "研究使用大规模机器人轨迹预训练的开源通用机器人策略。",
-    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "method": "Studies an open general-purpose robot policy pretrained on large-scale robot trajectories.",
+    "limits": "Primary result is OpenVLA v3 Appendix E, Table 12, not the Octo introduction. v1 lacks these LIBERO experiments. Failed demos removed: 68/500 Spatial, 46/500 Object, 72/500 Goal and 121/500 Long.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2405.12213"
+      "https://arxiv.org/abs/2405.12213",
+      "https://arxiv.org/html/2406.09246v3"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2696,12 +2733,13 @@
     "paper": "https://arxiv.org/abs/2510.13054",
     "paperRelation": "model_paper",
     "project": "https://github.com/NVlabs/vla0",
-    "method": "研究尽量保持基础视觉语言架构的动作学习配方，减少专用模型结构修改。",
-    "limits": "较少架构修改不代表不需要机器人数据和任务微调。",
+    "method": "Studies action-learning recipes that retain the base vision-language architecture with minimal specialized structural changes.",
+    "limits": "Original evaluation table checked on 2026-12-07. No large-scale action pretraining; third-person and wrist images. Ten tasks per suite, 50 episodes per task.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2510.13054"
+      "https://arxiv.org/abs/2510.13054",
+      "https://arxiv.org/html/2510.13054v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2714,10 +2752,11 @@
     "paperRelation": "unresolved",
     "project": "https://github.com/NVIDIA/Isaac-GR00T",
     "method": null,
-    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "limits": "The official N1.6 branch percentages match the community row after rounding, but its Spatial 195/200, Object 197/200 and Long 189/200 counts disagree with those percentages. No aggregate or formal paper is supplied. Keep the version-specific official source and expose the inconsistency.",
     "unresolvedReason": "No exact formal paper verified; do not infer company affiliation from community metadata",
     "sources": [
-      "https://vlaleaderboard.com/benchmark/libero"
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2729,12 +2768,13 @@
     "paper": "https://arxiv.org/abs/2507.16815",
     "paperRelation": "model_paper",
     "project": null,
-    "method": "用强化学习支持视觉潜在规划，将高层推理与机器人动作生成联系起来。",
-    "limits": "推理质量、执行成功率和计算成本是不同指标。",
+    "method": "Uses reinforcement learning for visual latent planning, connecting high-level reasoning with robot action generation.",
+    "limits": "Original evaluation table checked on 2026-12-07. Reinforced visual latent planning followed by reasoning-enhanced action adaptation; 500 trials per suite and three random seeds.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2507.16815"
+      "https://arxiv.org/abs/2507.16815",
+      "https://arxiv.org/html/2507.16815v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2746,12 +2786,13 @@
     "paper": "https://arxiv.org/abs/2502.19645",
     "paperRelation": "model_paper",
     "project": "https://github.com/moojink/openvla-oft",
-    "method": "围绕动作表示、输出头与训练方式优化 OpenVLA 的推理速度和任务成功率，形成高效微调配方。",
-    "limits": "后续 RL 方法基于同一模型但重新训练，不能把所有 OpenVLA-OFT 成绩视为同一个 checkpoint。",
+    "method": "Optimizes OpenVLA's action representations, output heads, and training recipe for faster inference and higher task success rates.",
+    "limits": "Original evaluation table checked on 2026-12-07. Separate suite-specific LoRA fine-tuning, unsuccessful demonstrations filtered, best evaluated checkpoint selected. Third-person/wrist images, proprioception, language, continuous L1 actions, chunk length eight, full-chunk execution; 500 trials per suite.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2502.19645"
+      "https://arxiv.org/abs/2502.19645",
+      "https://arxiv.org/html/2502.19645v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2763,12 +2804,13 @@
     "paper": "https://arxiv.org/abs/2503.22020",
     "paperRelation": "model_paper",
     "project": null,
-    "method": "以视觉未来作为链式推理中间步骤，连接当前观察和后续动作生成。",
-    "limits": "视觉子目标正确性和闭环控制表现需分别验证。",
+    "method": "Uses visual futures as intermediate chain-of-thought steps connecting current observations with subsequent action generation.",
+    "limits": "The original paper itself prints 81.13 although its four suite values average 83.925; the community repeats this inconsistency. Preserve the printed value and do not silently substitute ThinkAct's later 83.9 baseline. Three seeds; 500 episodes per suite.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2503.22020"
+      "https://arxiv.org/abs/2503.22020",
+      "https://arxiv.org/html/2503.22020v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2781,7 +2823,7 @@
     "paperRelation": "unresolved",
     "project": "https://github.com/solofang/3DWMT",
     "method": null,
-    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "limits": "Locating a paper verifies its identity only; community scores and training conditions still require checking against the original paper.",
     "unresolvedReason": "No exact formal paper verified; do not infer company affiliation from community metadata",
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero"
@@ -2796,12 +2838,13 @@
     "paper": "https://arxiv.org/abs/2605.13403",
     "paperRelation": "model_paper",
     "project": "https://qiweili00.github.io/rotvla-page/",
-    "method": "通过旋转潜在动作表示将视频中的变化与机器人策略学习联系起来，探索动作抽象的迁移。",
-    "limits": "四套共同微调与数据过滤影响结果，需保持原文训练协议。",
+    "method": "Uses rotated latent action representations to connect changes in video with robot policy learning and study transferable action abstractions.",
+    "limits": "Original evaluation table checked on 2026-12-07. One multitask model jointly fine-tuned on four suites for 80k steps; about 1.7B parameters. Its author RoboTwin settings are separate from Clean50.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2605.13403"
+      "https://arxiv.org/abs/2605.13403",
+      "https://arxiv.org/html/2605.13403"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2813,12 +2856,13 @@
     "paper": "https://arxiv.org/abs/2608.26673",
     "paperRelation": "model_paper",
     "project": null,
-    "method": "采用分层递归预测编码，用预测误差在线修正潜在状态，在少量可训练参数下实现语言条件操作。",
-    "limits": "0.68M 指可训练部分而非全部冻结前端；三套均值 86.9 与四套均值 75.4 必须分开。",
+    "method": "Uses hierarchical recursive predictive coding to update latent states online from prediction errors, enabling language-conditioned manipulation with few trainable parameters.",
+    "limits": "Original evaluation table checked on 2026-12-07. Fourteen independently trained seeds; 675,732 trainable parameters excluding frozen frontend, no robot-data pretraining. Four-suite mean 75.35 differs from the three-suite mean 86.94; retain seed variability.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2608.26673"
+      "https://arxiv.org/abs/2608.26673",
+      "https://arxiv.org/html/2608.26673"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2830,12 +2874,13 @@
     "paper": "https://arxiv.org/abs/2606.19531",
     "paperRelation": "model_paper",
     "project": "https://zhangwenyao1.github.io/ImageWAM/",
-    "method": "从图像编辑主干取得当前到目标变化的 KV 特征，供流匹配动作专家使用，推理时不解码目标图像。",
-    "limits": "论文 RoboTwin 主结果含随机训练数据；不能和只用 clean 示范的官方榜单比较。LIBERO-Plus 与原始 LIBERO 分开。",
+    "method": "Extracts current-to-target transformation features from an image-editing backbone's KV cache to condition a flow-matching action expert, without decoding the target image at inference.",
+    "limits": "The paper's main RoboTwin results include randomized training data and cannot be compared directly with the clean-demonstration-only official board. LIBERO-Plus remains separate from original LIBERO.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2606.19531"
+      "https://arxiv.org/abs/2606.19531",
+      "https://arxiv.org/html/2606.19531#S4.T2"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2847,12 +2892,13 @@
     "paper": "https://arxiv.org/abs/2510.16281",
     "paperRelation": "model_paper",
     "project": "https://yilin-wu98.github.io/steering-reasoning-vla/",
-    "method": "在运行时检查推理与动作的一致性，并据此调整已有 VLA 的执行过程。",
-    "limits": "LIBERO-10 单套成功率不能当作四套均值。",
+    "method": "Checks reasoning-action consistency at runtime and adjusts execution of an existing VLA accordingly.",
+    "limits": "Original evaluation table checked on 2026-12-07. LIBERO-10-trained SEAL, Long only, 50 trials per task; GPT-4o runtime verification. Other training datasets yield separate results of 94 and 97.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2510.16281"
+      "https://arxiv.org/abs/2510.16281",
+      "https://arxiv.org/html/2510.16281"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2864,12 +2910,13 @@
     "paper": "https://arxiv.org/abs/2604.03191",
     "paperRelation": "model_paper",
     "project": "https://shibattic.github.io/compression-gap",
-    "method": "研究离散动作压缩如何限制 VLA 扩展，比较不同动作表示与模型配置的训练和控制表现。",
-    "limits": "OAT-L-SigLIP 的 LIBERO-10 峰值不是四套平均，也不是整个方法所有配置的代表。",
+    "method": "Studies how discrete action compression constrains VLA scaling by comparing training and control across action representations and model configurations.",
+    "limits": "Original evaluation table checked on 2026-12-07. OAT L with SigLIP; LIBERO-10 only, 300 epochs, evaluation every 50 epochs with 500 rollouts. Reported score is the peak; multiseed variance is left to future work.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2604.03191"
+      "https://arxiv.org/abs/2604.03191",
+      "https://arxiv.org/html/2604.03191v1"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2881,12 +2928,13 @@
     "paper": "https://arxiv.org/abs/2601.04061",
     "paperRelation": "model_paper",
     "project": "https://lin-shan.com/CLAP/",
-    "method": "用对比潜在动作预训练对齐人类视频与动作，再通过流匹配动作头和 Knowledge Matching 适配机器人控制。",
-    "limits": "97.2 是四套共同训练的单策略成绩，不能无条件与每套专用模型比较。",
+    "method": "Aligns human video and actions through contrastive latent-action pretraining, then adapts to robot control with a flow-matching action head and Knowledge Matching.",
+    "limits": "97.2 is the result of one policy jointly trained across all four suites; it is not unconditionally comparable with suite-specific expert models.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2601.04061"
+      "https://arxiv.org/abs/2601.04061",
+      "https://arxiv.org/html/2601.04061v2#S5.T4"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2898,12 +2946,13 @@
     "paper": "https://arxiv.org/abs/2509.09674",
     "paperRelation": "model_paper",
     "project": "https://github.com/PRIME-RL/SimpleVLA-RL",
-    "method": "以可交互环境与结果奖励对 VLA 做强化学习，结合探索和训练设计从示范初始化继续提升成功率。",
-    "limits": "99.1 是特定四套 LIBERO 均值；在线环境交互预算与只用示范的行为克隆不同。",
+    "method": "Applies reinforcement learning to VLAs using interactive environments and outcome rewards, improving on demonstration initialization through exploration and training design.",
+    "limits": "99.1 is a mean under a particular four-suite LIBERO protocol; online environment interaction adds a different budget from demonstration-only behavior cloning.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2509.09674"
+      "https://arxiv.org/abs/2509.09674",
+      "https://arxiv.org/html/2509.09674v1#S4.T2"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2915,12 +2964,13 @@
     "paper": "https://arxiv.org/abs/2511.00091",
     "paperRelation": "model_paper",
     "project": "https://wenlixiao.com/self-improve-VLA-PLD",
-    "method": "先通过残差强化学习探索，再把有效经验蒸馏回 VLA，用新生成数据改善策略。",
-    "limits": "三套 LIBERO 的平均不含 Long，且在线交互数据预算不同。",
+    "method": "Explores with residual reinforcement learning, then distills useful experience back into the VLA to improve the policy using newly generated data.",
+    "limits": "Original evaluation table checked on 2026-12-07. Three suites excluding Long; pi0 fine-tuned using residual-RL-generated data; 50 test episodes per task. Additional online experience is part of the recipe.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2511.00091"
+      "https://arxiv.org/abs/2511.00091",
+      "https://arxiv.org/html/2511.00091"
     ],
     "verifiedAt": "2026-12-07"
   },
@@ -2932,12 +2982,13 @@
     "paper": "https://arxiv.org/abs/2604.02965",
     "paperRelation": "model_paper",
     "project": "https://github.com/edsad122/SV-VLA",
-    "method": "让重模型生成较长动作块，再用轻量验证器闭环检查并在需要时修正，以平衡反应性与计算开销。",
-    "limits": "仅报告三套 LIBERO 的该行不能放进四套均值排名；验证器调用频率影响速度。",
+    "method": "Uses a large model for long action chunks and a lightweight verifier for closed-loop checking and correction, balancing responsiveness and compute.",
+    "limits": "Original evaluation table checked on 2026-12-07. Three suites excluding Long; macro-action chunk 64 with online speculative verification. The 2.17x speedup is relative to a K=8 baseline with 96.0% success in this setup.",
     "unresolvedReason": null,
     "sources": [
       "https://vlaleaderboard.com/benchmark/libero",
-      "https://arxiv.org/abs/2604.02965"
+      "https://arxiv.org/abs/2604.02965",
+      "https://arxiv.org/html/2604.02965v1"
     ],
     "verifiedAt": "2026-12-07"
   }

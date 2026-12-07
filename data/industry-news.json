@@ -32,13 +32,26 @@
         "Amazon"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "原生支持文本、图像、深度、分割和机器人动作的自回归任意到任意模型，为具身感知、理解及世界生成提供统一底座。",
-      "companyEvidence": "Amazon FAR Technical Report封面，官方far.amazon域名。",
+      "highlight": "An autoregressive any-to-any model with native support for text, images, depth, segmentation, and robot actions, providing a shared foundation for embodied perception, understanding, and world generation.",
+      "companyEvidence": "The Amazon FAR Technical Report cover and the official far.amazon domain establish the source.",
       "sources": [
         "https://far.amazon/FAR_1_tech_report.pdf",
         "https://far.amazon/"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://far.amazon/",
+        "documentUrl": "https://far.amazon/FAR_1_tech_report.pdf",
+        "sections": [
+          "The FAR-1 Model",
+          "Training and Inference",
+          "Experiments"
+        ],
+        "scope": "Robotics-native multimodal foundation model; primarily perception, understanding and generation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2612-01730",
@@ -48,31 +61,28 @@
       "companies": [
         "Xiaomi"
       ],
-      "publicationType": "company-paper",
-      "highlight": "面向具身场景进行可控多视角生成和编辑，将场景变化与跨视角关系纳入合成。",
+      "publicationType": "company-technical-report",
+      "highlight": "Generates and edits controllable multiple views for embodied scenarios, modeling scene changes and relationships across views.",
       "companyEvidence": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
       "sources": [
         "https://arxiv.org/abs/2612.01730",
-        "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+        "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+        "https://arxiv.org/pdf/2612.01730"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2611-39194",
-      "date": "2026-11-29",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-11-29",
-      "companies": [
-        "NVIDIA (academic collaboration)"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "agent 将单个人类视频分成导航与交互阶段，编辑动作参考交给冻结全身跟踪器，并在执行时学习纠偏。",
-      "companyEvidence": "https://atlas-humanoid.github.io/",
-      "sources": [
-        "https://arxiv.org/abs/2611.39194",
-        "https://atlas-humanoid.github.io/"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+        "documentUrl": "https://arxiv.org/pdf/2612.01730",
+        "sections": [
+          "Method",
+          "Unified Co-Training with General T2I and X2I",
+          "Experiments"
+        ],
+        "scope": "U1 multiview model, training, inference and policy augmentation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2611-37948",
@@ -82,14 +92,28 @@
       "companies": [
         "Microsoft"
       ],
-      "publicationType": "company-paper",
-      "highlight": "以2.4B简单VLM加动作变换器，通过动作空间统一和有效监督扩展提升通用操作能力。",
-      "companyEvidence": "Microsoft官方项目；论文机构Microsoft Research Asia。",
+      "publicationType": "company-technical-report",
+      "highlight": "Combines a simple 2.4B VLM and an action Transformer, unifying action spaces and expanding effective supervision to improve generalist manipulation.",
+      "companyEvidence": "Official Microsoft project; the paper lists Microsoft Research Asia as an affiliation.",
       "sources": [
         "https://arxiv.org/abs/2611.37948",
-        "https://microsoft.github.io/CogACT2/"
+        "https://microsoft.github.io/CogACT2/",
+        "https://arxiv.org/pdf/2611.37948"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://microsoft.github.io/CogACT2/",
+        "documentUrl": "https://arxiv.org/pdf/2611.37948",
+        "sections": [
+          "Model",
+          "Scaling Diverse Action Supervision",
+          "Experimental Results"
+        ],
+        "scope": "CogACT2 foundation-policy architecture, heterogeneous data, training and deployment evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2611-36099",
@@ -99,14 +123,29 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "下层保持流式处理，上层在因果与双向注意力之间切换，重新处理关键帧并更新缓存以校正累计漂移。",
+      "publicationType": "company-technical-report",
+      "highlight": "Lower layers retain streaming processing; upper layers switch between causal and bidirectional attention, reprocess keyframes, and refresh the cache to correct accumulated drift.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-map-v2",
       "sources": [
         "https://arxiv.org/abs/2611.36099",
-        "https://technology.robbyant.com/lingbot-map-v2"
+        "https://technology.robbyant.com/lingbot-map-v2",
+        "https://arxiv.org/pdf/2611.36099"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-map-v2",
+        "documentUrl": "https://arxiv.org/pdf/2611.36099",
+        "sections": [
+          "Method",
+          "Training & Inference",
+          "Evaluation Benchmark",
+          "Experiments"
+        ],
+        "scope": "Streaming reconstruction component; not a complete manipulation policy.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2611-35914",
@@ -116,32 +155,28 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "利用带空间记忆的场景表示支持导航，在跨时间观测中维持环境结构和行动上下文。",
+      "publicationType": "company-technical-report",
+      "highlight": "Uses scene representations with spatial memory to support navigation, maintaining environmental structure and action context across observations.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-navi",
       "sources": [
         "https://arxiv.org/abs/2611.35914",
-        "https://technology.robbyant.com/lingbot-navi"
+        "https://technology.robbyant.com/lingbot-navi",
+        "https://arxiv.org/pdf/2611.35914"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2611-33390",
-      "date": "2026-11-24",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-11-24",
-      "companies": [
-        "Microsoft"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "以空间约束为核心构建90项物理操作谜题，分离拥有完整状态和重置能力的评测与真实传感单次尝试评测。",
-      "companyEvidence": "Microsoft Research官方出版页收录合作论文。",
-      "sources": [
-        "https://arxiv.org/abs/2611.33390",
-        "https://www.microsoft.com/en-us/research/publication/roboarc-physical-puzzles-for-robotic-manipulation-under-spatial-constraints/",
-        "https://roboarc.embodied-first-exam.ai"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-navi",
+        "documentUrl": "https://arxiv.org/pdf/2611.35914",
+        "sections": [
+          "Approach",
+          "The LingBot-Navi Dataset",
+          "Inference time and memory footprint"
+        ],
+        "scope": "Navigation model, spatial memory, dataset and evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "gr00t-2-2026",
@@ -152,14 +187,27 @@
         "NVIDIA"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "联合预测未来视频和动作的世界动作模型，通过人类视频、UMI及多机器人数据实现技能迁移、灵巧操作和少样本适配。",
-      "companyEvidence": "白皮书封面作者 NVIDIA，官方项目及官方发布博客。",
+      "highlight": "A world-action model jointly predicts future video and actions, using human video, UMI, and multi-robot data for skill transfer, dexterous manipulation, and few-shot adaptation.",
+      "companyEvidence": "The whitepaper names NVIDIA on its cover and is linked from the official project and release announcement.",
       "sources": [
         "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
         "https://research.nvidia.com/labs/gear/gr00t-2/",
         "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.nvidia.com/labs/gear/gr00t-2/",
+        "documentUrl": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+        "sections": [
+          "Introduction",
+          "GR00T 2 Overview",
+          "GR00T 2 Capabilities"
+        ],
+        "scope": "Full foundation-model white paper covering pretraining, adaptation, agentic control and whole-body deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2611-12806",
@@ -169,14 +217,60 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "将压阻、磁性和视觉触觉传感器编码为统一 tactile token，再接入扩散策略或 VLA 增强接触操作。",
+      "publicationType": "company-technical-report",
+      "highlight": "Encodes piezoresistive, magnetic, and visuotactile sensors into shared tactile tokens, then integrates them with diffusion policies or VLAs for contact-rich manipulation.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-touch",
       "sources": [
         "https://arxiv.org/abs/2611.12806",
-        "https://technology.robbyant.com/lingbot-touch"
+        "https://technology.robbyant.com/lingbot-touch",
+        "https://arxiv.org/pdf/2611.12806"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-touch",
+        "documentUrl": "https://arxiv.org/pdf/2611.12806",
+        "sections": [
+          "Model formulation and architecture (Section 3, page 4)",
+          "Pretraining corpus (Section 3.1, page 5)",
+          "Evaluation methodology (Section 4, page 8)"
+        ],
+        "scope": "Tactile foundation-model component. Section topics are paraphrased from the complete 27-page v1 report; page numbers are one-based.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction.",
+        "sectionEvidence": [
+          {
+            "section": "3",
+            "page": 4,
+            "topic": "Model architecture, canonical sensor geometry and shared Haptic Transformer."
+          },
+          {
+            "section": "3.1",
+            "page": 5,
+            "topic": "Heterogeneous tactile pretraining corpus and collection."
+          },
+          {
+            "section": "3.2",
+            "page": 5,
+            "topic": "Tactile-JEPA masked latent prediction."
+          },
+          {
+            "section": "4 / 4.1",
+            "page": 8,
+            "topic": "Frozen-encoder probes, platforms and transfer evaluation."
+          },
+          {
+            "section": "4.2-4.4",
+            "pages": [
+              9,
+              10,
+              11,
+              12
+            ],
+            "topic": "Contact physics, scaling, cross-sensor transfer and ablations."
+          }
+        ]
+      }
     },
     {
       "paperId": "2611-08577",
@@ -187,13 +281,28 @@
         "Meituan"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "离散动作预训练连接多模态语义，再转为连续流匹配控制；Rollback 将被替换策略与人类纠正配对用于后训练。",
+      "highlight": "Discrete-action pretraining connects multimodal semantics to continuous flow-matching control; Rollback pairs replaced policy segments with human corrections for post-training.",
       "companyEvidence": "https://github.com/Meituan-Robotics/Meituan-Robotics-0",
       "sources": [
         "https://arxiv.org/abs/2611.08577",
-        "https://github.com/Meituan-Robotics/Meituan-Robotics-0"
+        "https://github.com/Meituan-Robotics/Meituan-Robotics-0",
+        "https://arxiv.org/pdf/2611.08577"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/Meituan-Robotics/Meituan-Robotics-0",
+        "documentUrl": "https://arxiv.org/pdf/2611.08577",
+        "sections": [
+          "Data Curation",
+          "Meituan-Robotics-0",
+          "Embodied Manipulation System",
+          "Experiments"
+        ],
+        "scope": "Foundation-policy architecture, progressive training, data and asynchronous deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2611-06627",
@@ -204,13 +313,27 @@
         "NVIDIA"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "把 Cosmos 适配为可响应动作及场景控制的实时交互世界仿真，支持导航、操作与多视角驾驶。",
-      "companyEvidence": "NVIDIA 官方报告与 Cosmos Lab 项目。",
+      "highlight": "Adapts Cosmos into an interactive world simulator that responds to action and scene controls, supporting navigation, manipulation, and multiview driving.",
+      "companyEvidence": "Official NVIDIA report and Cosmos Lab project.",
       "sources": [
         "https://arxiv.org/abs/2611.06627",
-        "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/"
+        "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
+        "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/technical-report.pdf"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "platform-report",
+        "officialUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
+        "documentUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/technical-report.pdf",
+        "sections": [
+          "Cosmos3-Nano-Sim-Bimanual: Additional Details",
+          "Cosmos3-Nano-Sim-Transfer: Additional Details",
+          "Cosmos3-Nano-Transfer/Sim-Auto: Additional Details"
+        ],
+        "scope": "119-page interactive world-simulation report covering robot manipulation, visual transfer and driving. Listed sections are technical appendices.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2610-34356",
@@ -220,14 +343,28 @@
       "companies": [
         "Alibaba DAMO"
       ],
-      "publicationType": "company-paper",
-      "highlight": "借助三维运动线索与相机运动补偿学习潜在动作，扩大人类视频向机器人控制的预训练迁移。",
+      "publicationType": "company-technical-report",
+      "highlight": "Learns latent actions from 3D motion cues and camera-motion compensation, scaling the transfer of human-video pretraining to robot control.",
       "companyEvidence": "https://github.com/alibaba-damo-academy/RynnVLA-Latent",
       "sources": [
         "https://arxiv.org/abs/2610.34356",
-        "https://github.com/alibaba-damo-academy/RynnVLA-Latent"
+        "https://github.com/alibaba-damo-academy/RynnVLA-Latent",
+        "https://arxiv.org/pdf/2610.34356"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/alibaba-damo-academy/RynnVLA-Latent",
+        "documentUrl": "https://arxiv.org/pdf/2610.34356",
+        "sections": [
+          "RynnVLA-Latent",
+          "Pretraining Data",
+          "Experiments"
+        ],
+        "scope": "RynnLAM and VLA architecture, pretraining and post-training; Stage-1 weights alone are not executable closed-loop policies.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2610-32965",
@@ -237,82 +374,28 @@
       "companies": [
         "Alibaba DAMO"
       ],
-      "publicationType": "company-paper",
-      "highlight": "交错视频语言推理连接空间理解与长时视觉规划，再扩展 agent 决策和世界动作模型。",
+      "publicationType": "company-technical-report",
+      "highlight": "Interleaved video-language reasoning connects spatial understanding to long-horizon visual planning, with extensions for agent decisions and world-action modeling.",
       "companyEvidence": "https://alibaba-damo-academy.github.io/RynnUnify.github.io/",
       "sources": [
         "https://arxiv.org/abs/2610.32965",
-        "https://alibaba-damo-academy.github.io/RynnUnify.github.io/"
+        "https://alibaba-damo-academy.github.io/RynnUnify.github.io/",
+        "https://arxiv.org/pdf/2610.32965"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2610-03391",
-      "date": "2026-10-02",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-10-02",
-      "companies": [
-        "Meta"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "直接用无动作标签视频预训练动作专家，通过联合注意力传递未来视频监督，再由动作标注示范落地控制。",
-      "companyEvidence": "官方项目明确Meta AI及Work done at Meta。",
-      "sources": [
-        "https://arxiv.org/abs/2610.03391",
-        "https://zhaochongan.github.io/projects/NAVA-WAM/"
-      ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2610-02508",
-      "date": "2026-10-01",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-10-01",
-      "companies": [
-        "Meta"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "以进度索引的稀疏视觉子目标引导动作生成，替代高代价的密集未来视频。",
-      "companyEvidence": "作者项目明确Meta affiliation及Work done at Meta。",
-      "sources": [
-        "https://arxiv.org/abs/2610.02508",
-        "https://sii-ferenas.github.io/ProWAM-page/"
-      ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2609-27308",
-      "date": "2026-09-23",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-09-23",
-      "companies": [
-        "ByteDance Seed"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "让编码 agent 在物理仿真中写程序、执行和调试长时灵巧任务，再把验证过的方案扩增为策略训练示范。",
-      "companyEvidence": "https://embodiedswe.github.io/",
-      "sources": [
-        "https://arxiv.org/abs/2609.27308",
-        "https://embodiedswe.github.io/"
-      ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2609-21449",
-      "date": "2026-09-18",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-09-18",
-      "companies": [
-        "Li Auto"
-      ],
-      "publicationType": "company-technical-report",
-      "highlight": "视频、触觉和动作三个专家通过MoT共同flow matching；统一手模型/触觉编码器兼容异构触觉。",
-      "companyEvidence": "https://arxiv.org/html/2609.21449v2",
-      "sources": [
-        "https://arxiv.org/abs/2609.21449",
-        "https://arxiv.org/html/2609.21449v2"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://alibaba-damo-academy.github.io/RynnUnify.github.io/",
+        "documentUrl": "https://arxiv.org/pdf/2610.32965",
+        "sections": [
+          "Model Architecture",
+          "Data",
+          "General Understanding Data"
+        ],
+        "scope": "Complete 41-page unified embodied reasoner/generator report; the PDF supplements truncated HTML.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "gemini-robotics-2-safety-2026",
@@ -323,31 +406,26 @@
         "Google DeepMind"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "评测具身推理智能体拒绝危险任务、触发保护停止、识别能力外任务并请求人类澄清的安全调度能力。",
-      "companyEvidence": "报告封面 Google DeepMind；官方7月30日发布博客链接此报告。",
+      "highlight": "Evaluates whether embodied reasoning agents reject unsafe requests, trigger protective stops, recognize tasks beyond their capabilities, and ask humans for clarification.",
+      "companyEvidence": "The report cover identifies Google DeepMind; the official July 30 announcement links to the report.",
       "sources": [
         "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
         "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2607-27180",
-      "date": "2026-07-29",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-07-29",
-      "companies": [
-        "Meta"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "在保留物理后果的身体行动环境中分离高层动作决策与低层平衡/电机控制，评估VLM具身决策。",
-      "companyEvidence": "arXiv HTML作者机构明确多位Meta作者及Meta实习工作。",
-      "sources": [
-        "https://arxiv.org/abs/2607.27180",
-        "https://arxiv.org/html/2607.27180v2",
-        "https://human-claw.github.io"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "safety-report",
+        "officialUrl": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+        "documentUrl": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+        "sections": [
+          "Introduction",
+          "Agentic Safety and Uncertainty Resolution Benchmark",
+          "Unsafe Task Refusal and Safety Constraint Following"
+        ],
+        "scope": "Complete safety-evaluation report; not a full architecture report or functional-safety certification.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-17977",
@@ -357,14 +435,29 @@
       "companies": [
         "Alibaba DAMO"
       ],
-      "publicationType": "company-paper",
-      "highlight": "进一步加入接触点预测、三维 grounding 和跨本体动作掩码，连接具身理解与可执行动作。",
+      "publicationType": "company-technical-report",
+      "highlight": "Adds contact-point prediction, 3D grounding, and cross-embodiment action masks to connect embodied understanding with executable actions.",
       "companyEvidence": "https://github.com/alibaba-damo-academy/RynnBrain",
       "sources": [
         "https://arxiv.org/abs/2607.17977",
-        "https://github.com/alibaba-damo-academy/RynnBrain"
+        "https://github.com/alibaba-damo-academy/RynnBrain",
+        "https://arxiv.org/pdf/2607.17977"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/alibaba-damo-academy/RynnBrain",
+        "documentUrl": "https://arxiv.org/pdf/2607.17977",
+        "sections": [
+          "Overview",
+          "Pretraining",
+          "Post-training for Vision-Language-Action Model",
+          "Evaluation"
+        ],
+        "scope": "RynnBrain 1.1 foundation model and action adaptations.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-15330",
@@ -374,31 +467,28 @@
       "companies": [
         "Xiaomi"
       ],
-      "publicationType": "company-paper",
-      "highlight": "把真实机器人轨迹扩展至十万小时以上，研究数据规模增长对视觉语言动作策略与泛化能力的影响。",
+      "publicationType": "company-technical-report",
+      "highlight": "Scales real-robot trajectories beyond 100,000 hours to study how data growth affects VLA policy performance and generalization.",
       "companyEvidence": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
       "sources": [
         "https://arxiv.org/abs/2607.15330",
-        "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+        "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+        "https://arxiv.org/pdf/2607.15330"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2607-15275",
-      "date": "2026-07-16",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-07-16",
-      "companies": [
-        "NVIDIA"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "通过测试时训练把视觉动作历史压缩到快速权重，使机器人策略支持 8K 步上下文和长时任务。",
-      "companyEvidence": "NVIDIA GEAR 官方项目。",
-      "sources": [
-        "https://arxiv.org/abs/2607.15275",
-        "https://research.nvidia.com/labs/gear/robottt/"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+        "documentUrl": "https://arxiv.org/pdf/2607.15330",
+        "sections": [
+          "Xiaomi-Robotics-1",
+          "Training & Data",
+          "Experiments"
+        ],
+        "scope": "Large-scale robot foundation-policy release.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-12894",
@@ -408,14 +498,29 @@
       "companies": [
         "Tencent"
       ],
-      "publicationType": "company-paper",
-      "highlight": "围绕状态理解、动作转移与序列决策组织具身推理能力，支持物理世界 agent。",
+      "publicationType": "company-technical-report",
+      "highlight": "Organizes embodied reasoning around state understanding, action transitions, and sequential decisions for physical-world agents.",
       "companyEvidence": "https://github.com/Tencent-Hunyuan/HY-Embodied",
       "sources": [
         "https://arxiv.org/abs/2607.12894",
-        "https://github.com/Tencent-Hunyuan/HY-Embodied"
+        "https://github.com/Tencent-Hunyuan/HY-Embodied",
+        "https://arxiv.org/pdf/2607.12894"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/HY-Embodied",
+        "documentUrl": "https://arxiv.org/pdf/2607.12894",
+        "sections": [
+          "Data and Taxonomy",
+          "Model Architecture",
+          "Training",
+          "Evaluation"
+        ],
+        "scope": "Hy-Embodied-VLM 1.0 foundation-model report.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-11643",
@@ -425,32 +530,29 @@
       "companies": [
         "Xiaomi"
       ],
-      "publicationType": "company-paper",
-      "highlight": "以统一多模态世界模型合成机器人场景，强调多视角一致性、几何关系与机器人本体约束。",
+      "publicationType": "company-technical-report",
+      "highlight": "Synthesizes robot scenarios with a unified multimodal world model, emphasizing multiview consistency, geometry, and embodiment constraints.",
       "companyEvidence": "https://robotics.xiaomi.com/xiaomi-robotics-u0.html",
       "sources": [
         "https://arxiv.org/abs/2607.11643",
-        "https://robotics.xiaomi.com/xiaomi-robotics-u0.html"
+        "https://robotics.xiaomi.com/xiaomi-robotics-u0.html",
+        "https://arxiv.org/pdf/2607.11643"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2607-08877",
-      "date": "2026-07-09",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-07-09",
-      "companies": [
-        "Microsoft"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "把人类动作纠正反演成冻结生成策略的噪声监督，训练小型潜在策略快速适配并保留预训练技能。",
-      "companyEvidence": "Microsoft官方GitHub组织项目与代码。",
-      "sources": [
-        "https://arxiv.org/abs/2607.08877",
-        "https://microsoft.github.io/FlowDAgger/",
-        "https://github.com/microsoft/FlowDAgger"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-u0.html",
+        "documentUrl": "https://arxiv.org/pdf/2607.11643",
+        "sections": [
+          "Model Architecture",
+          "Dataset",
+          "Training",
+          "Experiments"
+        ],
+        "scope": "U0 world-foundation-model architecture, data, inference and synthesis evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-08639",
@@ -460,14 +562,28 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "从头进行因果视频动作预训练，使用语义动作 tokenizer、稀疏 MoE 和异步未来推理，并以最新观察重新校准。",
+      "publicationType": "company-technical-report",
+      "highlight": "Trains a causal video-action model from scratch with a semantic action tokenizer, sparse MoE, and asynchronous foresight, regrounding predictions in the latest observations.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-va-v2",
       "sources": [
         "https://arxiv.org/abs/2607.08639",
-        "https://technology.robbyant.com/lingbot-va-v2"
+        "https://technology.robbyant.com/lingbot-va-v2",
+        "https://arxiv.org/pdf/2607.08639"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-va-v2",
+        "documentUrl": "https://arxiv.org/pdf/2607.08639",
+        "sections": [
+          "Native Video-Action Model",
+          "Data Recipe",
+          "Experiments"
+        ],
+        "scope": "LingBot-VA 2.0 model, native pretraining, dataset recipe and deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-07675",
@@ -477,14 +593,28 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "采用稀疏 MoE 视频主干、机器人导向的数据筛选和物理合理性奖励，将生成预训练向具身任务靠拢。",
+      "publicationType": "company-technical-report",
+      "highlight": "Combines a sparse MoE video backbone, robot-oriented data curation, and physical-reasoning rewards to adapt generative pretraining to embodied tasks.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-video",
       "sources": [
         "https://arxiv.org/abs/2607.07675",
-        "https://technology.robbyant.com/lingbot-video"
+        "https://technology.robbyant.com/lingbot-video",
+        "https://arxiv.org/pdf/2607.07675"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-video",
+        "documentUrl": "https://arxiv.org/pdf/2607.07675",
+        "sections": [
+          "Method",
+          "Data",
+          "Infrastructure"
+        ],
+        "scope": "MoE video foundation model, data engine, training infrastructure and evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-07534",
@@ -494,14 +624,29 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "用因果预训练与蒸馏扩大交互时长和响应速度，并通过 agent 调度角色行为与环境元素。",
+      "publicationType": "company-technical-report",
+      "highlight": "Uses causal pretraining and distillation to extend interaction duration and improve responsiveness, with agents coordinating character behavior and environmental elements.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-world-v2",
       "sources": [
         "https://arxiv.org/abs/2607.07534",
-        "https://technology.robbyant.com/lingbot-world-v2"
+        "https://technology.robbyant.com/lingbot-world-v2",
+        "https://arxiv.org/pdf/2607.07534"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-world-v2",
+        "documentUrl": "https://arxiv.org/pdf/2607.07534",
+        "sections": [
+          "Data pipeline",
+          "LingBot-World-Infinity",
+          "Deployment",
+          "Results"
+        ],
+        "scope": "LingBot-World 2.0 interactive world model and serving system.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-06403",
@@ -511,14 +656,29 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "扩大到机器人与人类视频混合训练，扩展头腰底盘与灵巧手动作空间，用未来语义和深度辅助学习动态。",
+      "publicationType": "company-technical-report",
+      "highlight": "Expands robot and human-video training, adds head, waist, base, and dexterous-hand action dimensions, and uses future semantics and depth as auxiliary dynamics supervision.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-vla-v2",
       "sources": [
         "https://arxiv.org/abs/2607.06403",
-        "https://technology.robbyant.com/lingbot-vla-v2"
+        "https://technology.robbyant.com/lingbot-vla-v2",
+        "https://arxiv.org/pdf/2607.06403"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-vla-v2",
+        "documentUrl": "https://arxiv.org/pdf/2607.06403",
+        "sections": [
+          "Pre-training Dataset",
+          "Method",
+          "Experiments",
+          "Ablation Studies"
+        ],
+        "scope": "LingBot-VLA 2.0 model-family report with bimanual and mobile-manipulation evaluations.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-05247",
@@ -528,14 +688,29 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "通过自监督边界建模学习稠密空间视觉 token，使表征保留几何细节并服务深度、分割等任务。",
+      "publicationType": "company-technical-report",
+      "highlight": "Learns dense spatial visual tokens through self-supervised boundary modeling, preserving geometric detail for depth, segmentation, and related tasks.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-vision",
       "sources": [
         "https://arxiv.org/abs/2607.05247",
-        "https://technology.robbyant.com/lingbot-vision"
+        "https://technology.robbyant.com/lingbot-vision",
+        "https://arxiv.org/pdf/2607.05247"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-vision",
+        "documentUrl": "https://arxiv.org/pdf/2607.05247",
+        "sections": [
+          "Boundary-centric Masked Representation Modeling",
+          "Training Data Curation",
+          "Distributed Training and Efficiency",
+          "Results"
+        ],
+        "scope": "Vision foundation-model component, not a complete action policy.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2607-00678",
@@ -546,30 +721,27 @@
         "AMAP CV Lab"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "用中间潜在动作对齐局部视觉变化，以双层 MoT 分离底盘与机械臂控制，并通过 dream-forcing 在模型预测的视频上训练逆动力学。",
+      "highlight": "Uses intermediate latent actions to align local visual transitions, a two-level MoT to separate base and arm control, and dream-forcing to train inverse dynamics on model-predicted videos.",
       "companyEvidence": "https://github.com/amap-cvlab/ABot-Manipulation",
       "sources": [
         "https://arxiv.org/abs/2607.00678",
-        "https://github.com/amap-cvlab/ABot-Manipulation"
+        "https://github.com/amap-cvlab/ABot-Manipulation",
+        "https://arxiv.org/pdf/2607.00678"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2606-19531",
-      "date": "2026-06-17",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-06-17",
-      "companies": [
-        "Tencent Robotics X (collaboration)"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "从图像编辑主干取得当前到目标变化的 KV 特征，供流匹配动作专家使用，推理时不解码目标图像。",
-      "companyEvidence": "https://arxiv.org/html/2606.19531",
-      "sources": [
-        "https://arxiv.org/abs/2606.19531",
-        "https://arxiv.org/html/2606.19531"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/amap-cvlab/ABot-Manipulation",
+        "documentUrl": "https://arxiv.org/pdf/2607.00678",
+        "sections": [
+          "The ABot-M0.5 Model",
+          "Training Paradigm",
+          "Experiments"
+        ],
+        "scope": "ABot-M0.5 mobility-and-manipulation world-action model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2606-18112",
@@ -580,13 +752,27 @@
         "Alibaba / Qwen"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "为上层 agent 暴露任务模式、视觉历史和相机预算接口，以共享导航主干支持指令、找物与跟随。",
+      "highlight": "Exposes task modes, visual-history settings, and camera budgets to a higher-level agent, using a shared navigation backbone for instruction following, object search, and tracking.",
       "companyEvidence": "https://github.com/QwenLM/Qwen-RobotNav",
       "sources": [
         "https://arxiv.org/abs/2606.18112",
-        "https://github.com/QwenLM/Qwen-RobotNav"
+        "https://github.com/QwenLM/Qwen-RobotNav",
+        "https://arxiv.org/pdf/2606.18112"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/QwenLM/Qwen-RobotNav",
+        "documentUrl": "https://arxiv.org/pdf/2606.18112",
+        "sections": [
+          "Navigation Model",
+          "Data",
+          "Experiments"
+        ],
+        "scope": "Navigation foundation model, deployment and agentic interface.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2606-17846",
@@ -597,13 +783,28 @@
         "Alibaba / Qwen"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "对齐表示、运动和行为，将公开机器人数据与人类手部视频合成为多本体轨迹，扩大可一致学习的训练语料。",
+      "highlight": "Aligns representations, motion, and behavior, combining public robot data with human hand-video synthesis into multi-embodiment trajectories suitable for joint training.",
       "companyEvidence": "https://github.com/QwenLM/Qwen-RobotManip",
       "sources": [
         "https://arxiv.org/abs/2606.17846",
-        "https://github.com/QwenLM/Qwen-RobotManip"
+        "https://github.com/QwenLM/Qwen-RobotManip",
+        "https://arxiv.org/pdf/2606.17846"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/QwenLM/Qwen-RobotManip",
+        "documentUrl": "https://arxiv.org/pdf/2606.17846",
+        "sections": [
+          "Data Sources for Robotic Manipulation",
+          "Training",
+          "Deployment",
+          "Experiments"
+        ],
+        "scope": "Manipulation model alignment, data, architecture, training and deployment.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2606-17030",
@@ -614,13 +815,28 @@
         "Alibaba / Qwen"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "以语言作为动作接口，通过双流扩散主干耦合视觉语言语义与视频潜变量，统一多类具身未来生成。",
+      "highlight": "Uses language as an action interface and a two-stream diffusion backbone to couple vision-language semantics with video latents for embodied future generation.",
       "companyEvidence": "https://qwen.ai/blog?id=qwen-robotworld",
       "sources": [
         "https://arxiv.org/abs/2606.17030",
-        "https://qwen.ai/blog?id=qwen-robotworld"
+        "https://qwen.ai/blog?id=qwen-robotworld",
+        "https://arxiv.org/pdf/2606.17030"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://qwen.ai/blog?id=qwen-robotworld",
+        "documentUrl": "https://arxiv.org/pdf/2606.17030",
+        "sections": [
+          "Data",
+          "Model",
+          "Training",
+          "Experiments"
+        ],
+        "scope": "Language-conditioned embodied world foundation model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2606-14409",
@@ -630,14 +846,29 @@
       "companies": [
         "Tencent"
       ],
-      "publicationType": "company-paper",
-      "highlight": "把 VLA 放入包含数据采集、训练、记忆和实机部署的机器人学习流程，强调完整系统可用性。",
+      "publicationType": "company-technical-report",
+      "highlight": "Places VLA policies within a complete robot-learning workflow covering data collection, training, memory, and physical deployment.",
       "companyEvidence": "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA",
       "sources": [
         "https://arxiv.org/abs/2606.14409",
-        "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA"
+        "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA",
+        "https://arxiv.org/pdf/2606.14409"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA",
+        "documentUrl": "https://arxiv.org/pdf/2606.14409",
+        "sections": [
+          "Model Architecture",
+          "Pre-training and Supervised Fine-tuning",
+          "Reinforcement Learning Post-Training",
+          "Deployment"
+        ],
+        "scope": "Full robot-learning stack: data collection, model, training, RL post-training and execution.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2606-02800",
@@ -648,13 +879,29 @@
         "NVIDIA"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "统一文本、图像、视频、音频和动作，连接物理推理、视频生成、机器人策略及正逆动力学。",
-      "companyEvidence": "官方报告与项目均由 NVIDIA 发布。",
+      "highlight": "Unifies text, images, video, audio, and actions to connect physical reasoning, video generation, robot policies, and forward/inverse dynamics.",
+      "companyEvidence": "Both the official report and project are published by NVIDIA.",
       "sources": [
         "https://arxiv.org/abs/2606.02800",
-        "https://research.nvidia.com/labs/cosmos-lab/cosmos3/"
+        "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
+        "https://research.nvidia.com/labs/cosmos-lab/cosmos3/technical-report.pdf"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/",
+        "documentUrl": "https://research.nvidia.com/labs/cosmos-lab/cosmos3/technical-report.pdf",
+        "sections": [
+          "Model Architecture",
+          "Data",
+          "Training",
+          "Infrastructure",
+          "Results"
+        ],
+        "scope": "Cosmos 3 omnimodal foundation-model family; PDF revision dates do not replace initial submission.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2605-30280",
@@ -664,14 +911,29 @@
       "companies": [
         "Alibaba / Qwen"
       ],
-      "publicationType": "company-paper",
-      "highlight": "通过本体提示、统一动作布局和分阶段训练，将操作、导航与语言理解统一在一个通用模型中。",
+      "publicationType": "company-technical-report",
+      "highlight": "Combines embodiment prompts, a unified action layout, and staged training to integrate manipulation, navigation, and language understanding in one generalist model.",
       "companyEvidence": "https://github.com/QwenLM/Qwen-VLA",
       "sources": [
         "https://arxiv.org/abs/2605.30280",
-        "https://github.com/QwenLM/Qwen-VLA"
+        "https://github.com/QwenLM/Qwen-VLA",
+        "https://arxiv.org/pdf/2605.30280"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/QwenLM/Qwen-VLA",
+        "documentUrl": "https://arxiv.org/pdf/2605.30280",
+        "sections": [
+          "Unified Embodied Model",
+          "Large-Scale Joint Pretraining",
+          "Post-Training",
+          "Experiments"
+        ],
+        "scope": "Unified manipulation, navigation and action foundation model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2605-15178",
@@ -681,48 +943,28 @@
       "companies": [
         "NVIDIA"
       ],
-      "publicationType": "company-paper",
-      "highlight": "结合混合线性注意力、双分支相机控制和两阶段生成，以 2.6B 模型实现分钟级、720p 可控视频世界建模。",
-      "companyEvidence": "NVlabs 官方项目发布。",
+      "publicationType": "company-technical-report",
+      "highlight": "Combines hybrid linear attention, two-branch camera control, and two-stage generation in a 2.6B model for minute-scale controllable 720p world modeling.",
+      "companyEvidence": "Released through an official NVlabs project.",
       "sources": [
         "https://arxiv.org/abs/2605.15178",
-        "https://nvlabs.github.io/Sana/WM/"
+        "https://nvlabs.github.io/Sana/WM/",
+        "https://arxiv.org/pdf/2605.15178"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2605-11381",
-      "date": "2026-05-12",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-05-12",
-      "companies": [
-        "Microsoft"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "面向多机器人推理服务，把生成动作块和执行动作的异步闭环纳入调度，以降低任务端到端延迟。",
-      "companyEvidence": "Microsoft Research 官方出版页。",
-      "sources": [
-        "https://arxiv.org/abs/2605.11381",
-        "https://www.microsoft.com/en-us/research/publication/kairos-a-scalable-serving-system-for-physical-ai/"
-      ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2604-19734",
-      "date": "2026-04-21",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-04-21",
-      "companies": [
-        "XPeng Robotics"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "探索统一物理语言，将人类动作、机器人策略学习和世界建模连接起来以支持人形控制。",
-      "companyEvidence": "https://xpeng-robotics.github.io/unit/",
-      "sources": [
-        "https://arxiv.org/abs/2604.19734",
-        "https://xpeng-robotics.github.io/unit/"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://nvlabs.github.io/Sana/WM/",
+        "documentUrl": "https://arxiv.org/pdf/2605.15178",
+        "sections": [
+          "Method",
+          "Data Pipeline",
+          "Experiments"
+        ],
+        "scope": "SANA-WM foundation video model; camera-controlled generation rather than an action policy.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2604-15483",
@@ -732,15 +974,29 @@
       "companies": [
         "Physical Intelligence"
       ],
-      "publicationType": "company-paper",
-      "highlight": "利用丰富多模态上下文训练可精确引导的通用机器人模型，组合已有技能处理新任务及跨本体任务。",
-      "companyEvidence": "报告标题页公司作者及 pi.website 官方PDF。",
+      "publicationType": "company-technical-report",
+      "highlight": "Trains a steerable generalist robot model with rich multimodal context, composing existing skills for new tasks and across embodiments.",
+      "companyEvidence": "The report title page identifies the company authorship; the PDF is hosted on the official pi.website domain.",
       "sources": [
         "https://arxiv.org/abs/2604.15483",
         "https://www.pi.website/download/pi07.pdf",
-        "https://www.pi.website/pi07"
+        "https://www.pi.website/pi07",
+        "https://www.pi.website/blog/pi07"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://www.pi.website/blog/pi07",
+        "documentUrl": "https://www.pi.website/download/pi07.pdf",
+        "sections": [
+          "The pi0.7 Model and Training Recipe",
+          "Robot system details",
+          "Experimental Evaluation"
+        ],
+        "scope": "Generalist robot foundation model and full training recipe.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2604-14141",
@@ -750,14 +1006,29 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "用几何上下文变换器持续聚合视频，进行流式三维重建，为空间记忆与具身定位提供地图。",
+      "publicationType": "company-technical-report",
+      "highlight": "Uses a geometric-context Transformer to aggregate video for streaming 3D reconstruction, supporting spatial memory and embodied localization.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-map",
       "sources": [
         "https://arxiv.org/abs/2604.14141",
-        "https://technology.robbyant.com/lingbot-map"
+        "https://technology.robbyant.com/lingbot-map",
+        "https://arxiv.org/pdf/2604.14141"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-map",
+        "documentUrl": "https://arxiv.org/pdf/2604.14141",
+        "sections": [
+          "Method",
+          "Training & Inference",
+          "Evaluation Benchmark",
+          "Experiments"
+        ],
+        "scope": "Streaming geometry model and training/inference pipeline.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2604-07430",
@@ -767,49 +1038,29 @@
       "companies": [
         "Tencent"
       ],
-      "publicationType": "company-paper",
-      "highlight": "训练面向物理世界的多模态基础模型，强化空间、时间与具身推理，作为机器人 agent 的认知组件。",
+      "publicationType": "company-technical-report",
+      "highlight": "Trains multimodal foundation models for spatial, temporal, and embodied reasoning as cognitive components of physical-world agents.",
       "companyEvidence": "https://github.com/Tencent-Hunyuan/HY-Embodied",
       "sources": [
         "https://arxiv.org/abs/2604.07430",
-        "https://github.com/Tencent-Hunyuan/HY-Embodied"
+        "https://github.com/Tencent-Hunyuan/HY-Embodied",
+        "https://arxiv.org/pdf/2604.07430"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2604-23073",
-      "date": "2026-03-19",
-      "dateType": "official-report-release",
-      "firstSubmission": "2026-04-24",
-      "companies": [
-        "Physical Intelligence"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "把 VLA 内部表征压缩成 RL token，通过轻量 actor-critic 在线细化精密操作，避免完整模型在线更新。",
-      "companyEvidence": "PI官方研究页具日期和论文链接；arXiv相同标题及作者。",
-      "sources": [
-        "https://arxiv.org/abs/2604.23073",
-        "https://www.pi.website/research/rlt",
-        "https://www.pi.website/download/rlt.pdf"
-      ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "mem-2026",
-      "date": "2026-03-03",
-      "datePrecision": "day",
-      "dateType": "official-report-release",
-      "companies": [
-        "Physical Intelligence"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "用短时视频记忆与长时文本记忆组合支撑长期任务、遮挡处理及上下文策略适应。",
-      "companyEvidence": "PDF第一页明确 Physical Intelligence 及合作高校 affiliation，官方研究页面链接全文。",
-      "sources": [
-        "https://www.pi.website/download/Mem.pdf",
-        "https://www.pi.website/research/memory"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/HY-Embodied",
+        "documentUrl": "https://arxiv.org/pdf/2604.07430",
+        "sections": [
+          "Model Architecture",
+          "Pre-training",
+          "Post-training",
+          "Evaluation"
+        ],
+        "scope": "HY-Embodied 0.5 foundation-model family.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "offload-or-overload-2026",
@@ -820,13 +1071,26 @@
         "Microsoft"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "系统测量移动操作完整工作负载在机载、边缘和云GPU上的延迟、内存、耗电和网络权衡。",
-      "companyEvidence": "Microsoft出版页明确MSR-TR-2026-14和Published by Microsoft；PDF机构UC Berkeley、Microsoft Corp.。",
+      "highlight": "Measures latency, memory, power, and networking trade-offs for complete mobile-manipulation workloads across onboard, edge, and cloud GPUs.",
+      "companyEvidence": "Microsoft's publication page identifies MSR-TR-2026-14 and Microsoft as publisher; the PDF lists UC Berkeley and Microsoft affiliations.",
       "sources": [
         "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
         "https://www.microsoft.com/en-us/research/publication/offload-or-overload-a-platform-measurement-study-of-mobile-robotic-manipulation-workloads/"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "platform-report",
+        "officialUrl": "https://www.microsoft.com/en-us/research/publication/offload-or-overload-a-platform-measurement-study-of-mobile-robotic-manipulation-workloads/",
+        "documentUrl": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
+        "sections": [
+          "Experimental Setup",
+          "Workloads Under Study and Methodology",
+          "Analysis of Offloading Options"
+        ],
+        "scope": "Complete platform measurement technical report MSR-TR-2026-14, published by Microsoft in March 2026; not a new foundation model.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2602-15922",
@@ -836,15 +1100,29 @@
       "companies": [
         "NVIDIA"
       ],
-      "publicationType": "company-paper",
-      "highlight": "利用预训练视频扩散主干联合预测未来视频与机器人动作，通过世界动态先验学习零样本任务泛化。",
-      "companyEvidence": "NVIDIA GEAR 官方出版目录收录。",
+      "publicationType": "company-technical-report",
+      "highlight": "Uses a pretrained video-diffusion backbone to jointly predict future video and robot actions, transferring dynamics priors to zero-shot task generalization.",
+      "companyEvidence": "Listed in the official NVIDIA GEAR publication catalog.",
       "sources": [
         "https://arxiv.org/abs/2602.15922",
         "https://research.nvidia.com/labs/gear/publications/",
-        "https://dreamzero0.github.io/"
+        "https://dreamzero0.github.io/",
+        "https://arxiv.org/pdf/2602.15922"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://research.nvidia.com/labs/gear/publications/",
+        "documentUrl": "https://arxiv.org/pdf/2602.15922",
+        "sections": [
+          "DreamZero",
+          "Experimental Setup",
+          "Experimental Results"
+        ],
+        "scope": "DreamZero foundation policy, data, training and serving system.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2602-14979",
@@ -854,14 +1132,29 @@
       "companies": [
         "Alibaba DAMO"
       ],
-      "publicationType": "company-paper",
-      "highlight": "把第一视角理解、时空定位、物理推理和规划汇入具身基础模型，再适配导航、规划或 VLA。",
+      "publicationType": "company-technical-report",
+      "highlight": "Unifies egocentric understanding, spatiotemporal localization, physical reasoning, and planning in an embodied foundation model, then adapts it to navigation, planning, or VLA tasks.",
       "companyEvidence": "https://github.com/alibaba-damo-academy/RynnBrain",
       "sources": [
         "https://arxiv.org/abs/2602.14979",
-        "https://github.com/alibaba-damo-academy/RynnBrain"
+        "https://github.com/alibaba-damo-academy/RynnBrain",
+        "https://arxiv.org/pdf/2602.14979"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/alibaba-damo-academy/RynnBrain",
+        "documentUrl": "https://arxiv.org/pdf/2602.14979",
+        "sections": [
+          "Overview",
+          "Physics-Aware Spatio-temporal Pretraining",
+          "Post-training for Embodied Tasks",
+          "Evaluation"
+        ],
+        "scope": "RynnBrain embodied foundation-model family.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2602-12684",
@@ -871,14 +1164,29 @@
       "companies": [
         "Xiaomi"
       ],
-      "publicationType": "company-paper",
-      "highlight": "视觉语言与跨本体机器人数据共同预训练，后训练适配异步动作块，再对齐连续块的执行时刻以减少等待与抖动。",
+      "publicationType": "company-technical-report",
+      "highlight": "Jointly pretrains on vision-language and cross-embodiment robot data, adapts to asynchronous action chunks during post-training, and aligns consecutive chunks to reduce waiting and jitter.",
       "companyEvidence": "https://robotics.xiaomi.com/xiaomi-robotics-0.html",
       "sources": [
         "https://arxiv.org/abs/2602.12684",
-        "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
+        "https://robotics.xiaomi.com/xiaomi-robotics-0.html",
+        "https://arxiv.org/pdf/2602.12684"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-0.html",
+        "documentUrl": "https://arxiv.org/pdf/2602.12684",
+        "sections": [
+          "Data",
+          "Model & Training",
+          "Deployment",
+          "Experiments"
+        ],
+        "scope": "Xiaomi-Robotics-0 policy architecture, data and real-time execution.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2602-11236",
@@ -889,30 +1197,28 @@
         "AMAP CV Lab"
       ],
       "publicationType": "company-technical-report",
-      "highlight": "统一六个数据源构建UniACT；动作流形学习用DiT直接预测干净连续动作，并结合语义与几何感知。",
+      "highlight": "Unifies six data sources into UniACT; action-manifold learning uses a DiT to predict clean continuous actions while combining semantic and geometric perception.",
       "companyEvidence": "https://github.com/amap-cvlab/ABot-Manipulation",
       "sources": [
         "https://arxiv.org/abs/2602.11236",
-        "https://github.com/amap-cvlab/ABot-Manipulation"
+        "https://github.com/amap-cvlab/ABot-Manipulation",
+        "https://arxiv.org/pdf/2602.11236"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2602-07050",
-      "date": "2026-02-04",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-02-04",
-      "companies": [
-        "Meta"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "解析视频世界模型如何表示运动与物理变量，发现中层出现明显物理信息可读性转变及分布式方向编码。",
-      "companyEvidence": "第一作者官方文章明确Work done at Meta Superintelligence Labs；论文FAIR, Meta Superintelligence Labs机构。",
-      "sources": [
-        "https://arxiv.org/abs/2602.07050",
-        "https://www.soniajoseph.ai/interpreting-ph/"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/amap-cvlab/ABot-Manipulation",
+        "documentUrl": "https://arxiv.org/pdf/2602.11236",
+        "sections": [
+          "Dataset",
+          "The ABot-M0 Model",
+          "Pre-Training",
+          "Evaluation"
+        ],
+        "scope": "ABot-M0 model, data processing, training and evaluation.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2601-21998",
@@ -922,14 +1228,28 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "视频和动作通过混合变换器联合建模，闭环持续引入真实观察，并并行执行动作预测和机器人运动。",
+      "publicationType": "company-technical-report",
+      "highlight": "A mixture of Transformers jointly models video and actions, continually incorporates real observations, and overlaps action prediction with robot execution.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-va",
       "sources": [
         "https://arxiv.org/abs/2601.21998",
-        "https://technology.robbyant.com/lingbot-va"
+        "https://technology.robbyant.com/lingbot-va",
+        "https://arxiv.org/pdf/2601.21998"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-va",
+        "documentUrl": "https://arxiv.org/pdf/2601.21998",
+        "sections": [
+          "Method",
+          "Experiments",
+          "Dataset Curation and Preprocessing"
+        ],
+        "scope": "LingBot-VA joint video/action model, training and asynchronous execution.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2601-20540",
@@ -939,14 +1259,29 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "从视频生成构建可交互世界模拟器，支持连续场景生成、上下文保持与实时用户控制。",
+      "publicationType": "company-technical-report",
+      "highlight": "Builds an interactive world simulator from video generation, supporting continuous scenes, persistent context, and real-time user control.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-world",
       "sources": [
         "https://arxiv.org/abs/2601.20540",
-        "https://technology.robbyant.com/lingbot-world"
+        "https://technology.robbyant.com/lingbot-world",
+        "https://arxiv.org/pdf/2601.20540"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-world",
+        "documentUrl": "https://arxiv.org/pdf/2601.20540",
+        "sections": [
+          "Data Engine",
+          "LingBot-World",
+          "Evaluation",
+          "Applications"
+        ],
+        "scope": "Interactive world-model family, data engine and training stages.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2601-18692",
@@ -956,14 +1291,28 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "用约两万小时、多种双臂配置的真实数据预训练通用策略，并配套面向适配效率的训练框架。",
+      "publicationType": "company-technical-report",
+      "highlight": "Pretrains a generalist policy on roughly 20,000 hours of real data from multiple bimanual configurations, with a training framework designed for efficient adaptation.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-vla",
       "sources": [
         "https://arxiv.org/abs/2601.18692",
-        "https://technology.robbyant.com/lingbot-vla"
+        "https://technology.robbyant.com/lingbot-vla",
+        "https://arxiv.org/pdf/2601.18692"
       ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-vla",
+        "documentUrl": "https://arxiv.org/pdf/2601.18692",
+        "sections": [
+          "Pre-training Dataset",
+          "Model Training",
+          "Experiments"
+        ],
+        "scope": "LingBot-VLA foundation model, data, training efficiency and robot evaluations.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     },
     {
       "paperId": "2601-17895",
@@ -973,49 +1322,29 @@
       "companies": [
         "Ant Group / Robbyant"
       ],
-      "publicationType": "company-paper",
-      "highlight": "把深度传感器缺失与误差建模为掩码，用 RGB 上下文补全深度，并建立真实和仿真 RGB-D 数据流程。",
+      "publicationType": "company-technical-report",
+      "highlight": "Treats depth-sensor gaps and errors as masked signals, using RGB context for depth completion and a real/simulated RGB-D data pipeline.",
       "companyEvidence": "https://technology.robbyant.com/lingbot-depth",
       "sources": [
         "https://arxiv.org/abs/2601.17895",
-        "https://technology.robbyant.com/lingbot-depth"
+        "https://technology.robbyant.com/lingbot-depth",
+        "https://arxiv.org/pdf/2601.17895"
       ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2601-16163",
-      "date": "2026-01-22",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-01-22",
-      "companies": [
-        "NVIDIA"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "单阶段微调预训练视频模型，把动作、未来观测和值函数表示为潜在帧，实现控制与规划。",
-      "companyEvidence": "NVIDIA 官方 Cosmos 实验室项目与 NVlabs 代码仓库。",
-      "sources": [
-        "https://arxiv.org/abs/2601.16163",
-        "https://research.nvidia.com/labs/dir/cosmos-policy/",
-        "https://github.com/NVlabs/cosmos-policy"
-      ],
-      "verifiedAt": "2026-12-07"
-    },
-    {
-      "paperId": "2601-03782",
-      "date": "2026-01-07",
-      "dateType": "arxiv-first-submission",
-      "firstSubmission": "2026-01-07",
-      "companies": [
-        "NVIDIA"
-      ],
-      "publicationType": "company-paper",
-      "highlight": "把机器人动作和环境变化统一为三维点流，从 RGB-D 观测预测动作引起的三维位移，用于跨机器人世界建模与 MPC。",
-      "companyEvidence": "官方项目作者机构明确标注 NVIDIA，第一作者部分工作在 NVIDIA 完成。",
-      "sources": [
-        "https://arxiv.org/abs/2601.03782",
-        "https://point-world.github.io/"
-      ],
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-07",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://technology.robbyant.com/lingbot-depth",
+        "documentUrl": "https://arxiv.org/pdf/2601.17895",
+        "sections": [
+          "Masked Depth Modeling",
+          "Data Curation Pipelines",
+          "Experiments",
+          "Extensions and Applications"
+        ],
+        "scope": "Depth foundation-model component for sensor completion and spatial perception.",
+        "checkedAt": "2026-12-07",
+        "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
     }
   ],
   "exclusions": [
@@ -1026,7 +1355,7 @@
       "date": "2025-05-28",
       "project": "https://www.pi.website/research/knowledge_insulation",
       "paper": "https://www.pi.website/download/pi05_KI.pdf",
-      "reason": "2025首发，适合历史技术目录，不进入2026新论文News。"
+      "reason": "First released in 2025; suitable for the historical catalog, but excluded from 2026 first-release News."
     },
     {
       "name": "Cosmos Predict2.5 / Transfer2.5",
@@ -1035,122 +1364,231 @@
       "date": "2025-10-28",
       "latestRevision": "2026-02-24",
       "paper": "https://arxiv.org/abs/2511.00062",
-      "reason": "v2版权/报告封面为2026，但arXiv v1为2025；不能当2026新报告。"
+      "reason": "The v2 copyright or report cover says 2026, but arXiv v1 is from 2025; it is not a new 2026 report."
     },
     {
       "name": "SONIC",
       "arxivId": "2511.07820",
       "paper": "https://arxiv.org/abs/2511.07820",
-      "reason": "2026 Science Robotics为发表时间，首版arXiv2025；不进入2026新论文News。"
+      "reason": "The 2026 Science Robotics date is the publication date; the initial arXiv version is from 2025, so it is excluded from 2026 first-release News."
     },
     {
       "name": "GR00T N1",
       "arxivId": "2503.14734",
       "paper": "https://arxiv.org/abs/2503.14734",
-      "reason": "2025首发；2026 CoRL或网站年份不改变首发日。"
+      "reason": "First released in 2025; a 2026 CoRL or website date does not change the initial release date."
     },
     {
       "name": "HiRobot",
       "project": "https://www.pi.website/research/hirobot",
       "date": "2025-02-26",
-      "reason": "PI官方研究页日期2025，不进入2026 News。"
+      "reason": "PI's official research page is dated 2025; excluded from 2026 News."
     },
     {
       "name": "PI human_to_robot",
       "project": "https://www.pi.website/research/human_to_robot",
       "date": "2025-12-16",
-      "reason": "PI官方研究页日期2025，不进入2026 News。"
+      "reason": "PI's official research page is dated 2025; excluded from 2026 News."
+    },
+    {
+      "paperId": "2611-39194",
+      "name": "ATLAS",
+      "paper": "https://arxiv.org/abs/2611.39194",
+      "reason": "Academic collaboration on an agentic harness; no institutional NVIDIA model/platform release established.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2611-33390",
+      "name": "RoboARC",
+      "paper": "https://arxiv.org/abs/2611.33390",
+      "reason": "Physical-puzzle benchmark and model evaluation, not a company model/system release report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2610-03391",
+      "name": "NAVA-WAM",
+      "paper": "https://arxiv.org/abs/2610.03391",
+      "reason": "Native action-prior method paper; affiliation alone does not establish an institutional report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2610-02508",
+      "name": "ProWAM",
+      "paper": "https://arxiv.org/abs/2610.02508",
+      "reason": "Progressive visual-planning method and university/industry collaboration; no institutional model release established.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2609-27308",
+      "name": "EmbodiedSWE",
+      "paper": "https://arxiv.org/abs/2609.27308",
+      "reason": "Coding-agent benchmark and method study, not a ByteDance foundation-model/system release report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2609-21449",
+      "name": "ME-Dex-1.0",
+      "paper": "https://arxiv.org/abs/2609.21449",
+      "reason": "Corporate manuscript authorship and a complete ME-Dex report are known, but a separate official company release has not been verified. Keep catalog-only pending institutional release evidence.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2607-27180",
+      "name": "HumanCLAW",
+      "paper": "https://arxiv.org/abs/2607.27180",
+      "reason": "Human-body interface and benchmark paper, not a Meta model-family technical report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2607-15275",
+      "name": "RoboTTT",
+      "paper": "https://arxiv.org/abs/2607.15275",
+      "reason": "Context-scaling/test-time-training method study, not a foundation-model release report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2607-08877",
+      "name": "FlowDAgger",
+      "paper": "https://arxiv.org/abs/2607.08877",
+      "reason": "Human-in-the-loop adaptation method for existing policies, not a company model-family release report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2606-19531",
+      "name": "ImageWAM",
+      "paper": "https://arxiv.org/abs/2606.19531",
+      "reason": "Image-editing WAM method study; Tencent collaboration alone does not establish an institutional report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2605-11381",
+      "name": "Kairos",
+      "paper": "https://arxiv.org/abs/2605.11381",
+      "reason": "Systems research paper in the official publication catalog; no institutional platform release or MSR technical-report designation established.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2604-19734",
+      "name": "UniT",
+      "paper": "https://arxiv.org/abs/2604.19734",
+      "reason": "Latent representation/tokenizer method and variants; a full institutional release report was not established.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2604-23073",
+      "name": "RLT",
+      "paper": "https://arxiv.org/abs/2604.23073",
+      "reason": "RL-token adaptation method for existing VLAs, not a foundation-model release report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "mem-2026",
+      "name": "MEM",
+      "paper": "https://www.pi.website/download/Mem.pdf",
+      "reason": "Complete memory-method paper integrated into pi0.6, not a pi model-family release report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2602-07050",
+      "name": "Interpreting Physics",
+      "paper": "https://arxiv.org/abs/2602.07050",
+      "reason": "Interpretability/probing study of existing video encoders, not a Meta foundation-model technical report.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2601-16163",
+      "name": "Cosmos Policy",
+      "paper": "https://arxiv.org/abs/2601.16163",
+      "reason": "Control/planning fine-tuning method built on Cosmos-Predict2; distinct from complete Cosmos foundation-model release reports.",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "paperId": "2601-03782",
+      "name": "PointWorld",
+      "paper": "https://arxiv.org/abs/2601.03782",
+      "reason": "Academic/industry 3D world-model method study; partial company affiliation is insufficient release evidence.",
+      "checkedAt": "2026-12-07"
     }
   ],
   "coverage": [
     {
       "company": "NVIDIA",
-      "status": "verified",
+      "status": "verified-reports",
       "names": [
-        "PointWorld",
-        "Cosmos Policy",
-        "DreamZero",
-        "SANA-WM",
-        "Cosmos 3",
-        "RoboTTT",
+        "GR00T 2",
         "Cosmos Simulation",
-        "GR00T 2"
+        "Cosmos 3",
+        "SANA-WM",
+        "DreamZero"
       ],
       "pending": [
-        "GR00T1.7找到官方博客/模型发布但未核实独立正式论文；不凭发布消息纳入News。"
+        "An official GR00T 1.7 blog and model release were found, but no independent formal paper was verified; a release announcement alone does not qualify for News."
       ]
     },
     {
       "company": "Google DeepMind",
-      "status": "verified",
+      "status": "verified-reports",
       "names": [
         "Gemini Robotics 2 Safety"
       ],
       "pending": [
-        "Gemini Robotics ER1.6和2.5找到官方发布页，但未核实完整研究论文/正式技术报告；不把发布博客/模型卡冒充报告。"
+        "Official release pages for Gemini Robotics ER 1.6 and 2.5 were found, but no complete research paper or formal technical report was verified. Release blogs and model cards are not treated as reports."
       ]
     },
     {
       "company": "Physical Intelligence",
-      "status": "verified",
+      "status": "verified-reports",
       "names": [
-        "MEM",
-        "RLT",
         "π0.7"
       ],
       "pending": [
-        "π-Knowledge已判定2025；其它发布日期不明博客未直接列为报告。"
+        "Knowledge Insulation was confirmed as a 2025 release; other blogs with uncertain publication dates were not directly classified as reports."
       ]
     },
     {
       "company": "Microsoft",
-      "status": "verified",
+      "status": "verified-reports",
       "names": [
-        "Offload or Overload",
-        "Kairos",
-        "FlowDAgger",
-        "RoboARC",
-        "CogACT2"
+        "CogACT2",
+        "Offload or Overload"
       ],
       "pending": [
-        "Rho-alpha只有发布消息未找到核实的正式论文；MolmoB0T合作归属、RoboTeam/RAPID/SEAR候选未在本轮完成主源核验，暂不纳入。"
+        "Only a release announcement was found for Rho-alpha. MolmoB0T collaboration attribution and the RoboTeam, RAPID, and SEAR candidates were not fully verified against primary sources in this pass and remain excluded."
       ]
     },
     {
       "company": "Meta",
-      "status": "verified",
-      "names": [
-        "Interpreting Physics",
-        "HumanCLAW",
-        "ProWAM",
-        "NAVA-WAM"
-      ],
+      "status": "no-verified-report-under-current-standard",
+      "names": [],
       "pending": [
-        "未因LeCun姓名或使用V-JEPA自动把LeWorldModel归属Meta。"
+        "LeWorldModel was not attributed to Meta solely because of LeCun's name or its use of V-JEPA."
       ]
     },
     {
       "company": "Amazon",
-      "status": "verified",
+      "status": "verified-reports",
       "names": [
         "FAR-1"
       ],
       "pending": [
-        "DeepFleet是2025发布，收购与产品新闻不计技术报告。"
+        "DeepFleet was released in 2025; acquisitions and product announcements are not technical reports."
       ]
     },
     {
       "company": "Figure",
-      "status": "no-verified-report",
+      "status": "no-verified-report-under-current-standard",
       "sources": [
         "https://www.figure.ai/news/helix-02"
       ],
-      "notes": "已检索Helix02官方发布与论文/PDF入口；未核实2026正式报告正文。官方博客不列为论文。"
+      "notes": "Searched official Helix 02 announcements and paper/PDF links, but did not verify a complete formal 2026 report. The official blog is not listed as a paper.",
+      "names": []
     },
     {
       "company": "Tesla",
-      "status": "no-verified-report",
-      "notes": "检索Tesla/Optimus 2026 arXiv/论文/技术报告，仅得到产品、财报、演示相关新闻；无已核实2026具身论文或正式技术报告。"
+      "status": "no-verified-report-under-current-standard",
+      "notes": "Searches for Tesla/Optimus 2026 papers, arXiv records, and technical reports returned product, earnings, and demonstration news; no qualifying 2026 embodied paper or formal report was verified.",
+      "names": []
     }
-  ]
+  ],
+  "inclusionStandard": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify."
 }

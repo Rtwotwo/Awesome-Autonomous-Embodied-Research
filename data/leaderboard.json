@@ -53,7 +53,7 @@
         "successRate": 24.33
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -75,8 +75,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2610-18867",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -110,8 +110,9 @@
         "successRate": 31.33
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2610.18867"
   },
   {
     "id": "robodojo:sim:WALL-OSS-1.0-lite",
@@ -175,7 +176,7 @@
         "successRate": 30.44
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -240,7 +241,7 @@
         "successRate": 12.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -297,7 +298,7 @@
         "successRate": 5.56
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -362,7 +363,7 @@
         "successRate": 16.78
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -427,7 +428,7 @@
         "successRate": 22.67
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -492,7 +493,7 @@
         "successRate": 17.33
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -557,7 +558,7 @@
         "successRate": 11.67
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -622,7 +623,7 @@
         "successRate": 11.78
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -731,7 +732,7 @@
         "successRate": 5.11
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -796,7 +797,7 @@
         "successRate": 5
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -853,7 +854,7 @@
         "successRate": 28.33
       }
     },
-    "notes": " Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -918,7 +919,7 @@
         "successRate": 4
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -983,7 +984,7 @@
         "successRate": 7.89
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1048,7 +1049,7 @@
         "successRate": 4.22
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1113,7 +1114,7 @@
         "successRate": 6
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1178,7 +1179,7 @@
         "successRate": 1.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1243,7 +1244,7 @@
         "successRate": 4.11
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1352,7 +1353,7 @@
         "successRate": 4.78
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1417,7 +1418,7 @@
         "successRate": 0.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1482,7 +1483,7 @@
         "successRate": 0.22
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1547,7 +1548,7 @@
         "successRate": 2.44
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1612,7 +1613,7 @@
         "successRate": 0.78
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1677,7 +1678,7 @@
         "successRate": 3.78
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1742,7 +1743,7 @@
         "successRate": 1.44
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1851,7 +1852,7 @@
         "successRate": 1.89
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1916,7 +1917,7 @@
         "successRate": 1.67
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -1981,7 +1982,7 @@
         "successRate": 0.89
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2046,7 +2047,7 @@
         "successRate": 1.33
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2155,7 +2156,7 @@
         "successRate": 2
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2220,7 +2221,7 @@
         "successRate": 1
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2285,7 +2286,7 @@
         "successRate": 0.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2350,7 +2351,7 @@
         "successRate": 1.33
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2415,7 +2416,7 @@
         "successRate": 0.33
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2524,7 +2525,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2633,7 +2634,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2655,8 +2656,8 @@
     "officialRank": 43,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2509-00576",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -2698,8 +2699,9 @@
         "successRate": 0.11
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
-    "sourceReported": true
+    "notes": "Score measures task progress; SR measures complete-task success.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2509.00576"
   },
   {
     "id": "robodojo:realworld:GalaxeaVLA (G0)",
@@ -2720,8 +2722,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=realworld",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2509-00576",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -2743,7 +2745,8 @@
     },
     "generalizationSplits": null,
     "notes": "",
-    "sourceReported": true
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2509.00576"
   },
   {
     "id": "robodojo:sim:LingBot-VLA",
@@ -2807,7 +2810,7 @@
         "successRate": 1
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2872,7 +2875,7 @@
         "successRate": 0.44
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -2937,7 +2940,7 @@
         "successRate": 0.33
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3002,7 +3005,7 @@
         "successRate": 1.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3067,7 +3070,7 @@
         "successRate": 0.11
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3132,7 +3135,7 @@
         "successRate": 0.22
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3233,7 +3236,7 @@
         "successRate": 1.67
       }
     },
-    "notes": " Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -3298,7 +3301,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3407,7 +3410,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3516,7 +3519,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3581,7 +3584,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3638,7 +3641,7 @@
         "successRate": 0
       }
     },
-    "notes": " Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -3703,7 +3706,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3768,7 +3771,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3833,7 +3836,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3898,7 +3901,7 @@
         "successRate": 0.22
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -3920,8 +3923,8 @@
     "officialRank": 58,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2602-14974",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -3963,8 +3966,9 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
-    "sourceReported": true
+    "notes": "Score measures task progress; SR measures complete-task success.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2602.14974"
   },
   {
     "id": "robodojo:realworld:DM0",
@@ -3985,8 +3989,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=realworld",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2602-14974",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -4008,7 +4012,8 @@
     },
     "generalizationSplits": null,
     "notes": "",
-    "sourceReported": true
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2602.14974"
   },
   {
     "id": "robodojo:sim:Dexora-1B",
@@ -4072,7 +4077,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4137,7 +4142,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4202,7 +4207,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4311,7 +4316,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4376,7 +4381,7 @@
         "successRate": 0
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4433,7 +4438,7 @@
         "successRate": 31.33
       }
     },
-    "notes": " Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -4455,8 +4460,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2610-23479",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -4490,8 +4495,9 @@
         "successRate": 31
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2610.23479v2"
   },
   {
     "id": "robodojo:sim:EWAM",
@@ -4555,7 +4561,7 @@
         "successRate": 2.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4577,8 +4583,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2610-01939",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -4612,8 +4618,9 @@
         "successRate": 41
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2610.01939"
   },
   {
     "id": "robodojo:sim:HWM-0 Preview",
@@ -4677,7 +4684,7 @@
         "successRate": 11.78
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4734,7 +4741,7 @@
         "successRate": 58.67
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -4756,8 +4763,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2611-34750",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -4791,8 +4798,9 @@
         "successRate": 64.36
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2611.34750"
   },
   {
     "id": "robodojo:sim:Agent-as-Policy",
@@ -4813,8 +4821,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2609-12541",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -4848,8 +4856,9 @@
         "successRate": 54.67
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2609.12541"
   },
   {
     "id": "robodojo:sim:Era0-Preview",
@@ -4913,7 +4922,7 @@
         "successRate": 29.22
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -4970,7 +4979,7 @@
         "successRate": 46.67
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -5027,7 +5036,7 @@
         "successRate": 26
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -5092,7 +5101,7 @@
         "successRate": 10.67
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -5157,7 +5166,7 @@
         "successRate": 3.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -5222,7 +5231,7 @@
         "successRate": 22.67
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -5279,7 +5288,7 @@
         "successRate": 69.67
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -5344,7 +5353,7 @@
         "successRate": 32.56
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -5366,8 +5375,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2610-23479",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -5401,8 +5410,9 @@
         "successRate": 79.33
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2610.23479v3"
   },
   {
     "id": "robodojo:sim:Era0",
@@ -5466,7 +5476,7 @@
         "successRate": 36
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -5488,8 +5498,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2612-07080",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -5523,8 +5533,9 @@
         "successRate": 57.67
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2612.07080"
   },
   {
     "id": "robodojo:sim:ME_Brain_RSI",
@@ -5580,7 +5591,7 @@
         "successRate": 56.33
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
     "sourceReported": true
   },
   {
@@ -5645,7 +5656,7 @@
         "successRate": 0.11
       }
     },
-    "notes": " Score 是任务进度，SR 是完整任务成功率。",
+    "notes": "Score measures task progress; SR measures complete-task success.",
     "sourceReported": true
   },
   {
@@ -5667,8 +5678,8 @@
     "officialRank": null,
     "status": "official-snapshot",
     "evidence": "https://robodojo-benchmark.com/leaderboard?bench=sim",
-    "paperId": null,
-    "paperRelation": "unresolved",
+    "paperId": "2611-06768",
+    "paperRelation": "exact_model_report",
     "sourceData": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
     "details": {
       "average": {
@@ -5702,8 +5713,9 @@
         "successRate": 52.33
       }
     },
-    "notes": "官方标星：有额外程序、信息或任务经验等协议例外，详见原榜审计。 Agent 的均值不包含 Open；普通策略的总体均值包含 Open。",
-    "sourceReported": true
+    "notes": "Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+    "sourceReported": true,
+    "paper": "https://arxiv.org/abs/2611.06768"
   },
   {
     "id": "robodojo:realworld:SLA-Preview",
@@ -5820,7 +5832,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "预训练量不与其他模型等同；官方榜单不是零样本结果。",
+    "notes": "Pretraining budgets differ across models; official-board results are not zero-shot evaluations.",
     "sourceReported": true
   },
   {
@@ -5850,7 +5862,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "2025年首发；不作为2026新论文。",
+    "notes": "First released in 2025; not classified as a new 2026 paper.",
     "sourceReported": true
   },
   {
@@ -5880,7 +5892,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "论文原始RoboTwin分数和当前Clean50榜单不应互换；深度预测并不等于实测深度输入。",
+    "notes": "The paper's original RoboTwin results and the current Clean50 board are not interchangeable. Predicting depth does not imply measured depth input.",
     "sourceReported": true
   },
   {
@@ -5910,7 +5922,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "2025年首发；跨本体能力不能仅由单一Aloha榜单证明。",
+    "notes": "First released in 2025; a single ALOHA benchmark cannot establish cross-embodiment capability by itself.",
     "sourceReported": true
   },
   {
@@ -5940,7 +5952,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "实时速度依赖硬件与部署协议；榜单只评成功率。",
+    "notes": "Runtime depends on hardware and deployment settings; this board evaluates success rate only.",
     "sourceReported": true
   },
   {
@@ -5970,7 +5982,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "RoboTwin-MeM记忆任务和普通50任务榜单不同。",
+    "notes": "RoboTwin-MeM memory tasks differ from the standard 50-task benchmark.",
     "sourceReported": true
   },
   {
@@ -6000,7 +6012,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "论文92.8%不是本榜Clean50协议结果；当前clean64.32/random3.2呈大幅外观泛化落差。",
+    "notes": "The paper's 92.8% is not a result under this board's Clean50 protocol. The current 64.32% clean / 3.2% randomized result shows a large appearance-generalization gap.",
     "sourceReported": true
   },
   {
@@ -6030,7 +6042,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "本榜clean77.76/random1.92，干净场景强不代表随机外观鲁棒；190ms来自论文条件。",
+    "notes": "This board reports 77.76% clean / 1.92% randomized. Strong clean-scene performance does not establish robustness to randomized appearance; 190 ms refers to the paper's setup.",
     "sourceReported": true
   },
   {
@@ -6060,7 +6072,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "首发2025；training-only深度/几何监督不能标为推理depth=true。",
+    "notes": "First released in 2025. Training-only depth/geometric supervision must not be labeled as measured depth input at inference.",
     "sourceReported": true
   },
   {
@@ -6090,7 +6102,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "技术报告描述框架；榜单未明确OFT/GR00T/pi分支，不能按某个分支解释全部成绩。",
+    "notes": "The technical report describes a framework. The board does not identify the OFT, GR00T, or pi branch, so one branch cannot explain every reported result.",
     "sourceReported": true
   },
   {
@@ -6120,7 +6132,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "ABot-M0和后续M0.5应分别记载；当前模型非M0.5。",
+    "notes": "ABot-M0 and the subsequent M0.5 must be recorded separately; this row is not M0.5.",
     "sourceReported": true
   },
   {
@@ -6150,7 +6162,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "榜单没有G0/G0.5版本标识；当前upstream已更新到G0.5，不能反推旧榜单checkpoint。",
+    "notes": "The board does not identify G0 versus G0.5. The upstream project now uses G0.5, which does not establish the identity of an older board checkpoint.",
     "sourceReported": true
   },
   {
@@ -6180,7 +6192,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "不可误用同名自动驾驶论文2608.10107；本方法是训练对齐策略。",
+    "notes": "Do not confuse this work with the similarly named autonomous-driving paper 2608.10107. This method uses alignment during training.",
     "sourceReported": true
   },
   {
@@ -6210,7 +6222,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "未定位到与此精确模型名对应的公开论文或官方报告。",
+    "notes": "No public paper or official report matching this exact model name was located.",
     "sourceReported": true
   },
   {
@@ -6240,7 +6252,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "模型预训练和当前榜单后训练要区分；论文首发晚于榜单首次挂分。",
+    "notes": "Distinguish model pretraining from board-specific post-training. The paper's first release is later than the initial board entry.",
     "sourceReported": true
   },
   {
@@ -6270,7 +6282,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "Clean50训练额外收集触觉回放；榜单推理无实测触觉，置零并保留sensor mask。upstream新AE/VAE80.4/82.5不能覆盖官方78.85。",
+    "notes": "Clean50 training includes additional tactile replay. Board inference has no measured tactile input: values are zeroed while retaining the sensor mask. New upstream AE/VAE results of 80.4/82.5 must not overwrite the official 78.85.",
     "sourceReported": true
   },
   {
@@ -6300,7 +6312,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "自动模式和交互式视觉目标模式需单独比较；此模型维护有版本更新。",
+    "notes": "Autonomous and interactive visual-goal modes require separate comparisons; this model has version updates.",
     "sourceReported": true
   },
   {
@@ -6330,7 +6342,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "adapter明示technical report forthcoming，arxiv尚未公开；board PatchWAM与Lite checkpoint对应待核验。",
+    "notes": "The adapter originally marked the technical report as forthcoming and arXiv as unavailable. The correspondence between the board's PatchWAM and the Lite checkpoint still needs verification.",
     "sourceReported": true
   },
   {
@@ -6360,7 +6372,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "少步优势不能等同于任意平台延迟优势；本榜随机场景仍明显弱于干净场景。",
+    "notes": "Fewer inference steps do not guarantee the same latency benefit on every platform. Randomized-scene performance remains substantially below clean-scene performance on this board.",
     "sourceReported": true
   },
   {
@@ -6390,7 +6402,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "真实实验为有限组合/上下文任务；不能从目标图像条件模型推断开放式语言任务通用成功。",
+    "notes": "Real-world experiments cover a limited set of compositional and in-context tasks. A goal-image-conditioned model does not establish general success on open-ended language tasks.",
     "sourceReported": true
   },
   {
@@ -6420,7 +6432,7 @@
       "depth": false,
       "setting": "sft"
     },
-    "notes": "当前榜单为每任务单独SFT checkpoint，应与cotrain分开。",
+    "notes": "This board row uses a separately fine-tuned checkpoint for each task and must be separated from cotrain results.",
     "sourceReported": true
   },
   {
@@ -6450,7 +6462,7 @@
       "depth": false,
       "setting": "sft"
     },
-    "notes": "首发2024；2026修订不能自动当作2026新模型。榜单是每任务独立SFT。",
+    "notes": "First released in 2024; a 2026 revision does not make it a new 2026 model. This board uses task-specific SFT.",
     "sourceReported": true
   },
   {
@@ -6480,7 +6492,7 @@
       "depth": false,
       "setting": "sft"
     },
-    "notes": "2023基线；本榜每任务独立训练，与多任务基础模型协议分开。",
+    "notes": "A 2023 baseline trained separately for each task on this board; separate it from multitask foundation-model protocols.",
     "sourceReported": true
   },
   {
@@ -6510,7 +6522,7 @@
       "depth": false,
       "setting": "sft"
     },
-    "notes": "2023基线；本榜每任务独立训练。",
+    "notes": "A 2023 baseline trained separately for each task on this board.",
     "sourceReported": true
   },
   {
@@ -6540,7 +6552,7 @@
       "depth": true,
       "setting": "sft"
     },
-    "notes": "本榜depth=true且每任务SFT，不能和纯RGB cotrain混排名。",
+    "notes": "This row uses measured depth and task-specific SFT; it must not share a ranking with RGB-only cotrain policies.",
     "sourceReported": true
   },
   {
@@ -6570,7 +6582,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "已找到11月13日CloudRobo-WM正式PDF，但Preview与最终报告版本对应尚不明确，保持单独条目。",
+    "notes": "A formal CloudRobo-WM PDF with November 13 in its filename was found, but its correspondence to the Preview checkpoint remains uncertain; the entries stay separate.",
     "sourceReported": true
   },
   {
@@ -6600,7 +6612,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "约39k有效小时用于表示学习，WAM预训练使用机器人子集；每个benchmark分别后训练。",
+    "notes": "Approximately 39K effective hours are used for representation learning; WAM pretraining uses the robot subset, with separate post-training for each benchmark.",
     "sourceReported": true
   },
   {
@@ -6630,7 +6642,7 @@
       "depth": true,
       "setting": "cotrain"
     },
-    "notes": "本榜需要实测深度；不要将初始RGB的摘要描述误解为完全RGB-only。",
+    "notes": "This board configuration requires measured depth. The abstract's description of initial RGB observations does not establish an RGB-only input protocol.",
     "sourceReported": true
   },
   {
@@ -6660,7 +6672,7 @@
       "depth": true,
       "setting": "cotrain"
     },
-    "notes": "15B和额外视频预训练不同于标准PrismWAM；两者都depth=true，须保留星号定义。",
+    "notes": "The 15B model and additional video pretraining differ from standard PrismWAM. Both use measured depth; preserve the meaning of the asterisk.",
     "sourceReported": true
   },
   {
@@ -6690,7 +6702,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "adapter明示arxiv not available；20k缓存帧锚点是派生监督、非额外示范；不能视作独立公开论文。",
+    "notes": "The adapter states that arXiv is unavailable. Its 20K cached frame anchors are derived supervision, not additional demonstrations; this is not an independently verified public paper.",
     "sourceReported": true
   },
   {
@@ -6720,7 +6732,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "adapter只给GE-Act2.0 method reference（2609.05588），没有证据表明它就是GO-3 Nano Preview正式技术报告。",
+    "notes": "The adapter cites GE-Act 2.0 (2609.05588) only as a method reference; no evidence establishes it as the formal report for GO-3 Nano Preview.",
     "sourceReported": true
   },
   {
@@ -6750,7 +6762,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "depth-wise意指网络层深度，不是深度传感输入；预训练机器人/人类视频两种regime要区分。",
+    "notes": "Depth-wise refers to network depth, not depth-sensor input. Distinguish the robot-data and human-video pretraining regimes.",
     "sourceReported": true
   },
   {
@@ -6780,7 +6792,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "是一种可搭载多个WAM的训练框架；本榜adapter以InternW0-Delta为骨干，不能将所有骨干结果混用。",
+    "notes": "A training framework applicable to multiple WAMs. This board's adapter uses InternW0-Delta as its backbone; results from different backbones are not interchangeable.",
     "sourceReported": true
   },
   {
@@ -6810,7 +6822,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "辅助几何模块仅用于训练，推理沿用原VLA；不是实测深度输入模型。",
+    "notes": "Auxiliary geometric modules are used only in training; inference retains the original VLA and does not require measured depth input.",
     "sourceReported": true
   },
   {
@@ -6840,7 +6852,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "检索到正式报告仅Awomo-0.5，不能将0.5的报告或分数冒充0.6；精确0.6报告待核验。",
+    "notes": "Only the formal Awomo-0.5 report was located. Its report or results must not be presented as Awomo-0.6; the exact 0.6 report remains unverified.",
     "sourceReported": true
   },
   {
@@ -6870,7 +6882,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "找到正式PDF，但尚未全文核验机构/方法；官方榜单ID为CloudRobo_WM_1_2，应与Preview区分。",
+    "notes": "A formal PDF was found, but affiliation and method had not yet been checked in full. The official board ID is CloudRobo_WM_1_2, distinct from Preview.",
     "sourceReported": true
   },
   {
@@ -6900,7 +6912,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "榜单版本推理用GPT Image2.5外部目标图像及任务级agent参考标注；paper92.70/84.60与board92.66/86.50不是同一记录。 Visual steering: uses externally generated goal images from GPT Image 2.5 at inference. The published generation procedure includes task-specific agent-generated reference annotations.",
+    "notes": "The board configuration uses external goal images from GPT Image 2.5 at inference and task-specific agent-generated reference annotations. The paper's 92.70/84.60 and the board's 92.66/86.50 are separate records.",
     "sourceReported": true
   },
   {
@@ -6930,7 +6942,7 @@
       "depth": true,
       "setting": "cotrain"
     },
-    "notes": "榜单对应DMD91.42/83.16；teacher90.66/80.30不可混用。所谓自改进是固定权重下改编排层；保留榜单depth=true。",
+    "notes": "The board uses the DMD variant at 91.42/83.16; do not substitute the teacher's 90.66/80.30. Self-improvement edits orchestration while weights remain fixed. Preserve the board's measured-depth setting.",
     "sourceReported": true
   },
   {
@@ -6960,7 +6972,7 @@
       "depth": false,
       "setting": "cotrain"
     },
-    "notes": "提交者报告；2500条 clean 示范中排除31条，保留50条验证，使用2419条训练；RoboTwin指定commit与cuRobo补丁下，每任务按种子顺序取100个有效episode。尚未核实精确版本正式论文。",
+    "notes": "Submitter-reported: of 2,500 clean demonstrations, 31 were excluded, 50 held out for validation, and 2,419 used for training. Evaluation uses a specified RoboTwin commit and cuRobo patch, taking the first 100 valid episodes per task in seed order. The exact version's formal paper remains unverified.",
     "sourceReported": true
   },
   {
@@ -6970,8 +6982,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · LaRA-VLA",
+    "protocol": "Generated multimodal reasoning annotations; four suites, ten tasks per suite and 50 rollouts per task. This is not action-only supervision.",
     "split": "spatial / goal / object / long",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -6979,8 +6991,8 @@
     "score": 97.9,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2602.01166v3",
     "paperId": "2602-01166",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -6990,8 +7002,30 @@
       "object": 99.8,
       "long": 96.6
     },
-    "notes": "使用论文定义的 LIBERO-LaRA 数据，不能默认为与基础 LIBERO 配方完全相同。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Generated multimodal reasoning annotations; four suites, ten tasks per suite and 50 rollouts per task. This is not action-only supervision.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 97.9,
+      "details": {
+        "spatial": 96.4,
+        "goal": 98.6,
+        "object": 99.8,
+        "long": 96.6
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2602.01166v3",
+      "location": "Table 2; Section 4.1",
+      "score": 97.9,
+      "details": {
+        "spatial": 96.4,
+        "goal": 98.6,
+        "object": 99.8,
+        "long": 96.6
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:realtime-vla-flash-pi0",
@@ -7000,8 +7034,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · FLASH + Triton-π0",
+    "protocol": "FLASH+Triton-pi0 configuration, not FLASH alone; the table reports 19.1 ms average latency and 3.04x speedup. This is an inference-system configuration.",
     "split": "spatial / object / goal / long",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7009,8 +7043,8 @@
     "score": 93.8,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2605.13778",
     "paperId": "2605-13778",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7020,8 +7054,30 @@
       "goal": 94.4,
       "long": 84.6
     },
-    "notes": "这是推理系统变体；平均延迟、硬件和动作执行长度需一起比较。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. FLASH+Triton-pi0 configuration, not FLASH alone; the table reports 19.1 ms average latency and 3.04x speedup. This is an inference-system configuration.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 93.8,
+      "details": {
+        "spatial": 96.8,
+        "object": 99.2,
+        "goal": 94.4,
+        "long": 84.6
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2605.13778",
+      "location": "Section 4.2 simulation table",
+      "score": 93.8,
+      "details": {
+        "spatial": 96.8,
+        "object": 99.2,
+        "goal": 94.4,
+        "long": 84.6
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:mixture_of_horizons",
@@ -7030,17 +7086,17 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · Mixture of Horizons",
+    "protocol": "One jointly trained four-suite policy, 30k iterations, batch 32, one training seed, horizons 3 through 30 in increments of 3; 500 trials per suite and first-five-action execution. Its seven-task RoboTwin study is separate.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
-    "seeds": null,
-    "seedsNote": "Not independently audited for this row",
+    "seeds": 1,
+    "seedsNote": "See the primary evaluation protocol.",
     "score": 99,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2511.19433v1",
     "paperId": "2511-19433",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7050,8 +7106,30 @@
       "object": 100,
       "spatial": 98.8
     },
-    "notes": "动作块长度与执行步数直接影响评测结果，必须保留。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. One jointly trained four-suite policy, 30k iterations, batch 32, one training seed, horizons 3 through 30 in increments of 3; 500 trials per suite and first-five-action execution. Its seven-task RoboTwin study is separate.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 99,
+      "details": {
+        "goal": 98.8,
+        "long": 98.4,
+        "object": 100,
+        "spatial": 98.8
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2511.19433v1",
+      "location": "Tables 1 and 2; Section 4.1",
+      "score": 99,
+      "details": {
+        "goal": 98.8,
+        "long": 98.4,
+        "object": 100,
+        "spatial": 98.8
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:saivla-0",
@@ -7060,17 +7138,17 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · SaiVLA-0",
+    "protocol": "Tripartite + ParaCAT, N=1, K=16, no ROI; 500 episodes per suite. The paper prints 99.0%, while the community reports the unrounded 98.95% mean.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
     "seedsNote": "Not independently audited for this row",
-    "score": 98.95,
+    "score": 99.0,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2603.08124",
     "paperId": "2603-08124",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7080,8 +7158,30 @@
       "object": 100,
       "spatial": 99.8
     },
-    "notes": "榜单模型身份由原始论文核对，具体实现与独立复现仍分开。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Tripartite + ParaCAT, N=1, K=16, no ROI; 500 episodes per suite. The paper prints 99.0%, while the community reports the unrounded 98.95% mean.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 98.95,
+      "details": {
+        "goal": 98.2,
+        "long": 97.8,
+        "object": 100,
+        "spatial": 99.8
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2603.08124",
+      "location": "Tables 3 and 7",
+      "score": 99.0,
+      "details": {
+        "goal": 98.2,
+        "long": 97.8,
+        "object": 100,
+        "spatial": 99.8
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:qwen-vla-instruct",
@@ -7105,7 +7205,7 @@
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
     "details": {},
-    "notes": "LIBERO 97.9 为跨本体联合训练后的 Instruct 模型，不是各套独立微调；没有四套分项就保留为空。",
+    "notes": "The 97.9 LIBERO result is for the jointly trained cross-embodiment Instruct model, not separately fine-tuned suite-specific models. Missing per-suite values remain empty.",
     "sourceReported": true
   },
   {
@@ -7115,17 +7215,17 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · BPP",
+    "protocol": "Three seeds; a joint checkpoint per seed trained on the listed LIBERO splits including LIBERO-90. The pi0.5 comparator excludes LIBERO-90.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
-    "seeds": null,
+    "seeds": 3,
     "seedsNote": "Not independently audited for this row",
     "score": 97.48,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "source-conflict",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2606.30457v2",
     "paperId": "2606-30457",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7133,10 +7233,32 @@
       "goal": 98.33,
       "long": 95.27,
       "object": 98.93,
-      "spatial": 98.93
+      "spatial": 97.4
     },
-    "notes": "社区聚合数值与四套分项均值冲突，保留原值但不排名。任务多样性不足时提示可能弱于语言条件；LIBERO-90 训练与普通四套训练不同。",
-    "sourceReported": true
+    "notes": "Appendix C Table 1 reports Spatial=97.40, not the community 98.93. The curated row is corrected; the original community values remain in communityReported and the immutable source snapshot. The paper aggregate is 97.48.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 97.48,
+      "details": {
+        "goal": 98.33,
+        "long": 95.27,
+        "object": 98.93,
+        "spatial": 98.93
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2606.30457v2",
+      "location": "Appendix C Table 1",
+      "score": 97.48,
+      "details": {
+        "goal": 98.33,
+        "long": 95.27,
+        "object": 98.93,
+        "spatial": 97.4
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:vla-adapter-pro",
@@ -7145,8 +7267,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · vla-adapter pro",
+    "protocol": "Pro with Qwen2.5-0.5B, separate projections and RoPE; batch 16, up to 150k steps. Original VLA-Adapter reports 97.3%, not this Pro result.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7154,8 +7276,8 @@
     "score": 98.5,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2509.09372",
     "paperId": "2509-09372",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7165,8 +7287,30 @@
       "object": 99.6,
       "spatial": 99.6
     },
-    "notes": "Adapter-Pro 是榜单变体，论文与权重版本的对应需明确。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Pro with Qwen2.5-0.5B, separate projections and RoPE; batch 16, up to 150k steps. Original VLA-Adapter reports 97.3%, not this Pro result.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 98.5,
+      "details": {
+        "goal": 98.2,
+        "long": 96.4,
+        "object": 99.6,
+        "spatial": 99.6
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2509.09372",
+      "location": "Main LIBERO table; Appendix I Table I1",
+      "score": 98.5,
+      "details": {
+        "goal": 98.2,
+        "long": 96.4,
+        "object": 99.6,
+        "spatial": 99.6
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:pi0.5(Flow-Noise)",
@@ -7175,8 +7319,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · pi0.5(Flow-Noise)",
+    "protocol": "One-trajectory SFT followed by online RL of the action expert with the VLM frozen. Additional reward-driven interaction is part of the recipe.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7184,8 +7328,8 @@
     "score": 98.3,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2510.25889",
     "paperId": "2510-25889",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7195,8 +7339,30 @@
       "object": 100,
       "spatial": 99.6
     },
-    "notes": "Flow-Noise 和 Flow-SDE 是不同训练配置，应分别记录。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. One-trajectory SFT followed by online RL of the action expert with the VLM frozen. Additional reward-driven interaction is part of the recipe.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 98.3,
+      "details": {
+        "goal": 99.6,
+        "long": 94,
+        "object": 100,
+        "spatial": 99.6
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2510.25889",
+      "location": "Table 1; Appendix C",
+      "score": 98.3,
+      "details": {
+        "goal": 99.6,
+        "long": 94,
+        "object": 100,
+        "spatial": 99.6
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:OpenVLA-OFT (RLinf-GRPO)",
@@ -7205,7 +7371,7 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
+    "protocolGroup": "Conflict · OpenVLA-OFT (RLinf-GRPO)",
     "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
@@ -7214,7 +7380,7 @@
     "score": 98.1,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
+    "status": "source-conflict",
     "evidence": "https://vlaleaderboard.com/benchmark/libero",
     "paperId": "2510-06710",
     "paperRelation": "model_paper",
@@ -7225,8 +7391,21 @@
       "object": 99.8,
       "spatial": 99.4
     },
-    "notes": "框架成绩依赖所用基础策略、奖励和交互预算，不能当作固定模型分数。",
-    "sourceReported": true
+    "notes": "Current paper values differ from the community four-suite row and include LIBERO-90. Preserve the original community record; its exact version remains unresolved. Do not average the five displayed suite values as if all suites contained equal task counts.",
+    "sourceReported": true,
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2510.06710",
+      "location": "LIBERO evaluation table (b)",
+      "observed": {
+        "object": 99.67,
+        "spatial": 98.93,
+        "goal": 98.32,
+        "long": 93.55,
+        "libero90": 98.12,
+        "printedAverage": 98.11
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:x-vla",
@@ -7235,8 +7414,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · x-VLA",
+    "protocol": "Full X-VLA configuration, distinct from the separately reported PEFT/LoRA setting.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7244,8 +7423,8 @@
     "score": 98.1,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2510.10274v1",
     "paperId": "2510-10274",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7255,8 +7434,30 @@
       "object": 98.6,
       "spatial": 98.2
     },
-    "notes": "2025年首发；跨本体能力不能仅由单一Aloha榜单证明。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Full X-VLA configuration, distinct from the separately reported PEFT/LoRA setting.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 98.1,
+      "details": {
+        "goal": 97.8,
+        "long": 97.6,
+        "object": 98.6,
+        "spatial": 98.2
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2510.10274v1",
+      "location": "Table 13; main benchmark table",
+      "score": 98.1,
+      "details": {
+        "goal": 97.8,
+        "long": 97.6,
+        "object": 98.6,
+        "spatial": 98.2
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:flower",
@@ -7265,8 +7466,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · Flower",
+    "protocol": "Four-suite mean excludes LIBERO-90. Fine-tuning uses 30k steps per setting and 50 rollouts per task. Table Long=94.9 differs from surrounding prose mentioning 93.5; the explicit table is used.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7274,8 +7475,8 @@
     "score": 96.9,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2509.04996v1",
     "paperId": "2509-04996",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7285,8 +7486,30 @@
       "object": 99.1,
       "spatial": 97.5
     },
-    "notes": "具体效率受模型尺寸与评估平台影响。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Four-suite mean excludes LIBERO-90. Fine-tuning uses 30k steps per setting and 50 rollouts per task. Table Long=94.9 differs from surrounding prose mentioning 93.5; the explicit table is used.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 96.9,
+      "details": {
+        "goal": 96.1,
+        "long": 94.9,
+        "object": 99.1,
+        "spatial": 97.5
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2509.04996v1",
+      "location": "Appendix B.1.1 Table 13",
+      "score": 96.9,
+      "details": {
+        "goal": 96.1,
+        "long": 94.9,
+        "object": 99.1,
+        "spatial": 97.5
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:pi0.5",
@@ -7295,8 +7518,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · Pi0.5",
+    "protocol": "Full-dataset SFT baseline in the pi_RL evaluation paper, not Flow-Noise online RL or the original pi0.5 introduction. The paper prints 96.9%; 96.85% is the unrounded mean.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7304,8 +7527,8 @@
     "score": 96.85,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2510.25889",
     "paperId": "2504-16054",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7315,8 +7538,31 @@
       "object": 98.2,
       "spatial": 98.8
     },
-    "notes": "2025年首发；不作为2026新论文。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Full-dataset SFT baseline in the pi_RL evaluation paper, not Flow-Noise online RL or the original pi0.5 introduction. The paper prints 96.9%; 96.85% is the unrounded mean.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 96.85,
+      "details": {
+        "goal": 98,
+        "long": 92.4,
+        "object": 98.2,
+        "spatial": 98.8
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2510.25889",
+      "location": "Appendix C full-dataset SFT baseline",
+      "score": 96.85,
+      "details": {
+        "goal": 98,
+        "long": 92.4,
+        "object": 98.2,
+        "spatial": 98.8
+      },
+      "checkedAt": "2026-12-07",
+      "printedScore": 96.9
+    }
   },
   {
     "id": "libero:pi0",
@@ -7325,8 +7571,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · Pi0",
+    "protocol": "Fine-tuned pi0 baseline in the OFT evaluation paper, with third-person/wrist images, proprioception and language. The paper prints 94.2%; 94.15% is the unrounded mean. Model-introduction and score sources are different.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7334,8 +7580,8 @@
     "score": 94.15,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2502.19645v1",
     "paperId": "2410-24164",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7345,8 +7591,31 @@
       "object": 98.8,
       "spatial": 96.8
     },
-    "notes": "首发2024；2026修订不能自动当作2026新模型。榜单是每任务独立SFT。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Fine-tuned pi0 baseline in the OFT evaluation paper, with third-person/wrist images, proprioception and language. The paper prints 94.2%; 94.15% is the unrounded mean. Model-introduction and score sources are different.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 94.15,
+      "details": {
+        "goal": 95.8,
+        "long": 85.2,
+        "object": 98.8,
+        "spatial": 96.8
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2502.19645v1",
+      "location": "Table I",
+      "score": 94.15,
+      "details": {
+        "goal": 95.8,
+        "long": 85.2,
+        "object": 98.8,
+        "spatial": 96.8
+      },
+      "checkedAt": "2026-12-07",
+      "printedScore": 94.2
+    }
   },
   {
     "id": "libero:smolvla-0.45b",
@@ -7355,8 +7624,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · smolVLA(0.45b)",
+    "protocol": "0.45B model, multitask simulation training, initialized from the VLM without robotics pretraining for this experiment. RoboDojo Single Task conditions do not apply to this row.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7364,8 +7633,8 @@
     "score": 87.3,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2506.01844v1",
     "paperId": "2506-01844",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7375,8 +7644,30 @@
       "object": 96,
       "spatial": 90
     },
-    "notes": "RoboDojo Single Task 行需与多任务策略分开。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. 0.45B model, multitask simulation training, initialized from the VLM without robotics pretraining for this experiment. RoboDojo Single Task conditions do not apply to this row.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 87.3,
+      "details": {
+        "goal": 92,
+        "long": 71,
+        "object": 96,
+        "spatial": 90
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2506.01844v1",
+      "location": "Table 2; Section 4.5",
+      "score": 87.3,
+      "details": {
+        "goal": 92,
+        "long": 71,
+        "object": 96,
+        "spatial": 90
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:pi0fast",
@@ -7385,8 +7676,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · pi0fast",
+    "protocol": "Fine-tuned pi0+FAST comparison in the OFT evaluation paper. Model-introduction and score sources differ; this is not the weaker VLM-initialized FAST setting.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7394,8 +7685,8 @@
     "score": 85.5,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2502.19645v1",
     "paperId": "2501-09747",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7405,8 +7696,30 @@
       "object": 96.8,
       "spatial": 96.4
     },
-    "notes": "原始表格、模型版本及训练条件尚待逐项核验。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Fine-tuned pi0+FAST comparison in the OFT evaluation paper. Model-introduction and score sources differ; this is not the weaker VLM-initialized FAST setting.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 85.5,
+      "details": {
+        "goal": 88.6,
+        "long": 60.2,
+        "object": 96.8,
+        "spatial": 96.4
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2502.19645v1",
+      "location": "Table I",
+      "score": 85.5,
+      "details": {
+        "goal": 88.6,
+        "long": 60.2,
+        "object": 96.8,
+        "spatial": 96.4
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:octo",
@@ -7415,17 +7728,17 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · Octo",
+    "protocol": "Independent suite-specific fine-tuning; static third-person camera only; 256x256 replay, 180-degree image rotation, no-op and failed-demo filtering. Ten tasks per suite, 500 trials per seed, three seeds.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
-    "seeds": null,
+    "seeds": 3,
     "seedsNote": "Not independently audited for this row",
     "score": 75.1,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2406.09246v3",
     "paperId": "2405-12213",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7435,8 +7748,38 @@
       "object": 85.7,
       "spatial": 78.9
     },
-    "notes": "原始表格、模型版本及训练条件尚待逐项核验。",
-    "sourceReported": true
+    "notes": "Primary result is OpenVLA v3 Appendix E, Table 12, not the Octo introduction. v1 lacks these LIBERO experiments. Failed demos removed: 68/500 Spatial, 46/500 Object, 72/500 Goal and 121/500 Long.",
+    "sourceReported": true,
+    "secondaryTableEvidence": "https://arxiv.org/html/2502.19645v1",
+    "communityReported": {
+      "score": 75.1,
+      "details": {
+        "goal": 84.6,
+        "long": 51.1,
+        "object": 85.7,
+        "spatial": 78.9
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2406.09246v3",
+      "location": "Appendix E.1-E.2, Table 12",
+      "score": 75.1,
+      "details": {
+        "goal": 84.6,
+        "long": 51.1,
+        "object": 85.7,
+        "spatial": 78.9
+      },
+      "standardError": {
+        "spatial": 1.0,
+        "object": 0.9,
+        "goal": 0.9,
+        "long": 1.3,
+        "average": 0.6
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:vla-0",
@@ -7445,8 +7788,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · VLA-0",
+    "protocol": "No large-scale action pretraining; third-person and wrist images. Ten tasks per suite, 50 episodes per task.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7454,8 +7797,8 @@
     "score": 94.7,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2510.13054v1",
     "paperId": "2510-13054",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7465,8 +7808,30 @@
       "object": 97.8,
       "spatial": 97
     },
-    "notes": "较少架构修改不代表不需要机器人数据和任务微调。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. No large-scale action pretraining; third-person and wrist images. Ten tasks per suite, 50 episodes per task.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 94.7,
+      "details": {
+        "goal": 96.2,
+        "long": 87.6,
+        "object": 97.8,
+        "spatial": 97
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2510.13054v1",
+      "location": "Table I; Section IV-A",
+      "score": 94.7,
+      "details": {
+        "goal": 96.2,
+        "long": 87.6,
+        "object": 97.8,
+        "spatial": 97
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:gr00tn1.6",
@@ -7475,7 +7840,7 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
+    "protocolGroup": "Conflict · GR00TN1.6",
     "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
@@ -7484,7 +7849,7 @@
     "score": 96.99,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
+    "status": "source-conflict",
     "evidence": "https://vlaleaderboard.com/benchmark/libero",
     "paperId": null,
     "paperRelation": "unresolved",
@@ -7495,8 +7860,20 @@
       "object": 98.45,
       "spatial": 97.65
     },
-    "notes": "原始表格、模型版本及训练条件尚待逐项核验。",
-    "sourceReported": true
+    "notes": "The official N1.6 branch percentages match the community row after rounding, but its Spatial 195/200, Object 197/200 and Long 189/200 counts disagree with those percentages. No aggregate or formal paper is supplied. Keep the version-specific official source and expose the inconsistency.",
+    "sourceReported": true,
+    "primaryObservation": {
+      "source": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/n1.6-release/examples/LIBERO/README.md",
+      "location": "LIBERO evaluation benchmark result",
+      "observed": {
+        "spatial": 97.65,
+        "object": 98.45,
+        "goal": 97.5,
+        "long": 94.35,
+        "derivedMean": 96.9875
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:thinkact",
@@ -7505,17 +7882,17 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · ThinkAct",
+    "protocol": "Reinforced visual latent planning followed by reasoning-enhanced action adaptation; 500 trials per suite and three random seeds.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
-    "seeds": null,
-    "seedsNote": "Not independently audited for this row",
+    "seeds": 3,
+    "seedsNote": "See the primary evaluation protocol.",
     "score": 84.4,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2507.16815v1",
     "paperId": "2507-16815",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7525,8 +7902,30 @@
       "object": 91.4,
       "spatial": 88.3
     },
-    "notes": "推理质量、执行成功率和计算成本是不同指标。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Reinforced visual latent planning followed by reasoning-enhanced action adaptation; 500 trials per suite and three random seeds.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 84.4,
+      "details": {
+        "goal": 87.1,
+        "long": 70.9,
+        "object": 91.4,
+        "spatial": 88.3
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2507.16815v1",
+      "location": "Robot manipulation table; Appendix A.3",
+      "score": 84.4,
+      "details": {
+        "goal": 87.1,
+        "long": 70.9,
+        "object": 91.4,
+        "spatial": 88.3
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:openvla-oft",
@@ -7535,8 +7934,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · OpenVLA-OFT",
+    "protocol": "Separate suite-specific LoRA fine-tuning, unsuccessful demonstrations filtered, best evaluated checkpoint selected. Third-person/wrist images, proprioception, language, continuous L1 actions, chunk length eight, full-chunk execution; 500 trials per suite.",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7544,8 +7943,8 @@
     "score": 97.1,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2502.19645v1",
     "paperId": "2502-19645",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7555,8 +7954,30 @@
       "object": 98.4,
       "spatial": 97.6
     },
-    "notes": "后续 RL 方法基于同一模型但重新训练，不能把所有 OpenVLA-OFT 成绩视为同一个 checkpoint。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Separate suite-specific LoRA fine-tuning, unsuccessful demonstrations filtered, best evaluated checkpoint selected. Third-person/wrist images, proprioception, language, continuous L1 actions, chunk length eight, full-chunk execution; 500 trials per suite.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 97.1,
+      "details": {
+        "goal": 97.9,
+        "long": 94.5,
+        "object": 98.4,
+        "spatial": 97.6
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2502.19645v1",
+      "location": "Table I; Section V-A",
+      "score": 97.1,
+      "details": {
+        "goal": 97.9,
+        "long": 94.5,
+        "object": 98.4,
+        "spatial": 97.6
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:cot-vla",
@@ -7565,7 +7986,7 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
+    "protocolGroup": "Conflict · CoT-VLA",
     "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
     "split": "goal / long / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
@@ -7585,8 +8006,17 @@
       "object": 91.6,
       "spatial": 87.5
     },
-    "notes": "社区聚合数值与四套分项均值冲突，保留原值但不排名。视觉子目标正确性和闭环控制表现需分别验证。",
-    "sourceReported": true
+    "notes": "The original paper itself prints 81.13 although its four suite values average 83.925; the community repeats this inconsistency. Preserve the printed value and do not silently substitute ThinkAct's later 83.9 baseline. Three seeds; 500 episodes per suite.",
+    "sourceReported": true,
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2503.22020v1",
+      "location": "Table 1",
+      "observed": {
+        "printedAverage": 81.13,
+        "arithmeticMean": 83.925
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:3dwmt-abc",
@@ -7615,7 +8045,7 @@
       "object": 89,
       "long": 78.9
     },
-    "notes": "原始表格、模型版本及训练条件尚待逐项核验。",
+    "notes": "The original table, model version, and training conditions still require individual verification.",
     "sourceReported": true
   },
   {
@@ -7625,8 +8055,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · RotVLA",
+    "protocol": "One multitask model jointly fine-tuned on four suites for 80k steps; about 1.7B parameters. Its author RoboTwin settings are separate from Clean50.",
     "split": "spatial / object / goal / long",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7634,8 +8064,8 @@
     "score": 98.2,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2605.13403",
     "paperId": "2605-13403",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7645,8 +8075,30 @@
       "goal": 98.4,
       "long": 96.4
     },
-    "notes": "四套共同微调与数据过滤影响结果，需保持原文训练协议。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. One multitask model jointly fine-tuned on four suites for 80k steps; about 1.7B parameters. Its author RoboTwin settings are separate from Clean50.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 98.2,
+      "details": {
+        "spatial": 98.2,
+        "object": 99.6,
+        "goal": 98.4,
+        "long": 96.4
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2605.13403",
+      "location": "Table 1; Section 4.2",
+      "score": 98.2,
+      "details": {
+        "spatial": 98.2,
+        "object": 99.6,
+        "goal": 98.4,
+        "long": 96.4
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:predvla",
@@ -7655,17 +8107,17 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 4 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · PredVLA",
+    "protocol": "Fourteen independently trained seeds; 675,732 trainable parameters excluding frozen frontend, no robot-data pretraining. Four-suite mean 75.35 differs from the three-suite mean 86.94; retain seed variability.",
     "split": "spatial / goal / object / long",
     "embodiment": "LIBERO simulation manipulator",
-    "seeds": null,
-    "seedsNote": "Not independently audited for this row",
+    "seeds": 14,
+    "seedsNote": "See the primary evaluation protocol.",
     "score": 75.35,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2608.26673",
     "paperId": "2608-26673",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7675,8 +8127,30 @@
       "object": 89.24,
       "long": 40.57
     },
-    "notes": "0.68M 指可训练部分而非全部冻结前端；三套均值 86.9 与四套均值 75.4 必须分开。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Fourteen independently trained seeds; 675,732 trainable parameters excluding frozen frontend, no robot-data pretraining. Four-suite mean 75.35 differs from the three-suite mean 86.94; retain seed variability.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 75.35,
+      "details": {
+        "spatial": 83.19,
+        "goal": 88.4,
+        "object": 89.24,
+        "long": 40.57
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2608.26673",
+      "location": "Table 3; Section 5.1",
+      "score": 75.35,
+      "details": {
+        "spatial": 83.19,
+        "goal": 88.4,
+        "object": 89.24,
+        "long": 40.57
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:imagewam",
@@ -7705,7 +8179,7 @@
       "goal": 98.8,
       "long": 98.4
     },
-    "notes": "论文 RoboTwin 主结果含随机训练数据；不能和只用 clean 示范的官方榜单比较。LIBERO-Plus 与原始 LIBERO 分开。",
+    "notes": "The paper's main RoboTwin results include randomized training data and cannot be compared directly with the clean-demonstration-only official board. LIBERO-Plus remains separate from original LIBERO.",
     "sourceReported": true
   },
   {
@@ -7715,8 +8189,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 1 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · SEAL",
+    "protocol": "LIBERO-10-trained SEAL, Long only, 50 trials per task; GPT-4o runtime verification. Other training datasets yield separate results of 94 and 97.",
     "split": "long",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7724,16 +8198,32 @@
     "score": 96,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2510.16281",
     "paperId": "2510-16281",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
     "details": {
       "long": 96
     },
-    "notes": "LIBERO-10 单套成功率不能当作四套均值。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. LIBERO-10-trained SEAL, Long only, 50 trials per task; GPT-4o runtime verification. Other training datasets yield separate results of 94 and 97.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 96,
+      "details": {
+        "long": 96
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2510.16281",
+      "location": "Table II",
+      "score": 96,
+      "details": {
+        "long": 96
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:oat-l-siglip",
@@ -7742,8 +8232,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 1 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · OAT (L, SigLIP)",
+    "protocol": "OAT L with SigLIP; LIBERO-10 only, 300 epochs, evaluation every 50 epochs with 500 rollouts. Reported score is the peak; multiseed variance is left to future work.",
     "split": "long",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7751,16 +8241,32 @@
     "score": 58.4,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2604.03191v1",
     "paperId": "2604-03191",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
     "details": {
       "long": 58.4
     },
-    "notes": "OAT-L-SigLIP 的 LIBERO-10 峰值不是四套平均，也不是整个方法所有配置的代表。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. OAT L with SigLIP; LIBERO-10 only, 300 epochs, evaluation every 50 epochs with 500 rollouts. Reported score is the peak; multiseed variance is left to future work.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 58.4,
+      "details": {
+        "long": 58.4
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2604.03191v1",
+      "location": "Table 1; Section 3.3",
+      "score": 58.4,
+      "details": {
+        "long": 58.4
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:clap-rf",
@@ -7789,7 +8295,7 @@
       "goal": 98,
       "long": 93
     },
-    "notes": "97.2 是四套共同训练的单策略成绩，不能无条件与每套专用模型比较。",
+    "notes": "97.2 is the result of one policy jointly trained across all four suites; it is not unconditionally comparable with suite-specific expert models.",
     "sourceReported": true
   },
   {
@@ -7819,7 +8325,7 @@
       "goal": 99.2,
       "long": 98.5
     },
-    "notes": "99.1 是特定四套 LIBERO 均值；在线环境交互预算与只用示范的行为克隆不同。",
+    "notes": "99.1 is a mean under a particular four-suite LIBERO protocol; online environment interaction adds a different budget from demonstration-only behavior cloning.",
     "sourceReported": true
   },
   {
@@ -7829,8 +8335,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 3 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · π0-PLD",
+    "protocol": "Three suites excluding Long; pi0 fine-tuned using residual-RL-generated data; 50 test episodes per task. Additional online experience is part of the recipe.",
     "split": "spatial / object / goal",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7838,8 +8344,8 @@
     "score": 97.2,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2511.00091",
     "paperId": "2511-00091",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7848,8 +8354,28 @@
       "object": 98.5,
       "goal": 95.3
     },
-    "notes": "三套 LIBERO 的平均不含 Long，且在线交互数据预算不同。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Three suites excluding Long; pi0 fine-tuned using residual-RL-generated data; 50 test episodes per task. Additional online experience is part of the recipe.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 97.2,
+      "details": {
+        "spatial": 97.7,
+        "object": 98.5,
+        "goal": 95.3
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2511.00091",
+      "location": "Table 1; Section 4.2",
+      "score": 97.2,
+      "details": {
+        "spatial": 97.7,
+        "object": 98.5,
+        "goal": 95.3
+      },
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "libero:sv-vla",
@@ -7858,8 +8384,8 @@
     "team": "See primary paper",
     "date": "2026-11-30",
     "snapshotDate": "2026-12-07",
-    "protocolGroup": "Community · 3 suites · verification pending",
-    "protocol": "Mixed paper-specific training recipes; not a common-protocol ranking",
+    "protocolGroup": "Primary · SV-VLA",
+    "protocol": "Three suites excluding Long; macro-action chunk 64 with online speculative verification. The 2.17x speedup is relative to a K=8 baseline with 96.0% success in this setup.",
     "split": "goal / object / spatial",
     "embodiment": "LIBERO simulation manipulator",
     "seeds": null,
@@ -7867,8 +8393,8 @@
     "score": 90.9,
     "metric": "Success (%)",
     "officialRank": null,
-    "status": "community-unverified",
-    "evidence": "https://vlaleaderboard.com/benchmark/libero",
+    "status": "primary-table-checked",
+    "evidence": "https://arxiv.org/html/2604.02965v1",
     "paperId": "2604-02965",
     "paperRelation": "model_paper",
     "sourceData": "https://vlaleaderboard.com/benchmark/libero",
@@ -7877,7 +8403,27 @@
       "object": 95.3,
       "spatial": 83
     },
-    "notes": "仅报告三套 LIBERO 的该行不能放进四套均值排名；验证器调用频率影响速度。",
-    "sourceReported": true
+    "notes": "Original evaluation table checked on 2026-12-07. Three suites excluding Long; macro-action chunk 64 with online speculative verification. The 2.17x speedup is relative to a K=8 baseline with 96.0% success in this setup.",
+    "sourceReported": true,
+    "communityReported": {
+      "score": 90.9,
+      "details": {
+        "goal": 94.4,
+        "object": 95.3,
+        "spatial": 83
+      },
+      "evidence": "https://vlaleaderboard.com/benchmark/libero"
+    },
+    "primaryObservation": {
+      "source": "https://arxiv.org/html/2604.02965v1",
+      "location": "Table 1; Section 4.3",
+      "score": 90.9,
+      "details": {
+        "goal": 94.4,
+        "object": 95.3,
+        "spatial": 83
+      },
+      "checkedAt": "2026-12-07"
+    }
   }
 ]
