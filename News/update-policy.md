@@ -13,7 +13,7 @@ Run `npm run collect`, then search ADFeed, Heart of Embodied Intelligence, Heart
 - Confirm official code links through author sources. Mark code released only after inspecting implementation files; documentation placeholders do not qualify.
 - Never infer datasets, metrics, or scores. Separate embodiments, splits, simulation/real-world settings, sensors, and test budgets.
 
-Record a paper-specific English focus and a dataset review for every catalog entry. Use full names for research terms such as vision-language-action, while preserving official paper, model, and dataset names. Link each documented data use to its primary paper or official documentation and record the section, table, or page. Distinguish training, evaluation, simulation, analysis inputs, and new data releases. If the authors do not name or disclose a dataset, state the evidence gap.
+Record a paper-specific English focus and a dataset review for every catalog entry. Use full names for research terms such as vision-language-action, while preserving official paper, model, and dataset names. Link each documented data use to its primary paper or official documentation and record the section, table, or page. Distinguish training, evaluation, simulation, analysis inputs, and new data releases. Display only verified dataset and benchmark names, separated by commas. Leave the display cell blank when no name is verified. Keep source locations and evidence limits in the structured review.
 
 ## Company News: complete technical reports only
 

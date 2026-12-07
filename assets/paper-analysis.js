@@ -1,4 +1,4 @@
-import { dataStatuses, groupData, paperTopics } from './paper-data.js';
+import { paperTopics } from './paper-data.js';
 
 const savedKey = 'embodied-saved-papers-v1';
 const labels = {
@@ -161,14 +161,7 @@ function analysisMarkup(paper) {
     .match(/[^.!?。！？]+[.!?。！？]?/g)?.map((part) => part.trim()).filter(Boolean) || [];
   const steps = sentences.map((part, index) => '<li class="analysis-step"><span>' + String(index + 1).padStart(2, '0') + '</span><p>' + escapeHTML(part) + '</p></li>').join('');
   const tags = paperTopics(paper).map((tag) => '<span class="detail-chip">' + escapeHTML(tag) + '</span>').join('');
-  const review = paper.datasetReview;
-  const datasets = groupData(paper).map(({ label, items }) =>
-    `<h4>${escapeHTML(label)}</h4><ul class="paper-data-list">${items.map(item =>
-      `<li>${externalLink(item.source, escapeHTML(item.name))}<small>${escapeHTML(item.location)}</small></li>`
-    ).join('')}</ul>`
-  ).join('');
-  const datasetNote = review && (review.notes || review.status !== 'documented')
-    ? `<p class="analysis-footnote">${escapeHTML(review.notes || dataStatuses[review.status])}</p>` : '';
+  const datasets = (paper.datasets || []).map(escapeHTML).join(', ');
   const questions = (prompts[paper.track] || prompts.humanoid).concat([
     'Do ablations isolate the claimed contribution, and are comparison settings consistent?',
     'Which assumptions, failure cases, and compute costs are discussed, and how do they limit transfer?'
@@ -208,7 +201,7 @@ function analysisMarkup(paper) {
         '<section class="analysis-card fact-card"><div class="analysis-section-label"><span>04</span> PAPER FACTS</div>' +
           '<dl class="paper-facts"><div><dt>Research track</dt><dd>' + escapeHTML(track) + '</dd></div><div><dt>Year / Venue</dt><dd>' + escapeHTML(paper.venue || paper.year) + '</dd></div><div><dt>Catalog ID</dt><dd>' + escapeHTML(paper.id) + '</dd></div></dl>' +
           '<h3>Authors</h3><p>' + escapeHTML((paper.authors || []).join(', ')) + '</p><h3>Topics</h3><div class="detail-chip-list">' + (tags || '<span class="muted-copy">No topic tags recorded</span>') + '</div>' +
-          '<h3>Datasets and evaluation</h3>' + datasets + datasetNote + '</section>' +
+          (datasets ? '<h3>Datasets</h3><p>' + datasets + '</p>' : '') + '</section>' +
         '<section class="analysis-card evidence-card"><div class="analysis-section-label"><span>05</span> EVIDENCE AND REPRODUCTION</div><h2>What the catalog records</h2>' +
           '<p>' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p><div class="resource-status"><strong>Public implementation</strong>' + code + (paper.codeNote ? '<span class="resource-state">' + escapeHTML(paper.codeNote) + '</span>' : '') + '</div>' +
           '<p class="analysis-footnote">Open the original paper to verify specific metrics, limitations, ablations, and page references.</p></section>' +

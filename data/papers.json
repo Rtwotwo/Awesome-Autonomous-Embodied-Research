@@ -18,7 +18,6 @@
       "data-perception"
     ],
     "datasets": [
-      "Mixed text, image, video, segmentation, depth, and robot-action corpus",
       "DIODE-Indoor",
       "iBims-1",
       "NYUv2",
@@ -263,10 +262,7 @@
       "robot-learning"
     ],
     "datasets": [
-      "RoboDojo simulation",
-      "Rendered color and depth frames for depth-model adaptation",
-      "Hand-guided demonstrations for an ARX AC-one dual-arm system",
-      "Physical dual-arm transfer cases"
+      "RoboDojo"
     ],
     "paper": "https://arxiv.org/abs/2612.07080",
     "summary": "Forks coding-agent sessions from frozen task controllers at development time and merges improvements using predefined paired evaluation gates; deployed controllers make no LLM/vision-language model calls.",
@@ -377,8 +373,8 @@
       "Manipulation"
     ],
     "datasets": [
-      "AgiBotWorld-Beta",
-      "Galaxea Open-World",
+      "AgiBot World Beta",
+      "Galaxea Open-World Dataset",
       "Genie Sim 3.0",
       "InternData-A1",
       "RoboCOIN",
@@ -386,12 +382,7 @@
       "DL3DV-10K",
       "ScanNet++",
       "GOKU-2M",
-      "In-house dual-arm recordings",
-      "General image generation and editing corpora",
-      "Xiaomi-Robotics-U1 multiview editing benchmark",
-      "Multiview editing benchmark with 336 synchronized robot-view cases",
-      "RoboDojo Generalization suite",
-      "Five physical manipulation tasks",
+      "RoboDojo",
       "Isaac Sim"
     ],
     "paper": "https://arxiv.org/abs/2612.01730",
@@ -563,12 +554,9 @@
       "robot-learning"
     ],
     "datasets": [
-      "HUMANO and HUMANO-Plus demonstration corpus",
-      "HUMANO in-distribution demonstrations",
-      "SIMPLE comparison training demonstrations",
       "HUMANO",
       "HUMANO-Plus",
-      "Four physical humanoid transfer tasks",
+      "SIMPLE",
       "MuJoCo",
       "Isaac Sim"
     ],
@@ -686,11 +674,7 @@
       "humanoid"
     ],
     "datasets": [
-      "General stair-motion data for tracker adaptation",
-      "Recorded reach attempts for online correction",
-      "Single human demonstration video",
-      "SIMPLE loco-manipulation benchmark",
-      "Physical Unitree G1 whole-body tasks",
+      "SIMPLE",
       "Isaac Lab"
     ],
     "paper": "https://arxiv.org/abs/2611.39194",
@@ -802,7 +786,7 @@
       "vla"
     ],
     "datasets": [
-      "AgiBotWorldBeta",
+      "AgiBot World Beta",
       "RoboChallenge",
       "RoboCOIN",
       "RoboMIND",
@@ -814,18 +798,12 @@
       "CA1M",
       "ScanNet++",
       "MesaTask",
-      "Processed first-person human hand-motion videos",
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 demonstrations",
-      "RoboDojo demonstrations",
       "LIBERO",
-      "LIBERO-Plus",
-      "LIBERO-PRO",
       "RoboTwin 2.0",
       "RoboDojo",
-      "RoboTwin-Instr",
-      "Physical AGIBOT G1 and G2 manipulation",
-      "Physical WUJI-1 dexterous manipulation"
+      "LIBERO-Plus",
+      "LIBERO-PRO",
+      "RoboTwin-Instr"
     ],
     "paper": "https://arxiv.org/abs/2611.37948",
     "summary": "Combines a simple 2.4B vision-language model and an action Transformer, unifying action spaces and expanding effective supervision to improve generalist manipulation.",
@@ -1039,7 +1017,7 @@
       "MegaDepth",
       "MegaDepthX",
       "AerialMegaDepth",
-      "Co3D",
+      "CO3D",
       "Objaverse",
       "Texverse",
       "ScanNet",
@@ -1052,7 +1030,7 @@
       "Matterport3D",
       "Gibson",
       "TartanAir",
-      "TartanAir2",
+      "TartanAirV2",
       "TartanGround",
       "MidAir",
       "MatrixCity",
@@ -1328,8 +1306,6 @@
     ],
     "datasets": [
       "LingBot-Navi Dataset",
-      "LingBot-Navi captured training scenes",
-      "LingBot-Navi held-out benchmark",
       "GOAT-Bench"
     ],
     "paper": "https://arxiv.org/abs/2611.35914",
@@ -1414,11 +1390,10 @@
       "robot-learning"
     ],
     "datasets": [
-      "RoboDojo teleoperated demonstrations",
-      "DROID successful demonstrations",
+      "RoboDojo",
+      "DROID",
       "RoboDojo-Sim",
-      "RoboLab",
-      "Physical UR12e manipulation tasks"
+      "RoboLab"
     ],
     "paper": "https://arxiv.org/abs/2611.34750",
     "summary": "Generates sparse ordered 6-DoF end-effector keyposes and interpolates them with motion planning, using geometry queries and execution feedback for correction.",
@@ -1521,8 +1496,6 @@
     ],
     "datasets": [
       "RoboARC",
-      "RoboARC Standard and Privileged task suites",
-      "Real-robot puzzle demonstration",
       "MuJoCo"
     ],
     "paper": "https://arxiv.org/abs/2611.33390",
@@ -1611,25 +1584,19 @@
       "world-model"
     ],
     "datasets": [
-      "Robot teleoperation sources listed in Section 3.1",
       "HyEmbodied-UMI",
       "InternData-A1",
       "BEHAVIOR-1K",
       "EgoDex",
       "EgoVerse",
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 demonstrations",
-      "RoboDojo demonstrations",
-      "DROID",
-      "RoboDojo",
-      "RoboTwin 2.0",
       "LIBERO",
+      "RoboTwin 2.0",
+      "RoboDojo",
+      "DROID",
       "LIBERO-Plus",
       "LIBERO-PRO",
       "LIBERO-Max",
-      "Task-specific physical robot rollouts",
-      "WorldArena",
-      "DROID policy-in-the-loop evaluation"
+      "WorldArena"
     ],
     "paper": "https://arxiv.org/abs/2611.28943",
     "summary": "Combines linear global memory with sliding-window attention, using historical state for long-horizon world and action modeling.",
@@ -1815,8 +1782,7 @@
     "datasets": [
       "RoboTwin 2.0",
       "RoboSPA",
-      "RMBench",
-      "Three physical manipulation tasks"
+      "RMBench"
     ],
     "paper": "https://arxiv.org/abs/2611.27689",
     "summary": "Organizes execution, feedback, and updates into a self-improvement process for robot manipulation.",
@@ -1903,19 +1869,15 @@
       "world-model"
     ],
     "datasets": [
-      "Robot demonstrations from public and in-house collections",
-      "First-person videos",
-      "Universal Manipulation Interface recordings",
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 demonstrations",
-      "ScanNet++ subset of InsScene-15K",
+      "LIBERO",
+      "RoboTwin 2.0",
+      "ScanNet++",
+      "InsScene-15K",
       "LIBERO-Plus",
       "LIBERO-PRO",
-      "RoboTwin 2.0",
       "RoboCasa-GR1",
       "Bench2Dex",
-      "RoboDojo-RealWorld",
-      "Held-out ScanNet++ subset of InsScene-15K"
+      "RoboDojo-RealWorld"
     ],
     "paper": "https://arxiv.org/abs/2611.24938",
     "summary": "Distills geometric and spatiotemporal knowledge from two teachers into DINOv3; a causal semantic variational autoencoder compresses scene structure for joint prediction with appearance latents and actions.",
@@ -2072,15 +2034,10 @@
       "Manipulation"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "RoboCasa Gen-30 and Gen-100 demonstrations",
-      "DexJoCo demonstrations",
-      "Physical robot teleoperation demonstrations and insertion segments",
       "LIBERO",
-      "LIBERO-PRO",
       "RoboCasa",
       "DexJoCo",
-      "Physical manipulation tasks"
+      "LIBERO-PRO"
     ],
     "paper": "https://arxiv.org/abs/2611.21607",
     "summary": "Studies parameter scaling in vision-language-action models.",
@@ -2184,14 +2141,10 @@
       "world-model"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 clean and randomized demonstrations",
-      "RoboDojo simulation demonstrations",
-      "Physical Franka Research 3 demonstrations",
-      "LIBERO-Plus",
+      "LIBERO",
       "RoboTwin 2.0",
-      "RoboDojo simulation",
-      "Three physical Franka Research 3 tasks"
+      "RoboDojo",
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2611.19559",
     "summary": "Learns future changes relative to the current observation in a frozen visual encoder's latent space, jointly with action flow matching to reduce the burden of modeling static backgrounds.",
@@ -2302,22 +2255,15 @@
       "world-model"
     ],
     "datasets": [
-      "YAM teleoperation",
-      "ABC-130k",
-      "Sharpa teleoperation",
-      "Wuji teleoperation",
-      "Unitree G1 teleoperation",
+      "ABC-130K",
       "DROID",
       "UMI-10K",
-      "Human manipulation video",
-      "DexUMI task demonstrations",
-      "RoboCasa365 Human300 demonstrations",
-      "RoboDojo demonstrations",
+      "DexUMI",
+      "RoboCasa365 Human300",
+      "RoboDojo",
       "Dexter-50",
       "RoboCasa365",
-      "RoboDojo",
-      "Physical YAM and Dexter evaluations",
-      "GR00T Arena real-robot evaluations"
+      "GR00T Arena"
     ],
     "paper": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
     "summary": "A world-action model jointly predicts future video and actions, using human video, UMI, and multi-robot data for skill transfer, dexterous manipulation, and few-shot adaptation.",
@@ -2484,14 +2430,7 @@
     "tags": [
       "data-perception"
     ],
-    "datasets": [
-      "LingBot-Touch tactile pretraining corpus",
-      "First-person tactile glove recordings",
-      "Teleoperated robotic hand tactile recordings",
-      "Sharpa Wave and XHand1 frozen-encoder probes",
-      "Physical cross-sensor manipulation tasks",
-      "Simulated Sharpa Wave tactile transfer"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2611.12806",
     "summary": "Encodes piezoresistive, magnetic, and visuotactile sensors into shared tactile tokens, then integrates them with diffusion policies or vision-language-action models for contact-rich manipulation.",
     "metadataSource": "https://arxiv.org/abs/2611.12806",
@@ -2609,7 +2548,6 @@
     ],
     "datasets": [
       "Embodied First Exam",
-      "Embodied First Exam core subset",
       "RoboARC",
       "DexHandExam",
       "RoboPaint",
@@ -2617,7 +2555,7 @@
       "LIBERO-Max",
       "RoboTwin 2.0",
       "BEHAVIOR-1K",
-      "MyoSuite and other adapted suites"
+      "MyoSuite"
     ],
     "paper": "https://arxiv.org/abs/2611.12177",
     "summary": "Builds embodied capability evaluations to assess performance on physical interaction tasks.",
@@ -2760,16 +2698,10 @@
       "vla"
     ],
     "datasets": [
-      "Open vision-language datasets",
-      "In-house embodied visual question answering corpus",
-      "RoboDesk tabletop trajectories",
-      "Other real and simulated robot demonstrations",
-      "CALVIN environments A, B, and C",
-      "Physical-robot demonstrations and human-intervention rollouts",
-      "CALVIN environment D",
+      "RoboDesk",
+      "CALVIN",
       "RoboTwin 2.0",
-      "RoboDojo",
-      "Physical robot policy and agent tasks"
+      "RoboDojo"
     ],
     "paper": "https://arxiv.org/abs/2611.08577",
     "summary": "Discrete-action pretraining connects multimodal semantics to continuous flow-matching control; Rollback pairs replaced policy segments with human corrections for post-training.",
@@ -2901,19 +2833,14 @@
       "AgiBot World Beta",
       "DROID",
       "InternData-A1",
-      "MolmoAct",
       "RoboCasa365",
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 Clean demonstrations",
-      "RoboCasa-Panda demonstrations",
-      "RoboDojo real and simulation demonstrations",
-      "Physical Piper and Franka demonstrations",
-      "LIBERO-Plus",
+      "LIBERO",
       "RoboTwin 2.0",
       "RoboCasa-Panda",
+      "RoboDojo",
+      "LIBERO-Plus",
       "RoboDojo-Real",
-      "RoboDojo-Sim",
-      "Physical cross-embodiment manipulation"
+      "RoboDojo-Sim"
     ],
     "paper": "https://arxiv.org/abs/2611.08373",
     "summary": "Continues pretraining from pi0.5, using feature gating to aggregate visual layers for 3D-teacher alignment while retaining spatial supervision and probabilistic state dropout during post-training.",
@@ -3121,11 +3048,8 @@
       "EgoDex",
       "Gen-HumanEgo",
       "EgoVerse",
-      "RoboTwin 2.0 Clean demonstrations",
-      "Multidomain robot pretraining corpus",
       "RoboTwin 2.0",
-      "RoboDojo",
-      "Cobot Magic physical manipulation"
+      "RoboDojo"
     ],
     "paper": "https://arxiv.org/abs/2611.06817",
     "summary": "Pairs 50,000 hours of egocentric data with hand-motion and language annotations; the Goal variant mixes human and robot data for visual-goal-conditioned joint world-action generation.",
@@ -3261,9 +3185,7 @@
       "robot-learning"
     ],
     "datasets": [
-      "Exploration recordings and program execution traces",
-      "Eight physical dual-arm Franka tasks",
-      "RoboDojo simulation"
+      "RoboDojo"
     ],
     "paper": "https://arxiv.org/abs/2611.06768",
     "summary": "Uses physical exploration and program refinement to accumulate persistent memory and reusable skills, then deploys programs with reduced or absent online agent reasoning.",
@@ -3431,18 +3353,12 @@
       "world-model"
     ],
     "datasets": [
-      "AgiBotWorld",
-      "YAM",
+      "AgiBot World",
       "Mecka",
       "BEHAVIOR-1K",
-      "Camera motion video",
-      "Aligned video and spatial-control pairs",
-      "MADS multi-camera driving recordings",
-      "PAI-Bench-G",
-      "AgiBotWorld validation",
-      "AgiBot-GEAR validation",
-      "Cosmos3 Driving Simulation Evaluation",
-      "Video transfer evaluations using AgiBotWorld, Ego-Exo4D, and OpenDV"
+      "MADS",
+      "PAIBench-G",
+      "Ego-Exo4D"
     ],
     "paper": "https://arxiv.org/abs/2611.06627",
     "summary": "Adapts Cosmos into an interactive world simulator that responds to action and scene controls, supporting navigation, manipulation, and multiview driving.",
@@ -3580,29 +3496,21 @@
     ],
     "datasets": [
       "RoVid-X",
-      "AGIBOT-Beta",
-      "MolmoAct2",
+      "AgiBot World Beta",
       "RoboCOIN",
       "DROID",
       "RynnVLA-Latent Dataset",
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 clean and randomized demonstrations",
-      "Physical Marvin-WUJI and dual-arm demonstrations",
       "LIBERO",
+      "RoboTwin 2.0",
       "LIBERO-Plus",
       "VLABench",
-      "RoboTwin 2.0",
-      "Six physical manipulation tasks",
-      "AgiBotWorld2026",
-      "RoboMIND2.0",
-      "Table30v2",
-      "Galaxea",
+      "AgiBotWorld-2026",
+      "RoboMIND 2.0",
+      "Table30 V2",
       "Table30",
       "RoboMIND",
-      "DreamDojo",
       "Open X-Embodiment",
-      "BridgeV2",
-      "RDT-1B",
+      "BridgeData V2",
       "RoboCasa",
       "BEHAVIOR-1K",
       "InternData-A1",
@@ -3891,8 +3799,6 @@
       "world-model"
     ],
     "datasets": [
-      "RynnBrain pretraining corpus subset",
-      "Visual planning and embodied reasoning fine-tuning data",
       "Rynn-VP",
       "Rynn-GEU"
     ],
@@ -3990,14 +3896,13 @@
       "Dynamics"
     ],
     "datasets": [
-      "Aria",
       "EgoDex",
       "Ego-Exo4D",
       "Egocentric10K",
-      "Bridge",
+      "BridgeData",
       "DROID",
       "FMB",
-      "Language-Table",
+      "Language Table",
       "CO3D",
       "DL3DV",
       "MVImgNet",
@@ -4009,17 +3914,13 @@
       "CelebV-HQ",
       "Kinetics-700",
       "Motion-X",
-      "Something-Something v2",
+      "Something-Something V2",
       "PE-Video",
       "SpatialVid",
-      "YouTube",
-      "Author-selected video collection",
-      "MindCube training set",
-      "FlowBench training set",
-      "PE",
+      "MindCube",
+      "FlowBench",
       "OpenVid-1M",
       "MindCube-Tiny",
-      "FlowBench",
       "HanDyVQA",
       "TGIF-QA",
       "STAR",
@@ -4280,12 +4181,9 @@
       "Whole-Body Control"
     ],
     "datasets": [
-      "Simulator transitions and target motion from the motion library",
-      "Filtered BONES-SEED motion-tracking benchmark",
+      "BONES-SEED",
       "MuJoCo Warp",
-      "LAFAN1",
-      "BONES-SEED G1-retargeted motion",
-      "LAFAN1 motion tracking"
+      "LAFAN1"
     ],
     "paper": "https://arxiv.org/abs/2610.28480",
     "summary": "Uses a differentiable world model to scale humanoid whole-body control.",
@@ -4375,15 +4273,10 @@
       "world-model"
     ],
     "datasets": [
-      "RoboTwin 2.0 Clean demonstrations",
-      "LIBERO demonstrations",
-      "EBench demonstrations",
-      "Real-robot demonstrations in natural lighting",
       "RoboTwin 2.0",
       "LIBERO",
-      "LIBERO-Plus",
       "EBench",
-      "Physical manipulation under color-lighting shifts"
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2610.26813",
     "summary": "An exponential moving average teacher provides deep targets from original views while an online model aligns shallow action features from perturbed views, strengthening invariance to task-irrelevant appearance.",
@@ -4508,18 +4401,13 @@
       "world-model"
     ],
     "datasets": [
-      "AgiBotWorld-Beta depth",
-      "RoboTwin clean and randomized depth",
-      "LIBERO demonstrations",
-      "RoboTwin demonstrations",
-      "RoboDojo demonstrations",
-      "Collected real-robot demonstrations",
+      "AgiBot World Beta",
+      "RoboTwin",
       "LIBERO",
+      "RoboDojo",
       "LIBERO-Plus",
       "LIBERO-PRO",
-      "RoboTwin Clean-to-Random",
-      "RoboDojo",
-      "Three physical depth-conditioned manipulation tasks"
+      "RoboTwin Clean-to-Random"
     ],
     "paper": "https://arxiv.org/abs/2610.26564",
     "summary": "Decouples semantic RGB planning, physical depth rollouts, and action decoding; future RGB is a training target, while inference jointly generates depth and actions.",
@@ -4671,10 +4559,8 @@
       "benchmark"
     ],
     "datasets": [
-      "LIBERO-Pro2.0 task instances and robustness trajectories",
-      "Original LIBERO demonstrations",
-      "Perturbation-augmented trajectories",
-      "LIBERO-Pro2.0 evaluation split"
+      "LIBERO-Pro2.0",
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2610.24587",
     "summary": "Six robustness dimensions and 39,390 trajectories for robustness training. Separate static perturbations from runtime interventions and baseline from robustness-data training.",
@@ -4767,12 +4653,10 @@
       "robot-learning"
     ],
     "datasets": [
-      "Task development and replay traces for reusable skills",
       "RoboDojo",
       "RoboCasa365",
       "LIBERO-PRO",
-      "RoboTwin 2.0",
-      "Dual-arm PiPER-X physical tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2610.23479",
     "summary": "Exposes perception, motion and state tools through Python cells, connecting vision-language model reasoning with calibrated geometry and a common robot execution interface.",
@@ -4895,15 +4779,12 @@
       "Feedback"
     ],
     "datasets": [
-      "Simulated exploration and rehearsal rollouts",
-      "Physical robot exploration recordings",
       "RoboDojo",
       "BEHAVIOR-1K",
       "HumanoidArena",
       "DexJoCo",
       "LIBERO",
-      "LIBERO-PRO",
-      "Physical robot experiments"
+      "LIBERO-PRO"
     ],
     "paper": "https://arxiv.org/abs/2610.22496",
     "summary": "Studies scaling online exploration by robot agents and how exploration data affects policy learning.",
@@ -5017,7 +4898,7 @@
       "robot-learning"
     ],
     "datasets": [
-      "RoboDojo simulation exploration traces",
+      "RoboDojo",
       "RoboDojo-Sim"
     ],
     "paper": "https://arxiv.org/abs/2610.18867",
@@ -5105,9 +4986,7 @@
       "LIBERO",
       "LIBERO-PRO",
       "LIBERO-Plus",
-      "RoboTwin",
-      "Physical mobile-manipulator household cleanup",
-      "Execution trajectories generated by RoboRSI"
+      "RoboTwin"
     ],
     "paper": "https://arxiv.org/abs/2610.12424",
     "summary": "Studies stable, reusable robot self-improvement workflows in complex real-world environments.",
@@ -5208,15 +5087,11 @@
       "Ego4D",
       "Xperience",
       "Nymeria",
-      "Bones-SEED",
+      "BONES-SEED",
       "SnapMoGen",
       "HumanML3D",
-      "Lafan1",
-      "Being-H0.5 and Being-M0.5 corpus subsets",
-      "Commercial human motion and video datasets",
-      "Humanoid robot trajectories and task demonstrations",
+      "LAFAN1",
       "SIMPLE",
-      "Physical Unitree G1 manipulation",
       "MuJoCo",
       "Isaac Sim"
     ],
@@ -5368,14 +5243,10 @@
     "datasets": [
       "DROID",
       "RoboCasa",
-      "Open X-Embodiment subsets",
-      "AgiBot World subsets",
-      "RoboMIND subsets",
-      "Roboset",
-      "LeRobot SO-101 trajectories",
-      "Held-out DROID trajectories",
-      "Held-out RoboCasa scenes",
-      "Physical Franka manipulation"
+      "Open X-Embodiment",
+      "AgiBot World",
+      "RoboMIND",
+      "RoboSet"
     ],
     "paper": "https://arxiv.org/abs/2610.10515",
     "summary": "Scales latent robot world models and predictive representation learning.",
@@ -5498,16 +5369,11 @@
       "world-model"
     ],
     "datasets": [
-      "Egocentric bimanual robot manipulation video",
-      "Human activity video",
-      "General-purpose video",
-      "LIBERO and RoboDojo benchmark demonstrations",
-      "ALOHA-style robot demonstrations",
-      "Instruction-following video prediction tests",
-      "Physical zero-shot ALOHA tasks",
+      "LIBERO",
+      "RoboDojo",
+      "ALOHA",
       "LIBERO-PRO",
-      "LIBERO-OOD",
-      "RoboDojo"
+      "LIBERO-OOD"
     ],
     "paper": "https://arxiv.org/abs/2610.10270",
     "summary": "Jointly trains a pretrained video generator and an action branch, combining visual-future prediction with robot-action modeling.",
@@ -5645,12 +5511,9 @@
       "Dynamics"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 clean and randomized demonstrations",
       "LIBERO",
-      "LIBERO-Plus",
       "RoboTwin 2.0",
-      "Physical dual-arm garment folding"
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2610.06617",
     "summary": "Studies real-time world-action models using one-step asynchronous inference.",
@@ -5745,10 +5608,6 @@
       "Whole-Body Control"
     ],
     "datasets": [
-      "Reference interaction and locomotion trajectories",
-      "Simulated experience",
-      "Carry Box, Push Box, and Kick Box simulation tasks",
-      "Physical humanoid interaction trials",
       "MuJoCo"
     ],
     "paper": "https://arxiv.org/abs/2610.06129",
@@ -5838,15 +5697,12 @@
     ],
     "datasets": [
       "Open X-Embodiment",
-      "AgiBotWorld",
+      "AgiBot World",
       "EgoDex",
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 Clean demonstrations",
-      "DROID",
       "LIBERO",
-      "LIBERO-Plus",
       "RoboTwin 2.0",
-      "Physical Franka Research 3 manipulation"
+      "DROID",
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2610.03391",
     "summary": "Pretrains the action expert directly on videos without action labels, transfers future-video supervision through joint attention, and grounds control using action-labeled demonstrations.",
@@ -5965,15 +5821,12 @@
       "world-model"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 Clean demonstrations",
-      "RoboCasa365 Human300 demonstrations",
-      "DROID",
       "LIBERO",
-      "LIBERO-Plus",
       "RoboTwin 2.0",
-      "RoboCasa365 Target50",
-      "Physical Franka Research 3 manipulation"
+      "RoboCasa365 Human300",
+      "DROID",
+      "LIBERO-Plus",
+      "RoboCasa365 Target50"
     ],
     "paper": "https://arxiv.org/abs/2610.02508",
     "summary": "Guides action generation with sparse visual subgoals indexed by progress, replacing expensive dense future-video prediction.",
@@ -6097,10 +5950,7 @@
       "world-model"
     ],
     "datasets": [
-      "RoboTwin 2.0 Clean trajectories with subtask annotations",
-      "AgiBot A2 teleoperation and task-specific physical demonstrations",
-      "RoboTwin 2.0 Clean-to-Random",
-      "Five physical compositional manipulation tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2610.02368",
     "summary": "Separates visual-subgoal planning from execution; the executor jointly generates future visual trajectories and actions conditioned on each subgoal.",
@@ -6200,7 +6050,7 @@
       "world-model"
     ],
     "datasets": [
-      "AgiBotWorld2026",
+      "AgiBotWorld-2026",
       "BridgeData V2",
       "DROID",
       "Fractal",
@@ -6208,7 +6058,9 @@
       "InternData-A1",
       "EgoDex",
       "EgoVerse",
-      "VITRA processed Ego4D, Ego-Exo4D, and EPIC-KITCHENS",
+      "Ego4D",
+      "Ego-Exo4D",
+      "EPIC-KITCHENS",
       "SAT",
       "RoboPoint",
       "RefSpatial",
@@ -6220,12 +6072,9 @@
       "SIMS-VSI",
       "RoboVQA",
       "Robo2VLM",
-      "RoboTwin 2.0 Clean demonstrations",
-      "Physical robot demonstrations",
-      "LIBERO",
-      "LIBERO-Plus",
       "RoboTwin 2.0",
-      "Physical generalist manipulation"
+      "LIBERO",
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2610.02054",
     "summary": "Jointly models physical reasoning, world generation, and action prediction using VQA, human egocentric, and robot supervision, with historical actions initializing flow matching.",
@@ -6457,11 +6306,10 @@
       "robot-learning"
     ],
     "datasets": [
-      "Simulated task episodes for the PyRUA-Lean Coder",
       "LIBERO-PRO",
       "RoboTwin 2.0",
       "RoboCasa365 Target50",
-      "RoboDojo simulation"
+      "RoboDojo"
     ],
     "paper": "https://arxiv.org/abs/2610.01939",
     "summary": "Composes robot primitives and optional vision-language-action policies in executable Python cells, with local checks, retries and requested observations.",
@@ -6575,18 +6423,13 @@
       "world-model"
     ],
     "datasets": [
-      "Curated first-person human interaction videos",
       "GM-100",
       "RoboCOIN",
       "RoboMIND 1.0",
       "RoboChallenge1.0",
       "RoboChallenge2.0",
-      "RDT",
-      "Simulated robot recordings",
       "RoboTwin 2.0",
-      "LIBERO",
-      "Held-out Aloha-AgileX-2",
-      "Physical Franka, Dobot, and Unitree G1-D tasks"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2609.39973",
     "summary": "Asymmetric joint attention lets action tokens read semantic, current/future visual, and action information at different depths; specialization emerges without hierarchical labels.",
@@ -6751,10 +6594,8 @@
       "Evaluation"
     ],
     "datasets": [
-      "Public image and video supervision",
-      "GroundingPI data-engine annotations",
-      "RoboTwin 2.0 demonstrations",
-      "RoboCasa-GR1 demonstrations",
+      "RoboTwin 2.0",
+      "RoboCasa-GR1",
       "COCO",
       "LVIS",
       "Dense200",
@@ -6763,10 +6604,7 @@
       "RefCOCO",
       "RefCOCO+",
       "RefCOCOg",
-      "Other grounding suites listed in Section 12",
       "nuScenes",
-      "RoboTwin 2.0",
-      "RoboCasa-GR1",
       "RefSpatial",
       "RoboSpatial",
       "ScreenSpot-Pro",
@@ -7005,14 +6843,9 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 demonstrations",
-      "RoboCasa-GR1 demonstrations",
-      "Collected physical manipulation trajectories",
       "LIBERO",
       "RoboTwin 2.0",
-      "RoboCasa-GR1",
-      "Physical robot manipulation"
+      "RoboCasa-GR1"
     ],
     "paper": "https://arxiv.org/abs/2609.39526",
     "summary": "Predicts a discrete coarse action structure before continuous refinement; both branches share a diffusion transformer and each performs one forward pass.",
@@ -7130,9 +6963,7 @@
       "Feedback"
     ],
     "datasets": [
-      "Adaptively generated simulation trajectories",
-      "Real human-in-the-loop refinement trajectories",
-      "Physical ALOHA subtasks across three environments",
+      "ALOHA",
       "Isaac Sim"
     ],
     "paper": "https://arxiv.org/abs/2609.38905",
@@ -7210,10 +7041,6 @@
       "Manipulation"
     ],
     "datasets": [
-      "Proprietary driving decision and explanation dataset",
-      "Open driving and perception datasets documented in Appendix C",
-      "LIBERO-90 reasoning demonstrations",
-      "Held-out driving decision scenarios",
       "LIBERO-90",
       "MMVU",
       "VSI-Bench",
@@ -7368,32 +7195,25 @@
     ],
     "datasets": [
       "InternData-A1",
-      "AgiBotWorld",
-      "Galaxea Open-World",
+      "AgiBot World",
+      "Galaxea Open-World Dataset",
       "RoboMIND",
       "ABC-130K",
       "RoboSet",
-      "MolmoAct2",
       "RoboCOIN",
-      "RDT-1B",
       "RH20T",
       "ActionNet",
       "Dexora",
       "HABIT",
       "RealSource",
       "RW-RL Dataset",
-      "Standard LIBERO demonstrations",
-      "RoboTwin 2.0 Clean demonstrations",
-      "EBench demonstrations",
-      "RoboDojo demonstrations",
-      "LIBERO-Plus",
+      "LIBERO",
       "RoboTwin 2.0",
       "EBench",
       "RoboDojo",
-      "Physical robot manipulation",
+      "LIBERO-Plus",
       "EgoDex",
       "EgoVerse",
-      "Ego2Robot converted motion data",
       "Hy-UMI-10K"
     ],
     "paper": "https://arxiv.org/abs/2609.31394",
@@ -7649,11 +7469,10 @@
       "Feedback"
     ],
     "datasets": [
-      "Harness-generated LIBERO Base, Swap, and Task trajectories",
-      "robosuite",
       "LIBERO",
+      "robosuite",
       "LIBERO-PRO",
-      "RoboCasa Target50 Atomic-Seen",
+      "RoboCasa",
       "BEHAVIOR-1K",
       "VacuSim",
       "MicroDuck"
@@ -7757,10 +7576,7 @@
       "Robot Learning",
       "Feedback"
     ],
-    "datasets": [
-      "Physical quadruped navigation records, camera records, and mission receipts",
-      "Office and entrance inspection, route-completion, and camera cases"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2609.27612",
     "summary": "Organizes recursive robot-agent self-improvement through evidence gating.",
     "openSource": false,
@@ -7835,12 +7651,7 @@
       "rsi"
     ],
     "datasets": [
-      "EmbodiedSWE task suite and generated demonstration dataset",
-      "Diversified successful simulated manipulation trajectories",
-      "Synthetic robotics solver tasks",
-      "EmbodiedSWE simulation tasks",
-      "Held-out scene and task configurations",
-      "Physical simulation-to-real transfer trials"
+      "EmbodiedSWE"
     ],
     "paper": "https://arxiv.org/abs/2609.27308",
     "summary": "Coding agents write, execute, and debug programs for long-horizon dexterous tasks in simulation; verified solutions are expanded into policy-training demonstrations.",
@@ -7933,12 +7744,10 @@
       "world-model"
     ],
     "datasets": [
-      "LIBERO original and augmented demonstrations",
-      "RoboTwin 2.0 clean, randomized, and augmented demonstrations",
-      "RoboDojo demonstrations",
-      "LIBERO-Plus",
+      "LIBERO",
       "RoboTwin 2.0",
-      "RoboDojo"
+      "RoboDojo",
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2609.25961",
     "summary": "Maps continuous actions into visual patches through a fixed mapping, using one generative backbone to jointly predict actions and futures without a separate action expert.",
@@ -8052,19 +7861,16 @@
       "AgiBot World Beta",
       "RoboMIND 2.0",
       "RoboCOIN",
-      "Galaxea Open-World",
+      "Galaxea Open-World Dataset",
       "EgoDex",
       "EgoLive",
       "EgoVerse",
       "HOI4D",
       "HOT3D",
-      "Ego-Exo-4D hand-annotated subset",
-      "RoboDojo demonstrations",
-      "LIBERO demonstrations",
+      "Ego-Exo4D",
       "RoboDojo",
       "LIBERO",
-      "LIBERO-Plus",
-      "RoboDojo observations for visual dynamics and affordances"
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2609.25627",
     "summary": "An understanding expert guides joint visual-dynamics and action generation through subtasks and interaction locations, with multirate positional encoding aligning different frequencies.",
@@ -8233,10 +8039,6 @@
     "datasets": [
       "AMASS",
       "BABEL",
-      "Generated motion references",
-      "Teacher tracking rollouts",
-      "Held-out simulation rollouts",
-      "Physical Unitree G1 deployment demonstrations",
       "MuJoCo"
     ],
     "paper": "https://arxiv.org/abs/2609.24840",
@@ -8363,14 +8165,12 @@
       "EmbSpatial-Bench",
       "RefSpatial-Bench",
       "RoboSpatial-Home",
-      "Cosmos",
       "EgoPlan2",
       "RoboBench",
       "VSI-Bench",
       "SITE-Bench-Video",
       "RoboFail",
-      "Additional agent and embodied evaluation suites in Tables 1–2",
-      "RoboDojo simulation",
+      "RoboDojo",
       "ME-RealBench"
     ],
     "paper": "https://arxiv.org/abs/2609.24271",
@@ -8569,13 +8369,9 @@
       "world-model"
     ],
     "datasets": [
-      "RoboTwin 2.0 demonstration replays with simulated tactile signals",
-      "DexJoCo demonstration replays with simulated tactile signals",
-      "ManiFeel demonstrations",
       "RoboTwin 2.0",
       "DexJoCo",
-      "ManiFeel",
-      "Physical LeRobot SO-101 and Xynova Flex2 tasks"
+      "ManiFeel"
     ],
     "paper": "https://arxiv.org/abs/2609.21449",
     "summary": "Video, tactile, and action experts use joint flow matching within a MoT; a canonical hand model and tactile encoder accommodate heterogeneous sensors.",
@@ -8684,9 +8480,7 @@
     ],
     "datasets": [
       "VLA-Arena",
-      "RoboTwin 2.0",
-      "Author-collected physical manipulation trials",
-      "5,658 successful simulated agent trajectories"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2609.12541",
     "summary": "Places visual interpretation, planning, program generation and feedback adaptation inside a general coding agent's robot-control loop.",
@@ -8794,15 +8588,19 @@
       "Dynamics"
     ],
     "datasets": [
-      "Author-collected egocentric manipulation videos",
-      "AgiBotWorld-Beta",
+      "AgiBot World Beta",
       "RoboCOIN",
       "DROID",
       "InternData-A1",
-      "LIBERO, LIBERO-Plus and VLABench",
-      "RoboTwin 2.0 and RoboDojo simulation",
-      "RoboCasa365, EBench and RoboCasa-GR1",
-      "RoboDojo-Real 18 tasks"
+      "LIBERO",
+      "LIBERO-Plus",
+      "VLABench",
+      "RoboTwin 2.0",
+      "RoboDojo",
+      "RoboCasa365",
+      "EBench",
+      "RoboCasa-GR1",
+      "RoboDojo-Real"
     ],
     "paper": "https://arxiv.org/abs/2609.07398",
     "summary": "A modular world-action pretraining approach with public models and training implementations for comparing video/action modeling designs.",
@@ -8947,10 +8745,8 @@
       "RoboMME",
       "MIKASA-Robo",
       "RoboMemArena",
-      "Standard LIBERO demonstrations",
       "LIBERO",
-      "LIBERO-Plus",
-      "Two author-defined dual-arm hardware tasks"
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2609.05533",
     "summary": "Retains timestamped video history directly as vision-language model context, conditions the action head on subtask hidden states, and prefills shared history for adjacent decisions during execution.",
@@ -9057,8 +8853,7 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO official demonstrations",
-      "LIBERO Spatial, Object, Goal and Long"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2608.26673",
     "summary": "Uses hierarchical recursive predictive coding to update latent states online from prediction errors, enabling language-conditioned manipulation with few trainable parameters.",
@@ -9166,13 +8961,7 @@
     "tags": [
       "vla"
     ],
-    "datasets": [
-      "Subtask-aligned robot trajectories",
-      "World-model simulated rollouts",
-      "Author-designed household manipulation tasks",
-      "40,115 hours of heterogeneous demonstrations, autonomous rollouts, and handheld recordings",
-      "Existing stage annotations and memory-perturbed examples"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2608.16885",
     "summary": "A high-level module generates subtasks from execution memory and searches world-model candidates for difficult decisions; a low-level module executes actions, allowing inference compute to scale with difficulty.",
     "metadataSource": "https://arxiv.org/abs/2608.16885",
@@ -9310,10 +9099,7 @@
     "tags": [
       "vla"
     ],
-    "datasets": [
-      "GigaBrain-0.7 embodied trajectory mixture",
-      "GigaBrain-0.7 image–text and visual question-answering mixture"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2608.15875",
     "summary": "Unifies understanding, prediction, and action in three systems, jointly aligned in one stage using over 37,000 hours of heterogeneous embodied data.",
     "metadataSource": "https://arxiv.org/abs/2608.15875",
@@ -9411,14 +9197,9 @@
       "vla"
     ],
     "datasets": [
-      "G0.5 robot trajectory and visual question-answering mixture",
       "DROID",
-      "DROID held-out environment and objects",
       "LIBERO",
-      "RoboTwin 2.0",
-      "2025 BEHAVIOR Challenge",
-      "Pick-and-Place Benchmark",
-      "R1-Lite and R1-Pro long-horizon tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2608.11739",
     "summary": "Uses a shared autoregressive decoder for reasoning and action tokens, combining a cross-embodiment action vocabulary, native chain-of-thought, and visual history.",
@@ -9540,14 +9321,10 @@
       "world-model"
     ],
     "datasets": [
-      "RoboTwin 2.0 clean and randomized demonstrations",
       "RoboTwin 2.0",
-      "RoboTwin Clean2Rand",
-      "LIBERO demonstrations",
+      "RoboTwin Clean-to-Random",
       "LIBERO",
-      "LIBERO-Plus",
-      "Author-collected real-robot demonstrations",
-      "Four hardware manipulation tasks"
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2608.08023",
     "summary": "Injects spatiotemporal knowledge from 3D trajectory fields into world-action model features through adjacent-frame motion alignment and final-destination alignment.",
@@ -9664,12 +9441,9 @@
       "Dynamics"
     ],
     "datasets": [
-      "Fast-WAM preprocessed LIBERO demonstrations",
       "LIBERO",
       "LIBERO-Plus",
-      "RoboTwin 2.0",
-      "400 author-collected physical robot demonstrations",
-      "Four physical robot tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2608.02365",
     "summary": "Analyzes the relationship between action-module depth and inference efficiency in world-action models.",
@@ -9755,9 +9529,7 @@
     ],
     "datasets": [
       "Shadow Library",
-      "ManiSkill",
-      "Held-out Shadow Library action-transfer pairs",
-      "Held-out ManiSkill manipulation pairs"
+      "ManiSkill"
     ],
     "paper": "https://arxiv.org/abs/2607.28362",
     "summary": "Learns unified dynamic representations from videos and their shadows, introducing action conditioning into video world models.",
@@ -9838,9 +9610,7 @@
       "data-perception"
     ],
     "datasets": [
-      "ASIMOV-Agentic",
-      "ASIMOV-Agentic offline and simulated interactive tasks",
-      "Apollo2 physical object-sorting and stopping trials"
+      "ASIMOV-Agentic"
     ],
     "paper": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
     "summary": "Evaluates whether embodied reasoning agents reject unsafe requests, trigger protective stops, recognize tasks beyond their capabilities, and ask humans for clarification.",
@@ -9928,8 +9698,7 @@
       "data-perception"
     ],
     "datasets": [
-      "HumanCLAW find–navigate–interact benchmark",
-      "HumanCLAW 1,218 episodes across 41 indoor scenes"
+      "HumanCLAW"
     ],
     "paper": "https://arxiv.org/abs/2607.27180",
     "summary": "Evaluates vision-language model embodied decisions by separating high-level action selection from low-level balance and motor control while retaining physical consequences.",
@@ -9999,10 +9768,8 @@
       "vla"
     ],
     "datasets": [
-      "RoboTwin demonstrations",
       "RoboTwin",
-      "DIYRobot",
-      "DIYRobot 500 real-world demonstrations"
+      "DIYRobot"
     ],
     "paper": "https://arxiv.org/abs/2607.26807",
     "summary": "Uses kinematic information for expert routing and current visual observations for action prediction.",
@@ -10110,9 +9877,7 @@
     ],
     "datasets": [
       "ManipEvent-5M",
-      "RoboTwin 2.0 demonstrations",
-      "RoboTwin 2.0",
-      "Five dual-arm PiPER tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2607.18840",
     "summary": "Combines causal short-term visual memory with event-level long-term memory for retrieval-augmented planning; ManipEvent-5M supports text, goal-image, and video-context control.",
@@ -10233,13 +9998,15 @@
       "data-perception"
     ],
     "datasets": [
-      "General multimodal image and video mixture",
       "WildDet3D-Data",
-      "FoundationPose synthetic object data",
-      "Teleoperation data from three target embodiments",
-      "VSI-Bench, MMSI and ERQA",
-      "RefSpatial-Bench and RoboSpatial-Pointing",
-      "RynnBrain-Grounding, RynnBrain-Area, RynnBrain-Affordance and RynnBrain-Trajectory"
+      "VSI-Bench",
+      "ERQA",
+      "RefSpatial-Bench",
+      "RoboSpatial-Pointing",
+      "RynnBrain-Grounding",
+      "RynnBrain-Area",
+      "RynnBrain-Affordance",
+      "RynnBrain-Trajectory"
     ],
     "paper": "https://arxiv.org/abs/2607.17977",
     "summary": "Adds contact-point prediction, 3D grounding, and cross-embodiment action masks to connect embodied understanding with executable actions.",
@@ -10366,10 +10133,7 @@
       "vla"
     ],
     "datasets": [
-      "Over 100,000 hours of handheld-gripper and egocentric trajectories",
-      "Cross-embodiment arm, mobile robot, and handheld demonstrations",
-      "RoboDojo official demonstrations",
-      "RoboDojo simulation"
+      "RoboDojo"
     ],
     "paper": "https://arxiv.org/abs/2607.15330",
     "summary": "Scales real-robot trajectories beyond 100,000 hours to study how data growth affects vision-language-action policy performance and generalization.",
@@ -10463,12 +10227,7 @@
       "Robot Learning",
       "Feedback"
     ],
-    "datasets": [
-      "Long bimanual tabletop robot trajectories and egocentric human videos",
-      "100 pooled corrective robot trajectories",
-      "Pup Go Car, Circuit, and Gear Bot assembly",
-      "One-shot human Circuit demonstration videos"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2607.15275",
     "summary": "Uses test-time training to compress visual-action history into fast weights, supporting 8K-step context and long-horizon tasks.",
     "openSource": false,
@@ -10571,9 +10330,6 @@
       "data-perception"
     ],
     "datasets": [
-      "Hy-Embodied-0.5 embodied fine-tuning mixture",
-      "Two-stage vision-language navigation data",
-      "In-house embodied reinforcement learning data and Embodied-R1.5 subset",
       "Depth-InHouse"
     ],
     "paper": "https://arxiv.org/abs/2607.12894",
@@ -10679,14 +10435,7 @@
     "tags": [
       "world-model"
     ],
-    "datasets": [
-      "General text-to-image and conditional image-generation data",
-      "Constructed skeleton, depth, edge and semantic-mask data",
-      "400-sample embodied scene generation benchmark",
-      "300-sample multiview depth-conditioned transfer benchmark",
-      "Original and synthetically augmented expert demonstrations",
-      "Physical manipulation under base and interference conditions"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2607.11643",
     "summary": "Synthesizes robot scenarios with a unified multimodal world model, emphasizing multiview consistency, geometry, and embodiment constraints.",
     "metadataSource": "https://arxiv.org/abs/2607.11643",
@@ -10782,9 +10531,7 @@
       "rsi"
     ],
     "datasets": [
-      "Matched online intervention and offline demonstration rollouts",
-      "Meta-World contact-rich tasks",
-      "Eight physical tasks on FR3 Duo and Dual UR5e"
+      "Meta-World"
     ],
     "paper": "https://arxiv.org/abs/2607.08877",
     "summary": "Inverts human action corrections into noise supervision for a frozen generative policy, training a small latent policy for rapid adaptation while retaining pretrained skills.",
@@ -10884,14 +10631,9 @@
       "world-model"
     ],
     "datasets": [
-      "Egocentric human manipulation videos",
-      "Joint human and robot pretraining mixture",
-      "20 teleoperated demonstrations per in-house task",
-      "In-house robot manipulation benchmark",
-      "AgiBot",
       "RoboMIND",
       "DROID",
-      "Open X-Embodiment examples for in-context learning",
+      "Open X-Embodiment",
       "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2607.08639",
@@ -11023,13 +10765,7 @@
     "tags": [
       "world-model"
     ],
-    "datasets": [
-      "Internet video, robot manipulation, navigation, and egocentric mixture",
-      "Fourier GR-1 post-training datasets",
-      "Real and synthetic artifact-scoring video data",
-      "LingBot-Video internal generation benchmark",
-      "650-prompt public robotics video benchmark"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2607.07675",
     "summary": "Combines a sparse mixture of experts video backbone, robot-oriented data curation, and physical-reasoning rewards to adapt generative pretraining to embodied tasks.",
     "metadataSource": "https://arxiv.org/abs/2607.07675",
@@ -11129,8 +10865,7 @@
       "world-model"
     ],
     "datasets": [
-      "Self-collected egocentric videos, game and Unreal Engine captures, and web videos",
-      "Video quality, long-rollout stability and control responsiveness tests"
+      "Unreal Engine"
     ],
     "paper": "https://arxiv.org/abs/2607.07534",
     "summary": "Uses causal pretraining and distillation to extend interaction duration and improve responsiveness, with agents coordinating character behavior and environmental elements.",
@@ -11217,10 +10952,7 @@
       "vla"
     ],
     "datasets": [
-      "About 60,000 hours of multi-embodiment robot and human motion data",
-      "Five million internet, egocentric, and robot clips for DINO-Video",
-      "Nine GM-100 bimanual tasks",
-      "Two long-horizon mobile manipulation tasks"
+      "GM-100"
     ],
     "paper": "https://arxiv.org/abs/2607.06403",
     "summary": "Expands robot and human-video training, adds head, waist, base, and dexterous-hand action dimensions, and uses future semantics and depth as auxiliary dynamics supervision.",
@@ -11304,14 +11036,16 @@
       "data-perception"
     ],
     "datasets": [
-      "ImageNet-1K proof-of-concept data",
-      "LingBot-Vision large-scale pretraining corpus",
-      "DIODE-Indoor, DIODE-Outdoor and iBims-1",
-      "Real-sensor depth captures",
-      "ImageNet-1K, ImageNet-21K, Google Landmarks v2 and Mapillary Street-Level Sequences retrieval seeds",
-      "NYU Depth v2 and KITTI",
-      "ADE20K, Cityscapes and PASCAL VOC 2012",
-      "ImageNet-1K recognition"
+      "ImageNet-1K",
+      "DIODE-Indoor",
+      "DIODE-Outdoor",
+      "iBims-1",
+      "Mapillary",
+      "NYUv2",
+      "KITTI",
+      "ADE20K",
+      "Cityscapes",
+      "PASCAL VOC 2012"
     ],
     "paper": "https://arxiv.org/abs/2607.05247",
     "summary": "Learns dense spatial visual tokens through self-supervised boundary modeling, preserving geometric detail for depth, segmentation, and related tasks.",
@@ -11439,13 +11173,12 @@
       "vla"
     ],
     "datasets": [
-      "1.2 million robot episodes and three million multimodal samples",
-      "RoboTwin 2.0 full clean and randomized training data",
-      "LIBERO and LIBERO-Plus",
-      "RoboTwin 2.0 and DOMINO",
-      "Four author-designed hardware tasks",
+      "RoboTwin 2.0",
       "LIBERO",
-      "EBench and SimplerEnv"
+      "LIBERO-Plus",
+      "DOMINO",
+      "EBench",
+      "SIMPLER"
     ],
     "paper": "https://arxiv.org/abs/2607.04988",
     "summary": "Jointly trains understanding, latent foresight, and action, distilling predictive knowledge from a video teacher and removing the video branch at inference.",
@@ -11592,8 +11325,7 @@
       "data-perception"
     ],
     "datasets": [
-      "RoboDojo 42 simulation and 18 real-world tasks",
-      "RoboDojo simulation and real-world benchmark tasks"
+      "RoboDojo"
     ],
     "paper": "https://arxiv.org/abs/2607.04434",
     "summary": "Unifies simulation and real-robot evaluation across generalization, precision, long-horizon tasks, memory, and open vocabulary, with a shared policy interface.",
@@ -11678,12 +11410,10 @@
       "Mobile Manipulation"
     ],
     "datasets": [
-      "Standard LIBERO demonstrations",
-      "LIBERO and LIBERO-Plus",
+      "LIBERO",
+      "LIBERO-Plus",
       "RoboTwin 2.0",
-      "RoboCasa365",
-      "RoboCasa365 target-task demonstration subsets",
-      "Author-designed physical manipulation tasks"
+      "RoboCasa365"
     ],
     "paper": "https://arxiv.org/abs/2607.00678",
     "summary": "Uses intermediate latent actions to align local visual transitions, a two-level MoT to separate base and arm control, and dream-forcing to train inverse dynamics on model-predicted videos.",
@@ -11774,10 +11504,6 @@
     "datasets": [
       "DrawAnything",
       "LIBERO-Gen",
-      "DrawAnything generated and human demonstrations",
-      "DrawAnything held-out drawing tasks",
-      "LIBERO-Gen combinations and skill chains",
-      "LIBERO robot demonstrations",
       "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2606.30457",
@@ -11891,10 +11617,9 @@
       "Manipulation"
     ],
     "datasets": [
-      "ALOHA bimanual insertion",
-      "Eight RoboTwin 2.0 tasks",
-      "Seven RMBench tasks",
-      "Cover Blocks, Put Back Blocks, Swap-T-Mem and Swap-T"
+      "ALOHA",
+      "RoboTwin 2.0",
+      "RMBench"
     ],
     "paper": "https://arxiv.org/abs/2606.30318",
     "summary": "Uses full history and physical information for non-Markovian, long-horizon manipulation.",
@@ -11976,7 +11701,6 @@
       "vla"
     ],
     "datasets": [
-      "RoboTwin-MeM diagnostic simulation benchmark",
       "RoboTwin-MeM",
       "RoboTwin 2.0",
       "RMBench"
@@ -12079,13 +11803,9 @@
       "world-model"
     ],
     "datasets": [
-      "LIBERO original demonstrations",
       "LIBERO",
       "LIBERO-Plus",
-      "RoboTwin 2.0 clean and randomized demonstrations",
-      "RoboTwin 2.0",
-      "Dobot XTrainer four-task dataset",
-      "Four Dobot XTrainer tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2606.19531",
     "summary": "Extracts current-to-target transformation features from an image-editing backbone's KV cache to condition a flow-matching action expert, without decoding the target image at inference.",
@@ -12221,12 +11941,11 @@
       "data-perception"
     ],
     "datasets": [
-      "15.6-million-sample navigation and vision-language corpus",
-      "Autogenerated navigation video trajectories",
       "VLN-CE",
       "OVON",
       "EVT-Bench",
-      "Matterport3D and Habitat-Matterport 3D object goals",
+      "Matterport3D",
+      "Habitat-Matterport 3D",
       "PhysicalAI-AV NuRec"
     ],
     "paper": "https://arxiv.org/abs/2606.18112",
@@ -12343,7 +12062,6 @@
       "vla"
     ],
     "datasets": [
-      "Public and author-collected robot manipulation demonstrations",
       "EgoDex",
       "RoboPoint",
       "RefSpatial",
@@ -12351,9 +12069,12 @@
       "CapsFusion",
       "LIBERO",
       "RoboTwin 2.0",
-      "LIBERO-Plus, RoboTwin-Clean2Rand, RoboCasa365 and EBench",
-      "RoboTwin-IF and RoboTwin-XE",
-      "RoboTwin-IF"
+      "LIBERO-Plus",
+      "RoboTwin Clean-to-Random",
+      "RoboCasa365",
+      "EBench",
+      "RoboTwin-IF",
+      "RoboTwin-XE"
     ],
     "paper": "https://arxiv.org/abs/2606.17846",
     "summary": "Aligns representations, motion, and behavior, combining public robot data with human hand-video synthesis into multi-embodiment trajectories suitable for joint training.",
@@ -12510,13 +12231,11 @@
     ],
     "datasets": [
       "Embodied World Knowledge",
-      "Embodied World Knowledge 8.6-million-pair video and text corpus",
       "AgiBot World",
       "VLNVerse",
       "Waymo End-to-End Driving",
       "NVIDIA PhysicalAI-AD",
       "Bench2Drive",
-      "InternA1",
       "RoboTwin-IF",
       "EWMBench",
       "DreamGen Bench",
@@ -12677,10 +12396,7 @@
     ],
     "datasets": [
       "Hy-UMI-10K",
-      "RoboTwin 2.0 clean and randomized demonstrations",
-      "Physical task-specific teleoperation and preference trajectories",
-      "RoboTwin 2.0",
-      "Physical force-modality and manipulation tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2606.14409",
     "summary": "Places vision-language-action policies within a complete robot-learning workflow covering data collection, training, memory, and physical deployment.",
@@ -12788,9 +12504,7 @@
       "Whole-Body Control"
     ],
     "datasets": [
-      "Author-collected static and moving-ball robot shooting trials",
-      "Isaac Lab",
-      "16,384 held-out simulated soccer episodes"
+      "Isaac Lab"
     ],
     "paper": "https://arxiv.org/abs/2606.11092",
     "summary": "Trains humanoid soccer shooting with motion-guided curriculum reinforcement learning.",
@@ -12869,10 +12583,8 @@
       "world-model"
     ],
     "datasets": [
-      "RoboTwin 2.0 clean and randomized demonstrations",
       "RoboTwin 2.0",
-      "24,600-trajectory RoboCOIN subset",
-      "Four real-world bimanual tasks"
+      "RoboCOIN"
     ],
     "paper": "https://arxiv.org/abs/2606.09811",
     "summary": "A low-frequency video planner maintains rolling KV memory while a high-frequency action diffusion transformer queries context; offset training and observation-guided routing support asynchronous execution.",
@@ -12970,12 +12682,9 @@
       "Human Video"
     ],
     "datasets": [
-      "EgoExo4D cooking videos",
+      "EgoExo4D",
       "TriHands",
-      "532 TriHands videos",
-      "EgoDex comparison data",
-      "3,000 author-collected robot demonstrations",
-      "Six physical manipulation tasks in held-out environments"
+      "EgoDex"
     ],
     "paper": "https://arxiv.org/abs/2606.06627",
     "summary": "Analyzes factors affecting policy transfer when jointly training on everyday human videos and robot manipulation data.",
@@ -13072,14 +12781,9 @@
       "Dynamics"
     ],
     "datasets": [
-      "RoboTwin 2.0 clean and randomized demonstrations",
       "RoboTwin 2.0",
-      "LIBERO Spatial, Object, Goal and Long demonstrations",
       "LIBERO",
-      "RMBench multi-step memory tasks",
-      "60 AgileX Piper demonstrations per physical task",
-      "AgileX Piper physical tasks",
-      "Author-collected human egocentric videos for five unseen tasks"
+      "RMBench"
     ],
     "paper": "https://arxiv.org/abs/2606.05979",
     "summary": "Unifies world prediction, language reasoning, and action synthesis.",
@@ -13186,16 +12890,12 @@
       "Manipulation"
     ],
     "datasets": [
-      "Embodied reasoning corpus of 978,743 trajectories",
-      "Bridge",
+      "BridgeData",
       "Fractal",
       "DROID",
-      "MolmoAct",
-      "AgiBot",
-      "LIBERO four-suite demonstrations",
-      "VLABench reasoning dataset",
-      "LIBERO-Plus",
-      "VLABench"
+      "LIBERO",
+      "VLABench",
+      "LIBERO-Plus"
     ],
     "paper": "https://arxiv.org/abs/2606.03784",
     "summary": "Revisits the relationship between embodied chain-of-thought and robot manipulation generalization.",
@@ -13599,15 +13299,12 @@
       "world-model"
     ],
     "datasets": [
-      "767 million images and 347.7 million video clips",
-      "Cosmos 3 vision-language instruction mixture",
-      "Robot action mixture with 516,700 episodes",
       "PAIBench-G",
       "RBench",
       "Physics-IQ",
       "Cosmos HUE",
       "Human World Bench",
-      "DROID robot policy post-training"
+      "DROID"
     ],
     "paper": "https://arxiv.org/abs/2606.02800",
     "summary": "Unifies text, images, video, audio, and actions to connect physical reasoning, video generation, robot policies, and forward/inverse dynamics.",
@@ -13745,11 +13442,7 @@
       "Dynamics"
     ],
     "datasets": [
-      "OpenVID 1.2-million-clip subset",
-      "Web video, egocentric recordings, handheld demonstrations, and teleoperation mix",
-      "Embodied Video Generation benchmark",
-      "200 in-distribution and 50 held-out embodied video tasks",
-      "Internally developed real-robot embodiment suite"
+      "OpenVID"
     ],
     "paper": "https://arxiv.org/abs/2606.01955",
     "summary": "Organizes dynamic structure in world-action modeling around event boundaries.",
@@ -13864,15 +13557,12 @@
       "vla"
     ],
     "datasets": [
-      "Heterogeneous manipulation, human video, simulation, navigation, and vision-language mixture",
-      "Bridge training split",
-      "ALOHA demonstrations",
+      "ALOHA",
       "LIBERO",
-      "RoboCasa-GR1 Tabletop Tasks",
-      "Simpler-WidowX",
+      "RoboCasa-GR1",
+      "SIMPLER WidowX",
       "RoboTwin 2.0",
-      "ALOHA hardware manipulation",
-      "Room-to-Room and Room-across-Room continuous navigation",
+      "Room-to-Room",
       "SimplerEnv-OOD",
       "DOMINO"
     ],
@@ -14030,10 +13720,7 @@
       "vla"
     ],
     "datasets": [
-      "Dexora paired simulated and physical dexterous manipulation dataset",
-      "100,000 Dexora simulated trajectories",
-      "10,000 Dexora real teleoperated episodes",
-      "Dexora basic and dexterous manipulation suite"
+      "Dexora"
     ],
     "paper": "https://arxiv.org/abs/2605.18722",
     "summary": "Combines bimanual dexterous teleoperation, embodiment-matched simulation data, and demonstration-quality discrimination for weighted training of high-DoF diffusion policies.",
@@ -14125,12 +13812,9 @@
     ],
     "datasets": [
       "SpatialVID-HQ",
-      "DL3DV real and rendered clips",
+      "DL3DV",
       "OmniWorld",
-      "Sekai game and walking subsets",
-      "MiraData",
-      "SANA-WM 60-second camera revisit benchmark",
-      "80 test scenes with simple and hard revisit paths"
+      "MiraData"
     ],
     "paper": "https://arxiv.org/abs/2605.15178",
     "summary": "Combines hybrid linear attention, two-branch camera control, and two-stage generation in a 2.6B model for minute-scale controllable 720p world modeling.",
@@ -14238,9 +13922,7 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO four-suite protocol",
-      "200 physical demonstrations per object category",
-      "Physical reactive manipulation tasks at different speeds"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2605.13778",
     "summary": "Uses action speculation and efficient inference to reduce action-generation latency in diffusion-based vision-language-action models.",
@@ -14331,9 +14013,7 @@
       "RoboCOIN",
       "Ego4D",
       "LIBERO",
-      "RoboTwin 2.0",
-      "100 physical demonstrations per task",
-      "Three dual-arm ARX R5 tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2605.13403",
     "summary": "Uses rotated latent action representations to connect changes in video with robot policy learning and study transferable action abstractions.",
@@ -14455,8 +14135,7 @@
       "Meta-World",
       "Isaac Lab",
       "RoboTwin 2.0",
-      "SIMPLER",
-      "Physical bimanual SO-101 handoff and placement tasks"
+      "SIMPLER"
     ],
     "paper": "https://arxiv.org/abs/2605.11381",
     "summary": "Schedules the asynchronous loop of action-chunk generation and execution across robot inference workloads to reduce end-to-end task latency.",
@@ -14552,12 +14231,9 @@
       "Feedback"
     ],
     "datasets": [
-      "D4RL Kitchen-Complete successful demonstrations",
+      "D4RL Kitchen-Complete",
       "D4RL Kitchen",
-      "robomimic demonstrations and online interactions",
-      "robomimic state and image manipulation tasks",
-      "Physical human demonstrations and online rollouts",
-      "Author-designed hardware tasks"
+      "Robomimic"
     ],
     "paper": "https://arxiv.org/abs/2605.05172",
     "summary": "Extracts Q-values from behavior-cloning policies to provide value information for real-robot reinforcement learning.",
@@ -14673,10 +14349,8 @@
       "MolmoAct2-BimanualYAM",
       "MolmoAct2-SO100/101",
       "MolmoAct2-DROID",
-      "MolmoAct2-BimanualYAM, MolmoAct2-SO100/101 and MolmoAct2-DROID mixture",
-      "1,222 public LeRobot collection datasets",
       "DROID",
-      "MolmoSpaces and MolmoBot",
+      "MolmoSpaces",
       "LIBERO",
       "RoboEval"
     ],
@@ -14810,18 +14484,12 @@
       "world-model"
     ],
     "datasets": [
-      "Large-scale egocentric videos",
       "LIBERO",
-      "Standard LIBERO demonstrations",
       "LIBERO-Plus",
-      "LIBERO-Plus augmented data for a separate variant",
       "RoboCasa",
-      "RoboCasa and GR-1 task demonstrations",
-      "GR-1 tabletop benchmark",
-      "RoboTwin 2.0 clean and randomized demonstrations",
       "RoboTwin 2.0",
-      "CALVIN ABC and ABCD splits",
-      "CALVIN environment D"
+      "CALVIN ABC",
+      "CALVIN"
     ],
     "paper": "https://arxiv.org/abs/2605.00078",
     "summary": "During training, a future-observation posterior supervises latent-reasoning tokens in a current-observation prior; deployment retains only the prior without generating future frames.",
@@ -15008,15 +14676,13 @@
       "Dynamics"
     ],
     "datasets": [
-      "Over 5,800 hours of real and simulated manipulation data",
-      "RoboCasa benchmark demonstrations",
       "RoboCasa",
-      "RoboTwin 2.0 clean and randomized trajectories",
       "RoboTwin 2.0",
-      "Physical long-horizon earbud insertion",
-      "AgiBotWorld-Beta",
+      "AgiBot World Beta",
       "DROID",
-      "InternA1-Aloha, InternA1-Genie1 and InternA1-Lift2",
+      "InternA1-Aloha",
+      "InternA1-Genie1",
+      "InternA1-Lift2",
       "RoboCasa MimicGen"
     ],
     "paper": "https://arxiv.org/abs/2604.26694",
@@ -15194,8 +14860,7 @@
     ],
     "datasets": [
       "BridgeData V2",
-      "Bridge-GS",
-      "Push Mouse, Close Laptop, Pick Fruit and Stack Cube"
+      "Bridge-GS"
     ],
     "paper": "https://arxiv.org/abs/2604.25459",
     "summary": "Uses Gaussian representations for high-throughput photorealistic simulation supporting vision-conditioned robot learning.",
@@ -15267,11 +14932,7 @@
     "tags": [
       "rsi"
     ],
-    "datasets": [
-      "Task-specific real-robot demonstrations",
-      "Online physical practice episodes",
-      "Four precision hardware manipulation tasks"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2604.23073",
     "summary": "Compresses vision-language-action representations into reinforcement learning tokens, using a lightweight actor-critic to refine precise manipulation online without updating the full model.",
     "metadataSource": "https://arxiv.org/abs/2604.23073",
@@ -15347,14 +15008,10 @@
       "Whole-Body Control"
     ],
     "datasets": [
-      "32,000 proprietary robot trajectories",
-      "30,000 EgoDex trajectories",
-      "RoboCasa-GR1 full and few-shot demonstration subsets",
-      "RoboCasa-GR1 Tabletop Simulation",
-      "Three RoboCasa asset generalization suites",
-      "DROID",
       "EgoDex",
-      "Author-defined real humanoid manipulation tasks"
+      "RoboCasa-GR1",
+      "RoboCasa",
+      "DROID"
     ],
     "paper": "https://arxiv.org/abs/2604.19734",
     "summary": "Explores a unified physical language connecting human motion, robot policy learning, and world modeling for humanoid control.",
@@ -15548,11 +15205,7 @@
     "tags": [
       "vla"
     ],
-    "datasets": [
-      "Static and mobile robot demonstrations, autonomous outcomes, human video, and web multimodal data",
-      "Future observations and generated subgoal images",
-      "Author-designed physical task, instruction-following, and generalization evaluations"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2604.15483",
     "summary": "Trains a steerable generalist robot model with rich multimodal context, composing existing skills for new tasks and across embodiments.",
     "metadataSource": "https://arxiv.org/abs/2604.15483",
@@ -15634,14 +15287,13 @@
     ],
     "datasets": [
       "BlendedMVS",
-      "HyperSim",
+      "Hypersim",
       "MegaDepth",
       "Unreal4K",
       "WildRGBD",
       "TartanAir",
       "TartanAirV2",
       "TartanGround",
-      "Waymo",
       "PointOdyssey",
       "VirtualKITTI",
       "Kubric",
@@ -15660,7 +15312,6 @@
       "MatrixCity",
       "MidAir",
       "KITTI-360",
-      "Internal game video",
       "Gibson",
       "Matterport3D",
       "HM3D",
@@ -15670,8 +15321,7 @@
       "Tanks and Temples",
       "NRGBD",
       "Sintel",
-      "KITTI Odometry",
-      "TartanGround validation split"
+      "KITTI Odometry"
     ],
     "paper": "https://arxiv.org/abs/2604.14141",
     "summary": "Uses a geometric-context Transformer to aggregate video for streaming 3D reconstruction, supporting spatial memory and embodied localization.",
@@ -16058,11 +15708,7 @@
       "Robot Learning",
       "Feedback"
     ],
-    "datasets": [
-      "Shirt folding, box packaging, and paper-roll organization demonstrations and policy rollouts",
-      "Mixed three-task physical demonstrations and two rounds of success/failure rollouts",
-      "Held-out three-task rollouts with annotated milestone and error frames"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2604.08168",
     "summary": "Uses video generation to build value models that provide training signals for robot reinforcement learning.",
     "openSource": false,
@@ -16147,7 +15793,6 @@
       "data-perception"
     ],
     "datasets": [
-      "Molmo",
       "RoboPoint",
       "RefSpatial",
       "Robo2VLM",
@@ -16169,12 +15814,11 @@
       "SIBench-mini",
       "SITE-Bench",
       "ViewSpatial",
-      "VSIBench",
+      "VSI-Bench",
       "Where2Place",
       "ERQA",
       "RoboBench-MCQ",
       "RoboBench-Planning",
-      "ShareRobot Affordance and Trajectory",
       "EgoPlan-Benchmark2"
     ],
     "paper": "https://arxiv.org/abs/2604.07430",
@@ -16424,14 +16068,10 @@
     ],
     "datasets": [
       "DROID",
-      "AgiBot",
       "RoboCOIN",
-      "RoboMind",
+      "RoboMIND",
       "GM-100",
-      "RoboChallenge",
-      "Author-collected ARX, Franka, UR5 and AgiBot trajectories",
-      "15,951 deployment-aligned robot trajectories",
-      "Seven physical manipulation tasks on four robot platforms"
+      "RoboChallenge"
     ],
     "paper": "https://arxiv.org/abs/2604.05672",
     "summary": "Stops vision-language computation early based on intermediate-layer action consistency and reuses flow-matching denoising across layers to reduce end-to-end inference cost.",
@@ -16550,10 +16190,9 @@
     ],
     "datasets": [
       "LIBERO",
-      "SimplerEnv demonstration sets",
+      "SIMPLER",
       "RoboTwin 2.0",
-      "RoboCasa-GR1",
-      "SimplerEnv"
+      "RoboCasa-GR1"
     ],
     "paper": "https://arxiv.org/abs/2604.05014",
     "summary": "Provides modular backbone and action-head infrastructure for combining vision-language models or world-action models with different action decoders and cross-embodiment training recipes.",
@@ -16698,8 +16337,7 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO-10 demonstrations",
-      "LIBERO-10 rollouts"
+      "LIBERO-10"
     ],
     "paper": "https://arxiv.org/abs/2604.03191",
     "summary": "Studies how discrete action compression constrains vision-language-action scaling by comparing training and control across action representations and model configurations.",
@@ -16872,14 +16510,12 @@
     "datasets": [
       "LIBERO",
       "CALVIN",
-      "Four AgileX PiPER manipulation tasks",
-      "AgileX PiPER task demonstrations",
       "DROID",
       "Austin Sirius Dataset",
       "BC-Z",
       "Taco Play",
       "Language Table",
-      "Roboturk",
+      "RoboTurk",
       "FurnitureBench",
       "IAMLab CMU Pickup Insert",
       "Fractal",
@@ -17149,12 +16785,10 @@
       "Mobile Manipulation"
     ],
     "datasets": [
-      "Annotated ManiSkill-HAB household trajectories",
-      "ManiSkill-HAB-derived TidyHouse, PrepareGroceries, and SetTable demonstrations",
+      "ManiSkill-HAB",
       "TidyHouse",
       "PrepareGroceries",
-      "SetTable",
-      "ManiSkill-HAB"
+      "SetTable"
     ],
     "paper": "https://arxiv.org/abs/2603.22760",
     "summary": "Studies spatial grounding and action execution for vision-language instructions in mobile manipulation.",
@@ -17259,14 +16893,9 @@
       "world-model"
     ],
     "datasets": [
-      "AgiBot",
-      "RDT",
-      "RoboMind",
+      "RoboMIND",
       "ATARA",
-      "RoboTwin 2.0 clean and randomized demonstrations",
       "RoboTwin 2.0",
-      "Four physical manipulation tasks",
-      "Physical task demonstrations",
       "EgoDex",
       "Ego4D",
       "Open X-Embodiment",
@@ -17411,13 +17040,8 @@
       "Dynamics"
     ],
     "datasets": [
-      "LIBERO four-suite demonstrations",
-      "RoboTwin 2.0 clean and randomized demonstrations",
-      "Galaxea R1 Lite towel-folding demonstrations",
       "LIBERO",
-      "RoboTwin 2.0",
-      "Physical towel folding",
-      "60 hours of teleoperated towel folding"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2603.16666",
     "summary": "Retains joint video modeling during training but omits future-video generation at inference to study the roles of world representations and explicit imagination.",
@@ -17540,11 +17164,7 @@
       "Mobile Manipulation"
     ],
     "datasets": [
-      "Meta-World demonstration split",
-      "Meta-World",
-      "Physical mobile manipulation",
-      "Physical bimanual tabletop manipulation",
-      "Leader-follower teleoperation demonstrations"
+      "Meta-World"
     ],
     "paper": "https://arxiv.org/abs/2603.15046",
     "summary": "Uses deep state-space models to build lightweight vision-language-action models for mobile manipulation.",
@@ -17625,14 +17245,10 @@
       "Dynamics"
     ],
     "datasets": [
-      "Push-T trajectories",
-      "OGBench-Cube trajectories",
-      "TwoRoom trajectories",
-      "DeepMind Control Suite Reacher trajectories",
       "Push-T",
       "OGBench-Cube",
       "TwoRoom",
-      "DeepMind Control Suite Reacher"
+      "DeepMind Control Suite"
     ],
     "paper": "https://arxiv.org/abs/2603.19312",
     "summary": "Studies stable end-to-end training of joint-embedding predictive architectures from pixels.",
@@ -17729,10 +17345,7 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO demonstration subsets",
-      "Desktop pick-and-place and tool-use demonstrations",
-      "LIBERO",
-      "Desktop manipulation tasks"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2603.08124",
     "summary": "Uses a hierarchical architecture to coordinate understanding, communication, and action execution within robot-control compute budgets.",
@@ -17824,12 +17437,10 @@
     "datasets": [
       "OBJ3D",
       "PHYRE",
-      "Super Mario Bros gameplay",
       "Sketchy",
       "BAIR",
-      "Bridge",
-      "LanguageTable",
-      "OGBench-Scene play",
+      "BridgeData",
+      "Language Table",
       "OGBench-Scene"
     ],
     "paper": "https://arxiv.org/abs/2603.04553",
@@ -17980,13 +17591,11 @@
     ],
     "datasets": [
       "RoboCasa365 Human300",
-      "RoboCasa365 MimicGen demonstrations",
-      "RoboCasa365 target-task demonstrations",
+      "RoboCasa365",
+      "MimicGen",
       "Human300",
       "Human50",
-      "MG60",
-      "RoboCasa365 target kitchens: Atomic, Composite-Seen, and Composite-Unseen",
-      "RoboCasa365"
+      "MG60"
     ],
     "paper": "https://arxiv.org/abs/2603.04356",
     "summary": "Household mobile manipulation with atomic tasks and novel task compositions. Board: 18 Atomic-Seen, 16 Composite-Seen, 16 Composite-Unseen; Human300 pretraining and specified kitchens.",
@@ -18106,10 +17715,7 @@
     "tags": [
       "vla"
     ],
-    "datasets": [
-      "Robot trajectories and non-robot image and video mixture",
-      "Physical long-horizon and partially observable manipulation trials"
-    ],
+    "datasets": [],
     "paper": "https://www.pi.website/download/Mem.pdf",
     "summary": "Combines short-term video memory and long-term text memory for extended tasks, occlusions, and in-context policy adaptation.",
     "openSource": false,
@@ -18182,14 +17788,13 @@
       "Dynamics"
     ],
     "datasets": [
-      "Open X-Embodiment subsets",
+      "Open X-Embodiment",
       "CALVIN",
       "LIBERO",
       "BridgeData V2",
       "Fractal",
-      "SimplerEnv WidowX",
-      "SimplerEnv Google Robot",
-      "Physical robot manipulation demonstrations"
+      "SIMPLER WidowX",
+      "SIMPLER Google Robot"
     ],
     "paper": "https://arxiv.org/abs/2603.03195",
     "summary": "Connects world prediction and robot actions through disentangled latent motion representations and continuous dynamics reasoning.",
@@ -18319,10 +17924,7 @@
     ],
     "datasets": [
       "RMBench",
-      "RMBench expert demonstrations",
-      "RoboTwin 2.0",
-      "X-One dual-arm physical demonstrations",
-      "Three X-One physical memory tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2603.01229",
     "summary": "Evaluates history-dependent robot manipulation and studies relationships between policy architecture and memory.",
@@ -18420,11 +18022,8 @@
     "datasets": [
       "Fractal",
       "BridgeData V2",
-      "FurnitureBench One-Leg demonstrations",
-      "Franka cup-placement demonstrations",
       "FurnitureBench One-Leg",
-      "SimplerEnv Google Robot and WidowX",
-      "Physical cup placement"
+      "SIMPLER Google Robot"
     ],
     "paper": "https://arxiv.org/abs/2603.00926",
     "summary": "Integrates dynamic action modeling into vision-language-action frameworks to study motion information in manipulation.",
@@ -18519,9 +18118,7 @@
     "tags": [
       "data-perception"
     ],
-    "datasets": [
-      "Author-defined mobile-manipulation workload suite: VLMaps, GraphEQA, RTAB-Map and nvblox, and robot policy inference"
-    ],
+    "datasets": [],
     "paper": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
     "summary": "Measures latency, memory, power, and networking trade-offs for complete mobile-manipulation workloads across onboard, edge, and cloud GPUs.",
     "openSource": false,
@@ -18615,11 +18212,7 @@
       "Dynamics"
     ],
     "datasets": [
-      "Author-collected AgiBot G1 teleoperation demonstrations",
-      "DROID",
-      "Approximately 500 hours of AgiBot G1 teleoperation",
-      "Held-out AgiBot G1 tasks and scenes",
-      "40-task DROID-based physical evaluation"
+      "DROID"
     ],
     "paper": "https://arxiv.org/abs/2602.15922",
     "summary": "Uses a pretrained video-diffusion backbone to jointly predict future video and robot actions, transferring dynamics priors to zero-shot task generalization.",
@@ -18759,17 +18352,16 @@
     ],
     "datasets": [
       "Cambrian-737k",
-      "Filtered Cambrian-10M",
+      "Cambrian-10M",
       "LLaVA OneVision 1.5",
       "Open X-Embodiment",
-      "Fuse",
-      "RoboMind",
-      "AgiBot Alpha",
-      "Galaxea Open World",
+      "RoboMIND",
+      "AgiBot World Alpha",
+      "Galaxea Open-World Dataset",
       "LIBERO",
       "RoboTwin 2.0",
-      "Self-collected Habitat navigation",
-      "Self-collected single-arm and ALOHA demonstrations",
+      "Habitat",
+      "ALOHA",
       "RoboChallenge"
     ],
     "paper": "https://arxiv.org/abs/2602.14974",
@@ -18954,12 +18546,11 @@
       "Osprey-724K",
       "DAM",
       "VideoRefer-700k",
-      "Sensenova-SI-800K",
-      "VSI-590k",
+      "SenseNova-SI-800K",
+      "VSI-590K",
       "VLM-3R",
       "RynnBrain-Spatial",
       "RynnBrain-Counting",
-      "Molmo2",
       "RynnBrain-OCR",
       "EgoRe-5M",
       "EgoTaskQA",
@@ -18991,8 +18582,8 @@
       "Room-to-Room EnvDrop",
       "RxR",
       "ScaleVLN",
-      "Habitat with Matterport3D",
-      "Universal Manipulation Interface and robot-policy planning evaluations"
+      "Habitat",
+      "Matterport3D"
     ],
     "paper": "https://arxiv.org/abs/2602.14979",
     "summary": "Unifies egocentric understanding, spatiotemporal localization, physical reasoning, and planning in an embodied foundation model, then adapts it to navigation, planning, or vision-language-action tasks.",
@@ -19403,15 +18994,10 @@
     ],
     "datasets": [
       "DROID",
-      "MolmoAct data",
-      "In-house Lego disassembly and towel folding",
-      "LIBERO filtered demonstrations",
+      "LIBERO",
       "CALVIN",
       "RT-1 Fractal",
-      "LIBERO",
-      "SimplerEnv Google Robot",
-      "Physical Lego disassembly and towel folding",
-      "338 hours of Lego disassembly and 400 hours of towel folding"
+      "SIMPLER Google Robot"
     ],
     "paper": "https://arxiv.org/abs/2602.12684",
     "summary": "Jointly pretrains on vision-language and cross-embodiment robot data, adapts to asynchronous action chunks during post-training, and aligns consecutive chunks to reduce waiting and jitter.",
@@ -19578,7 +19164,6 @@
       "RoboMIND",
       "Humanoid Everyday",
       "RoboCOIN",
-      "Galaxea",
       "LET",
       "InternData-A1",
       "BEHAVIOR-1K",
@@ -19593,13 +19178,11 @@
       "TACO",
       "HOI4D",
       "ARCTIC",
-      "Egocentric-10k",
+      "Egocentric10K",
       "RH20T-human",
       "EgoMe",
       "Taste-Rob",
-      "RoboCasa-GR1",
-      "Galbot G1 and Unitree G1 physical tasks",
-      "Held-out AgiBot World subset"
+      "RoboCasa-GR1"
     ],
     "paper": "https://arxiv.org/abs/2602.12215",
     "summary": "Scales latent dynamic action models through unified embodied-data ingestion.",
@@ -19840,10 +19423,9 @@
       "UniACT",
       "Open X-Embodiment",
       "OXE-AugE",
-      "AgiBot-Beta",
+      "AgiBot World Beta",
       "RoboCOIN",
-      "RoboMind",
-      "Galaxea",
+      "RoboMIND",
       "LIBERO",
       "LIBERO-Plus",
       "RoboCasa-GR1",
@@ -19987,7 +19569,6 @@
       "world-model"
     ],
     "datasets": [
-      "Controlled constant-velocity and accelerated ball videos",
       "CLEVRER",
       "Kubric"
     ],
@@ -20067,15 +19648,13 @@
       "Manipulation"
     ],
     "datasets": [
-      "RDT2 Universal Manipulation Interface dataset",
-      "RDT2 Universal Manipulation Interface demonstrations",
-      "Ego4D and QaEgo4D",
+      "Ego4D",
+      "QaEgo4D",
       "HD-EPIC",
       "RoboVQA",
       "ShareRobot",
       "PixMo-Cap-QA",
-      "Cambrian-10M",
-      "Unseen real-robot tasks, objects, scenes, instructions and embodiments"
+      "Cambrian-10M"
     ],
     "paper": "https://arxiv.org/abs/2602.03310",
     "summary": "Studies UMI data scaling and zero-shot cross-embodiment manipulation generalization.",
@@ -20192,8 +19771,7 @@
       "LIBERO-LaRA",
       "Bridge-LaRA",
       "LIBERO",
-      "SimplerEnv WidowX",
-      "Physical long-horizon manipulation demonstrations"
+      "SIMPLER WidowX"
     ],
     "paper": "https://arxiv.org/abs/2602.01166",
     "summary": "Adds latent thinking and future prediction to a vision-language-action, using hidden states to carry action-relevant reasoning.",
@@ -20306,16 +19884,13 @@
       "world-model"
     ],
     "datasets": [
-      "AgiBot",
-      "RoboMind",
+      "RoboMIND",
       "InternData-A1",
-      "Open X-Embodiment OpenVLA subset",
-      "Universal Manipulation Interface data excluding DexUMI",
+      "Open X-Embodiment",
+      "DexUMI",
       "RoboCOIN",
-      "LIBERO demonstrations",
-      "RoboTwin 2.0 demonstrations",
-      "RoboTwin 2.0",
-      "LIBERO"
+      "LIBERO",
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2601.21998",
     "summary": "A mixture of Transformers jointly models video and actions, continually incorporates real observations, and overlaps action prediction with robot execution.",
@@ -20450,10 +20025,6 @@
       "world-model"
     ],
     "datasets": [
-      "Curated first-person and third-person video",
-      "Action-labelled gameplay recordings",
-      "Synthetic Unreal Engine renders",
-      "VBench metrics on 100 curated generated videos",
       "Unreal Engine"
     ],
     "paper": "https://arxiv.org/abs/2601.20540",
@@ -20560,12 +20131,8 @@
       "vla"
     ],
     "datasets": [
-      "Author-collected multirobot bimanual trajectories",
-      "GM-100 filtered teleoperation data",
-      "RoboTwin 2.0 clean and randomized data",
       "GM-100",
-      "RoboTwin 2.0",
-      "AgiBot G1, AgileX, Galaxea R1Lite and R1Pro, Realman Rs-02, and Leju KUAVO 4 Pro collections"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2601.18692",
     "summary": "Pretrains a generalist policy on roughly 20,000 hours of real data from multiple bimanual configurations, with a training framework designed for efficient adaptation.",
@@ -20679,9 +20246,6 @@
       "DIODE",
       "ETH3D",
       "Middlebury",
-      "Booster",
-      "Hammer",
-      "FoundationStereo evaluation data",
       "ClearGrasp",
       "Hypersim",
       "Aria Digital Twin",
@@ -20905,13 +20469,9 @@
       "world-model"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "RoboCasa human demonstrations",
-      "Physical ALOHA demonstrations",
       "LIBERO",
       "RoboCasa",
-      "Physical ALOHA tasks",
-      "185 ALOHA demonstrations across four tasks"
+      "ALOHA"
     ],
     "paper": "https://arxiv.org/abs/2601.16163",
     "summary": "Fine-tunes a pretrained video model in one stage, representing actions, future observations, and values as latent frames for control and planning.",
@@ -21016,15 +20576,12 @@
       "Manipulation"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "PhysicalAI-Robotics-GR00T-X-Embodiment-Sim Humanoid Robot Tabletop Manipulation subset",
       "LIBERO",
+      "PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
       "RoboCasa-GR1",
-      "Franka Research 3 colored-block tasks",
-      "Expert colored-block trajectories with a held-out color",
       "BridgeData V2",
       "Fractal",
-      "SimplerEnv WidowX"
+      "SIMPLER WidowX"
     ],
     "paper": "https://arxiv.org/abs/2601.15197",
     "summary": "Studies vision-language-action modeling using latent action queries and Bayesian factorization.",
@@ -21136,13 +20693,11 @@
     ],
     "datasets": [
       "BridgeData V2",
-      "PhysicalAI-Robotics-GR00T-X-Embodiment-Sim Humanoid Robot Tabletop Manipulation subset",
+      "PhysicalAI-Robotics-GR00T-X-Embodiment-Sim",
       "LIBERO",
-      "20 Open X-Embodiment subsets",
-      "SimplerEnv WidowX",
+      "Open X-Embodiment",
+      "SIMPLER WidowX",
       "RoboCasa-GR1",
-      "Franka Research 3 colored-block task",
-      "300 expert colored-block demonstrations",
       "Fractal"
     ],
     "paper": "https://arxiv.org/abs/2601.14133",
@@ -21277,12 +20832,9 @@
     ],
     "datasets": [
       "UniHand-2.0",
-      "UniHand-2.0 human motion, robot manipulation, and vision-language mixture",
-      "LIBERO demonstrations",
-      "RoboCasa Human-50",
       "LIBERO",
-      "RoboCasa",
-      "Held-out human demonstrations and in-the-wild videos"
+      "RoboCasa Human-50",
+      "RoboCasa"
     ],
     "paper": "https://arxiv.org/abs/2601.12993",
     "summary": "Studies cross-embodiment robot generalization through human-centered data and training.",
@@ -21377,13 +20929,10 @@
       "vla"
     ],
     "datasets": [
-      "Curated AgiBot World Beta",
-      "Astribot S1 teleoperation data",
-      "Astribot S1 pick-and-place demonstrations",
+      "AgiBot World Beta",
       "LIBERO",
-      "Physical Astribot S1 manipulation and robustness tests",
       "DROID",
-      "Ego4D manipulation subset curated by UniVLA"
+      "Ego4D"
     ],
     "paper": "https://arxiv.org/abs/2601.04061",
     "summary": "Aligns human video and actions through contrastive latent-action pretraining, then adapts to robot control with a flow-matching action head and Knowledge Matching.",
@@ -21493,10 +21042,7 @@
     ],
     "datasets": [
       "DROID",
-      "BEHAVIOR-1K",
-      "Held-out DROID",
-      "BEHAVIOR-1K test trajectories",
-      "Physical robot task rollouts"
+      "BEHAVIOR-1K"
     ],
     "paper": "https://arxiv.org/abs/2601.03782",
     "summary": "Represents robot actions and environmental changes as 3D point flow, predicting action-conditioned displacements from color and depth observations for cross-robot world modeling and model predictive control.",
@@ -21597,10 +21143,9 @@
     "datasets": [
       "CALVIN ABC",
       "BridgeData V2",
-      "LIBERO benchmark demonstrations",
-      "CALVIN ABC-to-D",
-      "SimplerEnv WidowX",
-      "LIBERO"
+      "LIBERO",
+      "CALVIN",
+      "SIMPLER WidowX"
     ],
     "paper": "https://arxiv.org/abs/2601.03309",
     "summary": "Analyzes relationships between vision-language capabilities and downstream robot control, including control-relevant visual-encoder supervision.",
@@ -21726,10 +21271,9 @@
       "InternData-A1",
       "RoboTwin",
       "AgiBot World Beta",
-      "RoboMind",
+      "RoboMIND",
       "EgoDex",
-      "RoboTwin 2.0",
-      "Physical static and dynamic manipulation tests"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2601.02456",
     "summary": "Coordinates scene-understanding, visual-future, and action experts through shared masked attention combining semantic and dynamic priors.",
@@ -21837,15 +21381,10 @@
       "world-model"
     ],
     "datasets": [
-      "Aligned egocentric human video",
-      "Multi-view Universal Manipulation Interface recordings",
-      "Astribot teleoperation",
-      "External robot datasets",
       "RoboTwin 2.0",
       "RoboCasa365",
       "RoboDojo",
       "LIBERO-Plus",
-      "Physical multi-task robot evaluations",
       "EBench",
       "VLABench"
     ],
@@ -21982,18 +21521,14 @@
       "EgoDex",
       "AgiBot World Beta",
       "DROID",
-      "Galaxea",
       "RoboCOIN",
       "InternData-A1",
       "Baihu",
-      "RoboTwin 2.0 full-data and clean-only demonstrations",
-      "Original LIBERO demonstrations",
       "RoboTwin 2.0",
       "LIBERO",
       "LIBERO-Plus",
-      "LIBERO-Pro",
-      "LIBERO-Pro2.0",
-      "Physical robot tasks"
+      "LIBERO-PRO",
+      "LIBERO-Pro2.0"
     ],
     "paper": "https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf",
     "summary": "A shared generator predicts RGB, geometry, semantics, and native actions, using missing-modality masks for heterogeneous data; an optional action expert offers a second action pathway.",
@@ -22149,28 +21684,23 @@
       "BC-Z",
       "BridgeData V2",
       "DROID",
-      "Galaxea",
-      "RDT-1B",
       "RH20T",
       "RoboChallenge",
       "RoboCOIN",
-      "RoboMIND V1 and V2",
+      "RoboMIND",
       "RobotSet",
       "RT-1",
       "InternData-A1",
       "NVIDIA Kitchen Demos",
-      "Universal Manipulation Interface demonstrations",
       "Ego4D",
       "EgoDex",
       "EgoSuite-Open100K",
       "EgoVerse",
       "RoboTwin 2.0",
       "LIBERO-Plus",
-      "Author-defined physical robot benchmark",
       "RoboDojo",
       "RoboCasa365",
-      "MolmoSpaces",
-      "Real-World Atomic Skill Benchmark on AgileX PiPER"
+      "MolmoSpaces"
     ],
     "paper": "https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf",
     "summary": "Encodes actions as image patches, directly reusing an image-generation backbone's input/output interface to jointly predict futures and actions; a video variant is also provided.",
@@ -22400,10 +21930,7 @@
       "Manipulation"
     ],
     "datasets": [
-      "OGBench stitch and play datasets",
-      "Author-collected random skill-transition rollouts",
-      "OGBench maze and scene tasks",
-      "Author-defined task-and-motion-planning suite"
+      "OGBench"
     ],
     "paper": "https://arxiv.org/abs/2601.00126",
     "summary": "Combines compositional diffusion and guided search for long-horizon planning.",
@@ -22494,7 +22021,7 @@
       "EgoPlan-Benchmark1",
       "EgoPlan-Benchmark2",
       "EgoThink",
-      "SimplerEnv WidowX",
+      "SIMPLER WidowX",
       "RoboCasa"
     ],
     "paper": "https://arxiv.org/abs/2512.16793",
@@ -22590,13 +22117,10 @@
     ],
     "datasets": [
       "BridgeData V2",
-      "LIBERO-Goal, Object and Spatial demonstrations",
-      "Bimanual dexterous teleoperation data",
-      "SimplerEnv WidowX",
       "LIBERO-Goal",
+      "SIMPLER WidowX",
       "LIBERO-Object",
-      "LIBERO-Spatial",
-      "Physical dexterous bimanual manipulation"
+      "LIBERO-Spatial"
     ],
     "paper": "https://arxiv.org/abs/2512.15692",
     "summary": "Connects pretrained video models with action decoders to learn robot control from video dynamics representations.",
@@ -22706,14 +22230,7 @@
       "Dynamics"
     ],
     "datasets": [
-      "Egocentric human videos",
-      "Synthetic data",
-      "Task-agnostic robot data",
-      "Multi-robot trajectories",
-      "Target-robot demonstrations",
-      "RoboTwin 2.0 clean and randomized demonstrations",
-      "RoboTwin 2.0",
-      "Author-defined physical manipulation tasks"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2512.13030",
     "summary": "Unifies action representations and world dynamics in latent space.",
@@ -22816,12 +22333,9 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO four-suite demonstrations",
-      "RoboTwin 2.0 clean demonstrations",
-      "RoboCasa five-task demonstrations",
       "LIBERO",
-      "RoboTwin 2.0 selected tasks",
-      "RoboCasa five-task subset"
+      "RoboTwin 2.0",
+      "RoboCasa"
     ],
     "paper": "https://arxiv.org/abs/2511.19433",
     "summary": "Combines action chunks with different horizons to balance long-horizon planning efficiency and timely feedback.",
@@ -22970,13 +22484,7 @@
       "Robot Learning",
       "Feedback"
     ],
-    "datasets": [
-      "Multirobot demonstrations",
-      "Web image and language data",
-      "Autonomous policy rollouts with feedback and interventions",
-      "Author-collected robot experience and corrections",
-      "Physical manipulation and mobile manipulation tasks"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2511.14759",
     "summary": "Improves vision-language-action models using robot experience and feedback.",
     "openSource": false,
@@ -23058,11 +22566,7 @@
     ],
     "datasets": [
       "Open X-Embodiment",
-      "Policy-generated real trajectory batches",
-      "Physical square insertion",
-      "Cobot Mobile ALOHA expert demonstrations and policy trajectories",
-      "MimicGen Coffee_D0, StackThree_D0, ThreePieceAssembly_D0, and Square_D0",
-      "300 expert MimicGen trajectories per task",
+      "ALOHA",
       "MimicGen"
     ],
     "paper": "https://arxiv.org/abs/2511.09515",
@@ -23165,15 +22669,12 @@
       "rsi"
     ],
     "datasets": [
-      "LIBERO expert and policy-generated trajectories",
-      "SimplerEnv task training data",
-      "LIBERO-90 coverage subsets",
-      "Physical teleoperation and autonomous successful demonstrations",
+      "LIBERO",
+      "SIMPLER",
+      "LIBERO-90",
       "LIBERO-Object",
       "LIBERO-Spatial",
-      "LIBERO-Goal",
-      "SimplerEnv four-task suite",
-      "Physical robot tasks"
+      "LIBERO-Goal"
     ],
     "paper": "https://arxiv.org/abs/2511.00091",
     "summary": "Explores with residual reinforcement learning, then distills useful experience back into the vision-language-action to improve the policy using newly generated data.",
@@ -23298,14 +22799,11 @@
       "rsi"
     ],
     "datasets": [
-      "LIBERO demonstrations",
-      "ManiSkill motion-planned demonstrations",
-      "InternData-Calvin ABC",
       "LIBERO",
       "ManiSkill",
+      "InternData-Calvin",
       "CALVIN",
-      "SimplerEnv",
-      "Real-to-simulation-to-real single-task setting"
+      "SIMPLER"
     ],
     "paper": "https://arxiv.org/abs/2510.25889",
     "summary": "Studies online reinforcement-learning fine-tuning of flow-matching policies, including stochastic exploration and optimization for continuous action generation.",
@@ -23416,12 +22914,10 @@
       "vla"
     ],
     "datasets": [
-      "Libero-10-R",
-      "Libero-100-Basket-R",
-      "Libero-100-R",
-      "LIBERO-10",
-      "Four LIBERO-10 out-of-distribution variants",
-      "Composition tasks"
+      "LIBERO-10-R",
+      "LIBERO-100-Basket-R",
+      "LIBERO-100-R",
+      "LIBERO-10"
     ],
     "paper": "https://arxiv.org/abs/2510.16281",
     "summary": "Checks reasoning-action consistency at runtime and adjusts execution of an existing vision-language-action accordingly.",
@@ -23546,11 +23042,8 @@
       "benchmark"
     ],
     "datasets": [
-      "LIBERO-Plus generalized training trajectories",
-      "LIBERO-Plus perturbation suite",
-      "Generalized LIBERO training set",
-      "LIBERO",
-      "LIBERO-Plus"
+      "LIBERO-Plus",
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2510.13626",
     "summary": "Object layout, viewpoint, robot state, language, lighting, background and sensor-noise shifts. Pin repository/paper version and scenario set; repository protocol uses one trial per perturbed task.",
@@ -23639,11 +23132,7 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO benchmark demonstrations",
-      "SO-100 task demonstrations",
-      "LIBERO four suites",
-      "Four physical SO-100 manipulation tasks",
-      "100 demonstrations per physical task"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2510.13054",
     "summary": "Studies action-learning recipes that retain the base vision-language architecture with minimal specialized structural changes.",
@@ -23739,10 +23228,7 @@
     ],
     "datasets": [
       "LIBERO",
-      "RoboTwin demonstrations",
-      "RoboTwin",
-      "Single-arm and bimanual real-robot demonstrations",
-      "Real-robot manipulation tasks"
+      "RoboTwin"
     ],
     "paper": "https://arxiv.org/abs/2510.12276",
     "summary": "Aligns intermediate vision-language-action visual features with a frozen 3D model's geometric representations during training, without requiring explicit 3D input at inference.",
@@ -23860,7 +23346,7 @@
     ],
     "datasets": [
       "AgiBot World Beta",
-      "RoboMind",
+      "RoboMIND",
       "DROID",
       "LIBERO",
       "SIMPLER",
@@ -23868,8 +23354,7 @@
       "RoboTwin 2.0",
       "CALVIN",
       "NAVSIM",
-      "Soft-FOLD",
-      "Cloth-picking demonstrations"
+      "Soft-FOLD"
     ],
     "paper": "https://arxiv.org/abs/2510.10274",
     "summary": "Uses learnable soft prompts for each data source, with standard Transformers and flow matching for cross-embodiment actions.",
@@ -24024,9 +23509,7 @@
       "Dynamics"
     ],
     "datasets": [
-      "DROID",
-      "Successful synthetic rollout trajectories",
-      "DROID held-out scenes and newly configured robot scenes"
+      "DROID"
     ],
     "paper": "https://arxiv.org/abs/2510.10125",
     "summary": "Studies how controllable generative world models predict environment changes caused by robot manipulation.",
@@ -24109,10 +23592,7 @@
     "datasets": [
       "LIBERO",
       "ManiSkill",
-      "RoboTwin",
-      "Simulator rollouts in ManiSkill, LIBERO and RoboTwin",
-      "Real and simulated demonstrations for the transfer study",
-      "Calibrated real-robot task"
+      "RoboTwin"
     ],
     "paper": "https://arxiv.org/abs/2510.06710",
     "summary": "Integrates vision-language-action interaction sampling, training, and distributed execution into a unified reinforcement-learning framework.",
@@ -24215,7 +23695,7 @@
     ],
     "datasets": [
       "LIBERO-PRO",
-      "Original LIBERO demonstrations for evaluated policies"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2510.03827",
     "summary": "Distinguishes task adaptation from memorized manipulation trajectories. Record perturbation identity, severity, suite and model training recipe.",
@@ -24292,9 +23772,8 @@
     "datasets": [
       "BridgeData V2",
       "Something-Something V2",
-      "LIBERO-90 and four-suite demonstrations",
-      "LIBERO",
-      "Custom real-robot tasks"
+      "LIBERO-90",
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2509.18428",
     "summary": "Learns latent actions through world modeling to pretrain robot policies on videos without action labels.",
@@ -24390,9 +23869,8 @@
       "rsi"
     ],
     "datasets": [
-      "LIBERO demonstrations and online rollouts",
       "LIBERO",
-      "RoboTwin 2.0 and associated real-robot tests"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2509.09674",
     "summary": "Applies reinforcement learning to vision-language-action models using interactive environments and outcome rewards, improving on demonstration initialization through exploration and training design.",
@@ -24485,11 +23963,8 @@
       "vla"
     ],
     "datasets": [
-      "LIBERO demonstrations",
       "LIBERO",
-      "CALVIN",
-      "Author-collected real-robot demonstrations",
-      "Randomized real-robot tests"
+      "CALVIN"
     ],
     "paper": "https://arxiv.org/abs/2509.09372",
     "summary": "Connects vision-language representations and action learning through lightweight adapters, studying the control capabilities of small models.",
@@ -24592,9 +24067,8 @@
       "CALVIN",
       "SIMPLER",
       "ALOHA",
-      "Kinesthetic real-robot demonstrations",
-      "Filtered LIBERO-10",
-      "Filtered LIBERO-Goal"
+      "LIBERO-10",
+      "LIBERO-Goal"
     ],
     "paper": "https://arxiv.org/abs/2509.04996",
     "summary": "Uses an efficient vision-language-action flow policy to lower the training and deployment costs of general-purpose robot learning.",
@@ -24746,8 +24220,7 @@
       "robot-learning"
     ],
     "datasets": [
-      "Galaxea Open-World Dataset",
-      "Held-out real-world manipulation tasks"
+      "Galaxea Open-World Dataset"
     ],
     "paper": "https://arxiv.org/abs/2509.00576",
     "summary": "Combines a cross-embodiment open-world dataset with a dual-system vision-language-action model for robot control.",
@@ -24838,9 +24311,7 @@
       "Whole-Body Control"
     ],
     "datasets": [
-      "Human motion clips including Unitree-retargeted LAFAN1 and animation assets",
-      "Motion-tracker rollout dataset",
-      "Physical humanoid motion clips and command-conditioned tasks"
+      "LAFAN1"
     ],
     "paper": "https://arxiv.org/abs/2508.08241",
     "summary": "Connects motion tracking and general humanoid control through guided diffusion.",
@@ -24996,9 +24467,8 @@
     ],
     "datasets": [
       "EgoDex",
-      "Target-embodiment demonstrations",
       "RoboTwin 2.0",
-      "Physical ALOHA and dual-arm ARX5 tasks"
+      "ALOHA"
     ],
     "paper": "https://arxiv.org/abs/2507.23523",
     "summary": "Uses human manipulation experience to learn bimanual diffusion policies, supplementing costly robot demonstrations with human data.",
@@ -25229,8 +24699,6 @@
     ],
     "datasets": [
       "UniHand",
-      "Held-out UniHand hand-motion sequences",
-      "Real-robot dexterous manipulation",
       "ARCTIC",
       "FPHA",
       "HoloAssist",
@@ -25389,12 +24857,9 @@
     ],
     "datasets": [
       "AgiBot World",
-      "RoboMind",
-      "Robotics Diffusion Transformer training data",
-      "EgoDex for simulation",
-      "RoboTwin 2.0 and author-collected Vidar demonstrations",
-      "RoboTwin 2.0",
-      "Physical bimanual tasks"
+      "RoboMIND",
+      "EgoDex",
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2507.12898",
     "summary": "Studies how video-diffusion pretraining supports general manipulation and transfer from visual prediction to action.",
@@ -25514,8 +24979,8 @@
       "benchmark"
     ],
     "datasets": [
-      "DROID fine-tuning for compared checkpoints",
-      "RoboArena distributed comparison trials"
+      "DROID",
+      "RoboArena"
     ],
     "paper": "https://arxiv.org/abs/2506.18123",
     "summary": "Double-blind paired physical evaluations on the DROID platform. Each pair shares task and environment; retain sample counts, uncertainty and evaluation period.",
@@ -25607,10 +25072,7 @@
     ],
     "datasets": [
       "RoboTwin Object Dataset",
-      "RoboTwin 2.0 synthetic demonstrations",
-      "Synthetic and limited real bimanual demonstrations",
-      "RoboTwin 2.0",
-      "Physical bimanual manipulation"
+      "RoboTwin 2.0"
     ],
     "paper": "https://arxiv.org/abs/2506.18088",
     "summary": "Builds bimanual manipulation data and evaluation environments through task generation and multidimensional domain randomization.",
@@ -25711,7 +25173,6 @@
       "Manipulation"
     ],
     "datasets": [
-      "Expert trajectories for five ManiSkill tasks",
       "ManiSkill"
     ],
     "paper": "https://arxiv.org/abs/2506.02618",
@@ -25783,15 +25244,8 @@
       "vla"
     ],
     "datasets": [
-      "LeRobot community datasets",
-      "Meta-World demonstrations",
-      "LIBERO demonstrations",
       "Meta-World",
-      "LIBERO",
-      "SO-100 pick and place",
-      "SO-100 stacking",
-      "SO-100 sorting",
-      "SO-101 pick and place"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2506.01844",
     "summary": "Explores compact, accessible vision-language-action policies and asynchronous execution to lower the barrier to robot learning.",
@@ -25943,16 +25397,13 @@
       "vla"
     ],
     "datasets": [
-      "Mixed robot and non-robot generalist data",
       "LIBERO",
       "DROID",
-      "Real-robot dexterous tasks",
       "CapsFusion",
       "COCO",
       "Cambrian-7M",
       "PixMo",
-      "VQAv2",
-      "Web object localization data"
+      "VQAv2"
     ],
     "paper": "https://arxiv.org/abs/2505.23705",
     "summary": "Controls training gradients between the vision-language backbone and action expert to reduce damage to existing visual-semantic knowledge during action learning.",
@@ -26113,14 +25564,9 @@
     ],
     "datasets": [
       "Open X-Embodiment",
-      "Mobile manipulation in homes",
-      "Multi-environment and cross-embodiment robot data",
       "Cambrian-7M",
       "PixMo",
-      "VQAv2",
-      "Web object localization data",
-      "Filtered household demonstrations and subtask labels",
-      "Previously unseen homes"
+      "VQAv2"
     ],
     "paper": "https://arxiv.org/abs/2504.16054",
     "summary": "Jointly trains on heterogeneous robot, web, and high-level semantic tasks to predict subtask semantics and continuous actions.",
@@ -26263,9 +25709,7 @@
       "Evaluation"
     ],
     "datasets": [
-      "DROID subset",
-      "Task-specific physical expert demonstrations",
-      "Physical DROID-platform tasks",
+      "DROID",
       "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2504.02792",
@@ -26357,10 +25801,7 @@
       "BridgeData V2",
       "Something-Something V2",
       "EPIC-KITCHENS-100",
-      "LIBERO and Franka tabletop task demonstrations",
-      "LIBERO",
-      "BridgeData V2 WidowX tasks",
-      "Physical Franka tabletop tasks"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2503.22020",
     "summary": "Uses visual futures as intermediate chain-of-thought steps connecting current observations with subsequent action generation.",
@@ -26517,8 +25958,7 @@
       "data-perception"
     ],
     "datasets": [
-      "AgiBot World",
-      "Real-world AgiBot manipulation and generalization tasks"
+      "AgiBot World"
     ],
     "paper": "https://arxiv.org/abs/2503.06669",
     "summary": "Builds large-scale robot manipulation data and a training/evaluation platform for general manipulation across tasks and environments.",
@@ -26596,11 +26036,9 @@
       "vla"
     ],
     "datasets": [
-      "Filtered LIBERO demonstrations",
-      "Author-collected ALOHA demonstrations",
       "LIBERO",
-      "Physical ALOHA manipulation",
-      "BridgeData V2 WidowX tasks"
+      "ALOHA",
+      "BridgeData V2"
     ],
     "paper": "https://arxiv.org/abs/2502.19645",
     "summary": "Optimizes OpenVLA's action representations, output heads, and training recipe for faster inference and higher task success rates.",
@@ -26710,10 +26148,9 @@
     ],
     "datasets": [
       "EmbodiedBench",
-      "ALFRED validation-seen",
-      "Habitat task data",
-      "AI2-THOR task data",
-      "EmbodiedBench four environments"
+      "ALFRED",
+      "Habitat",
+      "AI2-THOR"
     ],
     "paper": "https://arxiv.org/abs/2502.09560",
     "summary": "Tests vision-driven agent perception, reasoning, spatial grounding, instructions, and long-horizon planning. EB-ALFRED, EB-Habitat, EB-Navigation and EB-Manipulation; high- and low-level action interfaces",
@@ -26806,14 +26243,10 @@
       "Manipulation"
     ],
     "datasets": [
-      "Synthetic spline sequences",
-      "Physical Intelligence robot data",
       "BridgeData V2",
       "DROID",
       "Open X-Embodiment",
-      "LIBERO",
-      "DROID physical tasks",
-      "Author-collected real-robot manipulation tasks"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2501.09747",
     "summary": "Compresses continuous control sequences through efficient action tokenization for autoregressive robot policies.",
@@ -26929,8 +26362,7 @@
       "benchmark"
     ],
     "datasets": [
-      "VLABench task demonstrations and evaluation instances",
-      "VLABench interactive and reasoning protocols"
+      "VLABench"
     ],
     "paper": "https://arxiv.org/abs/2412.18194",
     "summary": "Implicit intentions, commonsense transfer and multistep manipulation reasoning. Keep task categories, seen/unseen objects, randomization and training-data budgets explicit.",
@@ -27008,14 +26440,10 @@
       "RT-1",
       "BridgeData",
       "CALVIN",
-      "Physical manipulation",
-      "BridgeData video prediction evaluation",
       "BC-Z",
-      "Taco-Play",
-      "Jaco-Play",
-      "Meta-World",
-      "Author-collected Panda arm trajectories",
-      "Author-collected dexterous hand trajectories"
+      "Taco Play",
+      "Jaco Play",
+      "Meta-World"
     ],
     "paper": "https://arxiv.org/abs/2412.14803",
     "summary": "Learns general robot policies using predictive visual representations connecting video prediction and action generation.",
@@ -27149,11 +26577,8 @@
       "Dynamics"
     ],
     "datasets": [
-      "BridgeData video",
-      "Meta-World demonstrations",
-      "Real Franka tabletop demonstrations",
-      "Meta-World",
-      "Physical Franka tabletop tasks"
+      "BridgeData",
+      "Meta-World"
     ],
     "paper": "https://arxiv.org/abs/2411.18179",
     "summary": "Couples visual prediction and policy learning through joint denoising.",
@@ -27258,10 +26683,7 @@
     "datasets": [
       "Open X-Embodiment",
       "BridgeData V2",
-      "DROID",
-      "Author-collected cross-robot demonstrations",
-      "Physical manipulation across static and mobile robots",
-      "Task-specific physical robot demonstrations"
+      "DROID"
     ],
     "paper": "https://arxiv.org/abs/2410.24164",
     "summary": "Adds flow-matching action generation to a pretrained vision-language model, with cross-robot training followed by task-specific fine-tuning.",
@@ -27395,9 +26817,7 @@
       "RH20T",
       "RoboSet",
       "BridgeData V2",
-      "Open X-Embodiment",
-      "RDT bimanual demonstrations",
-      "Physical bimanual manipulation"
+      "Open X-Embodiment"
     ],
     "paper": "https://arxiv.org/abs/2410.07864",
     "summary": "Combines a diffusion Transformer with a physically interpretable unified action space to integrate heterogeneous robot data and model multimodal bimanual actions.",
@@ -27535,10 +26955,8 @@
       "benchmark"
     ],
     "datasets": [
-      "ManiSkill3 task suites and demonstrations",
       "ManiSkill3",
-      "ReplicaCAD interactive scenes",
-      "Simulation throughput, rendering and policy tasks"
+      "ReplicaCAD"
     ],
     "paper": "https://arxiv.org/abs/2410.00425",
     "summary": "Simulation and rendering platform with documented task cards and multiple embodiments. Pin environment ID/version, robot, state or visual observations, control mode and horizon.",
@@ -27627,10 +27045,7 @@
       "vla"
     ],
     "datasets": [
-      "Meta-World",
-      "Meta-World demonstrations",
-      "Real-robot task demonstrations",
-      "Physical single-arm and bimanual tasks"
+      "Meta-World"
     ],
     "paper": "https://arxiv.org/abs/2409.12514",
     "summary": "Studies low-latency, data-efficient robot manipulation through a compact vision-language-action design.",
@@ -27730,11 +27145,10 @@
       "Manipulation"
     ],
     "datasets": [
-      "Open X-Embodiment, including BridgeData V2 and DROID",
-      "BridgeData V2 WidowX",
-      "Google Robot",
-      "LIBERO",
-      "Physical adapted robots"
+      "Open X-Embodiment",
+      "BridgeData V2",
+      "DROID",
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2406.09246",
     "summary": "An open vision-language-action model for general manipulation, studying large-scale pretraining and robot adaptation.",
@@ -27829,10 +27243,7 @@
       "Dynamics",
       "Human Video"
     ],
-    "datasets": [
-      "Author-recorded human manipulation videos",
-      "Physical robot imitation tasks"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2405.20321",
     "summary": "Extracts object-centric manipulation plans from a single human demonstration video and transfers them to robot execution.",
     "openSource": false,
@@ -27911,8 +27322,12 @@
       "Manipulation"
     ],
     "datasets": [
-      "25 Open X-Embodiment datasets including Fractal, Kuka, BridgeData, BC-Z, Stanford Hydra and Language Table",
-      "Cross-robot physical adaptation tasks"
+      "Open X-Embodiment",
+      "Fractal",
+      "Kuka",
+      "BridgeData",
+      "BC-Z",
+      "Language Table"
     ],
     "paper": "https://arxiv.org/abs/2405.12213",
     "summary": "Studies an open general-purpose robot policy pretrained on large-scale robot trajectories.",
@@ -28011,8 +27426,7 @@
     "datasets": [
       "SIMPLER",
       "BridgeData V2",
-      "RT-1 training domains of evaluated policies",
-      "Matched WidowX and Google Robot tasks"
+      "RT-1"
     ],
     "paper": "https://arxiv.org/abs/2405.05941",
     "summary": "Matches visual and control properties to evaluate real-trained policies in simulation. Separate robot setup, task variants, visual matching and variant aggregation.",
@@ -28190,9 +27604,7 @@
       "Evaluation"
     ],
     "datasets": [
-      "DROID",
-      "DROID and other robot data ablations",
-      "Held-out physical robot tasks and scenes"
+      "DROID"
     ],
     "paper": "https://arxiv.org/abs/2403.12945",
     "summary": "Provides real-world robot manipulation demonstrations for learning across environments.",
@@ -28265,8 +27677,7 @@
     ],
     "datasets": [
       "HumanoidBench",
-      "MuJoCo",
-      "HumanoidBench locomotion and manipulation"
+      "MuJoCo"
     ],
     "paper": "https://arxiv.org/abs/2403.10506",
     "summary": "Whole-body coordination with locomotion and dexterous manipulation; the reference experiments use H1 with Shadow Hands. MuJoCo; specify robot, hands, state/vision/touch observations, task variant, and flat or hierarchical policy",
@@ -28373,9 +27784,8 @@
       "benchmark"
     ],
     "datasets": [
-      "BEHAVIOR-1K activity definitions and scenes",
-      "OmniGibson",
-      "Simulated household activities and physical transfer examples"
+      "BEHAVIOR-1K",
+      "OmniGibson"
     ],
     "paper": "https://arxiv.org/abs/2403.09227",
     "summary": "House-scale navigation, manipulation and object-state changes in OmniGibson. 2026 challenge: RGB, depth and proprioception; 20,000 demonstrations totaling 1,950 hours.",
@@ -28452,12 +27862,10 @@
       "vla"
     ],
     "datasets": [
-      "Task-specific simulated and physical expert demonstrations",
       "Adroit",
       "Bi-DexHands",
       "DexArt",
       "Meta-World",
-      "Physical robot tasks",
       "MuJoCo",
       "Isaac Gym",
       "SAPIEN",
@@ -28609,11 +28017,7 @@
       "Data",
       "Evaluation"
     ],
-    "datasets": [
-      "Universal Manipulation Interface demonstrations",
-      "Handheld gripper demonstrations",
-      "Real-robot manipulation across environments"
-    ],
+    "datasets": [],
     "paper": "https://arxiv.org/abs/2402.10329",
     "summary": "Collects real-world manipulation data through a handheld teaching interface to study policy transfer across environments.",
     "openSource": true,
@@ -28699,8 +28103,6 @@
     "datasets": [
       "Deduplicated LAION-2B",
       "WebVid-10M",
-      "Text-conditioned, image-conditioned and action-conditioned video generation settings",
-      "Author-curated web video-text pairs",
       "nuScenes"
     ],
     "paper": "https://arxiv.org/abs/2401.09985",
@@ -29075,8 +28477,10 @@
     ],
     "datasets": [
       "Open X-Embodiment",
-      "Open X-Embodiment, including BridgeData, RT-1, RoboTurk and Language Table",
-      "BridgeData WidowX and Google Robot transfer tasks"
+      "BridgeData",
+      "RT-1",
+      "RoboTurk",
+      "Language Table"
     ],
     "paper": "https://arxiv.org/abs/2310.08864",
     "summary": "Aggregates data from multiple robots to study cross-embodiment policy training and transfer.",
@@ -29197,9 +28601,7 @@
       "Manipulation"
     ],
     "datasets": [
-      "RT-1 robot demonstrations",
-      "Web vision-language data",
-      "Physical Google Robot manipulation",
+      "RT-1",
       "Language Table"
     ],
     "paper": "https://arxiv.org/abs/2307.15818",
@@ -29291,12 +28693,10 @@
       "benchmark"
     ],
     "datasets": [
-      "HomeRobot simulated task episodes",
       "Habitat Synthetic Scenes Dataset",
       "AI2-THOR",
       "Amazon-Berkeley Objects",
-      "Google Scanned Objects",
-      "HomeRobot simulation and physical Stretch tasks"
+      "Google Scanned Objects"
     ],
     "paper": "https://arxiv.org/abs/2306.11565",
     "summary": "Open-vocabulary mobile manipulation connects navigation with picking and placing in unfamiliar homes. Find, grasp, transport and place novel objects; simulation and real Stretch evaluations kept separate",
@@ -29393,9 +28793,7 @@
       "Evaluation"
     ],
     "datasets": [
-      "LIBERO expert demonstrations and task suites",
-      "LIBERO demonstration sequences",
-      "LIBERO task suites"
+      "LIBERO"
     ],
     "paper": "https://arxiv.org/abs/2306.03310",
     "summary": "Studies knowledge transfer in lifelong robot learning across multiple manipulation task suites.",
@@ -29466,9 +28864,7 @@
       "Manipulation"
     ],
     "datasets": [
-      "ALOHA physical teleoperation",
-      "Simulated expert demonstrations",
-      "Physical bimanual tasks and two MuJoCo tasks",
+      "ALOHA",
       "MuJoCo"
     ],
     "paper": "https://arxiv.org/abs/2304.13705",
@@ -29574,12 +28970,9 @@
       "Manipulation"
     ],
     "datasets": [
-      "Task demonstrations from Robomimic and other simulation and physical tasks",
       "Robomimic",
       "Push-T",
-      "Block Push",
-      "Kitchen",
-      "Physical manipulation"
+      "Block Push"
     ],
     "paper": "https://arxiv.org/abs/2303.04137",
     "summary": "Generates action sequences with conditional denoising diffusion, visual conditioning, and receding-horizon control.",
@@ -29687,11 +29080,8 @@
       "Dynamics"
     ],
     "datasets": [
-      "Web video-text and image-text corpus",
-      "BridgeData robot demonstrations",
-      "Simulated planning tasks and real WidowX manipulation",
-      "LAION-400M",
-      "Generated language-conditioned simulation trajectories"
+      "BridgeData",
+      "LAION-400M"
     ],
     "paper": "https://arxiv.org/abs/2302.00111",
     "summary": "Converts text goals into future video plans and extracts executable actions from predicted frames.",
@@ -29774,9 +29164,7 @@
       "benchmark"
     ],
     "datasets": [
-      "CALVIN teleoperated play data and language annotations",
-      "CALVIN training environments",
-      "CALVIN multienvironment and long-horizon evaluations"
+      "CALVIN"
     ],
     "paper": "https://arxiv.org/abs/2112.03227",
     "summary": "Compositional manipulation and transfer across instructions and environments. Specify training environments, held-out evaluation environment, cameras, language annotations and chain length.",
@@ -29852,11 +29240,10 @@
       "benchmark"
     ],
     "datasets": [
-      "Vision-and-Language Navigation in Continuous Environments episodes",
+      "VLN-CE",
       "Matterport3D",
       "Room-to-Room",
-      "Habitat",
-      "Vision-and-Language Navigation in Continuous Environments"
+      "Habitat"
     ],
     "paper": "https://arxiv.org/abs/2004.02857",
     "summary": "Instruction-guided continuous navigation in Matterport3D environments through Habitat. 3 m success radius, 500-step limit, 0.25 m forward steps, 15-degree turns and STOP; retain RGB/depth and instruction configuration.",
@@ -29950,8 +29337,7 @@
       "benchmark"
     ],
     "datasets": [
-      "ALFRED directives and expert demonstrations",
-      "ALFRED seen and unseen splits",
+      "ALFRED",
       "AI2-THOR"
     ],
     "paper": "https://arxiv.org/abs/1912.01734",
@@ -30036,8 +29422,7 @@
       "benchmark"
     ],
     "datasets": [
-      "Meta-World task suite",
-      "Meta-World multitask and meta-learning suites",
+      "Meta-World",
       "MuJoCo"
     ],
     "paper": "https://arxiv.org/abs/1910.10897",
@@ -30115,8 +29500,7 @@
       "benchmark"
     ],
     "datasets": [
-      "RLBench generated demonstrations",
-      "RLBench task variations",
+      "RLBench",
       "CoppeliaSim"
     ],
     "paper": "https://arxiv.org/abs/1909.12271",
@@ -30203,8 +29587,7 @@
       "Habitat-Sim",
       "Habitat-API",
       "Gibson",
-      "Matterport3D",
-      "Point-goal navigation episodes"
+      "Matterport3D"
     ],
     "paper": "https://arxiv.org/abs/1904.01201",
     "summary": "Provides an embodied-navigation simulator for reproducible visual-navigation research.",

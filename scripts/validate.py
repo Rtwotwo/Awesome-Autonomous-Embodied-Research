@@ -43,7 +43,11 @@ for p in papers:
         check(url(entry.get('source')) and bool(entry.get('location','').strip()),f'Dataset use requires a primary source and locator: {key}/{name}')
         check((name,role) not in dataset_keys,f'Duplicate dataset role: {key}/{name}/{role}')
         dataset_keys.add((name,role))
-    check(set(p.get('datasets',[]))=={name for name,role in dataset_keys},f'Dataset search index diverges: {key}')
+    names=p.get('datasets')
+    check(isinstance(names,list) and all(isinstance(name,str) and bool(name.strip()) for name in names),f'Dataset names must be a list: {key}')
+    if isinstance(names,list) and all(isinstance(name,str) for name in names):
+        check(len(names)==len({name.casefold() for name in names}),f'Duplicate dataset names: {key}')
+        check(all(name.strip().casefold() not in {'unknown','unverified','not applicable','not reported','not disclosed','n/a','-','—'} for name in names),f'Leave unknown dataset names blank: {key}')
     for field in ('code','project','githubRepo'):
         if p.get(field): check(url(p[field]),f'Bad URL: {key}/{field}')
     if p['openSource']: check(bool(p.get('code')) and p['codeStatus']=='released' and bool(p.get('codeEvidence')),f'Unverified released code: {key}')

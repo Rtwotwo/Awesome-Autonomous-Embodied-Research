@@ -1,7 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { dataStatuses, groupData } from '../assets/paper-data.js';
 
 const root = resolve(fileURLToPath(new URL('.', import.meta.url)), '..');
 const readJson = async (name) => JSON.parse(await readFile(join(root, 'data', name), 'utf8'));
@@ -111,7 +110,7 @@ readme += '**Benchmarks** · ' + benchmarkCategories.filter(category=>benchmarks
 readme += '[Import audit](data/import-audit.json) · [Pending sources](data/pending.json) · [Daily update policy](News/update-policy.md) · [License](#license)\n\n</details>\n\n';
 readme += '## Papers\n\n';
 readme += '![Paper](assets/icons/paper.svg) Paper · ![GitHub](assets/icons/github.svg) GitHub · ![Project](assets/icons/project.svg) Project · ![Pending](assets/icons/github-pending.svg) Pending · ![Partial](assets/icons/github-partial.svg) Partial. Missing links are omitted.\n\n';
-readme += '<sub>Newest first · 2024 and earlier grouped together · Focus describes the contribution of each paper. Dataset and benchmark entries link to primary sources and identify how each paper uses them. Open a source or the website reading note to check the cited section, table, or page.</sub>\n\n';
+readme += '<sub>Newest first · 2024 and earlier grouped together · Dataset names verified against papers; unknowns left blank.</sub>\n\n';
 
 for (const [track, title] of tracks) {
   const trackPapers = papers.filter((item) => item.track === track);
@@ -130,15 +129,8 @@ for (const [track, title] of tracks) {
       const yearVenue = paper.venue === String(paper.year) ? String(paper.year) : esc(paper.venue);
       const methodTitle = `**${esc(paper.name)}**` + (paper.name === paper.title ? '' : `<br><sub>${html(paper.title)}</sub>`);
       const focus = html(paper.focus);
-      const review = paper.datasetReview;
-      const listedData = groupData(paper).map(({label, items}) =>
-        `<sub><strong>${label}</strong> · ${items.map(item =>
-          `<a href="${attr(item.source)}" title="${attr(item.location)}">${html(item.name)}</a>`
-        ).join(', ')}</sub>`);
-      if (review.status !== 'documented') {
-        listedData.push(`<sub>${html(dataStatuses[review.status])}${review.notes ? `: ${html(review.notes)}` : ''}</sub>`);
-      }
-      readme += `| ${methodTitle} | ${yearVenue} | ${focus} | ${listedData.join('<br>')} | ${paperResources(paper)} |\n`;
+      const datasetNames = (paper.datasets || []).map(html).join(', ');
+      readme += `| ${methodTitle} | ${yearVenue} | ${focus} | ${datasetNames} | ${paperResources(paper)} |\n`;
     }
     readme += '\n</details>\n\n';
   }
