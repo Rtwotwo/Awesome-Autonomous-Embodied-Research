@@ -1,0 +1,50 @@
+[
+  {
+    "importKey": "ai_07_nodate",
+    "title": "π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+    "reason": "No primary URL in supplied bibliography; requires title search and source verification.",
+    "status": "resolved",
+    "paperId": "2604-15483",
+    "resolvedAt": "2026-12-07"
+  },
+  {
+    "importKey": "driess_-knowledge_nodate",
+    "title": "π-Knowledge Insulating Vision-Language-Action Models: Train Fast, Run Fast, Generalize Better",
+    "reason": "No primary URL in supplied bibliography; requires title search and source verification.",
+    "status": "resolved",
+    "paperId": "2505-23705",
+    "resolvedAt": "2026-12-07"
+  },
+  {
+    "importKey": "noauthor_being-h07_nodate",
+    "title": "Being-H0.7: A Latent World-Action Model from Egocentric Videos",
+    "reason": "No primary URL in supplied bibliography; requires title search and source verification.",
+    "status": "resolved",
+    "paperId": "2605-00078",
+    "resolvedAt": "2026-12-07"
+  },
+  {
+    "importKey": "noauthor_being-m07_nodate",
+    "title": "Being-M0.7: A Latent World-Action Model  for Humanoid Robots",
+    "reason": "No primary URL in supplied bibliography; requires title search and source verification.",
+    "status": "resolved",
+    "paperId": "2610-11283",
+    "resolvedAt": "2026-12-07"
+  },
+  {
+    "importKey": "cai_0-vla_nodate",
+    "title": "τ0-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation",
+    "reason": "No primary URL in supplied bibliography; requires title search and source verification.",
+    "status": "resolved",
+    "paperId": "2608-16885",
+    "resolvedAt": "2026-12-07"
+  },
+  {
+    "importKey": "ren_atlas_nodate",
+    "title": "ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video",
+    "reason": "No primary URL in supplied bibliography; requires title search and source verification.",
+    "status": "resolved",
+    "paperId": "2611-39194",
+    "resolvedAt": "2026-12-07"
+  }
+]

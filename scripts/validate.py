@@ -8,6 +8,11 @@ errors=[]
 def check(ok,msg):
     if not ok: errors.append(msg)
 def load(name): return json.loads((ROOT/'data'/name).read_text(encoding='utf-8'))
+def date_floor(value):
+    if len(value)==4: value+='-01-01'
+    elif len(value)==7: value+='-01'
+    return date.fromisoformat(value)
+
 def url(value): return isinstance(value,str) and urlsplit(value).scheme=='https' and bool(urlsplit(value).hostname) and not any(c in value for c in ['"','<','>','\n'])
 papers=load('papers.json'); ids=set(); links=set()
 for p in papers:
@@ -20,7 +25,7 @@ for p in papers:
     check(bool(p.get('summary')) and len(p['summary'])>15,f'Summary: {key}')
     check(url(p['paper']) and url(p['metadataSource']),f'Primary source: {key}')
     try:
-        check(date.fromisoformat(p['submitted'])<=date.fromisoformat(p['verifiedAt']),f'Future submission: {key}')
+        check(date_floor(p['submitted'])<=date.fromisoformat(p['verifiedAt']),f'Future submission: {key}')
         check(p['year']==int(p['submitted'][:4]),f'Year mismatch: {key}')
     except ValueError: errors.append(f'Invalid date: {key}')
     check('\ufffd' not in p['title'],f'Title encoding: {key}')
@@ -34,10 +39,29 @@ for filename in ('datasets.json','benchmarks.json'):
 benchmarks={r['id'] for r in load('benchmarks.json')}
 for row in load('leaderboard.json'):
     check(row.get('benchmarkId') in benchmarks,'Unknown leaderboard benchmark')
-    check(all(row.get(f) is not None for f in ('protocol','split','embodiment','seeds','score','metric','evidence')),'Incomplete leaderboard evidence')
+    check(all(row.get(f) is not None for f in ('protocol','protocolGroup','split','embodiment','score','metric','evidence')),'Incomplete leaderboard evidence')
+    check(url(row['evidence']), 'Invalid leaderboard evidence URL')
+    check(row.get('seeds') is not None or bool(row.get('seedsNote')), 'Unknown seeds need an explicit note')
+    check(row.get('paperId') is None or row['paperId'] in ids, 'Orphan leaderboard paper')
+    check(isinstance(row['score'],(int,float)) and 0<=row['score']<=100, 'Invalid leaderboard score')
 for item in load('news.json'):
     check(item['paperId'] in ids,'Orphan news entry')
     check(item['type'] in {'paper','technical-report','whitepaper'},'Nonresearch news entry')
+industry=load('industry-news.json')
+check(bool(industry['entries']), 'Company News must not be empty')
+news_ids=set()
+for e in industry['entries']:
+    check(e['paperId'] in ids, 'Orphan company News')
+    check(e['paperId'] not in news_ids, 'Duplicate company News'); news_ids.add(e['paperId'])
+    check(industry['coverageStart'][:7]<=e['date']<=industry['coverageEnd'], 'Company News outside date window')
+    check(e['publicationType'] in {'company-paper','company-technical-report'}, 'Nonresearch company News')
+    check(bool(e.get('companyEvidence')) and bool(e.get('companies')) and all(url(u) for u in e.get('sources',[])), 'Company provenance missing')
+check(news_ids=={e['paperId'] for e in load('news.json')}, 'Homepage and README News diverge')
+for m in load('model-registry.json'):
+    check(m.get('paperId') is None or m['paperId'] in ids, 'Orphan model mapping')
+    check(not m.get('paper') or url(m['paper']), 'Invalid model paper URL')
+for p in papers:
+    if p.get('analysis'):check(bool(p['analysis']['approach']) and bool(p['analysis']['limits']) and all(url(u) for u in p['analysis']['sources']), 'Incomplete model note')
 readme=(ROOT/'README.md').read_text(encoding='utf-8')
 check(f'<strong>{len(papers)}</strong> papers' in readme,'README count is stale; run npm run readme')
 check(readme.count('<details')==readme.count('</details>'),'Unbalanced README folds')
@@ -50,7 +74,7 @@ for filename in ('README.md','index.html'):
         if not re.match(r'https?://|data:',target): check((ROOT/unquote(target.split('#')[0])).exists(),f'Missing local reference {filename}: {target}')
     check('wechat-group-' not in text,'Expired inherited WeChat invitation')
 for p in ROOT.rglob('*'):
-    if p.suffix in {'.json','.md','.html','.js','.mjs'} and '.git' not in p.parts:
+    if p.suffix in {'.json','.md','.html','.js','.mjs'} and not any(part in {'.git','.local','.cache','node_modules','__pycache__'} for part in p.parts):
         text=p.read_text(encoding='utf-8')
         check(not re.search(r'[A-Za-z]:\\(?:Users|DataAPPs)',text),f'Local path in public file: {p.relative_to(ROOT)}')
 if errors:

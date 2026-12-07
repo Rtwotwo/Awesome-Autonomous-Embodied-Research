@@ -145,6 +145,14 @@ function relatedPapers(paper) {
     .slice(0, 4);
 }
 
+function curatedAnalysisMarkup(paper) {
+  const a = paper.analysis;
+  if (!a) return '';
+  const links = a.sources.map((url, i) => externalLink(url, `来源 ${i+1} ↗`)).join(' · ');
+  const evidence = (paper.benchmarkEvidence || []).map(row => `<li><strong>${escapeHTML(row.benchmark)} · ${escapeHTML(row.model)}</strong><p>${escapeHTML(row.context)}</p>${externalLink(row.source, '原始评测 ↗')}</li>`).join('');
+  return `<section class="analysis-card curated-analysis"><div class="analysis-section-label">MODEL ANALYSIS · ${escapeHTML(a.reviewedAt)}</div><h2>技术路线与适用边界</h2><p>${escapeHTML(a.approach)}</p><h3>如何解读证据</h3><p>${escapeHTML(a.limits)}</p>${evidence ? `<h3>公开评测记录</h3><ul class="reader-prompts">${evidence}</ul>` : ''}<p class="analysis-footnote">${escapeHTML(a.scope)}</p><p>${links}</p></section>`;
+}
+
 function analysisMarkup(paper) {
   const track = labels[paper.track] || 'Research';
   const sentences = String(paper.summary || 'The curated index does not yet contain a summary for this paper.')
@@ -178,7 +186,7 @@ function analysisMarkup(paper) {
       '<button class="button secondary" type="button" data-copy-paper-link="' + escapeHTML(paper.id) + '">Copy page link</button>' +
       '<button class="button secondary detail-save" type="button" data-save-paper="' + escapeHTML(paper.id) + '" aria-pressed="' + String(saved) + '">' + (saved ? '★ Saved' : '☆ Save paper') + '</button></div>' +
     '<div class="detail-navigation"><button type="button" data-adjacent-paper="-1">← Previous paper</button><span>Shareable detail page</span><button type="button" data-adjacent-paper="1">Next paper →</button></div></div>' +
-    '<div class="paper-detail-grid"><div class="analysis-main">' +
+    '<div class="paper-detail-grid"><div class="analysis-main">' + curatedAnalysisMarkup(paper) +
       '<section class="analysis-card analysis-lead"><div class="analysis-section-label"><span>01</span> RESEARCH FRAMING</div><h2>What problem does this paper address?</h2>' +
         '<p class="analysis-framing">' + escapeHTML(framing[paper.track] || framing.humanoid) + '</p><p class="analysis-source-summary">' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p>' +
         '<p class="analysis-footnote">Evidence: primary metadata and abstracts. These are introductory notes, not full-text reviews or reproduced experiments. Consult the original paper for the precise problem definition.</p></section>' +

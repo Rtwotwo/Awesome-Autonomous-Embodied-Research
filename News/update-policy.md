@@ -18,3 +18,14 @@
 每次更新写 `News/YYYY-MM-DD.md`，记录查询、页数、候选数、新增/修订/排除/重复数、来源限制及尚待补查项。维护 News 索引；当天重复运行合并内容，保留历史审计。
 
 运行 `npm run readme`、`npm run validate`、`npm test`，检查差异后仅提交相关变更。正常推送 origin/main，不强推。远端前进则先合并并复验；遇到无法安全处理的冲突，保留本地成果并报告。没有变化不创建空提交。
+
+
+## Company News 与三榜维护（2026-12-07 起）
+
+News 固定覆盖 2026-01-01 至运行日的公司论文、正式技术报告和研究白皮书。`industry-news.json` 是 News 的权威清单，`news.json` 必须与它逐条对应；一般论文更新保存在论文目录和 `paper-updates.json`，不要再次用一般历史论文覆盖 Company News。原始首发为默认日期；正式报告发布另记 dateType；只有月份/年份时保留实际精度，不能用媒体日期或 PDF 创建日伪造首发日。无法确定首发窗口的报告先仅列目录。
+
+每日运行 `npm run collect:benchmarks`，在 `.local/leaderboard-candidates` 获取 RoboDojo / RoboTwin 候选。成功取回并不自动发布；对照源页审核更新日期、protocol、Agent、官方星标、单任务/共同训练、传感器及附加输入，再更新正式快照、成绩和 `model-registry.json`。失败保留上一份已发布快照。LIBERO 官方项目用于协议定义，社区榜单用于发现；分数只有回到原论文表格才可标 primary-table-checked，继续保留其训练配方，不建立跨配方排名。
+
+模型论文按精确版本、系列参考、checkpoint待核验分别记录。每篇重点模型更新 analysis 的 approach、limits、sources 和 reviewedAt；检验潜在预测/显式视频生成、训练监督/推理输入、模型权重更新/工具系统更新的区别。重点补查 registry 未解决项，不把前代报告或同名论文自动挂到新模型。对照 arXiv 原始元数据检查 ID 与题名，避免 Awomo/PatchWAM 一类引用错误。
+
+`npm run readme` 同时生成 README、完整 News 时间线、逐篇模型笔记和榜单索引。保持手写技术综述与实际数据同步，并在提交前检查这些生成文件无漂移。

@@ -5,11 +5,12 @@
   "type": "module",
   "description": "Source-linked embodied intelligence research catalog and daily discovery pipeline",
   "scripts": {
-    "readme": "node scripts/render_readme.mjs",
+    "readme": "node scripts/render_readme.mjs && node scripts/render_research.mjs",
     "validate": "python scripts/validate.py",
     "test": "python -m unittest discover -s tests -v",
     "collect": "python scripts/collect.py",
-    "serve": "node scripts/serve.mjs"
+    "serve": "node scripts/serve.mjs",
+    "collect:benchmarks": "python scripts/refresh_leaderboards.py"
   },
   "engines": {
     "node": ">=20"

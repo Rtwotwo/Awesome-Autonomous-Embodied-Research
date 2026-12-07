@@ -67,15 +67,15 @@ const reviewDate = process.env.CATALOG_REVIEW_DATE || papers.map(p => p.verified
 const trackAnchor = (title) => title.toLowerCase().replace(/&/g, '').replace(/ /g, '-').replace(/[^a-z0-9-]/g, '');
 let readme = '<p align="center"><img src="assets/branding/embodied-research-logo.svg" alt="Embodied Research — Awesome Autonomous Embodied Research" width="360"></p>\n\n';
 readme += '<p align="center"><strong>A research map for embodied intelligence.</strong><br><sub>Explore papers, implementations, datasets, and evaluation benchmarks.</sub></p>\n\n';
-readme += `<p align="center"><strong>${papers.length}</strong> papers &nbsp;·&nbsp; <strong>${datasets.length}</strong> datasets &nbsp;·&nbsp; <strong>${benchmarks.length}</strong> benchmarks<br><sub>Updated ${reviewDate} · Primary metadata checked · Abstract-level indexing</sub></p>\n\n`;
+readme += `<p align="center"><strong>${papers.length}</strong> papers &nbsp;·&nbsp; <strong>${datasets.length}</strong> datasets &nbsp;·&nbsp; <strong>${benchmarks.length}</strong> benchmarks<br><sub>Updated ${reviewDate} · Primary metadata checked · Source-linked model notes</sub></p>\n\n`;
 readme += '<p align="center"><a href="#industry-research-news">News</a> &nbsp;/&nbsp; <a href="#papers">Papers</a> &nbsp;/&nbsp; <a href="#public-datasets">Datasets</a> &nbsp;/&nbsp; <a href="#public-evaluation-benchmarks">Benchmarks</a> &nbsp;/&nbsp; <a href="#leaderboard">Leaderboard</a> &nbsp;/&nbsp; <a href="CONTRIBUTING.md">Contribute</a></p>\n\n';
 readme += '## Industry Research News\n\n';
-readme += '[Daily paper updates & source audit](News/README.md) · Blogs are excluded.\n\n';
+readme += '[2026 company research timeline](News/README.md) · [Model analysis](docs/model-landscape-2026.md) · Blogs are discovery sources, not research entries.\n\n';
 const projectPreviews = industryNews.projectPreviews ?? [];
 const previewCount = projectPreviews.length ? ` · ${projectPreviews.length} project preview${projectPreviews.length === 1 ? '' : 's'}` : '';
 const reportCount = industryNews.entries.filter(item => item.publicationType === 'company-technical-report').length;
 const seriesCount = industryNews.entries.length - reportCount;
-const seriesLabel = seriesCount ? ` · ${seriesCount} series paper${seriesCount === 1 ? '' : 's'}` : '';
+const seriesLabel = seriesCount ? ` · ${seriesCount} research paper${seriesCount === 1 ? '' : 's'}` : '';
 readme += `<details open>\n<summary><strong>Company research</strong> · ${reportCount} reports${seriesLabel}${previewCount}</summary>\n\n`;
 readme += '**On our radar** · ' + industryNews.watchlist.map(html).join(' · ') + '\n\n';
 readme += `<sub>Since ${html(industryNews.coverageStart)} · Reports and series papers link to a research track. Dates use the first arXiv submission or the labeled official release date.</sub>\n\n`;
@@ -103,6 +103,7 @@ const newsTable = (items) => {
 readme += newsItems.length ? newsTable(newsItems) : 'Company affiliations and formal-report status are reviewed separately; no unverified company reports are listed.\n\n';
 readme += '<sub>[Sources & coverage](data/industry-news.json) · Watchlist membership does not imply a verified paper entry.</sub>\n\n';
 readme += '</details>\n\n';
+readme += '[Current model landscape](docs/model-landscape-2026.md) · [Per-paper technical notes](docs/model-notes.md) · [Three-benchmark paper registry](benchmark/leaderboard.md)\n\n';
 readme += '## Research Tracks\n\n';
 const trackLabels = ['Humanoid','VLA','World Models','Learning / RSI','Data / Perception'];
 readme += '| ' + tracks.map(([,title],i)=>`[**${trackLabels[i]}**](#${trackAnchor(title)})`).join(' | ') + ' |\n';
@@ -176,6 +177,7 @@ for (const category of benchmarkCategories) {
 
 readme += '\n## Leaderboard\n\n';
 readme += 'Benchmark results are stored in [data/leaderboard.json](data/leaderboard.json). Each entry preserves its evaluation protocol, data split, and reproducibility evidence. Results from incompatible protocols are not ranked together.\n\n';
+readme += '[Browse protocol-separated results and all model mappings](benchmark/leaderboard.md). RoboDojo and RoboTwin use official snapshots. LIBERO community leads are labeled separately from rows checked against primary tables.\n\n';
 readme += '## License\n\nThe catalog and website use the [Apache License 2.0](LICENSE). Original papers and datasets retain their own licenses.\n';
 readme += '\n## Acknowledgements\n\n';
 readme += 'Layout and frontend adapted from [Awesome Autonomous Driving Research](https://github.com/Rtwotwo/Awesome-Autonomous-Driving-Research). Initial discovery is based on the owner-provided Humaniod Robotics bibliography; records are checked against primary metadata. ADFeed and public media archives supply discovery leads, not verification evidence. See [NOTICE](NOTICE).\n';

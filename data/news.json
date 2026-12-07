@@ -1,937 +1,938 @@
 [
   {
-    "id": "2612-01730",
-    "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+    "id": "industry-far-1-2026",
+    "paperId": "far-1-2026",
+    "title": "FAR-1",
+    "published": "2026-12-04",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://far.amazon/FAR_1_tech_report.pdf",
+    "summary": "原生支持文本、图像、深度、分割和机器人动作的自回归任意到任意模型，为具身感知、理解及世界生成提供统一底座。",
+    "company": "Amazon",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://far.amazon/FAR_1_tech_report.pdf",
+      "https://far.amazon/"
+    ]
+  },
+  {
+    "id": "industry-2612-01730",
+    "paperId": "2612-01730",
+    "title": "Xiaomi-Robotics-U1",
     "published": "2026-12-01",
     "discovered": "2026-12-07",
     "type": "paper",
     "url": "https://arxiv.org/abs/2612.01730",
-    "summary": "面向具身智能研究可控多视角生成与编辑。",
-    "backfill": false,
-    "paperId": "2612-01730"
+    "summary": "面向具身场景进行可控多视角生成和编辑，将场景变化与跨视角关系纳入合成。",
+    "company": "Xiaomi",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2612.01730",
+      "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+    ]
   },
   {
-    "id": "2611-27689",
-    "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
-    "published": "2026-11-20",
+    "id": "industry-2611-39194",
+    "paperId": "2611-39194",
+    "title": "ATLAS",
+    "published": "2026-11-29",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2611.27689",
-    "summary": "将任务执行、反馈与更新组织为机器人操作自我改进流程。",
-    "backfill": true,
-    "paperId": "2611-27689"
+    "url": "https://arxiv.org/abs/2611.39194",
+    "summary": "agent 将单个人类视频分成导航与交互阶段，编辑动作参考交给冻结全身跟踪器，并在执行时学习纠偏。",
+    "company": "NVIDIA (academic collaboration)",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.39194",
+      "https://atlas-humanoid.github.io/"
+    ]
   },
   {
-    "id": "2611-21607",
-    "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
-    "published": "2026-11-16",
+    "id": "industry-2611-37948",
+    "paperId": "2611-37948",
+    "title": "CogACT2",
+    "published": "2026-11-27",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2611.21607",
-    "summary": "研究视觉语言动作模型的大规模参数扩展。",
-    "backfill": true,
-    "paperId": "2611-21607"
+    "url": "https://arxiv.org/abs/2611.37948",
+    "summary": "以2.4B简单VLM加动作变换器，通过动作空间统一和有效监督扩展提升通用操作能力。",
+    "company": "Microsoft",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.37948",
+      "https://microsoft.github.io/CogACT2/"
+    ]
   },
   {
-    "id": "2611-12177",
-    "title": "Embodied First Exam",
+    "id": "industry-2611-36099",
+    "paperId": "2611-36099",
+    "title": "LingBot-Map 2.0",
+    "published": "2026-11-26",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.36099",
+    "summary": "下层保持流式处理，上层在因果与双向注意力之间切换，重新处理关键帧并更新缓存以校正累计漂移。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.36099",
+      "https://technology.robbyant.com/lingbot-map-v2"
+    ]
+  },
+  {
+    "id": "industry-2611-35914",
+    "paperId": "2611-35914",
+    "title": "LingBot-Navi",
+    "published": "2026-11-26",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.35914",
+    "summary": "利用带空间记忆的场景表示支持导航，在跨时间观测中维持环境结构和行动上下文。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.35914",
+      "https://technology.robbyant.com/lingbot-navi"
+    ]
+  },
+  {
+    "id": "industry-2611-33390",
+    "paperId": "2611-33390",
+    "title": "RoboARC",
+    "published": "2026-11-24",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2611.33390",
+    "summary": "以空间约束为核心构建90项物理操作谜题，分离拥有完整状态和重置能力的评测与真实传感单次尝试评测。",
+    "company": "Microsoft",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.33390",
+      "https://www.microsoft.com/en-us/research/publication/roboarc-physical-puzzles-for-robotic-manipulation-under-spatial-constraints/",
+      "https://roboarc.embodied-first-exam.ai"
+    ]
+  },
+  {
+    "id": "industry-gr00t-2-2026",
+    "paperId": "gr00t-2-2026",
+    "title": "GR00T 2",
+    "published": "2026-11-09",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+    "summary": "联合预测未来视频和动作的世界动作模型，通过人类视频、UMI及多机器人数据实现技能迁移、灵巧操作和少样本适配。",
+    "company": "NVIDIA",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+      "https://research.nvidia.com/labs/gear/gr00t-2/",
+      "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/"
+    ]
+  },
+  {
+    "id": "industry-2611-12806",
+    "paperId": "2611-12806",
+    "title": "LingBot-Touch",
     "published": "2026-11-09",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2611.12177",
-    "summary": "构建具身能力评测，检查模型在物理交互任务中的表现。",
-    "backfill": true,
-    "paperId": "2611-12177"
+    "url": "https://arxiv.org/abs/2611.12806",
+    "summary": "将压阻、磁性和视觉触觉传感器编码为统一 tactile token，再接入扩散策略或 VLA 增强接触操作。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.12806",
+      "https://technology.robbyant.com/lingbot-touch"
+    ]
   },
   {
-    "id": "2610-32177",
-    "title": "Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
+    "id": "industry-2611-08577",
+    "paperId": "2611-08577",
+    "title": "Meituan-Robotics-0",
+    "published": "2026-11-05",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2611.08577",
+    "summary": "离散动作预训练连接多模态语义，再转为连续流匹配控制；Rollback 将被替换策略与人类纠正配对用于后训练。",
+    "company": "Meituan",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.08577",
+      "https://github.com/Meituan-Robotics/Meituan-Robotics-0"
+    ]
+  },
+  {
+    "id": "industry-2611-06627",
+    "paperId": "2611-06627",
+    "title": "Cosmos Simulation",
+    "published": "2026-11-04",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2611.06627",
+    "summary": "把 Cosmos 适配为可响应动作及场景控制的实时交互世界仿真，支持导航、操作与多视角驾驶。",
+    "company": "NVIDIA",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.06627",
+      "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/"
+    ]
+  },
+  {
+    "id": "industry-2610-34356",
+    "paperId": "2610-34356",
+    "title": "RynnVLA-Latent",
+    "published": "2026-10-25",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2610.34356",
+    "summary": "借助三维运动线索与相机运动补偿学习潜在动作，扩大人类视频向机器人控制的预训练迁移。",
+    "company": "Alibaba DAMO",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2610.34356",
+      "https://github.com/alibaba-damo-academy/RynnVLA-Latent"
+    ]
+  },
+  {
+    "id": "industry-2610-32965",
+    "paperId": "2610-32965",
+    "title": "RynnUnify",
     "published": "2026-10-23",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2610.32177",
-    "summary": "在统一视觉语言世界模型中研究自适应推理流。",
-    "backfill": true,
-    "paperId": "2610-32177"
+    "url": "https://arxiv.org/abs/2610.32965",
+    "summary": "交错视频语言推理连接空间理解与长时视觉规划，再扩展 agent 决策和世界动作模型。",
+    "company": "Alibaba DAMO",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2610.32965",
+      "https://alibaba-damo-academy.github.io/RynnUnify.github.io/"
+    ]
   },
   {
-    "id": "2610-28480",
-    "title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
-    "published": "2026-10-20",
+    "id": "industry-2610-03391",
+    "paperId": "2610-03391",
+    "title": "NAVA-WAM",
+    "published": "2026-10-02",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2610.28480",
-    "summary": "用可微世界模型支持人形机器人全身控制扩展。",
-    "backfill": true,
-    "paperId": "2610-28480"
+    "url": "https://arxiv.org/abs/2610.03391",
+    "summary": "直接用无动作标签视频预训练动作专家，通过联合注意力传递未来视频监督，再由动作标注示范落地控制。",
+    "company": "Meta",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2610.03391",
+      "https://zhaochongan.github.io/projects/NAVA-WAM/"
+    ]
   },
   {
-    "id": "2610-22496",
-    "title": "Scaling Online Exploration for Robot Agents",
-    "published": "2026-10-15",
+    "id": "industry-2610-02508",
+    "paperId": "2610-02508",
+    "title": "ProWAM",
+    "published": "2026-10-01",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2610.22496",
-    "summary": "研究机器人智能体在线探索的规模扩展，以及探索数据对策略学习的作用。",
-    "backfill": true,
-    "paperId": "2610-22496"
+    "url": "https://arxiv.org/abs/2610.02508",
+    "summary": "以进度索引的稀疏视觉子目标引导动作生成，替代高代价的密集未来视频。",
+    "company": "Meta",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2610.02508",
+      "https://sii-ferenas.github.io/ProWAM-page/"
+    ]
   },
   {
-    "id": "2610-12424",
-    "title": "RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments",
-    "published": "2026-10-08",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2610.12424",
-    "summary": "研究复杂真实环境中稳定、可复用的机器人自我改进流程。",
-    "backfill": true,
-    "paperId": "2610-12424"
-  },
-  {
-    "id": "2610-10515",
-    "title": "RoboJEPA: Scaling Robotic Latent World Models",
-    "published": "2026-10-07",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2610.10515",
-    "summary": "扩展机器人潜在世界模型与预测性表征学习。",
-    "backfill": true,
-    "paperId": "2610-10515"
-  },
-  {
-    "id": "2610-06617",
-    "title": "RealtimeWAM: One-Step Asynchronous World Action Models",
-    "published": "2026-10-05",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2610.06617",
-    "summary": "通过一步异步推理研究实时世界动作模型。",
-    "backfill": true,
-    "paperId": "2610-06617"
-  },
-  {
-    "id": "2610-06129",
-    "title": "I-BFM: Reward-Conditioned Robust Humanoid Interaction via Unsupervised Reinforcement Learning",
-    "published": "2026-10-05",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2610.06129",
-    "summary": "通过无监督强化学习和奖励条件化学习人形机器人交互。",
-    "backfill": true,
-    "paperId": "2610-06129"
-  },
-  {
-    "id": "2609-39601",
-    "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
-    "published": "2026-09-30",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2609.39601",
-    "summary": "以视觉原语学习面向物理智能的空间落地基础模型。",
-    "backfill": true,
-    "paperId": "2609-39601"
-  },
-  {
-    "id": "2609-38905",
-    "title": "EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation",
-    "published": "2026-09-30",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2609.38905",
-    "summary": "研究递归自我改进对机器人数据效率和适配的作用。",
-    "backfill": true,
-    "paperId": "2609-38905"
-  },
-  {
-    "id": "2609-34794",
-    "title": "Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning",
-    "published": "2026-09-28",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2609.34794",
-    "summary": "分析具身决策中潜在推理和显式推理的作用。",
-    "backfill": true,
-    "paperId": "2609-34794"
-  },
-  {
-    "id": "2609-29166",
-    "title": "HarnessPAI: An Evolving Harness for Physical AI",
-    "published": "2026-09-24",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2609.29166",
-    "summary": "研究通过可演进的执行与评估框架组织物理智能任务。",
-    "backfill": true,
-    "paperId": "2609-29166"
-  },
-  {
-    "id": "2609-27612",
-    "title": "RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement",
+    "id": "industry-2609-27308",
+    "paperId": "2609-27308",
+    "title": "EmbodiedSWE",
     "published": "2026-09-23",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2609.27612",
-    "summary": "通过证据门控组织机器人智能体的递归自我改进。",
-    "backfill": true,
-    "paperId": "2609-27612"
+    "url": "https://arxiv.org/abs/2609.27308",
+    "summary": "让编码 agent 在物理仿真中写程序、执行和调试长时灵巧任务，再把验证过的方案扩增为策略训练示范。",
+    "company": "ByteDance Seed",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2609.27308",
+      "https://embodiedswe.github.io/"
+    ]
   },
   {
-    "id": "2609-24840",
-    "title": "PredActor: Predictive Action Diffusion for Steerable Onboard Humanoid Control",
-    "published": "2026-09-21",
+    "id": "industry-2609-21449",
+    "paperId": "2609-21449",
+    "title": "ME-Dex-1.0",
+    "published": "2026-09-18",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2609.21449",
+    "summary": "视频、触觉和动作三个专家通过MoT共同flow matching；统一手模型/触觉编码器兼容异构触觉。",
+    "company": "Li Auto",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2609.21449",
+      "https://arxiv.org/html/2609.21449v2"
+    ]
+  },
+  {
+    "id": "industry-gemini-robotics-2-safety-2026",
+    "paperId": "gemini-robotics-2-safety-2026",
+    "title": "Gemini Robotics 2 Safety",
+    "published": "2026-07-29",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+    "summary": "评测具身推理智能体拒绝危险任务、触发保护停止、识别能力外任务并请求人类澄清的安全调度能力。",
+    "company": "Google DeepMind",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+      "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/"
+    ]
+  },
+  {
+    "id": "industry-2607-27180",
+    "paperId": "2607-27180",
+    "title": "HumanCLAW",
+    "published": "2026-07-29",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2609.24840",
-    "summary": "利用预测动作扩散实现可调节的人形机器人机载控制。",
-    "backfill": true,
-    "paperId": "2609-24840"
+    "url": "https://arxiv.org/abs/2607.27180",
+    "summary": "在保留物理后果的身体行动环境中分离高层动作决策与低层平衡/电机控制，评估VLM具身决策。",
+    "company": "Meta",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.27180",
+      "https://arxiv.org/html/2607.27180v2",
+      "https://human-claw.github.io"
+    ]
   },
   {
-    "id": "2609-07398",
-    "title": "OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining",
-    "published": "2026-09-07",
+    "id": "industry-2607-17977",
+    "paperId": "2607-17977",
+    "title": "RynnBrain 1.1",
+    "published": "2026-07-20",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2609.07398",
-    "summary": "提供模块化世界动作模型预训练研究框架。",
-    "backfill": true,
-    "paperId": "2609-07398"
+    "url": "https://arxiv.org/abs/2607.17977",
+    "summary": "进一步加入接触点预测、三维 grounding 和跨本体动作掩码，连接具身理解与可执行动作。",
+    "company": "Alibaba DAMO",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.17977",
+      "https://github.com/alibaba-damo-academy/RynnBrain"
+    ]
   },
   {
-    "id": "2608-02365",
-    "title": "Faster-WAM: Do World Action Models Need Deep Action Modules?",
-    "published": "2026-08-03",
+    "id": "industry-2607-15330",
+    "paperId": "2607-15330",
+    "title": "Xiaomi-Robotics-1",
+    "published": "2026-07-16",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2608.02365",
-    "summary": "分析世界动作模型中动作模块深度与推理效率之间的关系。",
-    "backfill": true,
-    "paperId": "2608-02365"
+    "url": "https://arxiv.org/abs/2607.15330",
+    "summary": "把真实机器人轨迹扩展至十万小时以上，研究数据规模增长对视觉语言动作策略与泛化能力的影响。",
+    "company": "Xiaomi",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.15330",
+      "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+    ]
   },
   {
-    "id": "2607-28362",
-    "title": "ShadowDancer: Teaching Video World Models Any Action by Learning Unified Dynamics Representations from a Video and Its Shadow",
-    "published": "2026-07-30",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2607.28362",
-    "summary": "从视频及其影子学习统一动态表示，将动作条件引入视频世界模型。",
-    "backfill": true,
-    "paperId": "2607-28362"
-  },
-  {
-    "id": "2607-15275",
-    "title": "RoboTTT: Context Scaling for Robot Policies",
+    "id": "industry-2607-15275",
+    "paperId": "2607-15275",
+    "title": "RoboTTT",
     "published": "2026-07-16",
     "discovered": "2026-12-07",
     "type": "paper",
     "url": "https://arxiv.org/abs/2607.15275",
-    "summary": "研究机器人策略的上下文扩展和任务适配。",
-    "backfill": true,
-    "paperId": "2607-15275"
+    "summary": "通过测试时训练把视觉动作历史压缩到快速权重，使机器人策略支持 8K 步上下文和长时任务。",
+    "company": "NVIDIA",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.15275",
+      "https://research.nvidia.com/labs/gear/robottt/"
+    ]
   },
   {
-    "id": "2606-30318",
-    "title": "Chronos: A Physics-Informed Full-History Framework for Non-Markovian Long-Horizon Manipulation",
-    "published": "2026-06-29",
+    "id": "industry-2607-12894",
+    "paperId": "2607-12894",
+    "title": "Hy-Embodied-VLM 1.0",
+    "published": "2026-07-14",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2606.30318",
-    "summary": "利用完整历史和物理信息处理非马尔可夫长时序操作。",
-    "backfill": true,
-    "paperId": "2606-30318"
+    "url": "https://arxiv.org/abs/2607.12894",
+    "summary": "围绕状态理解、动作转移与序列决策组织具身推理能力，支持物理世界 agent。",
+    "company": "Tencent",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.12894",
+      "https://github.com/Tencent-Hunyuan/HY-Embodied"
+    ]
   },
   {
-    "id": "2606-11092",
-    "title": "RoboNaldo: Accurate, Stable and Powerful Humanoid Soccer Shooting via Motion-Guided Curriculum Reinforcement Learning",
-    "published": "2026-06-09",
+    "id": "industry-2607-11643",
+    "paperId": "2607-11643",
+    "title": "Xiaomi-Robotics-U0",
+    "published": "2026-07-13",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2606.11092",
-    "summary": "用运动引导课程强化学习训练人形机器人足球射门。",
-    "backfill": true,
-    "paperId": "2606-11092"
+    "url": "https://arxiv.org/abs/2607.11643",
+    "summary": "以统一多模态世界模型合成机器人场景，强调多视角一致性、几何关系与机器人本体约束。",
+    "company": "Xiaomi",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.11643",
+      "https://robotics.xiaomi.com/xiaomi-robotics-u0.html"
+    ]
   },
   {
-    "id": "2606-06627",
-    "title": "What Matters When Cotraining Robot Manipulation Policies on Everyday Human Videos?",
-    "published": "2026-06-04",
+    "id": "industry-2607-08877",
+    "paperId": "2607-08877",
+    "title": "FlowDAgger",
+    "published": "2026-07-09",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2606.06627",
-    "summary": "分析日常人类视频与机器人操作数据联合训练时影响策略迁移的关键因素。",
-    "backfill": true,
-    "paperId": "2606-06627"
+    "url": "https://arxiv.org/abs/2607.08877",
+    "summary": "把人类动作纠正反演成冻结生成策略的噪声监督，训练小型潜在策略快速适配并保留预训练技能。",
+    "company": "Microsoft",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.08877",
+      "https://microsoft.github.io/FlowDAgger/",
+      "https://github.com/microsoft/FlowDAgger"
+    ]
   },
   {
-    "id": "2606-05979",
-    "title": "World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis",
-    "published": "2026-06-04",
+    "id": "industry-2607-08639",
+    "paperId": "2607-08639",
+    "title": "LingBot-VA 2.0",
+    "published": "2026-07-09",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2606.05979",
-    "summary": "统一世界预测、语言推理与动作合成。",
-    "backfill": true,
-    "paperId": "2606-05979"
+    "url": "https://arxiv.org/abs/2607.08639",
+    "summary": "从头进行因果视频动作预训练，使用语义动作 tokenizer、稀疏 MoE 和异步未来推理，并以最新观察重新校准。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.08639",
+      "https://technology.robbyant.com/lingbot-va-v2"
+    ]
   },
   {
-    "id": "2606-03784",
-    "title": "Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation",
-    "published": "2026-06-02",
+    "id": "industry-2607-07675",
+    "paperId": "2607-07675",
+    "title": "LingBot-Video",
+    "published": "2026-07-08",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2606.03784",
-    "summary": "重新审视具身思维链与机器人操作泛化之间的关系。",
-    "backfill": true,
-    "paperId": "2606-03784"
+    "url": "https://arxiv.org/abs/2607.07675",
+    "summary": "采用稀疏 MoE 视频主干、机器人导向的数据筛选和物理合理性奖励，将生成预训练向具身任务靠拢。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.07675",
+      "https://technology.robbyant.com/lingbot-video"
+    ]
   },
   {
-    "id": "2606-01955",
-    "title": "WALL-WM: Carving World Action Modeling at the Event Joints",
+    "id": "industry-2607-07534",
+    "paperId": "2607-07534",
+    "title": "LingBot-World 2.0",
+    "published": "2026-07-08",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2607.07534",
+    "summary": "用因果预训练与蒸馏扩大交互时长和响应速度，并通过 agent 调度角色行为与环境元素。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.07534",
+      "https://technology.robbyant.com/lingbot-world-v2"
+    ]
+  },
+  {
+    "id": "industry-2607-06403",
+    "paperId": "2607-06403",
+    "title": "LingBot-VLA 2.0",
+    "published": "2026-07-07",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2607.06403",
+    "summary": "扩大到机器人与人类视频混合训练，扩展头腰底盘与灵巧手动作空间，用未来语义和深度辅助学习动态。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.06403",
+      "https://technology.robbyant.com/lingbot-vla-v2"
+    ]
+  },
+  {
+    "id": "industry-2607-05247",
+    "paperId": "2607-05247",
+    "title": "LingBot-Vision",
+    "published": "2026-07-06",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2607.05247",
+    "summary": "通过自监督边界建模学习稠密空间视觉 token，使表征保留几何细节并服务深度、分割等任务。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.05247",
+      "https://technology.robbyant.com/lingbot-vision"
+    ]
+  },
+  {
+    "id": "industry-2607-00678",
+    "paperId": "2607-00678",
+    "title": "ABot-M0.5",
+    "published": "2026-07-01",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2607.00678",
+    "summary": "用中间潜在动作对齐局部视觉变化，以双层 MoT 分离底盘与机械臂控制，并通过 dream-forcing 在模型预测的视频上训练逆动力学。",
+    "company": "AMAP CV Lab",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2607.00678",
+      "https://github.com/amap-cvlab/ABot-Manipulation"
+    ]
+  },
+  {
+    "id": "industry-2606-19531",
+    "paperId": "2606-19531",
+    "title": "ImageWAM",
+    "published": "2026-06-17",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2606.19531",
+    "summary": "从图像编辑主干取得当前到目标变化的 KV 特征，供流匹配动作专家使用，推理时不解码目标图像。",
+    "company": "Tencent Robotics X (collaboration)",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2606.19531",
+      "https://arxiv.org/html/2606.19531"
+    ]
+  },
+  {
+    "id": "industry-2606-18112",
+    "paperId": "2606-18112",
+    "title": "Qwen-RobotNav",
+    "published": "2026-06-16",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2606.18112",
+    "summary": "为上层 agent 暴露任务模式、视觉历史和相机预算接口，以共享导航主干支持指令、找物与跟随。",
+    "company": "Alibaba / Qwen",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2606.18112",
+      "https://github.com/QwenLM/Qwen-RobotNav"
+    ]
+  },
+  {
+    "id": "industry-2606-17846",
+    "paperId": "2606-17846",
+    "title": "Qwen-RobotManip",
+    "published": "2026-06-16",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2606.17846",
+    "summary": "对齐表示、运动和行为，将公开机器人数据与人类手部视频合成为多本体轨迹，扩大可一致学习的训练语料。",
+    "company": "Alibaba / Qwen",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2606.17846",
+      "https://github.com/QwenLM/Qwen-RobotManip"
+    ]
+  },
+  {
+    "id": "industry-2606-17030",
+    "paperId": "2606-17030",
+    "title": "Qwen-RobotWorld",
+    "published": "2026-06-15",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2606.17030",
+    "summary": "以语言作为动作接口，通过双流扩散主干耦合视觉语言语义与视频潜变量，统一多类具身未来生成。",
+    "company": "Alibaba / Qwen",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2606.17030",
+      "https://qwen.ai/blog?id=qwen-robotworld"
+    ]
+  },
+  {
+    "id": "industry-2606-14409",
+    "paperId": "2606-14409",
+    "title": "Hy-Embodied-0.5-VLA",
+    "published": "2026-06-12",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2606.14409",
+    "summary": "把 VLA 放入包含数据采集、训练、记忆和实机部署的机器人学习流程，强调完整系统可用性。",
+    "company": "Tencent",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2606.14409",
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA"
+    ]
+  },
+  {
+    "id": "industry-2606-02800",
+    "paperId": "2606-02800",
+    "title": "Cosmos 3",
     "published": "2026-06-01",
     "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2606.01955",
-    "summary": "以事件边界组织世界动作建模中的动态结构。",
-    "backfill": true,
-    "paperId": "2606-01955"
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2606.02800",
+    "summary": "统一文本、图像、视频、音频和动作，连接物理推理、视频生成、机器人策略及正逆动力学。",
+    "company": "NVIDIA",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2606.02800",
+      "https://research.nvidia.com/labs/cosmos-lab/cosmos3/"
+    ]
   },
   {
-    "id": "2605-15178",
-    "title": "SANA-WM: Efficient Minute-Scale World Modeling with Hybrid Linear Diffusion Transformer",
+    "id": "industry-2605-30280",
+    "paperId": "2605-30280",
+    "title": "Qwen-VLA",
+    "published": "2026-05-28",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2605.30280",
+    "summary": "通过本体提示、统一动作布局和分阶段训练，将操作、导航与语言理解统一在一个通用模型中。",
+    "company": "Alibaba / Qwen",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2605.30280",
+      "https://github.com/QwenLM/Qwen-VLA"
+    ]
+  },
+  {
+    "id": "industry-2605-15178",
+    "paperId": "2605-15178",
+    "title": "SANA-WM",
     "published": "2026-05-14",
     "discovered": "2026-12-07",
     "type": "paper",
     "url": "https://arxiv.org/abs/2605.15178",
-    "summary": "以混合线性扩散 Transformer 研究高效长时视频世界建模。",
-    "backfill": true,
-    "paperId": "2605-15178"
+    "summary": "结合混合线性注意力、双分支相机控制和两阶段生成，以 2.6B 模型实现分钟级、720p 可控视频世界建模。",
+    "company": "NVIDIA",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2605.15178",
+      "https://nvlabs.github.io/Sana/WM/"
+    ]
   },
   {
-    "id": "2605-05172",
-    "title": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
-    "published": "2026-05-06",
+    "id": "industry-2605-11381",
+    "paperId": "2605-11381",
+    "title": "Kairos",
+    "published": "2026-05-12",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2605.05172",
-    "summary": "从行为克隆策略中提取 Q 值，为真机强化学习提供价值信息。",
-    "backfill": true,
-    "paperId": "2605-05172"
+    "url": "https://arxiv.org/abs/2605.11381",
+    "summary": "面向多机器人推理服务，把生成动作块和执行动作的异步闭环纳入调度，以降低任务端到端延迟。",
+    "company": "Microsoft",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2605.11381",
+      "https://www.microsoft.com/en-us/research/publication/kairos-a-scalable-serving-system-for-physical-ai/"
+    ]
   },
   {
-    "id": "2604-27621",
-    "title": "Robot Learning from Human Videos: A Survey",
-    "published": "2026-04-30",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2604.27621",
-    "summary": "梳理从人类视频学习机器人技能的方法、数据与迁移问题。",
-    "backfill": true,
-    "paperId": "2604-27621"
-  },
-  {
-    "id": "2604-26694",
-    "title": "Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising",
-    "published": "2026-04-29",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2604.26694",
-    "summary": "从视频先验学习统一四维世界动作表示，并研究异步去噪。",
-    "backfill": true,
-    "paperId": "2604-26694"
-  },
-  {
-    "id": "2604-25459",
-    "title": "GS-Playground: A High-Throughput Photorealistic Simulator for Vision-Informed Robot Learning",
-    "published": "2026-04-28",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2604.25459",
-    "summary": "使用高斯表示构建高吞吐写实仿真，支持视觉条件机器人学习。",
-    "backfill": true,
-    "paperId": "2604-25459"
-  },
-  {
-    "id": "2604-19734",
-    "title": "UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling",
+    "id": "industry-2604-19734",
+    "paperId": "2604-19734",
+    "title": "UniT",
     "published": "2026-04-21",
     "discovered": "2026-12-07",
     "type": "paper",
     "url": "https://arxiv.org/abs/2604.19734",
-    "summary": "构建连接人类动作、人形机器人策略和世界建模的统一物理表示。",
-    "backfill": true,
-    "paperId": "2604-19734"
+    "summary": "探索统一物理语言，将人类动作、机器人策略学习和世界建模连接起来以支持人形控制。",
+    "company": "XPeng Robotics",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2604.19734",
+      "https://xpeng-robotics.github.io/unit/"
+    ]
   },
   {
-    "id": "2604-08168",
-    "title": "ViVa: A Video-Generative Value Model for Robot Reinforcement Learning",
-    "published": "2026-04-09",
+    "id": "industry-2604-15483",
+    "paperId": "2604-15483",
+    "title": "π0.7",
+    "published": "2026-04-16",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2604.08168",
-    "summary": "利用视频生成构建价值模型，为机器人强化学习提供训练信号。",
-    "backfill": true,
-    "paperId": "2604-08168"
+    "url": "https://arxiv.org/abs/2604.15483",
+    "summary": "利用丰富多模态上下文训练可精确引导的通用机器人模型，组合已有技能处理新任务及跨本体任务。",
+    "company": "Physical Intelligence",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2604.15483",
+      "https://www.pi.website/download/pi07.pdf",
+      "https://www.pi.website/pi07"
+    ]
   },
   {
-    "id": "2603-25406",
-    "title": "MMaDA-VLA: Large Diffusion Vision-Language-Action Model with Unified Multi-Modal Instruction and Generation",
-    "published": "2026-03-26",
+    "id": "industry-2604-14141",
+    "paperId": "2604-14141",
+    "title": "LingBot-Map",
+    "published": "2026-04-15",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2603.25406",
-    "summary": "采用扩散建模统一多模态指令理解、生成与机器人动作预测。",
-    "backfill": true,
-    "paperId": "2603-25406"
+    "url": "https://arxiv.org/abs/2604.14141",
+    "summary": "用几何上下文变换器持续聚合视频，进行流式三维重建，为空间记忆与具身定位提供地图。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2604.14141",
+      "https://technology.robbyant.com/lingbot-map"
+    ]
   },
   {
-    "id": "2603-22760",
-    "title": "SG-VLA: Learning Spatially-Grounded Vision-Language-Action Models for Mobile Manipulation",
-    "published": "2026-03-24",
+    "id": "industry-2604-07430",
+    "paperId": "2604-07430",
+    "title": "HY-Embodied 0.5",
+    "published": "2026-04-08",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2603.22760",
-    "summary": "研究移动操作中视觉语言指令的空间落地与动作执行。",
-    "backfill": true,
-    "paperId": "2603-22760"
+    "url": "https://arxiv.org/abs/2604.07430",
+    "summary": "训练面向物理世界的多模态基础模型，强化空间、时间与具身推理，作为机器人 agent 的认知组件。",
+    "company": "Tencent",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2604.07430",
+      "https://github.com/Tencent-Hunyuan/HY-Embodied"
+    ]
   },
   {
-    "id": "2603-16666",
-    "title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
-    "published": "2026-03-17",
+    "id": "industry-2604-23073",
+    "paperId": "2604-23073",
+    "title": "RLT",
+    "published": "2026-03-19",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2603.16666",
-    "summary": "分析世界动作模型在推理阶段是否需要显式生成未来视觉状态。",
-    "backfill": true,
-    "paperId": "2603-16666"
+    "url": "https://arxiv.org/abs/2604.23073",
+    "summary": "把 VLA 内部表征压缩成 RL token，通过轻量 actor-critic 在线细化精密操作，避免完整模型在线更新。",
+    "company": "Physical Intelligence",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://arxiv.org/abs/2604.23073",
+      "https://www.pi.website/research/rlt",
+      "https://www.pi.website/download/rlt.pdf"
+    ]
   },
   {
-    "id": "2603-15046",
-    "title": "AnolisVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation",
-    "published": "2026-03-16",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2603.15046",
-    "summary": "使用深层状态空间模型构建面向移动操作的轻量 VLA。",
-    "backfill": true,
-    "paperId": "2603-15046"
-  },
-  {
-    "id": "2603-19312",
-    "title": "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels",
-    "published": "2026-03-13",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2603.19312",
-    "summary": "研究从像素端到端训练联合嵌入预测架构的稳定方法。",
-    "backfill": true,
-    "paperId": "2603-19312"
-  },
-  {
-    "id": "2603-04553",
-    "title": "Latent Particle World Models: Self-supervised Object-centric Stochastic Dynamics Modeling",
-    "published": "2026-03-04",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2603.04553",
-    "summary": "学习对象中心的潜在粒子随机动态，研究自监督世界建模。",
-    "backfill": true,
-    "paperId": "2603-04553"
-  },
-  {
-    "id": "2603-03195",
-    "title": "Chain of World: World Model Thinking in Latent Motion",
+    "id": "industry-mem-2026",
+    "paperId": "mem-2026",
+    "title": "MEM",
     "published": "2026-03-03",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2603.03195",
-    "summary": "用解耦潜在运动表示和连续动态推理连接世界预测与机器人动作。",
-    "backfill": true,
-    "paperId": "2603-03195"
+    "url": "https://www.pi.website/download/Mem.pdf",
+    "summary": "用短时视频记忆与长时文本记忆组合支撑长期任务、遮挡处理及上下文策略适应。",
+    "company": "Physical Intelligence",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://www.pi.website/download/Mem.pdf",
+      "https://www.pi.website/research/memory"
+    ]
   },
   {
-    "id": "2603-01229",
-    "title": "RMBench: Memory-Dependent Robotic Manipulation Benchmark with Insights into Policy Design",
-    "published": "2026-03-01",
+    "id": "industry-offload-or-overload-2026",
+    "paperId": "offload-or-overload-2026",
+    "title": "Offload or Overload",
+    "published": "2026-03",
     "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2603.01229",
-    "summary": "评估依赖历史记忆的机器人操作，研究策略结构与记忆能力之间的关系。",
-    "backfill": true,
-    "paperId": "2603-01229"
+    "type": "technical-report",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
+    "summary": "系统测量移动操作完整工作负载在机载、边缘和云GPU上的延迟、内存、耗电和网络权衡。",
+    "company": "Microsoft",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Robotics_offloading.pdf",
+      "https://www.microsoft.com/en-us/research/publication/offload-or-overload-a-platform-measurement-study-of-mobile-robotic-manipulation-workloads/"
+    ]
   },
   {
-    "id": "2603-00926",
-    "title": "DAM-VLA: A Dynamic Action Model-Based Vision-Language-Action Framework for Robot Manipulation",
-    "published": "2026-03-01",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2603.00926",
-    "summary": "将动态动作建模融入视觉语言动作框架，研究机器人操作中的动态信息利用。",
-    "backfill": true,
-    "paperId": "2603-00926"
-  },
-  {
-    "id": "2602-15922",
-    "title": "World Action Models are Zero-shot Policies",
+    "id": "industry-2602-15922",
+    "paperId": "2602-15922",
+    "title": "DreamZero",
     "published": "2026-02-17",
     "discovered": "2026-12-07",
     "type": "paper",
     "url": "https://arxiv.org/abs/2602.15922",
-    "summary": "研究世界动作模型作为零样本策略，将视觉未来预测与动作生成结合。",
-    "backfill": true,
-    "paperId": "2602-15922"
+    "summary": "利用预训练视频扩散主干联合预测未来视频与机器人动作，通过世界动态先验学习零样本任务泛化。",
+    "company": "NVIDIA",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2602.15922",
+      "https://research.nvidia.com/labs/gear/publications/",
+      "https://dreamzero0.github.io/"
+    ]
   },
   {
-    "id": "2602-12215",
-    "title": "LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion",
-    "published": "2026-02-12",
+    "id": "industry-2602-14979",
+    "paperId": "2602-14979",
+    "title": "RynnBrain",
+    "published": "2026-02-13",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2602.12215",
-    "summary": "通过统一具身数据接入扩展潜在动态动作模型。",
-    "backfill": true,
-    "paperId": "2602-12215"
+    "url": "https://arxiv.org/abs/2602.14979",
+    "summary": "把第一视角理解、时空定位、物理推理和规划汇入具身基础模型，再适配导航、规划或 VLA。",
+    "company": "Alibaba DAMO",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2602.14979",
+      "https://github.com/alibaba-damo-academy/RynnBrain"
+    ]
   },
   {
-    "id": "2602-03310",
-    "title": "RDT2: Exploring the Scaling Limit of UMI Data Towards Zero-Shot Cross-Embodiment Generalization",
-    "published": "2026-02-03",
+    "id": "industry-2602-12684",
+    "paperId": "2602-12684",
+    "title": "Xiaomi-Robotics-0",
+    "published": "2026-02-13",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2602.03310",
-    "summary": "研究 UMI 数据扩展与零样本跨本体操作泛化。",
-    "backfill": true,
-    "paperId": "2602-03310"
+    "url": "https://arxiv.org/abs/2602.12684",
+    "summary": "视觉语言与跨本体机器人数据共同预训练，后训练适配异步动作块，再对齐连续块的执行时刻以减少等待与抖动。",
+    "company": "Xiaomi",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2602.12684",
+      "https://robotics.xiaomi.com/xiaomi-robotics-0.html"
+    ]
   },
   {
-    "id": "2601-15197",
-    "title": "LangForce: Bayesian Decomposition of Vision Language Action Models via Latent Action Queries",
-    "published": "2026-01-21",
+    "id": "industry-2602-11236",
+    "paperId": "2602-11236",
+    "title": "Abot-M0",
+    "published": "2026-02-11",
+    "discovered": "2026-12-07",
+    "type": "technical-report",
+    "url": "https://arxiv.org/abs/2602.11236",
+    "summary": "统一六个数据源构建UniACT；动作流形学习用DiT直接预测干净连续动作，并结合语义与几何感知。",
+    "company": "AMAP CV Lab",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2602.11236",
+      "https://github.com/amap-cvlab/ABot-Manipulation"
+    ]
+  },
+  {
+    "id": "industry-2602-07050",
+    "paperId": "2602-07050",
+    "title": "Interpreting Physics",
+    "published": "2026-02-04",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2601.15197",
-    "summary": "用潜在动作查询和贝叶斯分解研究视觉语言动作建模。",
-    "backfill": true,
-    "paperId": "2601-15197"
+    "url": "https://arxiv.org/abs/2602.07050",
+    "summary": "解析视频世界模型如何表示运动与物理变量，发现中层出现明显物理信息可读性转变及分布式方向编码。",
+    "company": "Meta",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2602.07050",
+      "https://www.soniajoseph.ai/interpreting-ph/"
+    ]
   },
   {
-    "id": "2601-14133",
-    "title": "TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers",
-    "published": "2026-01-20",
+    "id": "industry-2601-21998",
+    "paperId": "2601-21998",
+    "title": "LingBot-VA",
+    "published": "2026-01-29",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2601.14133",
-    "summary": "采用非对称混合 Transformer 结构支持具身任务中的通用视觉语言能力。",
-    "backfill": true,
-    "paperId": "2601-14133"
+    "url": "https://arxiv.org/abs/2601.21998",
+    "summary": "视频和动作通过混合变换器联合建模，闭环持续引入真实观察，并并行执行动作预测和机器人运动。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2601.21998",
+      "https://technology.robbyant.com/lingbot-va"
+    ]
   },
   {
-    "id": "2601-12993",
-    "title": "Being-H0.5: Scaling Human-Centric Robot Learning for Cross-Embodiment Generalization",
-    "published": "2026-01-19",
+    "id": "industry-2601-20540",
+    "paperId": "2601-20540",
+    "title": "LingBot-World",
+    "published": "2026-01-28",
     "discovered": "2026-12-07",
     "type": "paper",
-    "url": "https://arxiv.org/abs/2601.12993",
-    "summary": "通过以人为中心的数据与训练机制研究跨本体机器人泛化。",
-    "backfill": true,
-    "paperId": "2601-12993"
+    "url": "https://arxiv.org/abs/2601.20540",
+    "summary": "从视频生成构建可交互世界模拟器，支持连续场景生成、上下文保持与实时用户控制。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2601.20540",
+      "https://technology.robbyant.com/lingbot-world"
+    ]
   },
   {
-    "id": "2601-03782",
-    "title": "PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation",
+    "id": "industry-2601-18692",
+    "paperId": "2601-18692",
+    "title": "LingBot-VLA",
+    "published": "2026-01-26",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2601.18692",
+    "summary": "用约两万小时、多种双臂配置的真实数据预训练通用策略，并配套面向适配效率的训练框架。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2601.18692",
+      "https://technology.robbyant.com/lingbot-vla"
+    ]
+  },
+  {
+    "id": "industry-2601-17895",
+    "paperId": "2601-17895",
+    "title": "LingBot-Depth",
+    "published": "2026-01-25",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2601.17895",
+    "summary": "把深度传感器缺失与误差建模为掩码，用 RGB 上下文补全深度，并建立真实和仿真 RGB-D 数据流程。",
+    "company": "Ant Group / Robbyant",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2601.17895",
+      "https://technology.robbyant.com/lingbot-depth"
+    ]
+  },
+  {
+    "id": "industry-2601-16163",
+    "paperId": "2601-16163",
+    "title": "Cosmos Policy",
+    "published": "2026-01-22",
+    "discovered": "2026-12-07",
+    "type": "paper",
+    "url": "https://arxiv.org/abs/2601.16163",
+    "summary": "单阶段微调预训练视频模型，把动作、未来观测和值函数表示为潜在帧，实现控制与规划。",
+    "company": "NVIDIA",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2601.16163",
+      "https://research.nvidia.com/labs/dir/cosmos-policy/",
+      "https://github.com/NVlabs/cosmos-policy"
+    ]
+  },
+  {
+    "id": "industry-2601-03782",
+    "paperId": "2601-03782",
+    "title": "PointWorld",
     "published": "2026-01-07",
     "discovered": "2026-12-07",
     "type": "paper",
     "url": "https://arxiv.org/abs/2601.03782",
-    "summary": "以三维点流统一状态和动作，预测操作引起的几何变化并支持模型预测控制。",
-    "backfill": true,
-    "paperId": "2601-03782"
-  },
-  {
-    "id": "2601-03309",
-    "title": "VLM4VLA: Revisiting Vision-Language-Models in Vision-Language-Action Models",
-    "published": "2026-01-06",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2601.03309",
-    "summary": "分析视觉语言模型能力与下游机器人控制的关系，研究视觉编码器中的控制相关监督。",
-    "backfill": true,
-    "paperId": "2601-03309"
-  },
-  {
-    "id": "2601-00126",
-    "title": "Compositional Diffusion with Guided Search for Long-Horizon Planning",
-    "published": "2025-12-31",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2601.00126",
-    "summary": "结合组合扩散与引导搜索处理长时序规划。",
-    "backfill": true,
-    "paperId": "2601-00126"
-  },
-  {
-    "id": "2512-16793",
-    "title": "PhysBrain: Human Egocentric Data as a Bridge from Vision Language Models to Physical Intelligence",
-    "published": "2025-12-18",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2512.16793",
-    "summary": "利用人类第一视角数据连接视觉语言模型与物理交互能力。",
-    "backfill": true,
-    "paperId": "2512-16793"
-  },
-  {
-    "id": "2512-15692",
-    "title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
-    "published": "2025-12-17",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2512.15692",
-    "summary": "连接预训练视频模型与动作解码器，利用视频动态表示学习机器人控制。",
-    "backfill": true,
-    "paperId": "2512-15692"
-  },
-  {
-    "id": "2512-13030",
-    "title": "Motus: A Unified Latent Action World Model",
-    "published": "2025-12-15",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2512.13030",
-    "summary": "在潜在空间统一动作表示与世界动态建模。",
-    "backfill": true,
-    "paperId": "2512-13030"
-  },
-  {
-    "id": "2511-14759",
-    "title": "π*0.6: a VLA That Learns From Experience",
-    "published": "2025-11-18",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2511.14759",
-    "summary": "结合机器人经验和反馈改进视觉语言动作模型。",
-    "backfill": true,
-    "paperId": "2511-14759"
-  },
-  {
-    "id": "2511-09515",
-    "title": "WMPO: World Model-based Policy Optimization for Vision-Language-Action Models",
-    "published": "2025-11-12",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2511.09515",
-    "summary": "借助世界模型进行策略优化，研究视觉语言动作模型的反馈改进。",
-    "backfill": true,
-    "paperId": "2511-09515"
-  },
-  {
-    "id": "2510-10125",
-    "title": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation",
-    "published": "2025-10-11",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2510.10125",
-    "summary": "研究可控生成世界模型如何预测机器人操作引起的环境变化。",
-    "backfill": true,
-    "paperId": "2510-10125"
-  },
-  {
-    "id": "2509-18428",
-    "title": "Latent Action Pretraining Through World Modeling",
-    "published": "2025-09-22",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2509.18428",
-    "summary": "通过世界建模学习潜在动作，利用无动作标签的视频预训练机器人策略。",
-    "backfill": true,
-    "paperId": "2509-18428"
-  },
-  {
-    "id": "2508-08241",
-    "title": "BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion",
-    "published": "2025-08-11",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2508.08241",
-    "summary": "通过引导扩散连接运动跟踪与通用人形控制。",
-    "backfill": true,
-    "paperId": "2508-08241"
-  },
-  {
-    "id": "2508-05635",
-    "title": "Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation",
-    "published": "2025-08-07",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2508.05635",
-    "summary": "研究面向机器人操作的统一世界基础模型平台。",
-    "backfill": true,
-    "paperId": "2508-05635"
-  },
-  {
-    "id": "2507-15597",
-    "title": "Being-H0: Vision-Language-Action Pretraining from Large-Scale Human Videos",
-    "published": "2025-07-21",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2507.15597",
-    "summary": "利用大规模人类视频进行视觉语言动作预训练。",
-    "backfill": true,
-    "paperId": "2507-15597"
-  },
-  {
-    "id": "2507-12898",
-    "title": "Vidar: Embodied Video Diffusion Model for Generalist Manipulation",
-    "published": "2025-07-17",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2507.12898",
-    "summary": "研究视频扩散预训练如何支持通用操作及从视觉预测到动作的迁移。",
-    "backfill": true,
-    "paperId": "2507-12898"
-  },
-  {
-    "id": "2506-18088",
-    "title": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
-    "published": "2025-06-22",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2506.18088",
-    "summary": "通过任务生成与多维域随机化构建双臂操作数据和评测环境。",
-    "backfill": true,
-    "paperId": "2506-18088"
-  },
-  {
-    "id": "2506-02618",
-    "title": "Rodrigues Network for Learning Robot Actions",
-    "published": "2025-06-03",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2506.02618",
-    "summary": "研究基于 Rodrigues 表示的机器人动作学习。",
-    "backfill": true,
-    "paperId": "2506-02618"
-  },
-  {
-    "id": "2504-16054",
-    "title": "π0.5: a Vision-Language-Action Model with Open-World Generalization",
-    "published": "2025-04-22",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2504.16054",
-    "summary": "研究具备开放世界泛化能力的视觉语言动作模型及异构数据训练。",
-    "backfill": true,
-    "paperId": "2504-16054"
-  },
-  {
-    "id": "2504-02792",
-    "title": "Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets",
-    "published": "2025-04-03",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2504.02792",
-    "summary": "耦合视频扩散与动作扩散，研究大规模机器人数据上的统一世界模型预训练。",
-    "backfill": true,
-    "paperId": "2504-02792"
-  },
-  {
-    "id": "2501-09747",
-    "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
-    "published": "2025-01-16",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2501.09747",
-    "summary": "通过高效动作 token 化压缩连续控制序列，支持自回归机器人策略。",
-    "backfill": true,
-    "paperId": "2501-09747"
-  },
-  {
-    "id": "2412-14803",
-    "title": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
-    "published": "2024-12-19",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2412.14803",
-    "summary": "利用预测性视觉表征学习通用机器人策略，连接视频预测与动作生成。",
-    "backfill": true,
-    "paperId": "2412-14803"
-  },
-  {
-    "id": "2411-18179",
-    "title": "Prediction with Action: Visual Policy Learning via Joint Denoising Process",
-    "published": "2024-11-27",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2411.18179",
-    "summary": "通过联合去噪过程耦合视觉预测与动作策略学习。",
-    "backfill": true,
-    "paperId": "2411-18179"
-  },
-  {
-    "id": "2410-24164",
-    "title": "π0: A Vision-Language-Action Flow Model for General Robot Control",
-    "published": "2024-10-31",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2410.24164",
-    "summary": "通过视觉语言骨干与流匹配动作生成学习通用机器人控制。",
-    "backfill": true,
-    "paperId": "2410-24164"
-  },
-  {
-    "id": "2410-07864",
-    "title": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
-    "published": "2024-10-10",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2410.07864",
-    "summary": "面向双臂操作的扩散基础模型，统一不同机器人的动作表示。",
-    "backfill": true,
-    "paperId": "2410-07864"
-  },
-  {
-    "id": "2406-09246",
-    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
-    "published": "2024-06-13",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2406.09246",
-    "summary": "面向通用操作的开源视觉语言动作模型，研究大规模预训练和机器人适配。",
-    "backfill": true,
-    "paperId": "2406-09246"
-  },
-  {
-    "id": "2405-20321",
-    "title": "Vision-based Manipulation from Single Human Video with Open-World Object Graphs",
-    "published": "2024-05-30",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2405.20321",
-    "summary": "从单个人类示范视频提取对象中心操作计划，并将计划迁移到机器人执行。",
-    "backfill": true,
-    "paperId": "2405-20321"
-  },
-  {
-    "id": "2405-12213",
-    "title": "Octo: An Open-Source Generalist Robot Policy",
-    "published": "2024-05-20",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2405.12213",
-    "summary": "研究使用大规模机器人轨迹预训练的开源通用机器人策略。",
-    "backfill": true,
-    "paperId": "2405-12213"
-  },
-  {
-    "id": "2403-12945",
-    "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
-    "published": "2024-03-19",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2403.12945",
-    "summary": "提供真实场景中的机器人操作示范数据，支持跨场景学习。",
-    "backfill": true,
-    "paperId": "2403-12945"
-  },
-  {
-    "id": "2402-10329",
-    "title": "Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots",
-    "published": "2024-02-15",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2402.10329",
-    "summary": "使用手持示教接口采集真实环境中的操作数据，研究跨场景机器人策略迁移。",
-    "backfill": true,
-    "paperId": "2402-10329"
-  },
-  {
-    "id": "2401-09985",
-    "title": "WorldDreamer: Towards General World Models for Video Generation via Predicting Masked Tokens",
-    "published": "2024-01-18",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2401.09985",
-    "summary": "通过掩码 token 预测学习视频生成世界模型，作为相关基础方法收录。",
-    "backfill": true,
-    "paperId": "2401-09985"
-  },
-  {
-    "id": "2310-08864",
-    "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
-    "published": "2023-10-13",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2310.08864",
-    "summary": "汇集多机器人数据，研究跨本体策略训练和迁移。",
-    "backfill": true,
-    "paperId": "2310-08864"
-  },
-  {
-    "id": "2307-15818",
-    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
-    "published": "2023-07-28",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2307.15818",
-    "summary": "将机器人动作表示为语言模型可预测的 token，联合机器人轨迹和视觉语言任务训练。",
-    "backfill": true,
-    "paperId": "2307-15818"
-  },
-  {
-    "id": "2306-03310",
-    "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
-    "published": "2023-06-05",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2306.03310",
-    "summary": "通过多组操作任务研究终身机器人学习中的知识迁移。",
-    "backfill": true,
-    "paperId": "2306-03310"
-  },
-  {
-    "id": "2304-13705",
-    "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
-    "published": "2023-04-23",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2304.13705",
-    "summary": "通过低成本双臂硬件与动作分块 Transformer 学习精细操作。",
-    "backfill": true,
-    "paperId": "2304-13705"
-  },
-  {
-    "id": "2303-04137",
-    "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
-    "published": "2023-03-07",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2303.04137",
-    "summary": "将视觉条件策略建模为动作序列扩散，支持多模态动作分布和滚动控制。",
-    "backfill": true,
-    "paperId": "2303-04137"
-  },
-  {
-    "id": "2302-00111",
-    "title": "Learning Universal Policies via Text-Guided Video Generation",
-    "published": "2023-01-31",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/2302.00111",
-    "summary": "将文本目标转化为未来视频计划，再从预测帧中提取可执行动作。",
-    "backfill": true,
-    "paperId": "2302-00111"
-  },
-  {
-    "id": "1904-01201",
-    "title": "Habitat: A Platform for Embodied AI Research",
-    "published": "2019-04-02",
-    "discovered": "2026-12-07",
-    "type": "paper",
-    "url": "https://arxiv.org/abs/1904.01201",
-    "summary": "提供具身导航仿真平台，支持可复现的视觉导航研究。",
-    "backfill": true,
-    "paperId": "1904-01201"
+    "summary": "把机器人动作和环境变化统一为三维点流，从 RGB-D 观测预测动作引起的三维位移，用于跨机器人世界建模与 MPC。",
+    "company": "NVIDIA",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2601.03782",
+      "https://point-world.github.io/"
+    ]
   }
 ]

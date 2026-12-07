@@ -194,3 +194,6 @@ footer { border-top: 1px solid var(--line); padding: 44px 0; }footer .shell { di
 .news-card h3 { font-size:18px; line-height:1.5; overflow-wrap:anywhere; }
 .news-card p,.news-card small { color:var(--muted); font-size:13px; line-height:1.8; }
 .news-card a:hover { text-decoration:underline; }
+
+/* Research timeline and protocol selectors reuse the reference site's palette. */
+.news-controls{display:flex;gap:1rem;align-items:end;flex-wrap:wrap;margin:1.5rem 0}.news-controls label{display:grid;gap:.35rem;font-size:.8rem}.news-controls select{max-width:100%;padding:.65rem;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit}.news-controls option{color:#16241d;background:#fff}.news-card h3 a{color:inherit}.news-card> a{font-size:.82rem}.leaderboard-controls{flex-wrap:wrap}.leaderboard-controls label{max-width:100%}.leaderboard-controls select{max-width:100%}.leaderboard-section td small{display:block;margin-top:.4rem}.leaderboard-section td details{font-size:.78rem;max-width:30rem}.leaderboard-section td details p{white-space:normal}.curated-analysis{border-top:3px solid #b8ee57}.curated-analysis h3{margin-top:1.3rem}@media(max-width:600px){.news-controls label,.leaderboard-controls label{width:100%}.news-controls select{width:100%}}

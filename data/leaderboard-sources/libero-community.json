@@ -1,0 +1,361 @@
+{
+  "retrievedAt": "2026-12-07",
+  "source": "https://vlaleaderboard.com/benchmark/libero",
+  "sourceKind": "community",
+  "data": {
+    "id": "libero",
+    "name": "LIBERO",
+    "shortName": "LIBERO",
+    "description": "Benchmarking knowledge transfer for lifelong robot learning.",
+    "iconEmoji": "📚",
+    "category": "multi-task",
+    "paper": {
+      "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+      "authors": [
+        "Bo Liu",
+        "et al."
+      ],
+      "venue": "NeurIPS",
+      "year": 2023,
+      "arxivId": "2306.03310"
+    },
+    "websiteUrl": "https://lifelong-robot-learning.github.io/LIBERO/",
+    "githubUrl": "https://github.com/Lifelong-Robot-Learning/LIBERO",
+    "datasetUrls": {
+      "rlds": "https://huggingface.co/datasets/openvla/modified_libero_rlds",
+      "lerobot": "https://huggingface.co/datasets/HuggingFaceVLA/libero"
+    },
+    "metrics": [
+      {
+        "id": "avg",
+        "name": "Avg. Success",
+        "higherIsBetter": true,
+        "format": "percentage"
+      },
+      {
+        "id": "goal",
+        "name": "LIBERO-Goal",
+        "higherIsBetter": true,
+        "format": "percentage"
+      },
+      {
+        "id": "long",
+        "name": "LIBERO-Long",
+        "higherIsBetter": true,
+        "format": "percentage"
+      },
+      {
+        "id": "object",
+        "name": "LIBERO-Object",
+        "higherIsBetter": true,
+        "format": "percentage"
+      },
+      {
+        "id": "spatial",
+        "name": "LIBERO-Spatial",
+        "higherIsBetter": true,
+        "format": "percentage"
+      }
+    ],
+    "lastUpdated": "2026-11-30",
+    "scores": [
+      {
+        "modelId": "lara-vla",
+        "score": 97.9,
+        "details": {
+          "spatial": 96.4,
+          "goal": 98.6,
+          "object": 99.8,
+          "long": 96.6
+        }
+      },
+      {
+        "modelId": "realtime-vla-flash-pi0",
+        "score": 93.8,
+        "details": {
+          "spatial": 96.8,
+          "object": 99.2,
+          "goal": 94.4,
+          "long": 84.6
+        }
+      },
+      {
+        "modelId": "mixture_of_horizons",
+        "score": 99,
+        "details": {
+          "goal": 98.8,
+          "long": 98.4,
+          "object": 100,
+          "spatial": 98.8
+        }
+      },
+      {
+        "modelId": "saivla-0",
+        "score": 98.95,
+        "details": {
+          "goal": 98.2,
+          "long": 97.8,
+          "object": 100,
+          "spatial": 99.8
+        }
+      },
+      {
+        "modelId": "qwen-vla-instruct",
+        "score": 97.9
+      },
+      {
+        "modelId": "behavior-prompting-policy",
+        "score": 97.48,
+        "details": {
+          "goal": 98.33,
+          "long": 95.27,
+          "object": 98.93,
+          "spatial": 98.93
+        }
+      },
+      {
+        "modelId": "vla-adapter-pro",
+        "score": 98.5,
+        "details": {
+          "goal": 98.2,
+          "long": 96.4,
+          "object": 99.6,
+          "spatial": 99.6
+        }
+      },
+      {
+        "modelId": "pi0.5(Flow-Noise)",
+        "score": 98.3,
+        "details": {
+          "goal": 99.6,
+          "long": 94,
+          "object": 100,
+          "spatial": 99.6
+        }
+      },
+      {
+        "modelId": "OpenVLA-OFT (RLinf-GRPO)",
+        "score": 98.1,
+        "details": {
+          "goal": 98.8,
+          "long": 94,
+          "object": 99.8,
+          "spatial": 99.4
+        }
+      },
+      {
+        "modelId": "x-vla",
+        "score": 98.1,
+        "details": {
+          "goal": 97.8,
+          "long": 97.6,
+          "object": 98.6,
+          "spatial": 98.2
+        }
+      },
+      {
+        "modelId": "flower",
+        "score": 96.9,
+        "details": {
+          "goal": 96.1,
+          "long": 94.9,
+          "object": 99.1,
+          "spatial": 97.5
+        }
+      },
+      {
+        "modelId": "pi0.5",
+        "score": 96.85,
+        "details": {
+          "goal": 98,
+          "long": 92.4,
+          "object": 98.2,
+          "spatial": 98.8
+        }
+      },
+      {
+        "modelId": "pi0",
+        "score": 94.15,
+        "details": {
+          "goal": 95.8,
+          "long": 85.2,
+          "object": 98.8,
+          "spatial": 96.8
+        }
+      },
+      {
+        "modelId": "smolvla-0.45b",
+        "score": 87.3,
+        "details": {
+          "goal": 92,
+          "long": 71,
+          "object": 96,
+          "spatial": 90
+        }
+      },
+      {
+        "modelId": "pi0fast",
+        "score": 85.5,
+        "details": {
+          "goal": 88.6,
+          "long": 60.2,
+          "object": 96.8,
+          "spatial": 96.4
+        }
+      },
+      {
+        "modelId": "octo",
+        "score": 75.1,
+        "details": {
+          "goal": 84.6,
+          "long": 51.1,
+          "object": 85.7,
+          "spatial": 78.9
+        }
+      },
+      {
+        "modelId": "vla-0",
+        "score": 94.7,
+        "details": {
+          "goal": 96.2,
+          "long": 87.6,
+          "object": 97.8,
+          "spatial": 97
+        }
+      },
+      {
+        "modelId": "gr00tn1.6",
+        "score": 96.99,
+        "details": {
+          "goal": 97.5,
+          "long": 94.35,
+          "object": 98.45,
+          "spatial": 97.65
+        }
+      },
+      {
+        "modelId": "thinkact",
+        "score": 84.4,
+        "details": {
+          "goal": 87.1,
+          "long": 70.9,
+          "object": 91.4,
+          "spatial": 88.3
+        }
+      },
+      {
+        "modelId": "openvla-oft",
+        "score": 97.1,
+        "details": {
+          "goal": 97.9,
+          "long": 94.5,
+          "object": 98.4,
+          "spatial": 97.6
+        }
+      },
+      {
+        "modelId": "cot-vla",
+        "score": 81.13,
+        "details": {
+          "goal": 87.6,
+          "long": 69,
+          "object": 91.6,
+          "spatial": 87.5
+        }
+      },
+      {
+        "modelId": "3dwmt-abc",
+        "score": 87.8,
+        "details": {
+          "spatial": 91.8,
+          "goal": 91.4,
+          "object": 89,
+          "long": 78.9
+        }
+      },
+      {
+        "modelId": "rotvla",
+        "score": 98.2,
+        "details": {
+          "spatial": 98.2,
+          "object": 99.6,
+          "goal": 98.4,
+          "long": 96.4
+        }
+      },
+      {
+        "modelId": "predvla",
+        "score": 75.35,
+        "details": {
+          "spatial": 83.19,
+          "goal": 88.4,
+          "object": 89.24,
+          "long": 40.57
+        }
+      },
+      {
+        "modelId": "imagewam",
+        "score": 98.4,
+        "details": {
+          "spatial": 97.2,
+          "object": 99.2,
+          "goal": 98.8,
+          "long": 98.4
+        }
+      },
+      {
+        "modelId": "seal",
+        "score": 96,
+        "details": {
+          "long": 96
+        }
+      },
+      {
+        "modelId": "oat-l-siglip",
+        "score": 58.4,
+        "details": {
+          "long": 58.4
+        }
+      },
+      {
+        "modelId": "clap-rf",
+        "score": 97.2,
+        "details": {
+          "spatial": 98.6,
+          "object": 99.2,
+          "goal": 98,
+          "long": 93
+        }
+      },
+      {
+        "modelId": "simplevla-rl-openvla-oft",
+        "score": 99.1,
+        "details": {
+          "spatial": 99.4,
+          "object": 99.1,
+          "goal": 99.2,
+          "long": 98.5
+        }
+      },
+      {
+        "modelId": "pi0-pld",
+        "score": 97.2,
+        "details": {
+          "spatial": 97.7,
+          "object": 98.5,
+          "goal": 95.3
+        }
+      },
+      {
+        "modelId": "sv-vla",
+        "score": 90.9,
+        "details": {
+          "goal": 94.4,
+          "object": 95.3,
+          "spatial": 83
+        }
+      }
+    ]
+  },
+  "normalization": "Numeric results, identities, protocol metadata and links retained; long narrative notes omitted. Consult original source for complete annotations."
+}

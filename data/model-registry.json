@@ -1,0 +1,2944 @@
+[
+  {
+    "id": "robodojo:GO-3 Nano Preview",
+    "benchmarkId": "robodojo",
+    "model": "GO-3 Nano Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent-wam",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "适配器只列 GE-Act 2.0 为方法参考；未核到 GO-3 Nano 自身正式论文。Agent 入口有官方星标协议备注，应独立展示。",
+    "method": "榜单将该提交归为 Agent + WAM。",
+    "limits": "官方星标指出按 task_name 选择预编写完整流程；这不是纯端到端 WAM 的同协议成绩。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GO_3_Nano_preview/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:EmbodiedEvo",
+    "benchmarkId": "robodojo",
+    "model": "EmbodiedEvo",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:WALL-OSS-1.0-lite",
+    "benchmarkId": "robodojo",
+    "model": "WALL-OSS-1.0-lite",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/X-Square-Robot/wall-x",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方可核报告为 WALL-OSS 与 WALL-OSS-0.5；未核到 1.0-lite 独立报告，不能将 0.5 直接冒充 1.0。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WallX/README.md",
+      "https://github.com/X-Square-Robot/wall-x"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:VPP2",
+    "benchmarkId": "robodojo",
+    "model": "VPP2",
+    "paperId": "2610-10270",
+    "paper": "https://arxiv.org/abs/2610.10270",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/roboterax/video-prediction-policy-2",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "以预训练视频生成模型与动作分支联合学习，将视觉未来预测与机器人动作建模结合。",
+    "limits": "RoboDojo 标准/随机泛化、Open 与总体平均须分列；高标准场景分数不代表开放任务已解决。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/VPP2/README.md",
+      "https://arxiv.org/abs/2610.10270",
+      "https://github.com/roboterax/video-prediction-policy-2"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:PhysicalRSI",
+    "benchmarkId": "robodojo",
+    "model": "PhysicalRSI",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/yanming03/PhysicalRSI",
+    "type": "agent-vla",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "官方适配 README 论文 TBD；有原始代码与榜单，但未核正式报告。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PhysicalRSI/README.md",
+      "https://github.com/yanming03/PhysicalRSI"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Awomo-0.5",
+    "benchmarkId": "robodojo",
+    "model": "Awomo-0.5",
+    "paperId": "awomo-05-report",
+    "paper": "https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/Awomo-WestlakeDI/Awomo-0.5",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方正式 PDF 的题名与模型已核；尚未核到其专属 arXiv 标识。README 的 2609.25961 与 arXiv 原始元数据冲突，该编号实际属于 PatchWAM，已拒绝采用。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Awomo05/README.md",
+      "https://github.com/Awomo-WestlakeDI/Awomo-0.5",
+      "https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Simate-beta",
+    "benchmarkId": "robodojo",
+    "model": "Simate-beta",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/SIPAILab/simate-beta",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方适配 README 未提供论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Simate_beta/README.md",
+      "https://github.com/SIPAILab/simate-beta"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Rex-M1 Preview",
+    "benchmarkId": "robodojo",
+    "model": "Rex-M1 Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方适配 README 写论文未发布；其引用 Xiaomi-Robotics-1 代码不等于自身论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Rex_M1_preview/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:VPP2-Preview",
+    "benchmarkId": "robodojo",
+    "model": "VPP2-Preview",
+    "paperId": "2610-10270",
+    "paper": "https://arxiv.org/abs/2610.10270",
+    "paperRelation": "family_report",
+    "project": "https://github.com/roboterax/video-prediction-policy-2",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/VPP2/README.md",
+      "https://arxiv.org/abs/2610.10270",
+      "https://github.com/roboterax/video-prediction-policy-2"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:InternW0-Δ",
+    "benchmarkId": "robodojo",
+    "model": "InternW0-Δ",
+    "paperId": "2609-31394",
+    "paper": "https://arxiv.org/abs/2609.31394",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/InternW0_delta/README.md",
+      "https://arxiv.org/abs/2609.31394"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Liber-0 Preview",
+    "benchmarkId": "robodojo",
+    "model": "Liber-0 Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vlm-wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方适配 README 论文 Pending。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Liber_0_preview/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Liber-0 Lite",
+    "benchmarkId": "robodojo",
+    "model": "Liber-0 Lite",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方适配 README 论文 Pending。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Liber_0_lite/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:GPT-6-Astra",
+    "benchmarkId": "robodojo",
+    "model": "GPT-6-Astra",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GPT_6_Astra_Direct_EEF/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:DM0.5",
+    "benchmarkId": "robodojo",
+    "model": "DM0.5",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "适配源码目录同时存在 DM0 系列，未核到精确版本正式报告。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexbotic_DM0/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:ME-Brain-1.0",
+    "benchmarkId": "robodojo",
+    "model": "ME-Brain-1.0",
+    "paperId": "2609-24271",
+    "paper": "https://arxiv.org/abs/2609.24271",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/MachEmbodied/Focus-VLWA",
+    "type": "vla-wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "分层记忆、认知核心与事件驱动动作/世界预测组成系统，利用经验更新支持持续改进。",
+    "limits": "当前公开实现以 Action Model 训练/推理为主，不能将规划中的整套认知/机器人系统称为全部开源。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Brain_1/README.md",
+      "https://arxiv.org/abs/2609.24271",
+      "https://github.com/MachEmbodied/Focus-VLWA"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:GalaxeaVLA (G0.5)",
+    "benchmarkId": "robodojo",
+    "model": "GalaxeaVLA (G0.5)",
+    "paperId": "2608-11739",
+    "paper": "https://arxiv.org/abs/2608.11739",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/G05/README.md",
+      "https://arxiv.org/abs/2608.11739"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Xiaomi-Robotics-1",
+    "benchmarkId": "robodojo",
+    "model": "Xiaomi-Robotics-1",
+    "paperId": "2607-15330",
+    "paper": "https://arxiv.org/abs/2607.15330",
+    "paperRelation": "exact_model_report",
+    "project": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "规模化 UMI 数据、状态变化描述和分阶段对齐增强跨场景与跨本体动作学习。",
+    "limits": "发布时榜单领先的表述有时间边界；应以本次官方快照为准，不能外推为当前所有协议第一。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Xiaomi_Robotics_1/README.md",
+      "https://arxiv.org/abs/2607.15330",
+      "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:MachEmbodied-U0",
+    "benchmarkId": "robodojo",
+    "model": "MachEmbodied-U0",
+    "paperId": "2609-25627",
+    "paper": "https://arxiv.org/abs/2609.25627",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MachEmbodied-U0/README.md",
+      "https://arxiv.org/abs/2609.25627"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:OpenWAM-α",
+    "benchmarkId": "robodojo",
+    "model": "OpenWAM-α",
+    "paperId": "2609-07398",
+    "paper": "https://arxiv.org/abs/2609.07398",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/OpenWAM-Official/OpenWAM",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "模块化世界—动作预训练路线，公开模型与训练实现用于对比视频/动作建模设计。",
+    "limits": "α 模型和框架论文对应；不能据同名方法替换后续版本的榜单值。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/OpenWAM/README.md",
+      "https://arxiv.org/abs/2609.07398",
+      "https://github.com/OpenWAM-Official/OpenWAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Meituan-Robotics-0",
+    "benchmarkId": "robodojo",
+    "model": "Meituan-Robotics-0",
+    "paperId": "2611-08577",
+    "paper": "https://arxiv.org/abs/2611.08577",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Meituan_Robotics_0/README.md",
+      "https://arxiv.org/abs/2611.08577"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:HWM-CogWAM",
+    "benchmarkId": "robodojo",
+    "model": "HWM-CogWAM",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://huggingface.co/HorizonRobotics/CogWAM",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方适配 README 标 arXiv not yet public；可核权重/实现。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/HWM_CogWAM/README.md",
+      "https://huggingface.co/HorizonRobotics/CogWAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Hy-Embodied-0.5-VLA",
+    "benchmarkId": "robodojo",
+    "model": "Hy-Embodied-0.5-VLA",
+    "paperId": "2606-14409",
+    "paper": "https://arxiv.org/abs/2606.14409",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "MoT 主干搭配流匹配动作专家，以紧凑多帧编码在固定 token 预算中保留时序信息。",
+    "limits": "RoboTwin clean/random 自报成功率与 RoboDojo Score/SR 属不同协议；不能并列排序。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Hy_Embodied_05_VLA/README.md",
+      "https://arxiv.org/abs/2606.14409",
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-0.5-VLA"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:KinRT",
+    "benchmarkId": "robodojo",
+    "model": "KinRT",
+    "paperId": "2607-26807",
+    "paper": "https://arxiv.org/abs/2607.26807",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/gleeacast/KinRT",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "利用运动学信息选择路径，并以实时视觉观测预测动作。",
+    "limits": "适配器中少量任务/双配置实验不等同于 35 任务全量结果。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/KinRT/README.md",
+      "https://arxiv.org/abs/2607.26807",
+      "https://github.com/gleeacast/KinRT"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:SimpleMemVLA",
+    "benchmarkId": "robodojo",
+    "model": "SimpleMemVLA",
+    "paperId": "2609-05533",
+    "paper": "https://arxiv.org/abs/2609.05533",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/OpenBMB/SimpleMemVLA",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/SimpleMemVLA/README.md",
+      "https://arxiv.org/abs/2609.05533",
+      "https://github.com/OpenBMB/SimpleMemVLA"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Spatial Forcing",
+    "benchmarkId": "robodojo",
+    "model": "Spatial Forcing",
+    "paperId": "2510-12276",
+    "paper": "https://arxiv.org/abs/2510.12276",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spatial_Forcing/README.md",
+      "https://arxiv.org/abs/2510.12276"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Pi-05",
+    "benchmarkId": "robodojo",
+    "model": "Pi-05",
+    "paperId": "2504-16054",
+    "paper": "https://arxiv.org/abs/2504.16054",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Pi_05/README.md",
+      "https://arxiv.org/abs/2504.16054"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:InternVLA-A1.5",
+    "benchmarkId": "robodojo",
+    "model": "InternVLA-A1.5",
+    "paperId": "2607-04988",
+    "paper": "https://arxiv.org/abs/2607.04988",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/InternRobotics/InternVLA-A-series",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "理解、潜在未来预测和动作联合训练；通过视频教师蒸馏潜在预见能力，推理时移除视频分支。",
+    "limits": "教师蒸馏与在线生成视频不同；不能把训练时视频监督描述为每步部署视频 rollout。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/InternVLA_A1_5/README.md",
+      "https://arxiv.org/abs/2607.04988",
+      "https://github.com/InternRobotics/InternVLA-A-series"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:StarVLA-PI_v3",
+    "benchmarkId": "robodojo",
+    "model": "StarVLA-PI_v3",
+    "paperId": "2604-05014",
+    "paper": "https://arxiv.org/abs/2604.05014",
+    "paperRelation": "family_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md",
+      "https://arxiv.org/abs/2604.05014"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:VLAct",
+    "benchmarkId": "robodojo",
+    "model": "VLAct",
+    "paperId": "2604-05014",
+    "paper": "https://arxiv.org/abs/2604.05014",
+    "paperRelation": "family_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "适配器属于 StarVLA 方法集合；尚未核到此榜单 checkpoint 独立论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md",
+      "https://arxiv.org/abs/2604.05014"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:X-VLA",
+    "benchmarkId": "robodojo",
+    "model": "X-VLA",
+    "paperId": "2510-10274",
+    "paper": "https://arxiv.org/abs/2510.10274",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_VLA/README.md",
+      "https://arxiv.org/abs/2510.10274"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:MolmoAct2",
+    "benchmarkId": "robodojo",
+    "model": "MolmoAct2",
+    "paperId": "2605-02881",
+    "paper": "https://arxiv.org/abs/2605.02881",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MolmoAct2/README.md",
+      "https://arxiv.org/abs/2605.02881"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:StarVLA-GR00T",
+    "benchmarkId": "robodojo",
+    "model": "StarVLA-GR00T",
+    "paperId": "2604-05014",
+    "paper": "https://arxiv.org/abs/2604.05014",
+    "paperRelation": "family_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md",
+      "https://arxiv.org/abs/2604.05014"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:StarVLA-OFT",
+    "benchmarkId": "robodojo",
+    "model": "StarVLA-OFT",
+    "paperId": "2604-05014",
+    "paper": "https://arxiv.org/abs/2604.05014",
+    "paperRelation": "family_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md",
+      "https://arxiv.org/abs/2604.05014"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:X-WAM",
+    "benchmarkId": "robodojo",
+    "model": "X-WAM",
+    "paperId": "2604-26694",
+    "paper": "https://arxiv.org/abs/2604.26694",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/sharinka0715/X-WAM",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_WAM/README.md",
+      "https://arxiv.org/abs/2604.26694",
+      "https://github.com/sharinka0715/X-WAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Xiaomi-Robotics-0",
+    "benchmarkId": "robodojo",
+    "model": "Xiaomi-Robotics-0",
+    "paperId": "2602-12684",
+    "paper": "https://arxiv.org/abs/2602.12684",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Xiaomi_Robotics_0/README.md",
+      "https://arxiv.org/abs/2602.12684"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:StarVLA",
+    "benchmarkId": "robodojo",
+    "model": "StarVLA",
+    "paperId": "2604-05014",
+    "paper": "https://arxiv.org/abs/2604.05014",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md",
+      "https://arxiv.org/abs/2604.05014"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:GigaWorld-Policy-0",
+    "benchmarkId": "robodojo",
+    "model": "GigaWorld-Policy-0",
+    "paperId": "2603-17240",
+    "paper": "https://arxiv.org/abs/2603.17240",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GigaWorldPolicy/README.md",
+      "https://arxiv.org/abs/2603.17240"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:GalaxeaVLA (G0)",
+    "benchmarkId": "robodojo",
+    "model": "GalaxeaVLA (G0)",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "G0 适配 README 标 TBD；G0.5 的 2608.11739 不能直接当作 G0 原始报告。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GalaxeaVLA/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:LingBot-VLA",
+    "benchmarkId": "robodojo",
+    "model": "LingBot-VLA",
+    "paperId": "2601-18692",
+    "paper": "https://arxiv.org/abs/2601.18692",
+    "paperRelation": "exact_model_report",
+    "project": "https://technology.robbyant.com/lingbot-vla?robbyant_lang=en-US",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/LingBot_VLA/README.md",
+      "https://arxiv.org/abs/2601.18692",
+      "https://technology.robbyant.com/lingbot-vla?robbyant_lang=en-US"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:EventVLA",
+    "benchmarkId": "robodojo",
+    "model": "EventVLA",
+    "paperId": "2606-20092",
+    "paper": "https://arxiv.org/abs/2606.20092",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EventVLA/README.md",
+      "https://arxiv.org/abs/2606.20092"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:AHA-WAM",
+    "benchmarkId": "robodojo",
+    "model": "AHA-WAM",
+    "paperId": "2606-09811",
+    "paper": "https://arxiv.org/abs/2606.09811",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md",
+      "https://arxiv.org/abs/2606.09811"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:ABot-M0",
+    "benchmarkId": "robodojo",
+    "model": "ABot-M0",
+    "paperId": "2602-11236",
+    "paper": "https://arxiv.org/abs/2602.11236",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Abot_M0/README.md",
+      "https://arxiv.org/abs/2602.11236"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Fast-WAM",
+    "benchmarkId": "robodojo",
+    "model": "Fast-WAM",
+    "paperId": "2603-16666",
+    "paper": "https://arxiv.org/abs/2603.16666",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/FastWAM/README.md",
+      "https://arxiv.org/abs/2603.16666"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Pi-0",
+    "benchmarkId": "robodojo",
+    "model": "Pi-0",
+    "paperId": "2410-24164",
+    "paper": "https://arxiv.org/abs/2410.24164",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Pi_0/README.md",
+      "https://arxiv.org/abs/2410.24164"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:DeepSeek-Flash",
+    "benchmarkId": "robodojo",
+    "model": "DeepSeek-Flash",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:GROOT-N1.7",
+    "benchmarkId": "robodojo",
+    "model": "GROOT-N1.7",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/NVIDIA/Isaac-GR00T",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方当前 README Paper 指向 GR00T N1（2503.14734）；不是 N1.7 专属报告。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GR00T_N17/README.md",
+      "https://github.com/NVIDIA/Isaac-GR00T"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:InternVLA-A1",
+    "benchmarkId": "robodojo",
+    "model": "InternVLA-A1",
+    "paperId": "2601-02456",
+    "paper": "https://arxiv.org/abs/2601.02456",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/InternRobotics/InternVLA-A-series",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/InternVLA_A1/README.md",
+      "https://arxiv.org/abs/2601.02456",
+      "https://github.com/InternRobotics/InternVLA-A-series"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:SmolVLA (Single Task)",
+    "benchmarkId": "robodojo",
+    "model": "SmolVLA (Single Task)",
+    "paperId": "2506-01844",
+    "paper": "https://arxiv.org/abs/2506.01844",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/huggingface/lerobot",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/SmolVLA/README.md",
+      "https://arxiv.org/abs/2506.01844",
+      "https://github.com/huggingface/lerobot"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:LDA-1B",
+    "benchmarkId": "robodojo",
+    "model": "LDA-1B",
+    "paperId": "2602-12215",
+    "paper": "https://arxiv.org/abs/2602.12215",
+    "paperRelation": "exact_model_report",
+    "project": "https://pku-epic.github.io/LDA/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/LDA_1B/README.md",
+      "https://arxiv.org/abs/2602.12215",
+      "https://pku-epic.github.io/LDA/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:GPT-5.5",
+    "benchmarkId": "robodojo",
+    "model": "GPT-5.5",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:ACT (Single Task)",
+    "benchmarkId": "robodojo",
+    "model": "ACT (Single Task)",
+    "paperId": "2304-13705",
+    "paper": "https://arxiv.org/abs/2304.13705",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "il",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ACT/README.md",
+      "https://arxiv.org/abs/2304.13705"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:GO-1",
+    "benchmarkId": "robodojo",
+    "model": "GO-1",
+    "paperId": "2503-06669",
+    "paper": "https://arxiv.org/abs/2503.06669",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GO1/README.md",
+      "https://arxiv.org/abs/2503.06669"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:H-RDT",
+    "benchmarkId": "robodojo",
+    "model": "H-RDT",
+    "paperId": "2507-23523",
+    "paper": "https://arxiv.org/abs/2507.23523",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/embodiedfoundation/H-RDT",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/H_RDT/README.md",
+      "https://arxiv.org/abs/2507.23523",
+      "https://github.com/embodiedfoundation/H-RDT"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:RDT",
+    "benchmarkId": "robodojo",
+    "model": "RDT",
+    "paperId": "2410-07864",
+    "paper": "https://arxiv.org/abs/2410.07864",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/RDT_1B/README.md",
+      "https://arxiv.org/abs/2410.07864"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:DM0",
+    "benchmarkId": "robodojo",
+    "model": "DM0",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方适配 README 技术报告与 arXiv 均 TBD。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexbotic_DM0/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Dexora-1B",
+    "benchmarkId": "robodojo",
+    "model": "Dexora-1B",
+    "paperId": "2605-18722",
+    "paper": "https://arxiv.org/abs/2605.18722",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Dexora_1B/README.md",
+      "https://arxiv.org/abs/2605.18722"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:A1",
+    "benchmarkId": "robodojo",
+    "model": "A1",
+    "paperId": "2604-05672",
+    "paper": "https://arxiv.org/abs/2604.05672",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/A1/README.md",
+      "https://arxiv.org/abs/2604.05672"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Spirit v1.5",
+    "benchmarkId": "robodojo",
+    "model": "Spirit v1.5",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "官方适配 README 论文 TBD；保留榜单行，待正式来源核验。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spirit_v15/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:TinyVLA",
+    "benchmarkId": "robodojo",
+    "model": "TinyVLA",
+    "paperId": "2409-12514",
+    "paper": "https://arxiv.org/abs/2409.12514",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/liyaxuanliyaxuan/TinyVLA",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/TinyVLA/README.md",
+      "https://arxiv.org/abs/2409.12514",
+      "https://github.com/liyaxuanliyaxuan/TinyVLA"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:OpenVLA-OFT",
+    "benchmarkId": "robodojo",
+    "model": "OpenVLA-OFT",
+    "paperId": "2502-19645",
+    "paper": "https://arxiv.org/abs/2502.19645",
+    "paperRelation": "exact_model_report",
+    "project": "https://openvla-oft.github.io/",
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/OpenVLA_OFT/README.md",
+      "https://arxiv.org/abs/2502.19645",
+      "https://openvla-oft.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:WorldScape-R²SI",
+    "benchmarkId": "robodojo",
+    "model": "WorldScape-R²SI",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent-wam",
+    "isAgent": true,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:HexaShell-Preview",
+    "benchmarkId": "robodojo",
+    "model": "HexaShell-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:EWAM",
+    "benchmarkId": "robodojo",
+    "model": "EWAM",
+    "paperId": "2609-39973",
+    "paper": "https://arxiv.org/abs/2609.39973",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EWAM/README.md",
+      "https://arxiv.org/abs/2609.39973"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:PyRUA-Lean",
+    "benchmarkId": "robodojo",
+    "model": "PyRUA-Lean",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:HWM-0 Preview",
+    "benchmarkId": "robodojo",
+    "model": "HWM-0 Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vlm-wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Q0-Preview",
+    "benchmarkId": "robodojo",
+    "model": "Q0-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Q0_Preview/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:SOLVE",
+    "benchmarkId": "robodojo",
+    "model": "SOLVE",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Agent-as-Policy",
+    "benchmarkId": "robodojo",
+    "model": "Agent-as-Policy",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Era0-Preview",
+    "benchmarkId": "robodojo",
+    "model": "Era0-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:SenseNova-RoboRSI",
+    "benchmarkId": "robodojo",
+    "model": "SenseNova-RoboRSI",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent-vla",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:JoyAI-VL",
+    "benchmarkId": "robodojo",
+    "model": "JoyAI-VL",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/tiankanghui/JoyVL-Robodojo-Eval",
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "官方适配 README 无论文；基于 HexaShell 的 RoboDojo 实现不能当作独立报告。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/JoyAI_VL/README.md",
+      "https://github.com/tiankanghui/JoyVL-Robodojo-Eval"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Bagel-Robotics-1",
+    "benchmarkId": "robodojo",
+    "model": "Bagel-Robotics-1",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:SANA-Robot",
+    "benchmarkId": "robodojo",
+    "model": "SANA-Robot",
+    "paperId": "2611-28943",
+    "paper": "https://arxiv.org/abs/2611.28943",
+    "paperRelation": "exact_model_report",
+    "project": "https://nvlabs.github.io/Sana/Robot/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "将线性全局记忆与滑动窗口注意力结合，用历史状态服务长时序世界与动作建模。",
+    "limits": "作者报告的记忆消融 48.8% 不是官方 Memory 栏；硬件相关延迟不能泛化至其他设备。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/SANA_Robot/README.md",
+      "https://arxiv.org/abs/2611.28943",
+      "https://nvlabs.github.io/Sana/Robot/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Motubrain 2.0",
+    "benchmarkId": "robodojo",
+    "model": "Motubrain 2.0",
+    "paperId": "motubrain-2-report",
+    "paper": "https://www.motubrain.com/assets/motubrain-2-tech-report.pdf",
+    "paperRelation": "exact_model_report",
+    "project": "https://www.motubrain.com/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MotuBrain2_0/README.md",
+      "https://www.motubrain.com/assets/motubrain-2-tech-report.pdf",
+      "https://www.motubrain.com/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Mibot-RUA",
+    "benchmarkId": "robodojo",
+    "model": "Mibot-RUA",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/ffanyt/Mibot-RUA-Preview",
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "官方适配 README 仅实现/任务知识文件，未核正式报告。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Mibot_RUA/README.md",
+      "https://github.com/ffanyt/Mibot-RUA-Preview"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:WorldScape Policy 2.5-Preview",
+    "benchmarkId": "robodojo",
+    "model": "WorldScape Policy 2.5-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "公开适配器可核的是 Policy 2（2607.18840）；未核到 Policy 2.5-Preview 精确报告。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WorldScape_Policy_2/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:HexaShell",
+    "benchmarkId": "robodojo",
+    "model": "HexaShell",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:Era0",
+    "benchmarkId": "robodojo",
+    "model": "Era0",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:BennuFork",
+    "benchmarkId": "robodojo",
+    "model": "BennuFork",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:ME_Brain_RSI",
+    "benchmarkId": "robodojo",
+    "model": "ME_Brain_RSI",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:ResWAM",
+    "benchmarkId": "robodojo",
+    "model": "ResWAM",
+    "paperId": "2611-19559",
+    "paper": "https://arxiv.org/abs/2611.19559",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/OPTML-Group/ResWAM",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": "在冻结视觉编码器的潜空间学习未来相对当前的变化量，联合动作流匹配减少静态背景建模负担。",
+    "limits": "作者报告 RoboDojo 13.41 Score / 9.40% SR 与本次官方 12.67 / 8.87 不同，必须分别注明来源；本条依据摘要/官方模型页，未完成全文逐表审计。",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2611.19559",
+      "https://github.com/OPTML-Group/ResWAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:PyRUA-REAL",
+    "benchmarkId": "robodojo",
+    "model": "PyRUA-REAL",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": true,
+    "unresolvedReason": "未确认精确版本原始论文/正式技术报告；保留官方模型行待核验，不能以营销材料替代论文。",
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:SLA-Preview",
+    "benchmarkId": "robodojo",
+    "model": "SLA-Preview",
+    "paperId": "2611-08373",
+    "paper": "https://arxiv.org/abs/2611.08373",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "type": "vla",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://arxiv.org/abs/2611.08373"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robodojo:MWA-Phoenix",
+    "benchmarkId": "robodojo",
+    "model": "MWA-Phoenix",
+    "paperId": "2611-24938",
+    "paper": "https://arxiv.org/abs/2611.24938",
+    "paperRelation": "exact_model_report",
+    "project": "https://openphoenix-team.github.io/Phoenix-pages/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": null,
+    "method": null,
+    "limits": null,
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MWA_Phoenix/README.md",
+      "https://arxiv.org/abs/2611.24938",
+      "https://openphoenix-team.github.io/Phoenix-pages/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:GigaBrain_0_7",
+    "benchmarkId": "robotwin",
+    "model": "GigaBrain-0.7",
+    "paperId": "2608-15875",
+    "paper": "https://arxiv.org/abs/2608.15875",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/open-gigaai/giga-brain-0",
+    "method": "三系统统一理解、预测和动作；37,000+小时异构具身数据，一阶段联合对齐。",
+    "limits": "预训练量不与其他模型等同；官方榜单不是零样本结果。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GigaBrain_0_7/README.md",
+      "https://arxiv.org/abs/2608.15875",
+      "https://github.com/open-gigaai/giga-brain-0"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Pi_05",
+    "benchmarkId": "robotwin",
+    "model": "π0.5",
+    "paperId": "2504-16054",
+    "paper": "https://arxiv.org/abs/2504.16054",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/Physical-Intelligence/openpi",
+    "method": "异构机器人、网络和高层语义任务共同训练，兼顾子任务语义预测与连续动作。",
+    "limits": "2025年首发；不作为2026新论文。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Pi_05/README.md",
+      "https://arxiv.org/abs/2504.16054",
+      "https://github.com/Physical-Intelligence/openpi"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:X_WAM",
+    "benchmarkId": "robotwin",
+    "model": "X-WAM",
+    "paperId": "2604-26694",
+    "paper": "https://arxiv.org/abs/2604.26694",
+    "paperRelation": "exact_model_report",
+    "project": "https://sharinka0715.github.io/X-WAM/",
+    "method": "联合多视角RGB-D未来和动作；异步去噪让动作分支少步输出、视频分支保留更多采样。",
+    "limits": "论文原始RoboTwin分数和当前Clean50榜单不应互换；深度预测并不等于实测深度输入。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_WAM/README.md",
+      "https://arxiv.org/abs/2604.26694",
+      "https://sharinka0715.github.io/X-WAM/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:X_VLA",
+    "benchmarkId": "robotwin",
+    "model": "X-VLA",
+    "paperId": "2510-10274",
+    "paper": "https://arxiv.org/abs/2510.10274",
+    "paperRelation": "exact_model_report",
+    "project": "https://thu-air-dream.github.io/X-VLA/",
+    "method": "各数据源使用可学习软提示，以标准Transformer和flow matching建模跨本体动作。",
+    "limits": "2025年首发；跨本体能力不能仅由单一Aloha榜单证明。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/X_VLA/README.md",
+      "https://arxiv.org/abs/2510.10274",
+      "https://thu-air-dream.github.io/X-VLA/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Xiaomi_Robotics_0",
+    "benchmarkId": "robotwin",
+    "model": "Xiaomi Robotics-0",
+    "paperId": "2602-12684",
+    "paper": "https://arxiv.org/abs/2602.12684",
+    "paperRelation": "exact_model_report",
+    "project": "https://xiaomi-robotics-0.github.io/",
+    "method": "机器人轨迹与视觉语言联合预训练；后训练面向异步执行，部署对齐相邻动作块时序。",
+    "limits": "实时速度依赖硬件与部署协议；榜单只评成功率。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Xiaomi_Robotics_0/README.md",
+      "https://arxiv.org/abs/2602.12684",
+      "https://xiaomi-robotics-0.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:EventVLA",
+    "benchmarkId": "robotwin",
+    "model": "EventVLA",
+    "paperId": "2606-20092",
+    "paper": "https://arxiv.org/abs/2606.20092",
+    "paperRelation": "exact_model_report",
+    "project": "https://ganlin-yang.github.io/EventVLA.github.io/",
+    "method": "用基础视觉锚点和未来关键帧概率建立稀疏证据记忆，保留随后可能被遮挡的任务线索。",
+    "limits": "RoboTwin-MeM记忆任务和普通50任务榜单不同。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EventVLA/README.md",
+      "https://arxiv.org/abs/2606.20092",
+      "https://ganlin-yang.github.io/EventVLA.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:AHA_WAM",
+    "benchmarkId": "robotwin",
+    "model": "AHA-WAM",
+    "paperId": "2606-09811",
+    "paper": "https://arxiv.org/abs/2606.09811",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/serene-sivy/AHA-WAM",
+    "method": "低频视频规划器保留滚动KV记忆，高频动作DiT查询上下文；偏移训练和观察引导路由支持异步执行。",
+    "limits": "论文92.8%不是本榜Clean50协议结果；当前clean64.32/random3.2呈大幅外观泛化落差。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/AHA_WAM/README.md",
+      "https://arxiv.org/abs/2606.09811",
+      "https://github.com/serene-sivy/AHA-WAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:FastWAM",
+    "benchmarkId": "robotwin",
+    "model": "FastWAM",
+    "paperId": "2603-16666",
+    "paper": "https://arxiv.org/abs/2603.16666",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/yuantianyuan01/FastWAM",
+    "method": "训练保留视频共同建模，推理省去未来视频生成，研究世界表示与显式想象的作用。",
+    "limits": "本榜clean77.76/random1.92，干净场景强不代表随机外观鲁棒；190ms来自论文条件。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/FastWAM/README.md",
+      "https://arxiv.org/abs/2603.16666",
+      "https://github.com/yuantianyuan01/FastWAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Spatial_Forcing",
+    "benchmarkId": "robotwin",
+    "model": "Spatial Forcing",
+    "paperId": "2510-12276",
+    "paper": "https://arxiv.org/abs/2510.12276",
+    "paperRelation": "exact_model_report",
+    "project": "https://spatial-forcing.github.io/",
+    "method": "训练时将VLA中间视觉特征对齐冻结3D模型的几何表示，推理无需显式3D输入。",
+    "limits": "首发2025；training-only深度/几何监督不能标为推理depth=true。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Spatial_Forcing/README.md",
+      "https://arxiv.org/abs/2510.12276",
+      "https://spatial-forcing.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:starVLA",
+    "benchmarkId": "robotwin",
+    "model": "starVLA",
+    "paperId": "2604-05014",
+    "paper": "https://arxiv.org/abs/2604.05014",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/starVLA/starVLA",
+    "method": "模块化骨干—动作头基础设施，可组合VLM/WAM与不同动作解码及跨本体训练方案。",
+    "limits": "技术报告描述框架；榜单未明确OFT/GR00T/pi分支，不能按某个分支解释全部成绩。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/StarVLA/README.md",
+      "https://arxiv.org/abs/2604.05014",
+      "https://github.com/starVLA/starVLA"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Abot_M0",
+    "benchmarkId": "robotwin",
+    "model": "Abot-M0",
+    "paperId": "2602-11236",
+    "paper": "https://arxiv.org/abs/2602.11236",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/amap-cvlab/ABot-Manipulation",
+    "method": "统一六个数据源构建UniACT；动作流形学习用DiT直接预测干净连续动作，并结合语义与几何感知。",
+    "limits": "ABot-M0和后续M0.5应分别记载；当前模型非M0.5。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Abot_M0/README.md",
+      "https://arxiv.org/abs/2602.11236",
+      "https://github.com/amap-cvlab/ABot-Manipulation"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:GalaxeaVLA",
+    "benchmarkId": "robotwin",
+    "model": "GalaxeaVLA",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/OpenGalaxea/GalaxeaVLA",
+    "method": null,
+    "limits": "榜单没有G0/G0.5版本标识；当前upstream已更新到G0.5，不能反推旧榜单checkpoint。",
+    "unresolvedReason": "榜单没有G0/G0.5版本标识；当前upstream已更新到G0.5，不能反推旧榜单checkpoint。",
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GalaxeaVLA/README.md",
+      "https://github.com/OpenGalaxea/GalaxeaVLA"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:4D_WAM",
+    "benchmarkId": "robotwin",
+    "model": "4D-WAM",
+    "paperId": "2608-08023",
+    "paper": "https://arxiv.org/abs/2608.08023",
+    "paperRelation": "exact_model_report",
+    "project": null,
+    "method": "通过相邻帧运动对齐和最终目的地对齐，将3D轨迹场时空知识注入WAM特征。",
+    "limits": "不可误用同名自动驾驶论文2608.10107；本方法是训练对齐策略。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2608.08023"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:OLA_Geo",
+    "benchmarkId": "robotwin",
+    "model": "OLA-Geo",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "method": null,
+    "limits": "未定位到与此精确模型名对应的公开论文或官方报告。",
+    "unresolvedReason": "未定位到与此精确模型名对应的公开论文或官方报告。",
+    "sources": [],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:UniWAM",
+    "benchmarkId": "robotwin",
+    "model": "UniWAM",
+    "paperId": "2610-02054",
+    "paper": "https://arxiv.org/abs/2610.02054",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/UniWAM/UniWAM",
+    "method": "联合物理推理、世界生成和动作预测；分别分配VQA、人类第一视角与机器人监督，结合历史动作初始化flow matching。",
+    "limits": "模型预训练和当前榜单后训练要区分；论文首发晚于榜单首次挂分。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/UniWAM/README.md",
+      "https://arxiv.org/abs/2610.02054",
+      "https://github.com/UniWAM/UniWAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:ME_Dex_1_0",
+    "benchmarkId": "robotwin",
+    "model": "ME-Dex-1.0",
+    "paperId": "2609-21449",
+    "paper": "https://arxiv.org/abs/2609.21449",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/MachEmbodied/ME-Dex-1.0",
+    "method": "视频、触觉和动作三个专家通过MoT共同flow matching；统一手模型/触觉编码器兼容异构触觉。",
+    "limits": "Clean50训练额外收集触觉回放；榜单推理无实测触觉，置零并保留sensor mask。upstream新AE/VAE80.4/82.5不能覆盖官方78.85。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ME_Dex_1_0/README.md",
+      "https://arxiv.org/abs/2609.21449",
+      "https://github.com/MachEmbodied/ME-Dex-1.0"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:WorldScape_Policy_2_0",
+    "benchmarkId": "robotwin",
+    "model": "WorldScape Policy 2.0",
+    "paperId": "2607-18840",
+    "paper": "https://arxiv.org/abs/2607.18840",
+    "paperRelation": "exact_model_report",
+    "project": "https://manifoldai-research.github.io/WorldScape-Policy/",
+    "method": "因果短时视觉记忆加事件级长期记忆，检索历史增强规划；ManipEvent-5M支持文本、目标图像和视频上下文控制。",
+    "limits": "自动模式和交互式视觉目标模式需单独比较；此模型维护有版本更新。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WorldScape_Policy_2/README.md",
+      "https://arxiv.org/abs/2607.18840",
+      "https://manifoldai-research.github.io/WorldScape-Policy/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:PatchWAM",
+    "benchmarkId": "robotwin",
+    "model": "PatchWAM",
+    "paperId": "2609-25961",
+    "paper": "https://arxiv.org/abs/2609.25961",
+    "paperRelation": "paper_found_checkpoint_pending",
+    "project": null,
+    "method": "adapter的Lite方案将图像和动作作为FLUX.2共享流中的patch共同去噪。",
+    "limits": "adapter明示technical report forthcoming，arxiv尚未公开；board PatchWAM与Lite checkpoint对应待核验。",
+    "unresolvedReason": "Formal PatchWAM paper found; board checkpoint vs published configuration still requires verification.",
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PatchWAM/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Discrete_Forcing",
+    "benchmarkId": "robotwin",
+    "model": "Discrete Forcing",
+    "paperId": "2609-39526",
+    "paper": "https://arxiv.org/abs/2609.39526",
+    "paperRelation": "exact_model_report",
+    "project": "https://discrete-forcing.github.io/index.html",
+    "method": "先预测离散粗动作结构，再指导连续动作细化；两个分支共享DiT，各执行一次前向。",
+    "limits": "少步优势不能等同于任意平台延迟优势；本榜随机场景仍明显弱于干净场景。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/Discrete_Forcing/README.md",
+      "https://arxiv.org/abs/2609.39526",
+      "https://discrete-forcing.github.io/index.html"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:ViGAR",
+    "benchmarkId": "robotwin",
+    "model": "ViGAR",
+    "paperId": "2610-02368",
+    "paper": "https://arxiv.org/abs/2610.02368",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/DAGroup-PKU/ViGAR",
+    "method": "将任务分解为视觉子目标规划和子目标执行，执行器以子目标为条件共同生成未来视觉轨迹与动作。",
+    "limits": "真实实验为有限组合/上下文任务；不能从目标图像条件模型推断开放式语言任务通用成功。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/ViGAR/README.md",
+      "https://arxiv.org/abs/2610.02368",
+      "https://github.com/DAGroup-PKU/ViGAR"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:sft:RDT",
+    "benchmarkId": "robotwin",
+    "model": "RDT",
+    "paperId": "2410-07864",
+    "paper": "https://arxiv.org/abs/2410.07864",
+    "paperRelation": "exact_model_report",
+    "project": "https://rdt-robotics.github.io/rdt-robotics/",
+    "method": "扩散Transformer和物理可解释统一动作空间融合异构机器人数据，建模双臂多模态动作分布。",
+    "limits": "当前榜单为每任务单独SFT checkpoint，应与cotrain分开。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2410.07864",
+      "https://rdt-robotics.github.io/rdt-robotics/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:sft:π0",
+    "benchmarkId": "robotwin",
+    "model": "π0",
+    "paperId": "2410-24164",
+    "paper": "https://arxiv.org/abs/2410.24164",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/Physical-Intelligence/openpi",
+    "method": "在预训练VLM上增加flow matching动作生成，跨机器人数据训练后可按任务微调。",
+    "limits": "首发2024；2026修订不能自动当作2026新模型。榜单是每任务独立SFT。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2410.24164",
+      "https://github.com/Physical-Intelligence/openpi"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:sft:ACT",
+    "benchmarkId": "robotwin",
+    "model": "ACT",
+    "paperId": "2304-13705",
+    "paper": "https://arxiv.org/abs/2304.13705",
+    "paperRelation": "exact_model_report",
+    "project": "https://tonyzhaozh.github.io/aloha/",
+    "method": "Transformer生成动作序列块，以模仿学习减轻高精度长序列误差累积。",
+    "limits": "2023基线；本榜每任务独立训练，与多任务基础模型协议分开。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2304.13705",
+      "https://tonyzhaozh.github.io/aloha/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:sft:DP",
+    "benchmarkId": "robotwin",
+    "model": "DP",
+    "paperId": "2303-04137",
+    "paper": "https://arxiv.org/abs/2303.04137",
+    "paperRelation": "exact_model_report",
+    "project": "https://diffusion-policy.cs.columbia.edu/",
+    "method": "条件去噪扩散生成动作序列，并结合滚动时域控制与视觉条件。",
+    "limits": "2023基线；本榜每任务独立训练。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2303.04137",
+      "https://diffusion-policy.cs.columbia.edu/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:sft:DP3",
+    "benchmarkId": "robotwin",
+    "model": "DP3",
+    "paperId": "2403-03954",
+    "paper": "https://arxiv.org/abs/2403.03954",
+    "paperRelation": "exact_model_report",
+    "project": "https://3d-diffusion-policy.github.io/",
+    "method": "高效点编码器从稀疏点云得到紧凑3D表征，再条件生成扩散动作。",
+    "limits": "本榜depth=true且每任务SFT，不能和纯RGB cotrain混排名。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2403.03954",
+      "https://3d-diffusion-policy.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:CloudRobo_WM",
+    "benchmarkId": "robotwin",
+    "model": "CloudRobo-WM-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/Barry-Liang/CloudRobo-WM",
+    "method": null,
+    "limits": "已找到11月13日CloudRobo-WM正式PDF，但Preview与最终报告版本对应尚不明确，保持单独条目。",
+    "unresolvedReason": "已找到11月13日CloudRobo-WM正式PDF，但Preview与最终报告版本对应尚不明确，保持单独条目。",
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/CloudRobo_WM/README.md",
+      "https://github.com/Barry-Liang/CloudRobo-WM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:MWA_Phoenix",
+    "benchmarkId": "robotwin",
+    "model": "MWA-Phoenix",
+    "paperId": "2611-24938",
+    "paper": "https://arxiv.org/abs/2611.24938",
+    "paperRelation": "exact_model_report",
+    "project": "https://openphoenix-team.github.io/Phoenix-pages/",
+    "method": "双教师向DINOv3蒸馏几何和时空知识；因果语义VAE压缩场景结构，与外观latent和动作联合预测。",
+    "limits": "约39k有效小时用于表示学习，WAM预训练使用机器人子集；每个benchmark分别后训练。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MWA_Phoenix/README.md",
+      "https://arxiv.org/abs/2611.24938",
+      "https://openphoenix-team.github.io/Phoenix-pages/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:PrismWAM",
+    "benchmarkId": "robotwin",
+    "model": "PrismWAM",
+    "paperId": "2610-26564",
+    "paper": "https://arxiv.org/abs/2610.26564",
+    "paperRelation": "exact_model_report",
+    "project": "https://prism-wam.github.io/",
+    "method": "语义RGB规划、物理深度rollout和动作解码解耦；未来RGB仅训练目标，推理联合生成深度与动作。",
+    "limits": "本榜需要实测深度；不要将初始RGB的摘要描述误解为完全RGB-only。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PrismWAM/README.md",
+      "https://arxiv.org/abs/2610.26564",
+      "https://prism-wam.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:PrismWAM_Star",
+    "benchmarkId": "robotwin",
+    "model": "PrismWAM*",
+    "paperId": "2610-26564",
+    "paper": "https://arxiv.org/abs/2610.26564",
+    "paperRelation": "exact_model_report",
+    "project": "https://prism-wam.github.io/",
+    "method": "PrismWAM的15B探索变体，以WAN-2.1-14B初始化并额外video-only预训练。",
+    "limits": "15B和额外视频预训练不同于标准PrismWAM；两者都depth=true，须保留星号定义。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PrismWAM/README.md",
+      "https://arxiv.org/abs/2610.26564",
+      "https://prism-wam.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:WorldLA",
+    "benchmarkId": "robotwin",
+    "model": "WorldLA",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/18643638196xhx/WorldLA",
+    "method": "向pi0.5蒸馏缓存FastWAM动作到视觉的路由关系，重规划时融合旧计划尾部和新计划头部。",
+    "limits": "adapter明示arxiv not available；20k缓存帧锚点是派生监督、非额外示范；不能视作独立公开论文。",
+    "unresolvedReason": "adapter明示arxiv not available；20k缓存帧锚点是派生监督、非额外示范；不能视作独立公开论文。",
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WorldLA/README.md",
+      "https://github.com/18643638196xhx/WorldLA"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:GO_3_Nano_preview",
+    "benchmarkId": "robotwin",
+    "model": "GO-3 Nano Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "method": null,
+    "limits": "adapter只给GE-Act2.0 method reference（2609.05588），没有证据表明它就是GO-3 Nano Preview正式技术报告。",
+    "unresolvedReason": "adapter只给GE-Act2.0 method reference（2609.05588），没有证据表明它就是GO-3 Nano Preview正式技术报告。",
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/GO_3_Nano_preview/README.md"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:EWAM",
+    "benchmarkId": "robotwin",
+    "model": "EWAM",
+    "paperId": "2609-39973",
+    "paper": "https://arxiv.org/abs/2609.39973",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/Wanghao00pro/EWAM",
+    "method": "非对称联合注意让动作token分层读取语义、当前/未来视觉和动作信息；无需层级标签即出现深度分工。",
+    "limits": "depth-wise意指网络层深度，不是深度传感输入；预训练机器人/人类视频两种regime要区分。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/EWAM/README.md",
+      "https://arxiv.org/abs/2609.39973",
+      "https://github.com/Wanghao00pro/EWAM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:PICA_WAM",
+    "benchmarkId": "robotwin",
+    "model": "PICA-WAM",
+    "paperId": "2610-26813",
+    "paper": "https://arxiv.org/abs/2610.26813",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/YudeZou/PICA-WAM-release",
+    "method": "EMA教师在原始视图提供深层目标，在线模型在扰动视图对齐浅层动作特征，强化任务无关外观不变性。",
+    "limits": "是一种可搭载多个WAM的训练框架；本榜adapter以InternW0-Delta为骨干，不能将所有骨干结果混用。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/PICA_WAM/README.md",
+      "https://arxiv.org/abs/2610.26813",
+      "https://github.com/YudeZou/PICA-WAM-release"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:SLA",
+    "benchmarkId": "robotwin",
+    "model": "SLA",
+    "paperId": "2611-08373",
+    "paper": "https://arxiv.org/abs/2611.08373",
+    "paperRelation": "exact_model_report",
+    "project": "https://sla.github.io/",
+    "method": "从pi0.5继续预训练，特征门控聚合多层视觉表征以对齐3D教师；保留后训练空间监督及概率状态dropout。",
+    "limits": "辅助几何模块仅用于训练，推理沿用原VLA；不是实测深度输入模型。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2611.08373",
+      "https://sla.github.io/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Awomo_0_6",
+    "benchmarkId": "robotwin",
+    "model": "Awomo-0.6",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://awomo-westlakedi.github.io/Awomo-0.5-page/",
+    "method": null,
+    "limits": "检索到正式报告仅Awomo-0.5，不能将0.5的报告或分数冒充0.6；精确0.6报告待核验。",
+    "unresolvedReason": "检索到正式报告仅Awomo-0.5，不能将0.5的报告或分数冒充0.6；精确0.6报告待核验。",
+    "sources": [
+      "https://awomo-westlakedi.github.io/Awomo-0.5-page/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:CloudRobo_WM_1_2",
+    "benchmarkId": "robotwin",
+    "model": "CloudRobo-WM",
+    "paperId": "cloudrobo-wm-report",
+    "paper": "https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf",
+    "paperRelation": "exact_model_report",
+    "project": "https://github.com/Barry-Liang/CloudRobo-WM",
+    "method": "共享生成器预测 RGB、几何、语义与原生动作，用缺失模态掩码容纳异构数据；可选动作专家提供第二种动作路径。",
+    "limits": "报告的全数据训练与 Clean-only 结果分别保留；95.28/82.68 对应榜单 Clean50，不能用全数据 95.64/94.44 替代。机构和首发日期仍待核验。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/CloudRobo_WM/README.md",
+      "https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf",
+      "https://github.com/Barry-Liang/CloudRobo-WM"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:HumanWAM_Goal",
+    "benchmarkId": "robotwin",
+    "model": "HumanWAM-Goal",
+    "paperId": "2611-06817",
+    "paper": "https://arxiv.org/abs/2611.06817",
+    "paperRelation": "exact_model_report",
+    "project": "https://dagroup-pku.github.io/open-humanwam/",
+    "method": "50k小时第一视角数据配套手运动/语言标注；Goal版本混合人类与机器人数据，以视觉目标条件联合世界—动作生成。",
+    "limits": "榜单版本推理用GPT Image2.5外部目标图像及任务级agent参考标注；paper92.70/84.60与board92.66/86.50不是同一记录。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://arxiv.org/abs/2611.06817",
+      "https://dagroup-pku.github.io/open-humanwam/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Motubrain_2_0",
+    "benchmarkId": "robotwin",
+    "model": "Motubrain 2.0",
+    "paperId": "motubrain-2-report",
+    "paper": "https://www.motubrain.com/assets/motubrain-2-tech-report.pdf",
+    "paperRelation": "report_link",
+    "project": "https://github.com/shengshu-ai/Motubrain-2.0",
+    "method": "20B WAM联合文本/视频/动作/几何，统一Canonical55动作空间；代理编排层可编辑工具和指令，DMD蒸馏减少去噪步。",
+    "limits": "榜单对应DMD91.42/83.16；teacher90.66/80.30不可混用。所谓自改进是固定权重下改编排层；保留榜单depth=true。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/MotuBrain2_0/README.md",
+      "https://www.motubrain.com/assets/motubrain-2-tech-report.pdf",
+      "https://github.com/shengshu-ai/Motubrain-2.0"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "robotwin:cotrain:Noe_0_Preview",
+    "benchmarkId": "robotwin",
+    "model": "Noe-0-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://lab.noematrix.ai/blog/1-noe-0-research-preview/",
+    "method": "官方研究概览称预训练与后训练沿用无本体采集，并在共享表示中联合隐式世界想象与动作规划。",
+    "limits": "未找到正式PDF或arxiv；博客缺少与12月榜单版本精确对应证据。只可列研究预览/待论文，不能充作正式论文News。",
+    "unresolvedReason": "未找到正式PDF或arxiv；博客缺少与12月榜单版本精确对应证据。只可列研究预览/待论文，不能充作正式论文News。",
+    "sources": [
+      "https://lab.noematrix.ai/blog/1-noe-0-research-preview/"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:lara-vla",
+    "benchmarkId": "libero",
+    "model": "LaRA-VLA",
+    "paperId": "2602-01166",
+    "paper": "https://arxiv.org/abs/2602.01166",
+    "paperRelation": "model_paper",
+    "project": "https://loveju1y.github.io/Latent-Reasoning-VLA/",
+    "method": "在 VLA 中加入潜在思考与未来预测，以隐藏状态承载与动作有关的推理。",
+    "limits": "使用论文定义的 LIBERO-LaRA 数据，不能默认为与基础 LIBERO 配方完全相同。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2602.01166"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:realtime-vla-flash-pi0",
+    "benchmarkId": "libero",
+    "model": "FLASH + Triton-π0",
+    "paperId": "2605-13778",
+    "paper": "https://arxiv.org/abs/2605.13778",
+    "paperRelation": "model_paper",
+    "project": "https://dexmal.github.io/realtime-vla-flash",
+    "method": "利用动作推测与高效推理实现加速，减少扩散类 VLA 的动作生成等待。",
+    "limits": "这是推理系统变体；平均延迟、硬件和动作执行长度需一起比较。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2605.13778"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:mixture_of_horizons",
+    "benchmarkId": "libero",
+    "model": "Mixture of Horizons",
+    "paperId": "2511-19433",
+    "paper": "https://arxiv.org/abs/2511.19433",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/Timsty1/MixtureOfHorizons",
+    "method": "通过组合不同动作块时域平衡长段规划效率与及时反馈，改善动作序列控制。",
+    "limits": "动作块长度与执行步数直接影响评测结果，必须保留。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2511.19433"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:saivla-0",
+    "benchmarkId": "libero",
+    "model": "SaiVLA-0",
+    "paperId": "2603-08124",
+    "paper": "https://arxiv.org/abs/2603.08124",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/saivla/saivla-0",
+    "method": "用分层架构协调理解、传递和动作执行，并考虑机器人控制的计算预算。",
+    "limits": "榜单模型身份由原始论文核对，具体实现与独立复现仍分开。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2603.08124"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:qwen-vla-instruct",
+    "benchmarkId": "libero",
+    "model": "Qwen-VLA-Instruct",
+    "paperId": "2605-30280",
+    "paper": "https://arxiv.org/abs/2605.30280",
+    "paperRelation": "model_paper",
+    "project": "https://qwen.ai/blog?id=qwenvla",
+    "method": "通过本体提示、统一动作布局和分阶段训练，将操作、导航与语言理解统一在一个通用模型中。",
+    "limits": "LIBERO 97.9 为跨本体联合训练后的 Instruct 模型，不是各套独立微调；没有四套分项就保留为空。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2605.30280"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:behavior-prompting-policy",
+    "benchmarkId": "libero",
+    "model": "Behavior Prompting Policy (BPP)",
+    "paperId": "2606-30457",
+    "paper": "https://arxiv.org/abs/2606.30457",
+    "paperRelation": "model_paper",
+    "project": "https://behavior-prompting.github.io/",
+    "method": "把带动作的机器人示范作为上下文提示，分析任务多样性和细粒度示范对新任务适应的作用。",
+    "limits": "任务多样性不足时提示可能弱于语言条件；LIBERO-90 训练与普通四套训练不同。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2606.30457"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:vla-adapter-pro",
+    "benchmarkId": "libero",
+    "model": "vla-adapter pro",
+    "paperId": "2509-09372",
+    "paper": "https://arxiv.org/abs/2509.09372",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/OpenHelix-Team/VLA-Adapter",
+    "method": "通过轻量适配结构连接视觉语言表征与动作学习，研究小规模模型的控制能力。",
+    "limits": "Adapter-Pro 是榜单变体，论文与权重版本的对应需明确。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2509.09372"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:pi0.5(Flow-Noise)",
+    "benchmarkId": "libero",
+    "model": "pi0.5(Flow-Noise)",
+    "paperId": "2510-25889",
+    "paper": "https://arxiv.org/abs/2510.25889",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/RLinf/RLinf",
+    "method": "研究流匹配动作策略的在线强化学习微调，构造适合连续生成动作的随机探索与优化方式。",
+    "limits": "Flow-Noise 和 Flow-SDE 是不同训练配置，应分别记录。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2510.25889"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:OpenVLA-OFT (RLinf-GRPO)",
+    "benchmarkId": "libero",
+    "model": "OpenVLA-OFT (RLinf-GRPO)",
+    "paperId": "2510-06710",
+    "paper": "https://arxiv.org/abs/2510.06710",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/RLinf/RLinf",
+    "method": "将 VLA 的交互采样、训练和分布式执行整合为统一强化学习框架。",
+    "limits": "框架成绩依赖所用基础策略、奖励和交互预算，不能当作固定模型分数。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2510.06710"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:x-vla",
+    "benchmarkId": "libero",
+    "model": "x-VLA",
+    "paperId": "2510-10274",
+    "paper": "https://arxiv.org/abs/2510.10274",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/2toinf/X-VLA",
+    "method": "各数据源使用可学习软提示，以标准Transformer和flow matching建模跨本体动作。",
+    "limits": "2025年首发；跨本体能力不能仅由单一Aloha榜单证明。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2510.10274"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:flower",
+    "benchmarkId": "libero",
+    "model": "Flower",
+    "paperId": "2509-04996",
+    "paper": "https://arxiv.org/abs/2509.04996",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/intuitive-robots/flower_vla_pret",
+    "method": "以高效视觉语言动作流策略降低通用机器人学习的训练与部署成本。",
+    "limits": "具体效率受模型尺寸与评估平台影响。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2509.04996"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:pi0.5",
+    "benchmarkId": "libero",
+    "model": "Pi0.5",
+    "paperId": "2504-16054",
+    "paper": "https://arxiv.org/abs/2504.16054",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/Shiduo-zh/openpi",
+    "method": "异构机器人、网络和高层语义任务共同训练，兼顾子任务语义预测与连续动作。",
+    "limits": "2025年首发；不作为2026新论文。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2504.16054"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:pi0",
+    "benchmarkId": "libero",
+    "model": "Pi0",
+    "paperId": "2410-24164",
+    "paper": "https://arxiv.org/abs/2410.24164",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/Shiduo-zh/openpi",
+    "method": "在预训练VLM上增加flow matching动作生成，跨机器人数据训练后可按任务微调。",
+    "limits": "首发2024；2026修订不能自动当作2026新模型。榜单是每任务独立SFT。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2410.24164"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:smolvla-0.45b",
+    "benchmarkId": "libero",
+    "model": "smolVLA(0.45b)",
+    "paperId": "2506-01844",
+    "paper": "https://arxiv.org/abs/2506.01844",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/huggingface/lerobot",
+    "method": "探索紧凑、易训练的视觉语言动作策略与异步执行，用较低部署门槛支持机器人学习。",
+    "limits": "RoboDojo Single Task 行需与多任务策略分开。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2506.01844"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:pi0fast",
+    "benchmarkId": "libero",
+    "model": "pi0fast",
+    "paperId": "2501-09747",
+    "paper": "https://arxiv.org/abs/2501.09747",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/Physical-Intelligence/openpi",
+    "method": "通过高效动作 token 化压缩连续控制序列，支持自回归机器人策略。",
+    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2501.09747"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:octo",
+    "benchmarkId": "libero",
+    "model": "Octo",
+    "paperId": "2405-12213",
+    "paper": "https://arxiv.org/abs/2405.12213",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/octo-models/octo",
+    "method": "研究使用大规模机器人轨迹预训练的开源通用机器人策略。",
+    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2405.12213"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:vla-0",
+    "benchmarkId": "libero",
+    "model": "VLA-0",
+    "paperId": "2510-13054",
+    "paper": "https://arxiv.org/abs/2510.13054",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/NVlabs/vla0",
+    "method": "研究尽量保持基础视觉语言架构的动作学习配方，减少专用模型结构修改。",
+    "limits": "较少架构修改不代表不需要机器人数据和任务微调。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2510.13054"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:gr00tn1.6",
+    "benchmarkId": "libero",
+    "model": "GR00TN1.6",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/NVIDIA/Isaac-GR00T",
+    "method": null,
+    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "unresolvedReason": "No exact formal paper verified; do not infer company affiliation from community metadata",
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:thinkact",
+    "benchmarkId": "libero",
+    "model": "ThinkAct",
+    "paperId": "2507-16815",
+    "paper": "https://arxiv.org/abs/2507.16815",
+    "paperRelation": "model_paper",
+    "project": null,
+    "method": "用强化学习支持视觉潜在规划，将高层推理与机器人动作生成联系起来。",
+    "limits": "推理质量、执行成功率和计算成本是不同指标。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2507.16815"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:openvla-oft",
+    "benchmarkId": "libero",
+    "model": "OpenVLA-OFT",
+    "paperId": "2502-19645",
+    "paper": "https://arxiv.org/abs/2502.19645",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/moojink/openvla-oft",
+    "method": "围绕动作表示、输出头与训练方式优化 OpenVLA 的推理速度和任务成功率，形成高效微调配方。",
+    "limits": "后续 RL 方法基于同一模型但重新训练，不能把所有 OpenVLA-OFT 成绩视为同一个 checkpoint。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2502.19645"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:cot-vla",
+    "benchmarkId": "libero",
+    "model": "CoT-VLA",
+    "paperId": "2503-22020",
+    "paper": "https://arxiv.org/abs/2503.22020",
+    "paperRelation": "model_paper",
+    "project": null,
+    "method": "以视觉未来作为链式推理中间步骤，连接当前观察和后续动作生成。",
+    "limits": "视觉子目标正确性和闭环控制表现需分别验证。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2503.22020"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:3dwmt-abc",
+    "benchmarkId": "libero",
+    "model": "3DWMT-ABC (Full)",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://github.com/solofang/3DWMT",
+    "method": null,
+    "limits": "论文已定位时仅代表身份核验，社区数值和训练条件仍需原文检查。",
+    "unresolvedReason": "No exact formal paper verified; do not infer company affiliation from community metadata",
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:rotvla",
+    "benchmarkId": "libero",
+    "model": "RotVLA",
+    "paperId": "2605-13403",
+    "paper": "https://arxiv.org/abs/2605.13403",
+    "paperRelation": "model_paper",
+    "project": "https://qiweili00.github.io/rotvla-page/",
+    "method": "通过旋转潜在动作表示将视频中的变化与机器人策略学习联系起来，探索动作抽象的迁移。",
+    "limits": "四套共同微调与数据过滤影响结果，需保持原文训练协议。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2605.13403"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:predvla",
+    "benchmarkId": "libero",
+    "model": "PredVLA",
+    "paperId": "2608-26673",
+    "paper": "https://arxiv.org/abs/2608.26673",
+    "paperRelation": "model_paper",
+    "project": null,
+    "method": "采用分层递归预测编码，用预测误差在线修正潜在状态，在少量可训练参数下实现语言条件操作。",
+    "limits": "0.68M 指可训练部分而非全部冻结前端；三套均值 86.9 与四套均值 75.4 必须分开。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2608.26673"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:imagewam",
+    "benchmarkId": "libero",
+    "model": "ImageWAM",
+    "paperId": "2606-19531",
+    "paper": "https://arxiv.org/abs/2606.19531",
+    "paperRelation": "model_paper",
+    "project": "https://zhangwenyao1.github.io/ImageWAM/",
+    "method": "从图像编辑主干取得当前到目标变化的 KV 特征，供流匹配动作专家使用，推理时不解码目标图像。",
+    "limits": "论文 RoboTwin 主结果含随机训练数据；不能和只用 clean 示范的官方榜单比较。LIBERO-Plus 与原始 LIBERO 分开。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2606.19531"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:seal",
+    "benchmarkId": "libero",
+    "model": "SEAL",
+    "paperId": "2510-16281",
+    "paper": "https://arxiv.org/abs/2510.16281",
+    "paperRelation": "model_paper",
+    "project": "https://yilin-wu98.github.io/steering-reasoning-vla/",
+    "method": "在运行时检查推理与动作的一致性，并据此调整已有 VLA 的执行过程。",
+    "limits": "LIBERO-10 单套成功率不能当作四套均值。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2510.16281"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:oat-l-siglip",
+    "benchmarkId": "libero",
+    "model": "OAT (L, SigLIP)",
+    "paperId": "2604-03191",
+    "paper": "https://arxiv.org/abs/2604.03191",
+    "paperRelation": "model_paper",
+    "project": "https://shibattic.github.io/compression-gap",
+    "method": "研究离散动作压缩如何限制 VLA 扩展，比较不同动作表示与模型配置的训练和控制表现。",
+    "limits": "OAT-L-SigLIP 的 LIBERO-10 峰值不是四套平均，也不是整个方法所有配置的代表。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2604.03191"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:clap-rf",
+    "benchmarkId": "libero",
+    "model": "CLAP-RF",
+    "paperId": "2601-04061",
+    "paper": "https://arxiv.org/abs/2601.04061",
+    "paperRelation": "model_paper",
+    "project": "https://lin-shan.com/CLAP/",
+    "method": "用对比潜在动作预训练对齐人类视频与动作，再通过流匹配动作头和 Knowledge Matching 适配机器人控制。",
+    "limits": "97.2 是四套共同训练的单策略成绩，不能无条件与每套专用模型比较。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2601.04061"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:simplevla-rl-openvla-oft",
+    "benchmarkId": "libero",
+    "model": "SimpleVLA-RL (OpenVLA-OFT)",
+    "paperId": "2509-09674",
+    "paper": "https://arxiv.org/abs/2509.09674",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/PRIME-RL/SimpleVLA-RL",
+    "method": "以可交互环境与结果奖励对 VLA 做强化学习，结合探索和训练设计从示范初始化继续提升成功率。",
+    "limits": "99.1 是特定四套 LIBERO 均值；在线环境交互预算与只用示范的行为克隆不同。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2509.09674"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:pi0-pld",
+    "benchmarkId": "libero",
+    "model": "π0-PLD",
+    "paperId": "2511-00091",
+    "paper": "https://arxiv.org/abs/2511.00091",
+    "paperRelation": "model_paper",
+    "project": "https://wenlixiao.com/self-improve-VLA-PLD",
+    "method": "先通过残差强化学习探索，再把有效经验蒸馏回 VLA，用新生成数据改善策略。",
+    "limits": "三套 LIBERO 的平均不含 Long，且在线交互数据预算不同。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2511.00091"
+    ],
+    "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:sv-vla",
+    "benchmarkId": "libero",
+    "model": "SV-VLA",
+    "paperId": "2604-02965",
+    "paper": "https://arxiv.org/abs/2604.02965",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/edsad122/SV-VLA",
+    "method": "让重模型生成较长动作块，再用轻量验证器闭环检查并在需要时修正，以平衡反应性与计算开销。",
+    "limits": "仅报告三套 LIBERO 的该行不能放进四套均值排名；验证器调用频率影响速度。",
+    "unresolvedReason": null,
+    "sources": [
+      "https://vlaleaderboard.com/benchmark/libero",
+      "https://arxiv.org/abs/2604.02965"
+    ],
+    "verifiedAt": "2026-12-07"
+  }
+]

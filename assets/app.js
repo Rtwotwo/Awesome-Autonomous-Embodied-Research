@@ -128,22 +128,33 @@ function renderBenchmarks() {
 
 function renderLeaderboard() {
   const benchmarkId = $('#leaderboardBenchmark').value;
-  const benchmark = state.benchmarks.find((item) => item.id === benchmarkId);
-  const entries = state.leaderboard
-    .filter((entry) => entry.benchmarkId === benchmarkId)
-    .sort((a, b) => (benchmark?.higherIsBetter === false ? a.score - b.score : b.score - a.score));
-  $('#metricHeading').textContent = benchmark?.primaryMetric || 'METRIC';
+  const all = state.leaderboard.filter(entry => entry.benchmarkId === benchmarkId);
+  const select = $('#leaderboardProtocol');
+  const groups = [...new Set(all.map(entry => entry.protocolGroup))];
+  const previous = select.value;
+  select.innerHTML = groups.map(group => `<option value="${escapeHTML(group)}">${escapeHTML(group)}</option>`).join('');
+  if (groups.includes(previous)) select.value = previous;
+  else if (benchmarkId === 'robodojo' && groups.includes('sim · Policy')) select.value = 'sim · Policy';
+  const entries = all.filter(entry => entry.protocolGroup === select.value);
+  $('#metricHeading').textContent = entries[0]?.metric || 'METRIC';
   if (!entries.length) {
-    $('#leaderboardBody').innerHTML = '<tr><td colspan="7" class="no-results">No reviewed results yet. Submit the first reproducible entry.</td></tr>';
-    return;
+    $('#leaderboardBody').innerHTML = '<tr><td colspan="7" class="no-results">No reviewed results for this protocol.</td></tr>'; return;
   }
-  $('#leaderboardBody').innerHTML = entries.map((entry, index) => `<tr>
-    <td><span class="rank ${index < 3 ? `top-${index + 1}` : ''}">${String(index + 1).padStart(2, '0')}</span></td>
-    <td><strong>${entry.method}</strong><small>${entry.date}</small></td>
-    <td>${entry.team}</td><td>${entry.split}</td><td><strong>${entry.score}</strong></td>
-    <td><span class="status ${entry.status}">${entry.status === 'published' ? 'Published' : entry.status === 'verified' ? 'Verified' : 'Pending'}</span></td>
-    <td><a href="${entry.evidence}" target="_blank" rel="noopener">View ↗</a></td>
-  </tr>`).join('');
+  const labels = {'official-snapshot':'官方快照', 'submitter-reported':'提交者报告', 'primary-table-checked':'原文表格已核对', 'community-unverified':'社区数值待核验', 'source-conflict':'来源数值冲突'};
+  $('#leaderboardBody').innerHTML = entries.map(entry => {
+    const paper = state.papers.find(p => p.id === entry.paperId);
+    const detail = entry.benchmarkId === 'robotwin'
+      ? `C2C ${entry.details.clean}% / C2R ${entry.details.randomized}%`
+      : entry.benchmarkId === 'robodojo' ? `SR ${entry.successRate}%`
+      : Object.entries(entry.details || {}).map(([k,v])=>`${k}: ${v}%`).join(' / ');
+    return `<tr>
+      <td><span class="rank">${entry.officialRank ?? '—'}</span></td>
+      <td><strong>${escapeHTML(entry.method)}</strong><small>${escapeHTML(entry.date)}</small>${paper ? `<a href="#paper/${encodeURIComponent(paper.id)}">${entry.paperRelation === 'family_report' ? '系列参考论文' : '论文分析'} ↗</a>` : '<small>精确版本论文待核验</small>'}</td>
+      <td>${escapeHTML(entry.team)}</td><td>${escapeHTML(entry.split)}<details><summary>评测条件</summary><p>${escapeHTML(entry.protocol)}</p><p>${escapeHTML(entry.notes || '')}</p></details></td>
+      <td><strong>${entry.score}</strong><small>${escapeHTML(detail)}</small></td>
+      <td>${escapeHTML(labels[entry.status] || entry.status)}</td>
+      <td><a href="${escapeHTML(entry.evidence)}" target="_blank" rel="noopener noreferrer">原始结果 ↗</a></td></tr>`;
+  }).join('');
 }
 
 function bindEvents() {
@@ -160,6 +171,7 @@ function bindEvents() {
   });
   $('#paperSearch').addEventListener('input', (event) => { state.query = event.target.value; renderPapers(); });
   $('#leaderboardBenchmark').addEventListener('change', renderLeaderboard);
+  $('#leaderboardProtocol').addEventListener('change', renderLeaderboard);
   $('#themeToggle').addEventListener('click', () => {
     const dark = document.documentElement.classList.toggle('dark');
     localStorage.setItem('theme', dark ? 'dark' : 'light');

@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-07",
+  "coverage": {
+    "robodojo-sim": 82,
+    "robodojo-real": 14,
+    "robotwin": 39,
+    "libero-community": 31,
+    "libero-primary-tables": 4
+  },
+  "knownIssues": [
+    "LIBERO community scores include mixed recipes; four selected rows checked against primary tables, remainder clearly unverified.",
+    "Awomo adapter incorrectly cites PatchWAM arXiv 2609.25961; use its official report PDF.",
+    "Family references do not establish exact checkpoint identity.",
+    "Official board inclusion does not imply independent reproduction by this repository."
+  ],
+  "sources": [
+    {
+      "leaderboard": "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "data": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "websiteJavaScript": "https://robodojo-benchmark.com/assets/index-CvH5aL0l.js",
+      "benchmarkPaper": "https://arxiv.org/abs/2607.04434"
+    },
+    "https://robotwin-platform.github.io/data/robotwin_leaderboard.json"
+  ]
+}

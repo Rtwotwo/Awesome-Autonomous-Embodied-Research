@@ -1,5 +1,20 @@
 [
   {
+    "id": "robodojo",
+    "name": "RoboDojo",
+    "category": "Manipulation and Generalization",
+    "track": "VLA / WAM / Agent",
+    "setting": "42 simulation tasks and 18 real tasks; separate domains, Agent and policy protocols",
+    "primaryMetric": "Task progress score / full success rate",
+    "homepage": "https://robodojo-benchmark.com/",
+    "paper": "https://arxiv.org/abs/2607.04434",
+    "code": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+    "scale": "42 sim + 18 real tasks",
+    "access": "Provider terms",
+    "description": "Generalization, precision, memory, long horizon and open-vocabulary instruction following",
+    "higherIsBetter": true
+  },
+  {
     "id": "libero",
     "name": "LIBERO",
     "category": "Manipulation and Generalization",

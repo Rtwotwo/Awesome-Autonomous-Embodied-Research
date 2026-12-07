@@ -4,13 +4,21 @@
   "method": null,
   "team": null,
   "split": null,
+  "protocolGroup": null,
   "protocol": null,
   "embodiment": null,
   "seeds": null,
+  "seedsNote": "Replace with reported seed configuration or an explicit unknown-source note",
   "score": null,
   "metric": null,
   "evidence": null,
+  "sourceData": null,
+  "paperId": null,
+  "paperRelation": "unresolved",
+  "officialRank": null,
   "code": null,
   "date": null,
-  "status": "pending"
+  "snapshotDate": null,
+  "status": "pending",
+  "notes": null
 }
