@@ -1,0 +1,17 @@
+{
+  "name": "embodied-research-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Source-linked embodied intelligence research catalog and daily discovery pipeline",
+  "scripts": {
+    "readme": "node scripts/render_readme.mjs",
+    "validate": "python scripts/validate.py",
+    "test": "python -m unittest discover -s tests -v",
+    "collect": "python scripts/collect.py",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

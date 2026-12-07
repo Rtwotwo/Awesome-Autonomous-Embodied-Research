@@ -1,0 +1,1396 @@
+[
+  {
+    "id": "2611-30042",
+    "title": "SWAM: State-aware World Action Model for Multi-Agent 3D Environments",
+    "url": "https://arxiv.org/abs/2611.30042",
+    "authors": [
+      "Jenna Kang",
+      "Bingxuan Li",
+      "Colin Groth",
+      "Anatolii Evdokimov",
+      "Sai Zhang",
+      "Qi Sun"
+    ],
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "abstract": "Interactive world models generate virtual environments autoregressively from player actions and visual history. However, visual history alone cannot reliably capture the evolving states of independently acting non-player characters (NPCs) in real games, particularly when they are outside the camera view. Recent multi-agent world models address this challenge through joint multi-view generation or persistent shared state, but often rely on external observations, like maps or scene geometry, or predefined state transitions. We present SWAM, a State-aware World Action Model that separates agent-state evolution from autoregressive visual generation in interactive 3D environments. A lightweight state model propagates character dynamics from actions without consuming generated frames, combining motion priors with learned scene-dependent corrections. The predicted states then guide an autoregressive diffusion transformer alongside visual history through a novel conditioning scheme. Rather than requiring an explicit scene geometry map or visibility tests, the conditioning indicates where characters may appear, allowing the diffusion model to learn their appearance and occlusion. This design enables NPCs to evolve independently of visual generation while maintaining consistent observations across visibility changes, interactions, and respawns. Evaluations in a custom Godot-based first-person shooter game demonstrate improvements in visual fidelity, NPC consistency, and long-horizon stability over existing approaches.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-30177",
+    "title": "Resource-Aware VLA-MPC Co-Location for Efficient Embodied AI",
+    "url": "https://arxiv.org/abs/2611.30177",
+    "authors": [
+      "Zeyu Guo",
+      "Hao Lou",
+      "Yuhui Hao",
+      "Han Zhao",
+      "Zihan Liu",
+      "Jingwen Leng",
+      "Yiming Gan",
+      "Yu Feng",
+      "Minyi Guo"
+    ],
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "abstract": "Recent advances in embodied artificial intelligence (EAI) have unleashed new potential in many frontiers. Current EAI systems often combine vision-language-action (VLA) inference with high frequency model predictive control (MPC). On mobile GPUs, these workloads are typically serialized, causing control deadline misses. We present Dubot, a framework that automatically schedules VLA inference and MPC on a single mobile GPU. Specifically, Dubot identifies concurrent opportunities and proposes three co-location mechanisms: spatial partitioning, block-level co-location, and intra-block fusion. By leveraging different mechanisms, Dubot enables fine-grained co-location to improve the efficiency of various VLA-MPC operator pairs. Dubot further proposes a co-location optimizer that can determine the optimal co-location schedule under workload dependency, QoS requirements, and hardware-resource constraints. Across representative VLA inference paradigms on NVIDIA Jetson Orin and Thor, Dubot achieves up to 1.4x end-to-end speedup and reduces QoS violations by up to 38%.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-30195",
+    "title": "Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models",
+    "url": "https://arxiv.org/abs/2611.30195",
+    "authors": [
+      "Tianqi Li",
+      "Xin He",
+      "Xue Geng",
+      "Le Zhang",
+      "Ming-Ming Cheng",
+      "Yun Liu"
+    ],
+    "published": "2026-11-23",
+    "updated": "2026-11-30",
+    "abstract": "World action models guide robots by predicting the effects of actions or generating commands from observations. A model may compare hundreds of candidate futures before acting, repeatedly reading weights that must fit in device memory. Post-training quantization reduces the number of bits used to store pretrained weights, but a smaller model is not necessarily a deployable one: temporary tensors can exceed graphics processing unit (GPU) memory limits, while even small prediction errors can change the selected action. This creates two coupled challenges: identifying bit assignments that preserve task performance and determining which of them meet real execution constraints, without exhausting costly task trials. We present PTQ4WAM, a framework for choosing layer-wise bit assignments and execution routes under memory, latency and task-evaluation budgets. Calibration measurements guide candidate proposals, optionally with a language model agent. We profile full-model routes on the GPU before spending task trials on feasible assignments. Fusing group rescaling and reading visual history in place can make an otherwise infeasible assignment deployable. Across 15 workloads from four model families, the median task score is 99.2% of the corresponding 32-bit floating-point (FP32) score. On fixed GPU replays, the median speedup over FP32 is 2.36 times and the median reduction in peak allocated memory is 71.5%. The code will be released soon.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-30388",
+    "title": "BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars",
+    "url": "https://arxiv.org/abs/2611.30388",
+    "authors": [
+      "Chenye Yang",
+      "Jin Jiang",
+      "Shengcai Liao"
+    ],
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "abstract": "Many end-to-end spoken dialogue models can now converse in real time and full duplex, and turning them into 3D avatars requires full-body gestures, listening feedback, and turn-taking. Existing methods couple the motion generator tightly to one dialogue model by reading its internal states or training speech and motion jointly. The motion module must then be retrained whenever the dialogue model changes, cannot be attached to cloud APIs that expose only audio, and entangles role, voice, and motion style. We propose BASE, a backend-agnostic streaming embodiment layer whose only interface to the dialogue model is its emitted speech. First, a conversation state manager driven solely by audio handles speaking, listening, idling, barge-in, and proactive turns on one timeline, while role, voice, motion style, and 3D appearance are set independently. Second, to run an offline 2 s flow-matching gesture model on live audio, we reformulate inference as sliding-window continuation with overlapped look-ahead ensembling, which removes seam jitter. Third, we show that the remaining streaming gap comes from errors accumulating in the self-generated motion history rather than missing future speech; our Drift-Aware History Perturbation (DAHP) reduces this gap in about 50 min on one GPU by injecting inference-like drift into ground-truth training histories, and transfers to a second generator. On BEAT2, streaming BASE reaches an FGD of 0.342, on par with the tightly coupled MIBURI (0.333), and viewers prefer its body motion over MIBURI's in 82% of forced-choice judgments. Without retraining, the same layer drives a cascaded pipeline, three open full-duplex models, and a cloud API in real time.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-30552",
+    "title": "An Experimental Apparatus for Embodied Conversational AI: A Simple Implementation Coupling a Commercial Voice AI with an Avatar",
+    "url": "https://arxiv.org/abs/2611.30552",
+    "authors": [
+      "Hiroshi Hamada",
+      "Lin Gu"
+    ],
+    "published": "2026-11-23",
+    "updated": "2026-11-23",
+    "abstract": "As generative AI becomes integrated into everyday life, understanding how avatars shape human-AI interaction and the perception of AI as a social partner is becoming increasingly important. This paper builds a research instrument on audio-output coupling, which connects the audio output of a generative AI to an external avatar. There are two implementations: the browser implementation captures the audio of a tab selected through screen sharing without installing additional software, and the desktop implementation captures the audio of the service embedded in the application. Both work with the voice AI as people ordinarily use it, and as a method neither depends on a particular service. The implementation reported here, Deskmate, generates speech state, mouth shape, and expression from low-level features such as voice-band mean amplitude, RMS, peak, and transients. Because it uses no microphone, speech recognition, or transcription, Deskmate acquires neither the user's voice nor the content of the conversation. Records of the conversation remain with the voice AI provider, but none are kept automatically on the side of Deskmate. Three interchangeable backends are provided for rendering the avatar: 3D (VRM), 2D (Live2D), and CSS. Deskmate allows researchers to manipulate avatar presentation as an experimental condition, without changing the commercial service's interface, voice, or response generation. Because conversation content is not held fixed, the estimand is the total effect, including the changes in the participant's speech and the AI's responses that the presentation brings about. A server edition, served from the researcher's server for online experiments, is also provided. The effectiveness of avatar presentation has not yet been evaluated; this paper reports the design and implementation.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-31117",
+    "title": "Self-Upgrading Embodied Agents",
+    "url": "https://arxiv.org/abs/2611.31117",
+    "authors": [
+      "Jiajun Fan",
+      "Neil He",
+      "Qinglong Zheng",
+      "Changyi Yang",
+      "Tong Wei",
+      "Andy Mao",
+      "Zetian Li",
+      "Chaoran Cheng",
+      "Hui Ren",
+      "Ruihan Guo",
+      "Xianrui Zhong",
+      "Xizheng Yu",
+      "Jingyuan Li",
+      "Xi Zhu",
+      "Kaiqu Liang",
+      "Chang Xu",
+      "Zun Qian",
+      "Zidi Xiong",
+      "Yuezhu Zhao",
+      "Xu Huang",
+      "Ge Liu"
+    ],
+    "published": "2026-11-23",
+    "updated": "2026-12-02",
+    "abstract": "An embodied agent built on a language model goes to work with the weights it was given and keeps them for life. To get better, it needs more training, or reflection, memory, search or prompts that cost every step and are lost when the task changes. Editing weights by reasoning, weight-space programming, could end this, but has stayed with models that only reason or relied on a far larger commercial model. We introduce the self-upgrading embodied agent, to our knowledge the first that learns from its own experience by upgrading its own weights on the job, between its tasks, with no training, no gradient, no reward model, no second model, no test-time scaling and no harness or prompt engineering. By day a 27B agent works in a household environment. At night it reads its record, finds many of its steps wasted on replies that reach the token limit before any action, traces the habit to one direction in its hidden states, and rewrites one tensor of its weights. An agent that rewrites itself must first never break itself, so it is its own examiner: it tests every change against its unchanged self on practice tasks and keeps only what holds. When an edit holds, the next day it is a better agent, at the same cost per step: over thousands of held-out episodes, 48 fresh seeds a task, its one kept edit makes it complete significantly more tasks, in fewer steps, with fewer wasted and fewer tokens. This self-improvement is multi-round, stable and continual: through the nights that follow, the upgrade holds, without collapse. Of four sizes of its family, only the 27B agent does this. From here on, an embodied agent need not keep training and inference apart: as it works, it gathers its own experience and upgrades itself, with no separate pre-training or post-training and no human intervention. We believe this opens lifelong continual learning for robots: stable, continual, recursive self-improvement.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-31850",
+    "title": "Two-Stage Post-Training for Flow-Based Embodied Foundation Models",
+    "url": "https://arxiv.org/abs/2611.31850",
+    "authors": [
+      "Jiaming Zhang",
+      "Yao Lyu",
+      "Haoning Wang",
+      "Yongjun Chen",
+      "Liping Zhang",
+      "Shengbo Eben Li"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abstract": "Large-scale pretraining provides embodied models with general capabilities, but reliable task execution still requires post training. In multitask settings, supervised fine-tuning (SFT) faces distribution mismatch between training and deployment, whereas reinforcement learning (RL) is limited by sparse rewards and uneven learning progress across tasks. Multi-teacher on policy distillation (MOPD) consolidates expert capabilities through dense supervision on the model's own trajectories, but achieving performance beyond the teachers remains challenging. We propose a two-stage post training framework for flow-based embodied models, constructing distillation objectives from the velocity regression formulation of conditional flow matching. Stage 1 efficiently consolidates expert capabilities through MOPD. Stage 2 combines RL with teacher distillation that weights velocity errors according to the sampling noise, where distillation is restricted to failed trajectories to supplement sparse rewards with dense guidance without directly constraining successful behaviors. Experiments across multiple models and benchmarks show that the framework outperforms joint SFT and exceeds the corresponding teachers' aggregate success rates. Sample efficiency comparisons show higher success rates than direct RL with fewer environment interactions.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-32119",
+    "title": "CoverMem: Coverage-Constrained Visual Memory for Budgeted Embodied Question Answering",
+    "url": "https://arxiv.org/abs/2611.32119",
+    "authors": [
+      "Ruijie Ma",
+      "Haoyue Liu",
+      "Mingda Zhang",
+      "Dongxu Yue",
+      "Xiaoying Tang"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abstract": "Episodic-memory embodied question answering enables agents to answer questions based on previously recorded visual observations of the surrounding scenes. However, growing observation histories, varying observation quality across viewpoints, and limited computational resources make it challenging to construct and maintain compact visual memories while retrieving sufficient evidence for question answering. To address these challenges, we introduce CoverMem, which incorporates three key components: (1) a coverage-constrained memory construction method that selects a compact set of informative full frames satisfying object-quality and representative-scene coverage requirements; (2) a coverage-preserving incremental maintenance strategy that locally reselects only the affected frames to satisfy updated coverage requirements as observations arrive; and (3) a budgeted complementary frame selection method that balances question relevance, additional support for question requirements, and redundancy with selected frames within a fixed budget. Experimental results on three benchmarks covering diverse environments and question types demonstrate that CoverMem improves question-answering performance under limited visual budgets.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-32304",
+    "title": "Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\\% Poisoning",
+    "url": "https://arxiv.org/abs/2611.32304",
+    "authors": [
+      "Simin Huang",
+      "Jiawei Chen",
+      "Shaolong Zhu",
+      "Qiwei Liang",
+      "Zhaoxia Yin"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abstract": "Vision-Language-Action (VLA) models advance robotic manipulation, but their reliance on demonstrations exposes them to backdoor threats. Among these threats, trajectory-level targeted backdoors are particularly challenging and may pose greater safety risks than behavior-disrupting attacks: rather than merely causing task failures or local action deviations, they must sustain closed-loop redirection to complete an attacker-specified multi-step task. To reliably induce such behaviors, existing methods typically rely on high poisoning rates to obtain sufficient target-trajectory supervision. However, high poisoning rates may compromise clean-task performance, whereas low rates leave target-trajectory supervision scarce and backdoor learning vulnerable to interference from dominant clean-task updates. To resolve this trade-off at low poisoning rates, we propose a two-stage co-optimization framework guided by vision, language, and action. Stage I freezes the policy and uses differentiable rendering and multimodal supervision to optimize a 3D trigger's texture, translation, and scale, strengthening trigger-target associations from limited poisoned demonstrations. Building on the optimized trigger, Stage II applies source-selective dual-LoRA adaptation to decouple clean and backdoor updates and mitigate their interference, followed by learned column-wise calibration and analytic fusion into a unified policy. Experiments on OpenVLA, OpenVLA-OFT, $π_0$, and $π_{0.5}$ across four LIBERO suites show consistent gains over all evaluated attack baselines. With only 1% poisoned data, our method achieves 86.4% target success and 95.2% clean-task success on OpenVLA-OFT in LIBERO-Spatial. Real-robot trials also demonstrate trajectory-level hijacking.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-32705",
+    "title": "Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs",
+    "url": "https://arxiv.org/abs/2611.32705",
+    "authors": [
+      "Dan Zlotnikov",
+      "Nadav Alali",
+      "Ohad Ben-Shahar"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abstract": "Vision-Language-Action models (VLAs) enable simultaneous processing of egocentric video and textual target descriptions to produce action commands for embodied tracking platforms. However, these platforms rarely move exactly as commanded, in part due to unexpected environmental disturbances such as wind, unleveled terrain, and road bumps. Here we study how such models handle uncommanded egomotion. First, we explore performance across diverse disturbances by benchmarking three tracking VLAs on three datasets. We find that models differ in which environmental disturbances hurt them most, but all are sensitive to sudden target loss. Tracing egomotion from pixels to emitted actions, we identify two gaps. In representation, motion is reliably recovered through explicit relations between frames, but aggressive compression of past frames weakens small-motion readouts. In action, large rotations do reach the decision state, yet the decoded direction carries only a few percent of a mirrored rotation's effect on the turn. Targeting both gaps, we fine-tune one model, Uni-NaVid, on data amounting to just 1.7% of its original training set in a ladder of analysis-motivated variants. These gain 5-22 points after target-loss without degrading clean success; after a smooth loss, the best one improves success by 72% (relative), recovering 76% of its gap to clean. We also show that targeted fine-tuning improves recovery partly via a text-mediated action dependency, without new architecture, large-scale data collection or training from scratch.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-32799",
+    "title": "Embodied Intelligence for Spectrum Map Construction in Low-Altitude Wireless Networks",
+    "url": "https://arxiv.org/abs/2611.32799",
+    "authors": [
+      "Hongtao Liang",
+      "Yiyao Wan",
+      "Jiahuan Ji",
+      "Lingda Meng",
+      "Fuhui Zhou",
+      "Qihui Wu"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abstract": "Accurate spectrum map construction by unmanned aerial vehicles (UAVs) is crucial for intelligent resource management in low-altitude wireless networks (LAWNs). Although various construction approaches have been investigated, their performance often degrades under extremely sparse sampling because purely data-driven models may not capture the underlying propagation physics. To address these challenges, an embodied intelligence framework is proposed, which synergistically integrates closed-loop perception-cognition-execution (PCE) coupling and embodied exploration to achieve precise and efficient spectrum construction. Based on this framework, a corresponding embodied cognition and decision network (ECDNet) with three tightly coupled modules is designed. Specifically, by leveraging distance-aware convolutions, the semantic bridge, and adaptive feature alignment mechanisms, ECDNet establishes the bidirectional information flow between construction and decision-making. Simulation results show that ECDNet achieves a root mean square error (RMSE) of 2.787 dBm at 4.00% sampling under the non-revisiting spiral protocol. Furthermore, a practical UAV-based spectrum construction platform is developed and field-deployed to provide prototype-level evidence that the sensing, cognition, and action modules execute as a closed loop on size, weight, and power constrained UAV edge devices.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-32900",
+    "title": "Motion Conditioned World Modeling for Embodied Visual Tracking",
+    "url": "https://arxiv.org/abs/2611.32900",
+    "authors": [
+      "Jiahao Zhang",
+      "Xuan Yao",
+      "Junyu Gao",
+      "Changsheng Xu"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abstract": "World models support embodied decision-making by predicting future environment states. In embodied visual tracking, uncertain target motion and robot-induced viewpoint changes jointly affect visual observations, making future-state prediction challenging. We propose Motion-Conditioned World Modeling, which incorporates predicted target-motion distributions and robot ego-motion into latent state transitions. A Geometry--Progress module jointly models geometric paths and single-step travel distances through shared motion modes and path-conditioned progress distributions. This formulation captures uncertainty in route selection and motion progress while preserving their dependence. Action-induced coordinate transformations express predicted paths in the next robot frame, providing geometrically grounded conditions for future visual-state prediction. Future visual feature reconstruction supervises the motion predictor through the conditioned transition branch, linking explicit motion representations to subsequent observations. The model is jointly optimized with motion likelihood, feature reconstruction, and expert-action supervision, enabling the tracking policy to combine visual context with predictive motion cues.Experiments on three embodied tracking benchmarks demonstrate improved tracking performance and cross-environment generalization with a lightweight $0.5$B backbone.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-33013",
+    "title": "RFW-W: Scaling Physical Asset Universes for Generative Embodied Simulation",
+    "url": "https://arxiv.org/abs/2611.33013",
+    "authors": [
+      "Jiawei Weng",
+      "Rui Zhang",
+      "Saining Zhang",
+      "Changjian Pan",
+      "Yuanbo Lyu",
+      "Jiarui Guo",
+      "Yongzhi Li",
+      "Guolin Liu",
+      "Jialu Liu",
+      "Jiankun Wang",
+      "Yi Yang",
+      "Peishuo Li",
+      "Zhiheng Li",
+      "Jiaying Wan",
+      "Junhao Chen",
+      "Weiqing Xiao",
+      "Jingrun Du",
+      "Wenyi Li",
+      "Weiyi Lin",
+      "Zenan Meng",
+      "Hu Wei",
+      "Lin Qu",
+      "Zongzheng Zhang",
+      "Hao Zhao",
+      "Chaojian Li"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-29",
+    "abstract": "Scaling embodied simulation requires diverse objects with executable physical representations. We present RFW-W, a physical asset universe connecting rigid, articulated, and deformable asset sources to task-conditioned scene composition. Its reported inventories comprise 1,010,386 asset records: 524,611 rigid assets in 1,212 categories (RFW-R), 402,410 articulated assets in 531 categories (RFW-A), and 83,365 jointly verified deformables in 485 categories (RFW-S). These taxonomies contribute 2,228 dataset--category entries. RFW-R couples category-guided generation with collision geometry, composed physical properties, and interaction annotations; RFW-A uses reusable agent-authored procedural generators with explicit part and joint structure; RFW-S uses structure-aware simulation representations, calibration, and independent testing. A common interface preserves physical requirements specific to each asset type for retrieval and scene assembly. Quantitative evaluations demonstrate that RFW-R provides broader asset coverage and stronger scene-fulfillment capabilities than existing datasets. Across five RoboTwin tasks, using 100 demonstrations per task for each asset source, policies trained on RFW-R achieve macro success rates of 71.2% in clean settings and 41.8% under randomization, exceeding the strongest baseline by 15.8 and 10.6 percentage points, respectively. RFW-W provides a scalable and unified asset foundation for generating physically grounded, task-conditioned embodied worlds.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-33145",
+    "title": "Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild",
+    "url": "https://arxiv.org/abs/2611.33145",
+    "authors": [
+      "Zehan Zheng",
+      "Yanyuan Chen",
+      "Deming Li",
+      "Yutao Tang",
+      "Jianwen Xie",
+      "Alan Yuille",
+      "Jieneng Chen",
+      "Cheng Peng"
+    ],
+    "published": "2026-11-24",
+    "updated": "2026-11-24",
+    "abstract": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated. Existing benchmarks primarily assess spatial reasoning in static images or synthetic indoor environments, where semantic shortcuts often suffice, making it difficult to faithfully evaluate spatial reasoning capabilities in the wild. In light of this, we present Lost on Campus, a benchmark for evaluating ESR in large-scale real-world outdoor 3D environments reconstructed by 3D Gaussian Splatting. Our benchmark introduces a unified reasoning-action evaluation framework that seamlessly integrates diagnostic QA for isolated reasoning with closed-loop interactive navigation for active reasoning under multimodal instructions. To enable fine-grained diagnosis, we evaluate six capability aspects of ESR: action grounding, spatial foresight, metric awareness, goal-directed planning, ego-allocentric localization, and spatio-temporal consistency. Extensive experiments reveal that: (i) Compared to indoor settings, real-world outdoor environments impose substantially higher demands on spatial reasoning, where existing models exhibit poor performance; (ii) VLMs still struggle with fine-grained visual alignment, with failures in spatial foresight and ego-allocentric localization emerging as primary bottlenecks; (iii) Improving multimodal interaction capabilities and long-term spatial reasoning is crucial for advancing embodied intelligence. These findings highlight that faithful evaluation of ESR demands benchmarks tightly coupling perception, reasoning and action within realistic and continuous environments.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-33765",
+    "title": "EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data",
+    "url": "https://arxiv.org/abs/2611.33765",
+    "authors": [
+      "Jiangneng Li",
+      "Jie Wang",
+      "Ziqi Yin",
+      "Zheng Wang",
+      "Gao Cong"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Embodied AI has seen growing real-world deployment, particularly in autonomous vehicles and robots. These vehicles and robots continuously capture large collections of multi-modal data, such as video, LiDAR point clouds, and GPS trajectories. Historical collections of these data support model improvement and safety assessment through scene retrieval, object trajectory extraction, and corresponding analysis. Processing such analytical queries is challenging because answering them may require combining information from different modalities and observations captured by different moving vehicles or robots, while extracting that information with deep models at every scene incurs prohibitive cost. We present EMMA, an operator-oriented query-processing framework for embodied AI data. EMMA compiles analytical queries into composable operators and executes them on demand. To support accurate query evaluation, EMMA performs modality-aware staged predicate evaluation and selectively combines overlapping observations. To reduce query cost, EMMA uses a temporal co-location index to identify joint-analysis candidates, adaptive scene skipping to reduce model calls, and a shared world store to reuse extracted information across operators and queries. EMMA trains execution policies offline and deploys them as plug-ins. Based on lightweight observations, these policies determine whether the current scene is analyzed independently or jointly and how many subsequent scenes can be safely skipped, balancing analytical accuracy and execution cost. Experiments show that EMMA substantially reduces query execution cost while preserving query accuracy.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-33810",
+    "title": "FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips",
+    "url": "https://arxiv.org/abs/2611.33810",
+    "authors": [
+      "Zexi Zhao",
+      "Zizhen Liu",
+      "Jing Justin Ye",
+      "Huawei Li"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Vision-language-action (VLA) models generate robot actions from visual observations and language instructions in real-world environments, making malicious model tampering a potential threat to physical safety. We study whether object-triggered backdoors can be implanted through a small, fixed set of parameter bit flips without retraining. The central challenge is to make persistent weight modifications disrupt trigger-present behavior while preserving performance on non-trigger inputs. We propose FlipVLA, a two-stage selector-amplifier method that exploits existing visual features within an FC-GELU-FC structure. The selector constructs a trigger-dependent response in a selected channel, using GELU to attenuate background activity. The amplifier modifies a connected downstream weight to convert this response into an action-relevant perturbation. Channel screening and discrete bit search construct both components under a limited modification budget. Experiments on OpenVLA-OFT and GR00T N1.7 across four LIBERO suites achieve attack success rates of 90.22% to 100%, with task success decreasing by at most 1.5 percentage points on clean scenes.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-33934",
+    "title": "Towards 360$^\\circ$ Embodied UAV Tracking Without Turning",
+    "url": "https://arxiv.org/abs/2611.33934",
+    "authors": [
+      "Bingyu Li",
+      "Wu Du",
+      "Zhiyuan Zhao",
+      "Junyu Gao",
+      "Xuelong Li"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Conventional embodied UAV tracking couples target observability with heading control because targets may leave the field of view of forward-facing cameras. We investigate a complementary paradigm that uses full-spherical perception to follow designated targets without active heading adjustment. To support this setting, we introduce 360UAV-ETrack, a simulation benchmark comprising 2,652 sequences, over 1.73 million synchronized observations, eight tracking tasks, and 150 held-out closed-loop scenarios. We propose 360UAV-TVLA, a panoramic vision--language--action (VLA) framework integrating persistent visual referring (PVR), compressed temporal memory (CTM), and geometry-aligned trajectory supervision (GTS) for instance identification, motion reasoning, and three-dimensional control. Experiments across two VLA backbones show consistent gains over standard fine-tuning, with normalized average tracking frames increasing from 22.56\\% to 35.28\\% for $π_0$ and from 25.68\\% to 33.64\\% for $π_{0.5}$. Our benchmark further reveals a substantial gap between offline imitation accuracy and closed-loop tracking reliability, establishing a challenging testbed for future research https://libingyu01.github.io/360UAV-ETrack_360UAV-TVLA/",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-33964",
+    "title": "Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction",
+    "url": "https://arxiv.org/abs/2611.33964",
+    "authors": [
+      "Yiheng Han",
+      "Ziang Chen",
+      "Zhuyong Fu",
+      "Yiqing Yin",
+      "Nan Ma"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Long sequence reconstruction must correct accumulated drift while preserving locally consistent geometry. In robotics and autonomous driving, embodied acquisition provides recurring platform- environment geometry and repeated observations of scene structure and platform motion. We present Embodied-VGGT, which exploits these cues to establish reliable local relationships and selectively preserve them during global refinement. Memory-Augmented Grounded Chunks (MAGC) builds on Scal3R's global context memory and uses relative scale references derived from predicted ground geometry to regularize test-time memory updates, encouraging cross-chunk consistency while limiting changes to reliable local geometry. Superpoint Alignment (SA) and Cross-Loop Optimization (CL) jointly address the robust establishment and preservation of geometric relationships. SA balances ground and non-ground evidence across spatial regions to estimate inter-chunk translation. CL uses geometric and motion consistency across interleaved windows to select coherent chunk groups, each receiving a shared Sim(3) correction that preserves its internal relative transformations during global optimization. Experiments on five public driving benchmarks demonstrate consistent and substantial improvements in long sequence reconstruction. On KITTI Odometry, Embodied-VGGT achieves a mean absolute trajectory error of 7.30 m and a Chamfer distance of 2.67 m, reducing these errors by 46.8% and 23.3% compared with the state-of-the-art baseline under same evaluation protocol. To facilitate reproducibility, we released our code: https://github.com/Ang-Sheep/Embodied-VGGT.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-34199",
+    "title": "Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers",
+    "url": "https://arxiv.org/abs/2611.34199",
+    "authors": [
+      "Gen Li",
+      "Fan Luo",
+      "Mengjun Lin",
+      "Shu Han",
+      "Bohan Li",
+      "Hao Zhao"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Predicting the outcomes of robotic manipulation requires modeling both visual appearance and evolving 3D geometry. This poses two challenges: video compression can obscure fine-grained robot motion, while jointly predicting RGB and geometry demands sufficient generative capacity. We introduce Loop4D, a framework that addresses these challenges through motion-preserving 4D representations and recurrent generative refinement. Our 4D VAE encodes RGB and pointmap sequences into compact spatiotemporal latents while preserving motion details and geometric structure. Our RGB VAE combines geometry-guided supervision with predictive reconstruction to reduce compression-induced motion artifacts. Our geometry VAE uses lightweight adapters to adapt pretrained RGB representations while preserving their priors. Building on these representations, our Dual-Stream Looped Diffusion Transformer maintains separate appearance and geometry streams with shared Transformer weights and cross-modal connections. By reusing Transformer blocks across loops, we increase effective depth without replicating backbone parameters, enabling models with fewer parameters to improve joint RGB-geometry prediction through additional computation. Experiments demonstrate high-quality 4D generation and validate Loop4D in simulated robotic manipulation tasks.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-34347",
+    "title": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
+    "url": "https://arxiv.org/abs/2611.34347",
+    "authors": [
+      "Yuchen Zhou",
+      "Hongsheng Wu",
+      "Jiayu Tang",
+      "Yunxuan Mao",
+      "Hanjing Ye",
+      "Shenghao Zhang",
+      "Jing Tang",
+      "Chun-Kai Fan",
+      "Yufei Huang",
+      "Yonggen Ling",
+      "He Zhang"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Embodied agents operating around people must not only recognize social cues, but also decide when the available evidence is sufficient, whether to intervene, and how to respond without violating social norms. Existing benchmarks typically evaluate these abilities in isolation or with access to completed videos, obscuring where an online social decision fails. We introduce AIRIS, a causal streaming benchmark that formulates social embodied intelligence as a time-anchored chain of Attention, Intention, Reaction, and Interaction (A-I-R-I). AIRIS contains 8,000 expert-curated questions grounded in 357 egocentric clips across 11 context categories and 36 capability dimensions. At each query, models receive only the observation prefix available at that time; decision-aware metrics reward calibrated waiting and complete reactions while penalizing premature commitment. Evaluating 45 proprietary and open-source general-purpose, embodied, streaming-video, and omni-modal models reveals fragmented and temporally miscalibrated competence. General-purpose VLMs excel at passive cue grounding and intent recognition, whereas embodied specialists lead on isolated reaction sub-decisions; yet across all families, models frequently guess intents before sufficient evidence emerges and fail to jointly align intervention timing, action domain, and concrete execution within the same episode. AIRIS thus provides a diagnostic foundation for bridging the gap between passive social perception and reliable embodied interaction.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-34614",
+    "title": "Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models",
+    "url": "https://arxiv.org/abs/2611.34614",
+    "authors": [
+      "Zikai Zhang",
+      "Hubert P. H. Shum",
+      "Toby P. Breckon"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-30",
+    "abstract": "Vision-Language-Action (VLA) models introduce language reasoning into end-to-end autonomous driving. They output a language decision together with a trajectory, which makes the planner more interpretable. However, in existing methods the language decision is either an independent output or an index that selects among similar candidate trajectories, and its annotations are not verified against the trajectory. As a result, the language decision and the trajectory are often inconsistent in closed-loop driving. To address this, we propose Commit2Drive, a framework that imposes the language decision as a consistency constraint on trajectory planning. The decision is a commitment, a maneuver class with a continuous parameter that one deterministic rule reads from any trajectory, and it is grounded in facts reported by the perception of the model itself. A Maneuver Bank maps the commitment to a code with a kinematic meaning, and consistency losses train the planner to execute every admissible decision of a scene, so that the trajectory follows the decision. An automatic data pipeline supplies the supervision. Decisions are labeled from the future motion of the expert, counterfactual executions train the decision and the trajectory together, and rule-based functions with a Vision-Language Model (VLM) generate, review and refine the language annotations. The code is a lookup that involves no hidden state of the language model, so Commit2Drive is extensible to rule-based decisions, which the same planner executes without retraining. Commit2Drive uses a 0.5B language model and runs closed-loop inference online on a single consumer graphics card. On Bench2Drive, Commit2Drive reaches a Driving Score (DS) of 78.50 and a Success Rate (SR) of 55.91% with a lightweight model, which is competitive with the state of the art, and greatly reduces the language-action inconsistency. Code will be released soon.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-34698",
+    "title": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2611.34698",
+    "authors": [
+      "Yuhao Luo",
+      "Zihao Sheng",
+      "Zilin Huang",
+      "Zhengyang Wan",
+      "Boyue Wang",
+      "Ruolin Yang",
+      "Shuai Wang",
+      "Sikai Chen"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Pretrained vision-language-action (VLA) models rarely satisfy all behavioral requirements of a new platform, and teams without a large deployed fleet lack the data to address the resulting failures. We propose a failure-driven data flywheel for post-training such models. It constructs target scenarios absent from the available data by inserting task-relevant entities into reconstructed real-world scenes, and evaluates the model against each behavioral requirement of the target task. Failure rates form a failure map across task conditions and difficulty levels, which is re-evaluated after each round and assigns larger data generation quotas to conditions where the model still fails. We instantiate the framework in autonomous driving for occluded-pedestrian emergence and yielding at stop-sign-controlled intersections, and evaluate it on two VLA models and one non-VLA planner in simulation and on a real vehicle. For occluded-pedestrian emergence, five rounds of post-training improve the critical-phase collision-free rate on the sealed test set from 0.261 to 0.579 for AutoVLA and from 0.390 to 0.765 for ReCogDrive, while the unnecessary braking rate in paired control scenarios never exceeds 0.013. On a full-scale vehicle without real-world training, post-trained ReCogDrive achieves 4 of 5 safe passages, versus 1 of 5 for the base model. Fine-grained evaluation reveals a pattern obscured by the collision-free rate alone: both VLA models learn anticipatory deceleration before reaching the occluding vehicle, while braking after pedestrian emergence remains limited. For stop-sign yielding, the stop-before-line rate rises from 0.100 to 0.897 for AutoVLA and from 0.000 to 0.667 for ReCogDrive. With sequential training from the pedestrian-capability models, it reaches 0.599 and 0.358, respectively, while the pedestrian collision-free rate decreases by at most 0.032.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-35081",
+    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "url": "https://arxiv.org/abs/2611.35081",
+    "authors": [
+      "Mingxiao Li",
+      "Zhijian Shu",
+      "Wei Yin",
+      "Jiawei Xu",
+      "Mingkai Jia",
+      "Alan Liang",
+      "Zhizhou Zhong",
+      "Shiyao Li",
+      "Dongyue Lu",
+      "Liang Yue",
+      "Zeyuan Xu",
+      "Kaicheng Zhang",
+      "Xiao-Xiao Long",
+      "Lingdong Kong",
+      "Qian Zhang"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO. On NAVSIM v2, it achieves 91.8 EPDMS on navtest after GRPO and a combined 48.3 EPDMS on navhard. EponaX sustains onboard planning at 10 Hz over approximately 240 km across four urban routes, averaging 3-5 safety-related driver interventions per 100 km.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-35119",
+    "title": "Metric 4D Modeling for Embodied Perception",
+    "url": "https://arxiv.org/abs/2611.35119",
+    "authors": [
+      "Di Liu",
+      "Xuweiyi Chen",
+      "Cheng Zhang",
+      "Adam Harley",
+      "Zhao Dong",
+      "Tanner Schmidt",
+      "David Caruso",
+      "Pierre Moulon",
+      "Shugao Ma",
+      "Zezhou Cheng",
+      "Richard Newcombe",
+      "Jakob Julian Engel"
+    ],
+    "published": "2026-11-25",
+    "updated": "2026-11-25",
+    "abstract": "Metric 3D geometry and motion are essential for embodied reasoning. Yet existing feedforward 4D models underuse synchronized views and calibrated cameras available to embodied systems. We introduce SCALE4D, a unified feedforward model that predicts metric 3D geometry and trajectories from single- or multiview videos, with optional camera conditioning. A shared point-query representation integrates spatiotemporal attention and cross-view fusion, while metric camera positional encoding incorporates calibrated geometry without compromising physical scale. Geometry-preserving scale augmentation encourages the model to use camera baselines for metric prediction. Beyond supervised learning, SCALE4D's flexible camera conditioning enables asymmetric self-training, where stronger camera-conditioned predictions supervise RGB-only inference on unlabeled videos. Across egocentric and robotic benchmarks, SCALE4D achieves strong metric tracking and depth without ground-truth scale alignment. We further demonstrate zero-shot generalization to larger numbers of views, with performance continuing to improve beyond the maximum of three views seen during training.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-35392",
+    "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2611.35392",
+    "authors": [
+      "Jiaming He",
+      "Shizhe Zhang",
+      "Jingsong Liang",
+      "Yi Yu",
+      "Chen Lv",
+      "Wanhua Li",
+      "Xudong Jiang"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "abstract": "A public benchmark for offline policy evaluation also exposes the same robot demonstrations to unauthorized training. Existing unlearnable examples can undermine training, but preserving the appearance of demonstrations does not ensure that frozen policies make comparable predictions on them. We introduce Mute to protect robot demonstrations for vision-language-action models while preserving their value as an offline benchmark. The method builds on an asymmetry between training and evaluation: a perturbation can be a shortcut for a learner even when it barely changes a frozen policy's predictions. Mute encodes continuous action windows as weights over shared noise patterns, selecting patterns that strongly activate pretrained visual encoders while eliciting weak responses from frozen reference policies. It places these patterns on the least sensitive image tiles and verifies both action-error changes and prediction drift before release. Across three LIBERO suites, SmolVLA trained on protected demonstrations achieves at most 7% task success, compared with 74--85% of clean training, while the reference's action error changes by at most 2%. Protection also extends to Meta-World, RoboTwin and SO-100, and transfers to OpenVLA. On a real bimanual robot, $π_0$ trained on protected demonstrations fails every trial for which clean training achieves high success.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-36464",
+    "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+    "url": "https://arxiv.org/abs/2611.36464",
+    "authors": [
+      "Yiyan Ji",
+      "Ziteng Feng",
+      "Jiayi Tian",
+      "Qianqian Xie",
+      "wang jingbo",
+      "Jiaming Wang",
+      "Hang Zhang",
+      "Fei Wang",
+      "Yuting Xu",
+      "Tianlin Zhang",
+      "Xu Hu",
+      "Xiuxian Li",
+      "Wei Zhang",
+      "Mingyang Yin",
+      "Jia Lu",
+      "Junran Peng",
+      "Zhaoxiang Zhang",
+      "Mu Xu",
+      "Jiaheng Liu"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-26",
+    "abstract": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-36517",
+    "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "url": "https://arxiv.org/abs/2611.36517",
+    "authors": [
+      "Jiahao Lu",
+      "Shicheng Fang",
+      "Jiajun Chen",
+      "Chuanyuan Tan",
+      "Chunbiao Feng",
+      "JingJing Gong",
+      "Yining Zheng",
+      "Yuxin Wang",
+      "Xipeng Qiu"
+    ],
+    "published": "2026-11-26",
+    "updated": "2026-11-30",
+    "abstract": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness. Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions. ZETA successfully completes 20 hours of main-story gameplay in Grand Theft Auto V (GTA V) and demonstrates promising cross-game generalization to Grand Theft Auto VI (GTA VI) in live-streamed gameplay. We release our dual-system agent framework and inference infrastructure, with the model weights to follow upon the official model release. As a bonus, we release gameplay trajectories collected by ZETA in GTA VI to facilitate future research on world models.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-36961",
+    "title": "Stitching Well-being: Negotiating Embodied Engagement with an Embroidery Toolkit among Female STEM Students",
+    "url": "https://arxiv.org/abs/2611.36961",
+    "authors": [
+      "Xinglin Sun",
+      "Yifan Yan",
+      "Yifan B. Feng",
+      "Shengsi Li",
+      "Caroline Claisse",
+      "Qi Wang"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "abstract": "Embodied interaction and soma-oriented design foreground bodily experience as a source of knowledge and reflection, yet tend to treat engagement as something a design elicits, leaving open how people themselves develop and sustain it. We present an exploratory design study of an Embodied Embroidery Toolkit with 11 female STEM students across two five-day use phases, combining interviews, journals, artifact making, and physiological measures. Participants developed diverse and personally meaningful ways of engaging: negotiating the structure the toolkit offered, using repetitive stitching to steady attention and open space for reflection, materializing bodily experience through somatic anchors, and adapting materials and optional e-textiles to their bodies, identities, and everyday routines. We contribute an account of embodied engagement as situated negotiation, in which people continually configure relationships among attention, bodily experience, materials, and context, and articulate design sensibilities for scaffolding rather than prescribing engagement, supporting diverse attentional possibilities, and enabling appropriation.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-37268",
+    "title": "VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction",
+    "url": "https://arxiv.org/abs/2611.37268",
+    "authors": [
+      "Qiuchen Wang",
+      "Shunyu Liu",
+      "Junjie Zhang",
+      "Yilun Kong",
+      "Zheng Zhang",
+      "Dacheng Tao"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-12-01",
+    "abstract": "Reasoning over long-horizon embodied experience requires models to understand how visual evidence relates to motion, location, and time. However, existing methods reconstruct scenes or build explicit scene graphs offline, providing limited flexibility for organizing task-relevant evidence across instances within the model's context. We introduce VimRobo for online, in-context reconstruction of task-relevant scene relations. Our pilot study examines how memory representations and retrieval perspectives influence evidence localization and end-to-end accuracy. Building on these findings, we propose visual and motion memory from embodied experience and design multi-perspective memory retrieval to distinguish semantically similar observations using spatial or temporal task anchors. We further introduce in-context scene relation reconstruction, using task-specific skills to organize and visually verify retrieved evidence within this memory, shaping the agent's context for reasoning about scene relations. For training and evaluation, we develop a Q&A synthesis pipeline and construct RoboMemBench to assess cross-instance reasoning. Experiments on various embodied memory benchmarks demonstrate gains over baselines in descriptive, spatial, and temporal reasoning. Our project is available at https://atomrecur.github.io/VimRobo.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-37675",
+    "title": "Energy-Efficient Mobile Embodied Agent Network (MEAN) over Wireless Communications",
+    "url": "https://arxiv.org/abs/2611.37675",
+    "authors": [
+      "Zhicheng Liu",
+      "Chen Zhu",
+      "Zhouxiang Zhao",
+      "Jiaxiang Wang",
+      "Zhaohui Yang",
+      "Mohammad Shikh-Bahaei",
+      "Zhaoyang Zhang"
+    ],
+    "published": "2026-11-27",
+    "updated": "2026-11-27",
+    "abstract": "In this paper, we investigate energy-efficient joint trajectory, semantic compression, and transmit power optimization for a mobile embodied agent network (MEAN) over wireless communications. In the considered system, each robot senses an assigned target and relocates toward higher channel gain to transmit its compressed update to a multi-antenna base station (BS). During relocation, shared knowledge-graph compression overlaps with travel and shortens transmission duration at the expense of computation energy and, under lossy pruning, reconstruction fidelity. To ensure target-level fairness, we maximize the minimum time-averaged quality-freshness utility under sensing, service quality, and per-robot battery constraints. For a symmetric binary Markov source under exogenous latest-valid-packet estimation with calibrated symmetric conditionally independent errors, this objective is equivalent to minimizing worst-target Bayesian risk. For a fixed plan, we propose an alternating algorithm with a seven-regime compression optimality law at stationary anchors, closed-form quality-preserving pruning, and monotonic objective convergence of retained iterates. Numerical results show that under equal battery budgets, the proposed algorithm improves energy efficiency with 28.2% higher utility and 17.2% lower swarm energy than outer-boundary waypoints at nominal load, and outperforms co-located operation by 9.2% under heavy payloads and fade-margin planning by 24.6% under shadowing.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-38438",
+    "title": "FireGround: Benchmarking Embodied Decision-Making in Dynamic Residential Fires",
+    "url": "https://arxiv.org/abs/2611.38438",
+    "authors": [
+      "Weiqin Zu",
+      "Yujie Lu",
+      "Miao Li",
+      "Yifan Chen",
+      "Huiying Li",
+      "Yizhe Huang",
+      "Kaiyang Cai",
+      "Hualong Yan",
+      "Ruihuan Zhang",
+      "Dengji Zhao",
+      "Zhenliang Zhang",
+      "Xue Feng"
+    ],
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "abstract": "Dynamic embodied environments such as residential fire scenarios challenge agents to interpret evolving visual observations and act promptly as hazards evolve. We introduce FireGround, an Unreal Engine~5 benchmark coupling local visual perception, fire suppression, and civilian evacuation in 3D residential environments. Smoke and illumination changes affect observations, suppression alters fire progression, and civilian health deteriorates with exposure, requiring agents to balance information gathering with timely intervention. Its five tasks vary observation scope, rescue objectives, and robot teams, with metrics tailored to these challenges. We also introduce FireAgents, a standardized agent architecture supporting symbolic and visual observations under single-robot and centralized or decentralized multi-robot control. Evaluations of proprietary and open-source foundation models reveal lower performance under visual observations in several settings and difficulties translating broader exploration into better outcomes. Benefits from perception assistance and additional robots depend on task objectives and control structure. Together, FireGround and FireAgents support systematic evaluation of perception, reasoning, and action in dynamic embodied environments.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-38531",
+    "title": "Rethinking Task Success for Embodied LLM Agents",
+    "url": "https://arxiv.org/abs/2611.38531",
+    "authors": [
+      "Zhimei Chen",
+      "Mu Chen"
+    ],
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "abstract": "Trained language agents complete about 90% of the household tasks in ALFWorld, a benchmark of embodied text games. Top-leading solutions attribute these gains to better trajectory data and credit assignment, and read the success rate as evidence that the agent acts on what it observes. However, we find that ALFWorld can be solved with almost no observation: a script that visits receptacles in an order fixed by training-set frequencies and checks one fact per stop, whether the target is present, solves all unseen games. More importantly, even this fact need not be observed, since the list of admissible actions that trained agents receive at every step contains it. Success rate thus cannot distinguish an agent that perceives from one that follows a routine. We introduce Lookout, an evaluation protocol that measures what an agent reads by editing the observation and the action list separately and by perturbing episodes in ways a routine cannot absorb. Specifically, applied to six open models, it shows that the strongest still solves 75% of unseen games with every observation emptied, almost never retries an action that the environment reports as failed, and loses 27 points of success when told a false location.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-38584",
+    "title": "EchoACE: Action-Centric Embodied Echocardiography Foundation Model",
+    "url": "https://arxiv.org/abs/2611.38584",
+    "authors": [
+      "Teng Wang",
+      "Haojun Jiang",
+      "Jiaqi Yu",
+      "Chenxi Li",
+      "Diwen Wang",
+      "Yang Yue",
+      "Yihang Tang",
+      "Gao Huang"
+    ],
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "abstract": "Embodied echocardiography, which aims to automate or assist with cardiac ultrasound scanning, requires multiple complementary capabilities: deciding probe movements, predicting their visual outcomes, inferring past probe motion, and evaluating scanning progress. All these capabilities share a common foundation in understanding the physical displacements, i.e., probe actions, between ultrasound views. However, existing foundation models are predominantly appearance-centric, organizing their latent spaces by visual similarity. In echocardiography, observations from the same probe pose can differ substantially due to cardiac motion, respiration, and imaging settings, while those from distant poses can appear similar. As a result, their latent spaces fail to preserve the physical proximity of ultrasound views. In this paper, we present EchoACE, a foundation model that moves beyond appearance-centric pretraining toward action-centric representation learning. The central idea is to reshape ultrasound representation geometry through a Physical Distance Ranking objective that encourages latent distances to preserve the ordering of physical displacements. Pretrained on over one million echocardiography samples, EchoACE provides a shared representation that consistently outperforms the strongest baseline across four embodied echocardiography tasks, reducing errors by up to 46.2\\% and raising the correlation between latent and physical distances from 0.43 to 0.93. Remarkably, its action-centric pretraining stage reduces compute by 285$\\times$ compared with the strongest baseline. Code will be released upon acceptance.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-39219",
+    "title": "RealityTrace: An Extended Reality Interface for Human-AI Embodied Problem Solving",
+    "url": "https://arxiv.org/abs/2611.39219",
+    "authors": [
+      "Yunhao Luo",
+      "Arthur Caetano",
+      "Irene Li",
+      "Tobias Höllerer",
+      "Misha Sra"
+    ],
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "abstract": "While XR-based task guidance has been widely explored through in-situ visualizations and step-by-step instructions, these systems assume predefined procedures and documented solutions. Many real-world physical problems lack this structure, requiring users to form hypotheses, test approaches, and backtrack through multiple possible solution paths. We present RealityTrace, an XR interface designed to support process documenting and tracing during open-ended, embodied problem solving. RealityTrace helps users externalize observations, track hypotheses, and record intermediate actions directly within the physical workspace. This supports tasks such as hardware debugging, device repair, and multi-path puzzles, where neither the user nor the system has prior knowledge of the solution. By capturing the embodied problem-solving process as it unfolds, RealityTrace enables users to revisit previously attempted procedures, organize alternative approaches, and share documented solution paths and outcomes for collaborative problem solving.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-39285",
+    "title": "Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation",
+    "url": "https://arxiv.org/abs/2611.39285",
+    "authors": [
+      "Jiaming Zhao",
+      "Ting Huang",
+      "Qingxiang Liu",
+      "Zeyu Zhang",
+      "Hao Tang"
+    ],
+    "published": "2026-11-29",
+    "updated": "2026-11-29",
+    "abstract": "Embodied understanding and navigation require persistent spatial memory to identify observed objects and guide actions across changing viewpoints. Learned streaming reconstruction can maintain such memory, but its geometry must be accurate enough for downstream use, and persistent reconstruction errors and irrelevant geometry can disrupt policy decisions. We present Nav3R, which converts streaming scene reconstruction into controlled memory for embodied understanding and navigation. A separate geometric-hint branch conditions causal streaming reconstruction on depth, validity, and confidence; offline hints come from sparse-view priors, while online deployment uses sensor depth directly. Geometrically consistent updates are admitted to a bounded memory that protects goal evidence, a fine-tuned point backbone proposes verified goal clusters, and a gate inserts a cluster into the frozen MTU3D policy only when it is persistent and more confident than the policy's own candidates. On held-out HM3D and 27 external sequences, the six-channel reconstruction front end reduces all six aggregate errors. For Embodied Understanding, pre-registered confirmations on new episodes raise the category-level overlap between designated and observed goal surfaces by 2.66 points on fixed trajectories and by 3.69 points during active exploration. On all 1,000 HM3D ObjectNav-v2 validation episodes, Nav3R raises success at the standard 0.10 m criterion from 65.4% to 69.0% (+3.60 points, 95% CI [+1.71,+5.77]) and SPL by 1.47 points. Current-scene controls remove both gains. Direct accumulation of noise-free simulator depth, a privileged geometric reference, matches Nav3R in navigation (69.4%) but designates more goal surface, so Nav3R attains about half of the reference understanding gain. These results support current-scene geometry as useful memory for embodied understanding and navigation under a frozen policy.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-40424",
+    "title": "PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments",
+    "url": "https://arxiv.org/abs/2611.40424",
+    "authors": [
+      "Kang Feng",
+      "Yi Wang",
+      "Jian Wang",
+      "Lin Shen",
+      "Dong Liu",
+      "Weijie Wang",
+      "Mingcai Yuan",
+      "Chang Xu",
+      "Shaobo Wang",
+      "Huijun Zhang",
+      "Shaolei Yang",
+      "Xiaoye Qu",
+      "Zhijun Tu",
+      "Anna Wang",
+      "Shengqiang Liu",
+      " Rachel"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abstract": "As embodied agents take on customer-facing roles in retail, food service, and reception, evaluating how reliably they interact in shared physical environments becomes a practical requirement for real-world applications. The evidence needed to interpret a request is distributed across people, speech, objects, and actions, and changes as the interaction unfolds. The agent's own actions shape how people respond, while local rules and social boundaries constrain how it can achieve a goal. Evaluating these systems therefore requires evidence about both how an interaction unfolds and what it accomplishes. We introduce PhysiOmniDuplex-Bench, a benchmark built around interaction challenges observed in current applications or anticipated in future service scenarios, organized into four task categories: omnimodal perception, proactive service, full-duplex interaction, and task-oriented interaction. The final evaluation dataset comprises 1,507 interaction sessions, drawn from robot sessions collected with full participant consent, de-identified robot deployment recordings, recordings derived from a public dataset, actor-enacted recordings based on actual user requests, and model-generated audiovisual material. We compare five real-time multimodal services using controlled audiovisual replay and task-specific protocols, scoring their observable responses. A responsive closed-loop protocol is also specified for settings in which people and task state change after the system acts. Scoring additionally assesses whether an agent can adapt the requested means and still achieve a permissible goal under contextual constraints. The evaluation reveals complementary strengths in perception, turn timing, and task follow-through, but across the evaluated capabilities, no tested configuration performed consistently well throughout complex service interactions.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-40699",
+    "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+    "url": "https://arxiv.org/abs/2611.40699",
+    "authors": [
+      "Guanzhou Lan",
+      "Xukun Qin",
+      "Pingrui Zhang",
+      "Yuqi Yang",
+      "Zhigang Wang",
+      "Bin Zhao"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abstract": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets. (3) Policy and Insights: We train EZCAM-Policy, a flow-matching Diffusion Transformer with an aesthetic-pretrained encoder and score conditioning that predicts 32-step 6-DoF action chunks for closed-loop control with dynamic onboard top-K shutter selection. Its design reflects two insights: (i) intermediate transitions have locally non-monotonic aesthetics, making long-horizon chunk prediction essential; and (ii) aesthetic pretraining and score features supply compositional priors absent in navigation backbones. EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-40705",
+    "title": "VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model",
+    "url": "https://arxiv.org/abs/2611.40705",
+    "authors": [
+      "Ziyang Liu",
+      "Jamie Tang",
+      "Yongyao Jiang",
+      "Tian Lan",
+      "Hongbin Xu",
+      "Yanzhao Yu",
+      "Sheng Chen",
+      "Peiyu He",
+      "Xue Xu",
+      "Yuanfei Luo",
+      "Xueqian Wang",
+      "Yangang Zhang",
+      "Hang Li"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abstract": "Built upon remarkable advances in large language models (LLM) and vision-language models (VLM), vision-language-action (VLA) models have emerged as a central research paradigm, inheriting extensive visual-language knowledge to enhance robotic generalization. However, their reliance on pure 2D data inherently constrains spatial reasoning for the 3D physical world, leading to insufficient spatial understanding that hinders dexterous fine-grained manipulation in complex environments. Existing solutions (using raw 3D data, auxiliary geometric models, or text-based 3D reasoning data) remain constrained by data scarcity, architectural and feature misalignment, or limited transfer to real-world interaction. In this work, we present VLA$^3$, a minimally invasive VLA model that achieves native spatial supersensing. Departing from intricate architectural engineering with dedicated designs, we unlock the inherent geometric potential of a standard mixture-of-transformer VLA backbone via lightweight extensions: an understanding expert for unified multimodal perception and geometric reasoning, and an action expert for continuous robot manipulation. The model is jointly optimized under a unified single-stage multi-task paradigm with three complementary objectives: multimodal semantic understanding, metric-space dense geometric reconstruction, and continuous robotic action generation. Comprehensive experiments across three core dimensions validate the effectiveness of VLA$^3$: it obtains competitive dense reconstruction results compared to specialized geometric models, and delivers notable improvements in real-robot manipulation success rates over VLA baselines, while retaining strong general multimodal reasoning capabilities.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2611-40897",
+    "title": "GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2611.40897",
+    "authors": [
+      "Pinhan Fu",
+      "Xianda Guo",
+      "Qian Zhou",
+      "Ruijie Luo",
+      "Jian Liang",
+      "Yanlun Peng",
+      "Mang Ye"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abstract": "Vision-language-action (VLA) models have emerged as a promising paradigm for autonomous driving, bringing the world knowledge and reasoning of large vision-language models to safety-critical trajectory planning, yet their reliability when cameras blur, darken, or compress remains poorly understood. It is unclear which design choices yield both accuracy and robustness, as methods differ in inputs, training recipes, and evaluation code, while clean benchmark scores reveal little about performance under corruption. We introduce GWMDriveVLA, a unified codebase and benchmark for driving VLAs that natively runs ten VLA families and a world-action reference on NAVSIM, nuScenes, and Bench2Drive, reproduces their reported results, and evaluates all methods with a common image-corruption layer and protocol. Our analysis reveals that ground-truth selection of the best sampled trajectory inflates PDMS by 0.90-1.34 points, exceeding many method gaps; clean accuracy does not predict robustness; and RL improves clean scores but has method-dependent effects on robustness. These findings motivate DriveBase+, a strong, robust baseline that adapts an 8B VLM with corruption augmentation before standard GRPO. On NAVSIM navtest, DriveBase+ ranks first among all compared methods on clean inputs (91.27 PDMS) and under every primary corruption (90.78 mean PDMS), while halving the degradation of its 2B predecessor. Code is available at https://github.com/GWM-Drive-Research/GWMDriveVLA.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-00574",
+    "title": "Selective Wireless Edge for Embodied Intelligence",
+    "url": "https://arxiv.org/abs/2612.00574",
+    "authors": [
+      "Tuo Wu",
+      "Kangda Zhi",
+      "Jie Tang",
+      "Maged Elkashlan",
+      "Mérouane Debbah",
+      "Matthew C. Valenti"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "abstract": "Wireless edge assistance can support embodied applications if information arrives while physical actions can still be corrected. This paper studies task-risk-aware resource allocation for locally autonomous robots sharing bidirectional wireless links and a reserved edge processor. We use conditional bounds on task-failure probabilities under local execution, successful assistance, and fallback after service failure to formulate a joint task-failure constraint. We then minimize reserved radio energy subject to this constraint. Under a batch delivery protocol, we derive exact fixed-set feasibility and duration-allocation results. Delay-dependent risk induces an effective delivery deadline, while energy bounds limit the gains from allocation and changes to the release protocol. An extension includes computation, sensing and processing, and active circuit costs, for which using all available transmission time need not be optimal. A simulated localization-assisted stopping task demonstrates the value of timely information, but simple selection and properly optimized equal active slots remain close to the exact benchmark. Controlled transport-load and synthetic affine-risk studies identify when resource competition changes this conclusion. The experiments use a fixed controller and finite risk calibration; they do not validate a learned embodied policy or a visual perception pipeline. These results delineate the benefits and current evidence limits of selective assistance.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-01411",
+    "title": "DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation",
+    "url": "https://arxiv.org/abs/2612.01411",
+    "authors": [
+      "Junbin Xie",
+      "Kaixi Zhou",
+      "Zhuo Li",
+      "Mingyue Zhou",
+      "Ruibing Hou",
+      "Hong Chang",
+      "Shiguang Shan"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "abstract": "Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning. In dexterous manipulation, accurate prediction requires capturing fine-grained finger coordination, since subtle changes in hand kinematics can alter hand-object contacts and subsequent object motion. Collecting diverse demonstrations with dexterous robotic hands at scale remains costly. Egocentric human videos offer abundant examples of finger coordination and hand-object interactions, while robot demonstrations ground predictions in the kinematics and visual appearance of the target robot. To this end, we propose DexUnity, a framework that combines these complementary data sources for action-conditioned video prediction. Within DexUnity, UniDexLab systematically evaluates action representations and conditioning strategies, and UniDexWorld uses a shared geometric representation of human and robotic hand actions to predict future egocentric video frames conditioned on hand actions and camera trajectories. UniDexWorld consistently outperforms video prediction baselines across human and robot datasets. Experiments with Human-to-Dex demonstrate cross-embodiment transfer by synthesizing videos of dexterous robotic manipulation conditioned on hand actions extracted from human demonstrations. Code and model weights will be soon released.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-01440",
+    "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+    "url": "https://arxiv.org/abs/2612.01440",
+    "authors": [
+      "Yinan Zhu",
+      "Jianjie Fang",
+      "Lizhi Sun",
+      "Ziyou Wang",
+      "Jiacheng Xu",
+      "Haoyang Wang",
+      "Chen Gao",
+      "Xinlei Chen"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-03",
+    "abstract": "Event sensing encodes local brightness changes with fine temporal structure, complementing the appearance and semantic context of RGB images. Yet exploiting this complementary signal for robot manipulation without requiring an event camera at deployment remains challenging. We introduce DreamPulse, a slow--fast event-residual world action model that learns multi-rate dynamics from RGB keyframes and event supervision while retaining RGB-only visual input at inference. A 1.77M-parameter event encoder--decoder compresses polarity-separated temporal windows into intermediate dynamics targets, replacing dense intermediate RGB prediction while preserving the action sampling rate. In the Event Residual Dynamics module, a shared causal diffusion transformer jointly models event residuals, actions, and a terminal RGB state. During training, EventBridge aligns a summary of each chunk's predicted residuals with the difference between its final and initial RGB features. At deployment, PulseRollout jointly denoises event and action latents without rendering future images. Compared with DreamZero on H20 GPUs, DreamPulse reduces the time per early training update by 81% and latency per 24-action chunk by 64%. On LIBERO-Plus, DreamPulse achieves 84.6% success under lighting changes and 79.6% overall. Under normal lighting, DreamPulse completes the physical pick-and-place task in all 20 trials.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-03080",
+    "title": "SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2612.03080",
+    "authors": [
+      "Zikun Guo",
+      "Chongchong Song",
+      "Minglan Chen",
+      "Jinyou Zhai",
+      "Rongjin Zou"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "Driving vision-language-action (VLA) models increasingly adopt Mixture-of-Experts (MoE) routing to balance representation capacity and computational cost across diverse driving maneuvers. However, real-world driving safety depends on rare sudden hazards near physical braking deadlines, where routine cruising logs dominate router training. Empirical diagnosis on the sudden-hazard benchmark shows that semantic MoE routers misroute 77.6% to 85.3% of sudden hazards to non-emergency experts across compute tiers. Even spatially attentive semantic routers misroute 50.2% to 60.1% of hazards. On Tier M, misrouted hazards suffer more than double the collision rate of correctly routed hazards (26.00% vs. 11.79%). This paper introduces a dual-channel deterministic routing head for real-time driving VLAs across multiple compute budgets. The method decouples a multi-query spatial-attention criticality gate from semantic skill routing and deterministically overrides the skill router to activate an isolated safety expert. Post-hoc validation temperature scaling further calibrates criticality probabilities in float64 precision across shallow and deep backbone exits. We evaluate the method over nine real-time settings (Tiers S through L) across Qwen-Drive, AutoVLA, and Impromptu-VLA. It ranks first in Col@2%FB on seven real-time settings and ranks first in hazard-versus-control AUC on 9 of 12 total tier settings. It lowers collision rates by up to 8.82 percentage points on Impromptu-VLA Tier L and 7.55 percentage points on AutoVLA Tier M. Out of 72 pairwise comparisons on Col@2%FB, 48 achieve Holm-corrected significance (p < 0.05). The routing head adds 1.44 to 1.51 ms latency on routine frames and 0.66 ms on emergency overrides. It also preserves normal-driving trajectory accuracy and generalizes under physical occlusion and fog.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-03092",
+    "title": "When Vision Falters: Vision-Language-Action Control for Indoor UAVs",
+    "url": "https://arxiv.org/abs/2612.03092",
+    "authors": [
+      "Zhouyi Zheng",
+      "Yaoyang Xu",
+      "Hongde Shen",
+      "Xin Ge",
+      "Bi Yuanjie",
+      "Yong-Sheng Huang"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "In indoor applications such as inspection and search, unmanned aerial vehicles (UAVs) need to execute precise flight maneuvers following language instructions. However, visual degradation can weaken spatial and motion cues in observations, affecting the instruction-following accuracy and trajectory quality of vision-language-action (VLA) models. To mitigate this issue, we draw on cross-frame relationships in visual sequences and introduce the prediction of future correspondence distributions as an auxiliary task for action learning. Our method represents similarities between local features across frames as correspondence distributions, preserving relative similarity information among multiple candidate matches within each neighborhood. The auxiliary prediction objective is jointly optimized with the action prediction objective. We evaluate the method on IndoorUAV-VLA under different types and severity levels of visual degradation. The experimental results show the method's potential for improving indoor UAV control under degraded visual conditions.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-03548",
+    "title": "From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making",
+    "url": "https://arxiv.org/abs/2612.03548",
+    "authors": [
+      "Peng-zhe Mao",
+      "Yu-Wei Zhan",
+      "Qihe Pan",
+      "Xiao-Qian Liu",
+      "Zhen-Duo Chen",
+      "Xin Luo",
+      "Wenzheng Chen",
+      "Xin-Shun Xu"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "Long-horizon embodied tasks require effective action selection and reliable task-completion assessment. Existing methods based on multimodal large language models (MLLMs) make decisions from instructions and interaction histories, but typically lack explicit modeling of task-progress dynamics, limiting reliable completion assessment and termination. Environment-centric world models predict environmental changes, yet environmental dynamics are not equivalent to task progress, and such predictions alone are insufficient to determine task completion. To this end, we propose World Dynamics to Task Progress (W2P), a task-state-driven framework for reliable embodied decision-making. We formulate task progress as an instruction-conditioned latent dynamical process driven by observations and executed actions. A Task-State World Model maintains an evolving task state and predicts subsequent states conditioned on actions, providing temporal evidence for completion assessment and action selection. To combine this evidence with current scene semantics, we introduce a Dual-Evidence Decision Fusion module that injects task-state evidence into MLLM representations and fuses the two sources using differentiated strategies for termination decisions and candidate action selection. We further introduce Trajectory-Guided Curriculum Learning, which first learns from successful and never-complete trajectories, then emphasizes missed stopping opportunities, and finally jointly optimizes action selection and decision fusion. Experiments demonstrate state-of-the-art performance on CVDN, R2R, REVERIE, and ScanQA, as well as generalization gains on EmbodiedBench and VSI-Bench.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-03702",
+    "title": "KnowinBrain-1.5: Building an Embodied Vision-Language Model through Supervision and Capability Integration",
+    "url": "https://arxiv.org/abs/2612.03702",
+    "authors": [
+      "Tan Su",
+      "HaoXiang Yang",
+      "Binghui Xie",
+      "Yangkai Wei",
+      "Ruxin Wang",
+      "Bingjie Wang",
+      "Xinyi Li",
+      "Jinghao Li",
+      "Peiran Dong",
+      "Tianyi Zhang",
+      "Zexi Li",
+      "Ruize Gao",
+      "Weilin Ruan",
+      "Yingjie Xu",
+      "Han Yang",
+      "Shiyuan Deng",
+      "Haojian Huang",
+      "Jianghan Wang",
+      "Hongli Shen",
+      "Kaiwen Zhou",
+      "James Cheng",
+      "Yinchuan Li"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-04",
+    "abstract": "Embodied vision-language tasks require scene question answering, visual reasoning, and spatial grounding. We present KnowinBrain-1.5, built on Qwen3-VL-8B-Instruct, along with its training and evaluation recipe. We first train a shared foundation on approximately 1.05 million examples of multisource embodied supervision and then train a reasoning expert on 10,000 multiple-choice examples spanning eight capability groups. We initialize the student from this expert and use the original backbone and a scene question-answering expert to supervise mixed embodied prompts and scene prompts, respectively. Distillation matches hidden representations on student-generated responses, with equal base weights for the two domains. KnowinBrain-1.5 ranks first by average score in both views of the official Embodied-Arena Question Answering leaderboard, with 60.89 in the capability view and 66.42 in the benchmark view. Our studies of data composition, parameter merging, and teacher distillation show that increasing replay does not always improve scores, merging methods change performance across tasks, and continued distillation can improve individual tasks while lowering the overall average. These results reveal trade-offs between specialization and capability retention across tasks. We provide the training recipe and task-level evaluations and plan to release the model weights.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-03768",
+    "title": "Action-aware visual steering for world-action models",
+    "url": "https://arxiv.org/abs/2612.03768",
+    "authors": [
+      "Guofeng Mei",
+      "Zanxi Ruan",
+      "Qinfeng Xiao",
+      "Jaime Corsetti",
+      "Chenhan Jiang",
+      "Marco Cristani",
+      "Yiming Wang",
+      "Fabio Poiesi"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "World-action models (WAMs) couple future visual prediction with robot control, but often encode the current observation with a frozen, instruction-independent visual encoder. Action instruction conditioning interprets the resulting tokens but does not adapt the encoder's intermediate representations to the action. We introduce RARE, an action-aware visual steering method that adapts these features through bounded rotations driven by instruction and region context, preserving the WAM's token count and prediction schedule. An attention module allocates feature updates and predicts relevance, supervised by two demonstration-derived targets. The observed-change target measures differences between frozen encodings of a demonstration clip. The action-sensitivity target measures the current policy's action-loss sensitivity to each visual token. Deployment needs only current images and the instruction, with no future frames or backward pass. Across all 50 RoboTwin 2.0 tasks, RARE outperforms matched unsteered fine-tuning baselines at every future-token budget, gaining 4.3 points at 24 tokens to match the 60-token baseline.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-03855",
+    "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
+    "url": "https://arxiv.org/abs/2612.03855",
+    "authors": [
+      "Kwanjoon Park",
+      "Kwanyoung Kim"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "Flow-based Vision-Language-Action (VLA) policies generate actions with flow matching, yet their vanilla sampling remains sensitive to variations in instructions, robot states, and observations, often yielding suboptimal actions. Image generators faced the same limitation, which inference-time guidance has addressed, and recent guidance for VLA policies brings this remedy at the cost of additional policy evaluations. In image generation, attention-space guidance avoids this cost by regulating attention as modern Hopfield retrieval, either sparsifying text cross-attention or rebalancing the symmetric and skew-symmetric components of self-attention. However, each method regulates a single attention type, and whether such guidance benefits robot policies remains elusive. Interestingly, we find that VLA policies depart from the image-generation picture: text retrieval benefits from sharpening rather than sparsification, and the asymmetry of self-attention shifts around grasp and release events. Based on these findings, we propose DuAG, a training-free dual-path attention guidance grounded in modern Hopfield retrieval, which sharpens text retrieval in cross-attention and adapts asymmetric interactions in self-attention within a single policy evaluation. In extensive simulations on LIBERO-Plus and SimplerEnv, DuAG consistently improves the success of GR00T N1.7 across language, robot-state, and visual perturbations, and also improves MolmoAct2 on LIBERO-Plus and MolmoSpaces. DuAG further extends to text-to-image generation on SDXL, suggesting that the guidance generalizes across domains.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-04359",
+    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "url": "https://arxiv.org/abs/2612.04359",
+    "authors": [
+      "Siyoon Jin",
+      "Dahyun Chung",
+      "Deokhwa Kim",
+      "Kwonyoung Kim",
+      "Seungryong Kim",
+      "Somi Jeong"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduce an auxiliary depth branch predicting depth from shared features. We incorporate goal-relative supervision to encourage movement toward the destination, and develop a geometry-guided residual consistency loss to promote coherent visual predictions across viewpoints. We construct a CARLA traversal dataset with aligned RGB, depth, and camera poses, and evaluate video-action coherence by comparing predicted trajectories with motion recovered from generated videos. Experiments on synthetic and unseen real-world benchmarks demonstrate superior performance across most metrics. Our code will be publicly released.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-04672",
+    "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2612.04672",
+    "authors": [
+      "Cigdem Kokenoz",
+      "Alkim Domeke",
+      "Christopher Salas",
+      "Long Cheng",
+      "Mert D. Pesé",
+      "Bing Li"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "Driving vision-language-action (VLA) models commit to a trajectory from whatever sensors they are given, with no native signal that the stream is not enough. We ask whether that signal is already in the model: can its own sampling disagreement (dispersion, measured before acting) tell it when its sensors are insufficient, when to look or to wait, and which sensor to acquire? On a 10B driving VLA restricted to its forward camera, split-half dispersion predicts the committed plan's error across 768 held-out scenes (rho = +0.33) and, more usefully, where restoring the cameras pays: the camera gain grows from +0.58 to +1.49 m across dispersion quartiles. A calibrated threshold transfers to unseen clips, turning cameras on for 30% of frames while capturing 43% of the benefit; the same statistic drives deferral, closing 43% of the oracle risk-coverage gap; and a camera dose-response localizes the need to seeing further rather than wider: one added tele camera closes 86% of the late-horizon gap, two side cameras 34%. The loop replicates with LiDAR on a truncated-diffusion planner (NAVSIM), where dispersion beats the planner's own mode-based uncertainty, and two audits confirm the signal is information, not an order-statistics artifact. One statistic, read before acting, prices when to look, when to wait, and which sensor to turn on.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-04711",
+    "title": "Designing Victim Personas for Anti-Social Behaviour Practitioner Training: A Multi-Factorial LLM Embodiment Framework",
+    "url": "https://arxiv.org/abs/2612.04711",
+    "authors": [
+      "1-Rachel Hill",
+      "2-Tom Owen",
+      "3-Julian Hough",
+      "4-Muneeb Ahmad"
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "abstract": "Artificial Intelligence (AI) is increasingly adopted within UK public sector governance, yet technological innovation within Anti-Social Behaviour (ASB) intervention and practitioner training remains limited. This work presents the Complex Persona Embodiment Framework (CPEF), a multi-factorial framework built using existing research on LLM embodied tone, ASB forms, and psychological theory, designed to create complex LLM persona embodiment for practitioner training. The work further presents a pilot study that tested Claude's Haiku 4.5 model was able to understand and embody CPEF, but iterative prompt and system engineering was required to improve conversational pacing, immersion, and contextual appropriateness, demonstrated through interaction excerpts. CPEF opens the possibility for complex persona embodiment in ASB victim simulation training settings.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-04935",
+    "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+    "url": "https://arxiv.org/abs/2612.04935",
+    "authors": [
+      "Yunwei Jiang",
+      "Fanrui Zhang",
+      "Kang He",
+      "Zizhen Li",
+      "Jianwen Sun",
+      "Yukang Feng",
+      "Yufei Zheng",
+      "Hongyi Xin",
+      "Kaipeng Zhang"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "abstract": "Embodied foundation-model teams are mostly evaluated in worlds that pause while agents think, isolating paused task capability while hiding the physical cost of deliberation and communication. For real-time tasks, teams must act in small time frames while agents still share private observations about the environment, creating a speed-expressiveness tension seldom covered by existing benchmarks. Our work aims to fill this gap. Here we introduce PingParty, a benchmark that tests the behavior for collaborative tasks when the world keeps running while multiple agents decide, where the action of an agent is based on an expired world state due to its own decision latency. In both a 120 Hz 2-4 player puzzle Platformer game and a 1 Hz role-specialized World of Warcraft with 10- and 25-player Raids, we observe moderate clearance and kill rates under a fixed decision-action delay, where the world pauses while agents think and applies actions a fixed interval later. These rates drop significantly, however, when actions are applied in real time, as slow decisions miss physical windows and act on expired world states. Across seven open-weight models, 12,555 Platformer episodes, and 665 Raid encounters, LLM (generative chat) and Jev-LLM (candidate scoring, no reasoning) modes on shared weights trade capability for speed. LLM modes outperform Jev-LLM modes when the world waits for each decision, while Jev-LLM modes, albeit less capable when paused and limited to preset messages, respond faster and overtake LLM chat in loosely coupled real-time 10-player Raids, yet all modes collapse in tightly coupled real-time Platformer and 25-player Raids. Our benchmarks demonstrate that decision latency in a continuously running world is a major obstacle towards real-time collaborations between agents and also serve as a test bench for multi-agent collaboration.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-05108",
+    "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2612.05108",
+    "authors": [
+      "Zhengxin Li",
+      "Chongzhen Tian",
+      "Hui Yuan",
+      "Longyue Qian",
+      "Tao Zhou",
+      "Jinglin Zhang"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "abstract": "Visual pruning in vision-language-action (VLA) models faces a trade-off: pruning patches before the visual encoder (VE) reduces encoding cost but causes information loss, whereas pruning tokens before the large language model (LLM) better preserves task performance but leaves VE computation unchanged. To balance these trade-offs, we propose JPT-Pruner, a training-free framework that jointly prunes patches before the VE and tokens before the LLM using independent retention budgets, without modifying the VLA architecture. Specifically, we use the LLM attention maps from the previous observation to predict the patch and token importance maps of the current observation through inter-observation visual matching. The predicted importance maps guide both patch and token pruning without extra full-token inference passes. On four LIBERO suites with $π_{0.5}$, JPT-Pruner (token-only) saves 51.73% of average per-episode FLOPs with a success rate (SR) drop of only 0.02 percentage points; JPT-Pruner (patch-only) achieves the lowest VE cost; and JPT-Pruner (joint) nearly halves the unpruned model's VE cost with an SR drop of 0.40 percentage points. Latency measurements confirm full-pipeline speedups. Further evaluations on OpenVLA-OFT and a real robotic platform support the applicability of our method across models and in real-world settings. Code will be publicly released.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-05210",
+    "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+    "url": "https://arxiv.org/abs/2612.05210",
+    "authors": [
+      "Yuye Li",
+      "Liulei Li",
+      "Ruoyu Qi",
+      "Guanghui Ren",
+      "Wei-Shi Zheng",
+      "Wenguan Wang"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "abstract": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original model, i.e., the teacher, verify it. However, it treats the draft and the teacher as alternatives, ignoring that an accepted draft can still be improved and that a rejected one still carries useful information. To tackle this, we present SpecWAM, a draft-and-correct framework in which the draft and the frozen teacher produce every executed chunk together. A cache-aware draft student reads the teacher's cache and drafts the whole chunk in one pass. An in-batch check-and-redraw then noises the draft to a low and a high level and takes one teacher step on each in a single batched call: the low-noise copy corrects an accepted draft, and the high-noise copy redraws a rejected one. Only 3.3M LoRA parameters are trained, and training takes less than one GPU-hour, over 180$\\times$ less than reported for one-step students. With the same draft, SpecWAM outperforms speculative decoding by 18.84\\% on RoboTwin 2.0, while using one teacher call instead of 2.70. Built upon two cached-video WAMs, it performs on par with its ten-step teachers on RoboTwin 2.0 and LIBERO, and zero-shot on LIBERO-Plus. With a bit-invariant execution engine, it further runs up to 23.7$\\times$ faster than the official teacher.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-05871",
+    "title": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning",
+    "url": "https://arxiv.org/abs/2612.05871",
+    "authors": [
+      "Fan Yang",
+      "Yipu Wang",
+      "Han Wang",
+      "Shurong Zheng",
+      "Zhaowen Li",
+      "Yidong Ma",
+      "Jiang Shao",
+      "Hao Wu",
+      "Chaoyang Zhao",
+      "Ming Tang",
+      "Feng-Long Xie",
+      "Xu Tang",
+      "Feilong Chen",
+      "Xiaolong Zheng",
+      "Jinqiao Wang"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "abstract": "Embodied spatial reasoning requires vision-language models to interleave language with visual grounding primitives such as points, boxes, and trajectories. Autoregressive decoding produces these primitives one coordinate at a time, so each coordinate is committed before the rest of its primitive has been modeled and decoding steps grow with primitive length. Recent methods let these coordinates attend to each other by editing the attention mask. Hybrid backbones such as Qwen3.5, however, interleave gated linear-attention layers with full attention at a 3:1 ratio, and the linear-attention layers carry a recurrent state rather than an attention matrix, so mask editing leaves three quarters of the layers causal. We present GenesisPi, 4B, 9B, and 27B embodied spatial reasoning models built on Qwen3.5. Its Primitive Bidirectional Attention (PBA) edits the mask in full-attention layers and, in Gated DeltaNet layers, rewrites the query of each coordinate position so that it exactly reads the state at the end of its primitive, with no additional parameters or extra recurrent pass. All coordinates of a primitive are then predicted in one parallel step. To unify tasks with different output formats, Spatial Multi-Teacher On-Policy Distillation (Spatial MOPD) first transfers localization knowledge from a grounding teacher through a forward-KL warm-up, then distills task-specialized teachers into one student on its own rollouts. For the 4B model, PBA reduces generation time from 320 ms with autoregressive coordinate decoding to 110 ms (2.9 times) while improving ScanRefer and RefSpatial-Bench by 4.4 and 7.0 points, and extending bidirectionality to linear-attention layers adds 1.3 and 3.5 points over mask editing alone. GenesisPi-27B averages 79.0 across ten spatial understanding and reasoning benchmarks, 6.1 points above GPT 6 Astra.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-06007",
+    "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2612.06007",
+    "authors": [
+      "Lin Sha",
+      "Qinghai Miao",
+      "Min Huang",
+      "Wei Ji",
+      "Chaoyang Zhao",
+      "Haiyun Guo",
+      "Jinqiao Wang"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "abstract": "High-resolution images and multi-view, multi-frame observations impose substantial inference costs on vision-language-action models for autonomous driving. Reducing these costs through visual token compression requires preserving planning-relevant information about traffic participants and drivable space, which involves two coupled decisions: how to select representative tokens and how to assign and aggregate source patches around them. To address this challenge, we introduce DriveZip, a geometry- and semantics-guided compression framework that operates within the vision transformer to reduce computation in subsequent visual blocks and the language model. For representative selection, DriveZip combines predicted actor and road support with visual diversity to prioritize driving-relevant regions while maintaining visual coverage. To construct informative representations around the selected tokens, it complements image-plane proximity with predicted relative depth for patch grouping and learns aggregation weights under the trajectory planning objective. At 10% post-compression token retention, DriveZip achieves the lowest average collision rates among the evaluated compression methods on both nuScenes planners. On NAVSIM, it achieves a Predictive Driver Model Score of 87.55, exceeding the strongest compression baseline by 3.28 points and retaining 95.2% of the uncompressed planner's score. On the evaluated NeuroNCAP rollouts, DriveZip obtains mean and macro scores of 2.22 and 2.07, compared with 2.14 and 2.02 for the uncompressed planner. Alongside these planning results, DriveZip delivers end-to-end speedups of $1.32$--$1.64\\times$ across four inference configurations, including $1.40\\times$ under SGLang compared with $1.18\\times$ for the fastest compression baseline.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-06133",
+    "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+    "url": "https://arxiv.org/abs/2612.06133",
+    "authors": [
+      "Jiahang Bai",
+      "Leyang Wang",
+      "Zixuan Huang",
+      "Wenxuan Guo",
+      "Xutao Sun",
+      "Kaixi Ying",
+      "Xiaowen Qin",
+      "Ze Chen",
+      "Erjin Zhou",
+      "Yixing Gao"
+    ],
+    "published": "2026-12-03",
+    "updated": "2026-12-03",
+    "abstract": "Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisive visual cues are fleeting during execution, and (2) most demonstrated actions are predictable from the current view alone, causing standard action fine-tuning to erode historical readout and action reliance. To tackle this dual-sparsity challenge, we propose S$^2$Mem, a memory framework that enables VLA policies to retain, interpret, and actively act upon past visual evidence. Specifically, S$^2$Mem addresses this challenge through three key designs: (1) Multi-Scale Event Memory, which combines a recent visual window, discrete cosine transform (DCT)-encoded proprioceptive history, and a dynamic keyframe bank to retain critical frames at eviction using visual cues and retrospective motion; (2) Representation-Preserving Adaptation, which constrains Vision-Language Model (VLM) updates via Low-Rank Adaptation (LoRA) while fully adapting the action expert to preserve historical readout without auxiliary visual question answering (VQA) or subtask text supervision; and (3) Masked Past-Event Reconstruction, which trains memory queries to recover frozen DINOv2 features of masked historical events to compensate for sparse action supervision. Among the compared methods, S$^2$Mem achieves state-of-the-art performance, with success rates of 96.3% on RoboTwin-MeM, where it outperforms EventVLA by 21.1 percentage points (pp), as well as 85.3% on RMBench (+17.5 pp) and 80.9% across seven real-world settings on two bimanual platforms (+41.4 pp). Furthermore, counterfactual visual-history interventions yield 92.0% target-switch accuracy, confirming closed-loop reliance on past visual evidence.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-06653",
+    "title": "GazeWAM: Intent-Aware Egocentric World Action Models",
+    "url": "https://arxiv.org/abs/2612.06653",
+    "authors": [
+      "Dongze Wu",
+      "Lingni Ma",
+      "Yao Xie",
+      "Ali Behrooz",
+      "Conny Lu"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "abstract": "Anticipating human actions can support proactive assistance from smart glasses and collaborative robots. Egocentric world action models (WAMs) jointly predict what a person will see and how they will move next. Without a stated goal, past video and motion can leave the upcoming interaction ambiguous. Wearers cannot be expected to state each upcoming action, but they usually look at an object before their hand reaches it. Yet egocentric WAMs have largely ignored gaze. We introduce GazeWAM, to our knowledge the first egocentric WAM that reads intent from natural gaze. From 0.75s of past video, head and wrist motion, and gaze, it generates the next 2s of video and motion. Gaze-centered crops provide semantic context through a frozen vision-language reasoner, while spatially grounded gaze tokens condition the generator. To test whether forecasts follow intent, we propose a decision-level evaluation at unseen Nymeria locations: it checks whether the predicted hand reaches the intended object, and whether it holds back from objects only looked at. Adding gaze raises correct reaches by 8.1 points when three or more other objects are closer to the hand, lowers false reaches, and makes generated motion and video more realistic. Seeing only the past, GazeWAM achieves target-reaching performance close to that of the same model given narrations of future actions.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-07456",
+    "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+    "url": "https://arxiv.org/abs/2612.07456",
+    "authors": [
+      "Yunpeng Wang",
+      "Yichao Cao",
+      "Zhongze Wu",
+      "Yi Chen",
+      "Ming Zeng",
+      "Keke Huang",
+      "Hongyan Xu",
+      "Xi Lin",
+      "Haifeng Li",
+      "Kehua Guo",
+      "Shan You",
+      "Chang Xu",
+      "Xiu Su"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "abstract": "A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representation pretraining. We also develop EmbodiVerse-110K, the first large-scale robot-morphology dataset purpose-built for cross-embodiment generalization, comprising 110,602 traceable configurations. EmbodiX converts standard robot descriptions into reusable representations, translating shared task intent into body-feasible, robot-native actions without target-body demonstrations or parameter updates. Across 16 backbone-action-head combinations, performance improves across data regimes, with larger gains when target-body data are scarce or absent. Zero-shot success rises from 8.1% to 44.8% in six-to-seven-degree-of-freedom end-effector-space transfer and from 11.6% to 38.5% across 36 unseen arm-gripper combinations. These results show that a policy can use a description of the target robot to adapt its actions to a different arm or gripper.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-07801",
+    "title": "Expected Comfort in Embodied Learning: A Framework of Design Considerations and a Validated Measurement Scale",
+    "url": "https://arxiv.org/abs/2612.07801",
+    "authors": [
+      "Xiaoxuan Li",
+      "Manu Kapur",
+      "Julia Chatain"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "abstract": "Embodied learning activities vary widely in the types of movements, technologies, and social contexts they involve. After being introduced to an embodied learning activity, learners form expectations about what participating will feel like, even before their first move. These pre-participation expectations may influence their willingness to participate and, subsequently, their engagement and learning outcomes. We conceptualize these expectations as Expected Comfort: learners' expected physical, emotional, and social comfort before participation, extending existing evaluations that primarily assess experienced comfort after interaction. To translate this conceptualization into design practice, we first synthesize the literature to develop a framework identifying interaction design characteristics that may shape expected comfort. We then develop and psychometrically validate the Scale of Expected Comfort in Embodied Learning (SECEL). Together, the framework and scale enable designers to anticipate, assess, and design for learners' comfort before participation, positioning expected comfort as a key consideration in embodied learning design.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  },
+  {
+    "id": "2612-07823",
+    "title": "Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning",
+    "url": "https://arxiv.org/abs/2612.07823",
+    "authors": [
+      "Xianbin Yang",
+      "Shan Zhang",
+      "Yifan Xu",
+      "Yaguang Song",
+      "Xiaoshan Yang",
+      "Changsheng Xu"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "abstract": "Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on. Given a 3D scene and a natural-language instruction, the model must predict the target affordance region together with its manipulation motion. Existing methods formulate this task as a single-pass (perception-reasoning-answer) problem, where all predictions are made from a fixed global observation. When critical fine-grained evidence is distant or visually ambiguous, no amount of additional reasoning can recover information that was never perceived, leading to incorrect affordance localization and manipulation prediction. However, current 3D fine-grained affordance reasoners are stateless, and they cannot actively decide when and where to acquire the informative visual evidence required for fine-grained embodied reasoning. We propose AffordHarness, a training-free harness that equips a frozen MLLM with the infrastructure for iterative active perception. AffordHarness identifies ambiguous affordance regions, actively acquires informative fine-grained observations, maintains the accumulated observations in working memory, and iteratively updates the belief distribution over affordance regions to determine what to observe next until a reliable prediction is reached. On SceneFun3D, AffordHarness reaches 29.33 mAP and 23.72 mIoU, outperforming the previous best published results by 6.13 and 4.02 points. Code will be released soon.",
+    "status": "pending-primary-review",
+    "discoveredAt": "2026-12-07",
+    "discoveredVia": [
+      "arXiv Embodied Models"
+    ]
+  }
+]

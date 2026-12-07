@@ -1,0 +1,55 @@
+{
+  "initialDays": 14,
+  "overlapDays": 7,
+  "sources": [
+    {
+      "id": "arxiv-robotics",
+      "name": "arXiv Robotics",
+      "kind": "arxiv",
+      "query": "cat:cs.RO",
+      "pageSize": 100,
+      "maxPages": 20
+    },
+    {
+      "id": "arxiv-embodied",
+      "name": "arXiv Embodied Models",
+      "kind": "arxiv",
+      "query": "(ti:\"vision-language-action\" OR ti:\"world action\" OR ti:\"embodied\") AND NOT cat:cs.RO",
+      "pageSize": 100,
+      "maxPages": 10
+    },
+    {
+      "id": "adfeed",
+      "name": "ADFeed",
+      "kind": "html",
+      "url": "https://www.jintiankansha.me/column/HW4Hx23mHq?page={page}",
+      "maxPages": 3
+    },
+    {
+      "id": "embodied-heart",
+      "name": "具身智能之心",
+      "kind": "html",
+      "url": "https://www.x-techcon.com/author/189.html?page={page}",
+      "maxPages": 3
+    },
+    {
+      "id": "physical-ai-heart",
+      "name": "物理AI之心",
+      "kind": "html",
+      "url": "https://www.jintiankansha.com/column/KoaJGso2E0?page={page}",
+      "maxPages": 3
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "kind": "html",
+      "url": "https://www.qbitai.com/",
+      "maxPages": 1
+    }
+  ],
+  "supplementalSearchSources": [
+    "智驾具身数据挖掘（含智驾数据挖掘）",
+    "机器之心"
+  ],
+  "mediaPolicy": "Public archives are discovery leads, not authoritative full-coverage WeChat feeds. Never bypass access controls."
+}

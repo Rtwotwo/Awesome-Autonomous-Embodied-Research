@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research tracker and public benchmark hub for humanoid control, world models, VLA, recursive self-improvement, perception, and related embodied research">
+  <title>Embodied Research Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Embodied Research Hub home">
+      <span class="brand-mark">E<span>R</span></span>
+      <span><strong>Embodied</strong><small>Research Hub</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="primaryNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primaryNav" aria-label="Primary navigation">
+      <a href="#landscape">Landscape</a>
+      <a href="#papers">Papers</a>
+      <a href="#news">News</a>
+      <a href="#benchmarks">Benchmarks</a>
+      <a href="#leaderboard">Leaderboard</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" aria-pressed="false">◐</button>
+  </header>
+
+  <dialog class="paper-dialog" id="paperDialog" aria-labelledby="paperDialogTitle">
+    <div class="paper-dialog-shell">
+      <div class="paper-dialog-bar">
+        <span>RESEARCH NOTE <i></i> PAPER DETAIL</span>
+        <button class="dialog-close" type="button" data-close-paper aria-label="Close paper analysis">×</button>
+      </div>
+      <div class="paper-detail-content" id="paperDetailContent"></div>
+    </div>
+  </dialog>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="eyebrow"><span></span> CURATED · REPRODUCIBLE · OPEN</div>
+      <h1>Tracking the next<br><em>embodied intelligence</em></h1>
+      <p class="hero-copy">Explore humanoid control, world models, VLA, self-improvement, and perception research through source-linked papers, public code, datasets, and evaluation protocols.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#papers">EXPLORE PAPERS <span>↘</span></a>
+        <a class="button secondary" href="#leaderboard">OPEN BENCHMARKS</a>
+      </div>
+      <div class="hero-metrics" id="heroMetrics" aria-label="Project statistics"></div>
+      <div class="hero-orbit" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="node node-a">HUM</span><span class="node node-b">WM</span><span class="node node-c">VLA</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Research topics">
+      <div>PLANNING <span>✦</span> GENERATION <span>✦</span> REASONING <span>✦</span> CLOSED-LOOP <span>✦</span> SAFETY <span>✦</span> LANGUAGE-GROUNDED ACTION <span>✦</span></div>
+    </section>
+
+    <section class="section shell" id="landscape">
+      <div class="section-heading">
+        <div><span class="section-index">01</span><p class="kicker">RESEARCH LANDSCAPE</p></div>
+        <h2>Five research tracks.<br>One evidence-based hub.</h2>
+      </div>
+      <div class="track-grid">
+        <article class="track-card humanoid">
+          <span class="track-number">01</span><div class="track-icon">→</div>
+          <h3>Humanoid Control</h3><p>Study humanoid locomotion, motion imitation, dexterous interaction and whole-body control across simulation and real robots.</p>
+          <div class="track-tags"><span>Locomotion</span><span>Imitation</span><span>Diffusion</span></div>
+        </article>
+        <article class="track-card world">
+          <span class="track-number">02</span><div class="track-icon">◎</div>
+          <h3>World Model</h3><p>Learn spatial-temporal physical dynamics for video generation, future prediction, data scaling, simulation, and policy learning.</p>
+          <div class="track-tags"><span>Dynamics</span><span>Generation</span><span>Simulation</span></div>
+        </article>
+        <article class="track-card vla">
+          <span class="track-number">03</span><div class="track-icon">⌁</div>
+          <h3>Vision · Language · Action</h3><p>Unify visual understanding, language reasoning, and robot actions for long-tail scenarios, interaction, and interpretable decisions.</p>
+          <div class="track-tags"><span>VLM</span><span>Reasoning</span><span>Action</span></div>
+        </article>
+        <article class="track-card rsi">
+          <span class="track-number">04</span><div class="track-icon">↻</div>
+          <h3>Robot Learning &amp; Self-Improvement</h3><p>Study reinforcement learning, test-time adaptation, policy optimization and explicit recursive self-improvement from robot experience.</p>
+          <div class="track-tags"><span>Self-Evolving</span><span>Safe RL</span><span>Feedback</span></div>
+        </article>
+        <article class="track-card data-perception">
+          <span class="track-number">05</span><div class="track-icon">◈</div>
+          <h3>Data, Perception and Navigation</h3><p>Explore human demonstrations, robot datasets, benchmarks, spatial perception, navigation and sim-to-real transfer.</p>
+          <div class="track-tags"><span>Perception</span><span>Prediction</span><span>Safety</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section papers-section" id="papers">
+      <div class="shell">
+        <div class="section-heading compact">
+          <div><span class="section-index">02</span><p class="kicker">CURATED PAPERS</p></div>
+          <h2>Explore the evidence behind each paper.</h2>
+        </div>
+        <p class="section-intro paper-intro">Browse, save, and open a structured reading note for each paper. Notes link to their sources and separate indexed evidence from questions to verify in the full text.</p>
+        <div class="paper-tools">
+          <div class="filter-group" id="trackFilters" role="group" aria-label="Filter by research track">
+            <button class="filter active" type="button" data-track="all" aria-pressed="true">All tracks</button>
+            <button class="filter" type="button" data-track="humanoid" aria-pressed="false">Humanoid Control</button>
+            <button class="filter" type="button" data-track="world-model" aria-pressed="false">World Model</button>
+            <button class="filter" type="button" data-track="vla" aria-pressed="false">VLA</button>
+            <button class="filter" type="button" data-track="rsi" aria-pressed="false">Learning / RSI</button>
+            <button class="filter" type="button" data-track="data-perception" aria-pressed="false">Data &amp; Perception</button>
+          </div>
+          <div class="paper-query-controls">
+            <label class="search"><span aria-hidden="true">⌕</span><input id="paperSearch" type="search" placeholder="Search title, method, tag, or dataset…" autocomplete="off" aria-label="Search papers"></label>
+            <label class="sort-control"><span>Sort</span><select id="paperSort" aria-label="Sort papers"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+            <button class="clear-search" id="clearSearch" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="paper-result-bar"><p class="result-count" id="paperCount" aria-live="polite"></p><button class="saved-toggle" id="savedOnly" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> Saved <span class="saved-count" id="savedCount">0</span></button></div>
+        <div class="paper-grid" id="paperGrid"></div>
+        <div class="empty-state" id="paperEmpty" hidden><strong>No papers match these filters.</strong><p>Try a broader search or reset the filters.</p><button class="button secondary" id="resetPaperFilters" type="button">RESET FILTERS</button></div>
+      </div>
+    </section>
+
+    <section class="section shell" id="benchmarks">
+      <div class="section-heading">
+        <div><span class="section-index">03</span><p class="kicker">DATASETS &amp; BENCHMARKS</p></div>
+        <h2>Public resources with traceable protocols</h2>
+      </div>
+      <div class="resource-group">
+        <div class="resource-heading"><p class="kicker">PUBLIC DATA SOURCES</p><h3>Curated embodied-intelligence datasets</h3></div>
+          <p class="section-intro">Browse robot demonstrations and human video, cross-embodiment data, and simulation and synthetic data. Each entry shows its method or dataset name, associated paper title, scale, access terms, and source links.</p>
+        <div id="datasetGrid"></div>
+      </div>
+      <div class="resource-group benchmark-group">
+        <div class="resource-heading"><p class="kicker">EVALUATION PROTOCOLS</p><h3>Public test benchmarks</h3></div>
+          <p class="section-intro">Explore manipulation, long-horizon memory, embodied navigation and simulation benchmarks. Each leaderboard preserves its original protocol, data split, and primary metric; scores from incompatible protocols stay separate.</p>
+      </div>
+      <div class="benchmark-groups" id="benchmarkGrid"></div>
+    </section>
+
+    <section class="section leaderboard-section" id="leaderboard">
+      <div class="shell">
+        <div class="section-heading compact light">
+          <div><span class="section-index">04</span><p class="kicker">COMMUNITY LEADERBOARD</p></div>
+          <h2>An auditable public leaderboard</h2>
+        </div>
+        <div class="leaderboard-controls">
+          <label>BENCHMARK<select id="leaderboardBenchmark"></select></label>
+          <p>Every result must link to code, configuration, and primary evaluation evidence.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>RANK</th><th>METHOD</th><th>TEAM</th><th>SPLIT</th><th id="metricHeading">METRIC</th><th>STATUS</th><th>EVIDENCE</th></tr></thead>
+            <tbody id="leaderboardBody"></tbody>
+          </table>
+        </div>
+        <div class="submit-panel">
+          <div><span class="submit-label">SUBMIT YOUR RESULT</span><h3>Make results reproducible and comparisons trustworthy.</h3></div>
+          <ol><li>Copy <code>benchmark/submissions/example.json</code></li><li>Add the protocol, score, and evidence</li><li>Run <code>npm run validate</code></li><li>Open a pull request</li></ol>
+          <a class="button lime" href="benchmark/README.md">SUBMISSION GUIDE ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="news">
+      <div class="section-heading compact"><div><p class="kicker">DAILY RESEARCH NEWS</p></div><h2>Papers &amp; company reports.</h2></div>
+      <p class="section-intro">具身智能论文与正式技术报告。保留原始日期，历史补录明确标注，博客不收录。</p>
+      <div id="newsList" class="news-grid" aria-live="polite">Loading news…</div>
+      <p><a href="News/README.md">查看每日归档 ↗</a></p>
+    </section>
+    <section class="section shell principles">
+      <div><span class="section-index">05</span><p class="kicker">EDITORIAL POLICY</p></div>
+      <div class="principle-grid">
+        <article><strong>01</strong><h3>Traceable sources</h3><p>Prefer arXiv, conference pages, official repositories, and dataset websites.</p></article>
+        <article><strong>02</strong><h3>Protocol integrity</h3><p>Separate simulation and real robots, task suites, embodiments and evaluation budgets.</p></article>
+        <article><strong>03</strong><h3>Auditable results</h3><p>Every leaderboard entry links its configuration, date, and evaluation evidence.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="shell"><div class="brand footer-brand"><span class="brand-mark">E<span>R</span></span><span><strong>Embodied</strong><small>Research Hub</small></span></div><p>Built for open, reproducible embodied-intelligence research.</p><a href="#top">BACK TO TOP ↑</a></div></footer>
+  <script type="module" src="assets/app.js"></script>
+  <script type="module" src="assets/paper-analysis.js"></script>
+  <script type="module" src="assets/news.js"></script>
+</body>
+</html>

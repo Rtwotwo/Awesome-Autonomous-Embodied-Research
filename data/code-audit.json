@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-12-07",
+  "entries": [
+    {
+      "paperId": "2601-14133",
+      "status": "released",
+      "evidence": [
+        {
+          "url": "https://github.com/ZGC-EmbodyAI/TwinBrainVLA",
+          "role": "author-link"
+        },
+        {
+          "url": "https://api.github.com/repos/Phys-Brain/PhysBrain-VLA/contents",
+          "role": "implementation-files",
+          "note": "physbrain_vla implementation; linked by the official TwinBrainVLA README"
+        }
+      ],
+      "note": "Integrated model implementation in PhysBrain 1.0; original experiment reproduction scope not independently audited."
+    },
+    {
+      "paperId": "2506-18088",
+      "status": "released",
+      "evidence": [
+        {
+          "url": "https://robotwin-platform.github.io/",
+          "role": "author-link"
+        },
+        {
+          "url": "https://api.github.com/repos/robotwin-Platform/robotwin/contents",
+          "role": "implementation-files",
+          "note": "envs/_base_task.py and task implementation files"
+        }
+      ],
+      "note": "envs/_base_task.py and task implementation files"
+    },
+    {
+      "paperId": "2406-09246",
+      "status": "released",
+      "evidence": [
+        {
+          "url": "https://openvla.github.io/",
+          "role": "author-link"
+        },
+        {
+          "url": "https://api.github.com/repos/openvla/openvla/contents",
+          "role": "implementation-files",
+          "note": "prismatic and vla-scripts implementation directories"
+        }
+      ],
+      "note": "prismatic and vla-scripts implementation directories"
+    },
+    {
+      "paperId": "2405-12213",
+      "status": "released",
+      "evidence": [
+        {
+          "url": "https://octo-models.github.io/",
+          "role": "author-link"
+        },
+        {
+          "url": "https://api.github.com/repos/octo-models/octo/contents",
+          "role": "implementation-files",
+          "note": "octo package, examples and training scripts"
+        }
+      ],
+      "note": "octo package, examples and training scripts"
+    },
+    {
+      "paperId": "2402-10329",
+      "status": "released",
+      "evidence": [
+        {
+          "url": "https://umi-gripper.github.io/",
+          "role": "author-link"
+        },
+        {
+          "url": "https://api.github.com/repos/real-stanford/universal_manipulation_interface/contents",
+          "role": "implementation-files",
+          "note": "umi package, train.py and eval_real.py"
+        }
+      ],
+      "note": "umi package, train.py and eval_real.py"
+    }
+  ],
+  "scope": "Source tree inspection, not execution or reproduction. Other links remain unverified/project-only."
+}

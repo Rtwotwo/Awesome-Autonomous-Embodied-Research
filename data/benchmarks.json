@@ -1,0 +1,62 @@
+[
+  {
+    "id": "libero",
+    "name": "LIBERO",
+    "category": "Manipulation and Generalization",
+    "track": "VLA",
+    "setting": "Simulation; report suite and task split",
+    "primaryMetric": "Task success rate",
+    "homepage": "https://libero-project.github.io/",
+    "paper": "https://arxiv.org/abs/2306.03310",
+    "code": null,
+    "scale": "Protocol-specific",
+    "access": "Provider terms",
+    "description": "Simulation; report suite and task split",
+    "higherIsBetter": true
+  },
+  {
+    "id": "robotwin",
+    "name": "RoboTwin 2.0",
+    "category": "Manipulation and Generalization",
+    "track": "VLA",
+    "setting": "Bimanual simulation; separate clean and randomized conditions",
+    "primaryMetric": "Task success rate",
+    "homepage": "https://robotwin-platform.github.io/",
+    "paper": "https://arxiv.org/abs/2506.18088",
+    "code": null,
+    "scale": "Protocol-specific",
+    "access": "Provider terms",
+    "description": "Bimanual simulation; separate clean and randomized conditions",
+    "higherIsBetter": true
+  },
+  {
+    "id": "rmbench",
+    "name": "RMBench",
+    "category": "Long-Horizon and Memory",
+    "track": "Memory",
+    "setting": "Memory-dependent manipulation; report task and observation protocol",
+    "primaryMetric": "Task success rate",
+    "homepage": "https://arxiv.org/abs/2603.01229",
+    "paper": "https://arxiv.org/abs/2603.01229",
+    "code": null,
+    "scale": "Protocol-specific",
+    "access": "Provider terms",
+    "description": "Memory-dependent manipulation; report task and observation protocol",
+    "higherIsBetter": true
+  },
+  {
+    "id": "habitat",
+    "name": "Habitat",
+    "category": "Embodied Navigation",
+    "track": "Navigation",
+    "setting": "Specify navigation task, sensor suite, scene split and simulator version",
+    "primaryMetric": "Task-specific success / SPL",
+    "homepage": "https://aihabitat.org/",
+    "paper": "https://arxiv.org/abs/1904.01201",
+    "code": null,
+    "scale": "Protocol-specific",
+    "access": "Provider terms",
+    "description": "Specify navigation task, sensor suite, scene split and simulator version",
+    "higherIsBetter": true
+  }
+]

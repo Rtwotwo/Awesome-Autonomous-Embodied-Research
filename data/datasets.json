@@ -1,0 +1,67 @@
+[
+  {
+    "id": "oxe",
+    "name": "Open X-Embodiment",
+    "category": "Cross-Embodiment Data",
+    "task": "Cross-robot learning",
+    "homepage": "https://robotics-transformer-x.github.io/",
+    "paper": "https://arxiv.org/abs/2310.08864",
+    "paperTitle": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+    "code": null,
+    "scale": "See versioned source",
+    "access": "Provider terms",
+    "description": "汇集多机器人数据，研究跨本体策略训练和迁移。"
+  },
+  {
+    "id": "droid",
+    "name": "DROID",
+    "category": "Robot Demonstrations and Human Video",
+    "task": "Real-world manipulation",
+    "homepage": "https://droid-dataset.github.io/",
+    "paper": "https://arxiv.org/abs/2403.12945",
+    "paperTitle": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
+    "code": null,
+    "scale": "See versioned source",
+    "access": "Provider terms",
+    "description": "提供真实场景中的机器人操作示范数据，支持跨场景学习。"
+  },
+  {
+    "id": "umi",
+    "name": "UMI",
+    "category": "Robot Demonstrations and Human Video",
+    "task": "In-the-wild demonstrations",
+    "homepage": "https://umi-gripper.github.io/",
+    "paper": "https://arxiv.org/abs/2402.10329",
+    "paperTitle": "Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots",
+    "code": null,
+    "scale": "See versioned source",
+    "access": "Provider terms",
+    "description": "We present Universal Manipulation Interface (UMI) -- a data collection and policy learning framework that allows direct skill transfer from in-the-wild human demonstrations to deployable robot policies. UMI employs hand-held grippers coupled with careful interface design to enable portable, low-cost, and information-rich data collection for challenging bimanual and dynamic manipulation demonstrations."
+  },
+  {
+    "id": "aloha",
+    "name": "ALOHA",
+    "category": "Robot Demonstrations and Human Video",
+    "task": "Bimanual manipulation",
+    "homepage": "https://tonyzhaozh.github.io/aloha/",
+    "paper": "https://arxiv.org/abs/2304.13705",
+    "paperTitle": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+    "code": null,
+    "scale": "See versioned source",
+    "access": "Provider terms",
+    "description": "通过低成本双臂硬件与动作分块 Transformer 学习精细操作。"
+  },
+  {
+    "id": "robotwin",
+    "name": "RoboTwin 2.0",
+    "category": "Simulation and Synthetic Data",
+    "task": "Bimanual synthetic demonstrations",
+    "homepage": "https://robotwin-platform.github.io/",
+    "paper": "https://arxiv.org/abs/2506.18088",
+    "paperTitle": "RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation",
+    "code": null,
+    "scale": "See versioned source",
+    "access": "Provider terms",
+    "description": "通过任务生成与多维域随机化构建双臂操作数据和评测环境。"
+  }
+]

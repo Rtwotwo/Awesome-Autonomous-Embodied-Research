@@ -1,0 +1,206 @@
+{
+  "checkedAt": "2026-12-07",
+  "source": "Owner-provided Humaniod Robotics bibliography",
+  "sourceEntries": 84,
+  "arxivEntries": 78,
+  "seedAdditions": 7,
+  "catalogCount": 85,
+  "pendingCount": 6,
+  "evidenceLevel": "Primary metadata and abstracts; not full-text review or reproduction",
+  "corrections": [
+    {
+      "id": "2405-20321",
+      "importedTitle": "ORION: Vision-based Manipulation from Single Human Video with Open-World Object Graphs",
+      "canonicalTitle": "Vision-based Manipulation from Single Human Video with Open-World Object Graphs",
+      "importedYear": "2025",
+      "firstSubmission": "2024-05-30"
+    },
+    {
+      "id": "2412-14803",
+      "importedTitle": "VPP: Video Prediction Policy A Generalist Robot Policy with Predictive Visual Representations",
+      "canonicalTitle": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
+      "importedYear": "2025",
+      "firstSubmission": "2024-12-19"
+    },
+    {
+      "id": "2509-18428",
+      "importedTitle": "LAPA: Latent Action Pretraining Through World Modeling",
+      "canonicalTitle": "Latent Action Pretraining Through World Modeling",
+      "importedYear": "2025",
+      "firstSubmission": "2025-09-22"
+    },
+    {
+      "id": "2402-10329",
+      "importedTitle": "UMI: Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots",
+      "canonicalTitle": "Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots",
+      "importedYear": "2024",
+      "firstSubmission": "2024-02-15"
+    },
+    {
+      "id": "2603-03195",
+      "importedTitle": "CoWVLA: Chain of World World Model Thinking in Latent Motion",
+      "canonicalTitle": "Chain of World: World Model Thinking in Latent Motion",
+      "importedYear": "2026",
+      "firstSubmission": "2026-03-03"
+    },
+    {
+      "id": "2410-24164",
+      "importedTitle": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+      "canonicalTitle": "π0: A Vision-Language-Action Flow Model for General Robot Control",
+      "importedYear": "2026",
+      "firstSubmission": "2024-10-31"
+    },
+    {
+      "id": "2603-15046",
+      "importedTitle": "AnoleVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation",
+      "canonicalTitle": "AnolisVLA: Lightweight Vision-Language-Action Model with Deep State Space Models for Mobile Manipulation",
+      "importedYear": "2026",
+      "firstSubmission": "2026-03-16"
+    },
+    {
+      "id": "2302-00111",
+      "importedTitle": "UniPi: Learning Universal Policies via Text-Guided Video Generation",
+      "canonicalTitle": "Learning Universal Policies via Text-Guided Video Generation",
+      "importedYear": "2023",
+      "firstSubmission": "2023-01-31"
+    },
+    {
+      "id": "2410-07864",
+      "importedTitle": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
+      "canonicalTitle": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
+      "importedYear": "2025",
+      "firstSubmission": "2024-10-10"
+    },
+    {
+      "id": "2504-02792",
+      "importedTitle": "UWM: Unified World Models Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets",
+      "canonicalTitle": "Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets",
+      "importedYear": "2025",
+      "firstSubmission": "2025-04-03"
+    },
+    {
+      "id": "2411-18179",
+      "importedTitle": "PAD: Prediction with Action Visual Policy Learning via Joint Denoising Process",
+      "canonicalTitle": "Prediction with Action: Visual Policy Learning via Joint Denoising Process",
+      "importedYear": "2024",
+      "firstSubmission": "2024-11-27"
+    },
+    {
+      "id": "2603-04553",
+      "importedTitle": "LPWM: Latent Particle World Models Self-supervised Object-centric Stochastic Dynamics Modeling",
+      "canonicalTitle": "Latent Particle World Models: Self-supervised Object-centric Stochastic Dynamics Modeling",
+      "importedYear": "2026",
+      "firstSubmission": "2026-03-04"
+    },
+    {
+      "id": "2604-27621",
+      "importedTitle": "Survey: Robot Learning from Human Videos A Survey",
+      "canonicalTitle": "Robot Learning from Human Videos: A Survey",
+      "importedYear": "2026",
+      "firstSubmission": "2026-04-30"
+    },
+    {
+      "id": "2601-00126",
+      "importedTitle": "CDGS: Compositional Diffusion with Guided Search for Long-Horizon Planning",
+      "canonicalTitle": "Compositional Diffusion with Guided Search for Long-Horizon Planning",
+      "importedYear": "2026",
+      "firstSubmission": "2025-12-31"
+    },
+    {
+      "id": "2511-14759",
+      "importedTitle": "π0.6: a VLA That Learns From Experience",
+      "canonicalTitle": "π*0.6: a VLA That Learns From Experience",
+      "importedYear": "2025",
+      "firstSubmission": "2025-11-18"
+    },
+    {
+      "id": "2506-02618",
+      "importedTitle": "RodriNet: Rodrigues Network for Learning Robot Actions",
+      "canonicalTitle": "Rodrigues Network for Learning Robot Actions",
+      "importedYear": "2026",
+      "firstSubmission": "2025-06-03"
+    },
+    {
+      "id": "2501-09747",
+      "importedTitle": "π-FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+      "canonicalTitle": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+      "importedYear": "2025",
+      "firstSubmission": "2025-01-16"
+    },
+    {
+      "id": "2602-15922",
+      "importedTitle": "DreamZero: World Action Models are Zero-shot Policies",
+      "canonicalTitle": "World Action Models are Zero-shot Policies",
+      "importedYear": "2026",
+      "firstSubmission": "2026-02-17"
+    },
+    {
+      "id": "2510-10125",
+      "importedTitle": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation",
+      "canonicalTitle": "Ctrl-World: A Controllable Generative World Model for Robot Manipulation",
+      "importedYear": "2026",
+      "firstSubmission": "2025-10-11"
+    },
+    {
+      "id": "2609-34794",
+      "importedTitle": "DTE: Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning",
+      "canonicalTitle": "Where Do Embodied Decisions Come From? Rethinking Latent and Explicit Reasoning",
+      "importedYear": "2026",
+      "firstSubmission": "2026-09-28"
+    },
+    {
+      "id": "2604-26694",
+      "importedTitle": "X-WAM: Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising",
+      "canonicalTitle": "Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising",
+      "importedYear": "2026",
+      "firstSubmission": "2026-04-29"
+    },
+    {
+      "id": "2606-03784",
+      "importedTitle": "ERVLA: Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation",
+      "canonicalTitle": "Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation",
+      "importedYear": "2026",
+      "firstSubmission": "2026-06-02"
+    },
+    {
+      "id": "2606-05979",
+      "importedTitle": "WLA: World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis",
+      "canonicalTitle": "World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis",
+      "importedYear": "2026",
+      "firstSubmission": "2026-06-04"
+    },
+    {
+      "id": "2605-05172",
+      "importedTitle": "Q2RL: When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+      "canonicalTitle": "When Life Gives You BC, Make Q-functions: Extracting Q-values from Behavior Cloning for On-Robot Reinforcement Learning",
+      "importedYear": "2026",
+      "firstSubmission": "2026-05-06"
+    },
+    {
+      "id": "2602-03310",
+      "importedTitle": "RDT-2B: Exploring the Scaling Limit of UMI Data Towards Zero-Shot Cross-Embodiment Generalization",
+      "canonicalTitle": "RDT2: Exploring the Scaling Limit of UMI Data Towards Zero-Shot Cross-Embodiment Generalization",
+      "importedYear": "2026",
+      "firstSubmission": "2026-02-03"
+    },
+    {
+      "id": "2610-32177",
+      "importedTitle": "\\$Ψ\\$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
+      "canonicalTitle": "Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
+      "importedYear": "2026",
+      "firstSubmission": "2026-10-23"
+    },
+    {
+      "id": "2610-22496",
+      "importedTitle": "RAX: Scaling Online Exploration for Robot Agents",
+      "canonicalTitle": "Scaling Online Exploration for Robot Agents",
+      "importedYear": "2026",
+      "firstSubmission": "2026-10-15"
+    }
+  ],
+  "excludedSupplementalIds": [
+    "2210.05686",
+    "2308.03751",
+    "2406.20076"
+  ]
+}
