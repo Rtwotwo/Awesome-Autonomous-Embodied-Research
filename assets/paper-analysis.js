@@ -1,9 +1,11 @@
+import { dataStatuses, groupData, paperTopics } from './paper-data.js';
+
 const savedKey = 'embodied-saved-papers-v1';
 const labels = {
   humanoid: 'Humanoid Control',
   'world-model': 'World Model',
-  vla: 'Vision · Language · Action',
-  rsi: 'Robot Learning / RSI',
+  vla: 'Vision-Language-Action Models',
+  rsi: 'Robot Learning and Self-Improvement',
   'data-perception': 'Data, Perception and Navigation'
 };
 const framing = {
@@ -158,8 +160,15 @@ function analysisMarkup(paper) {
   const sentences = String(paper.summary || 'The curated index does not yet contain a summary for this paper.')
     .match(/[^.!?。！？]+[.!?。！？]?/g)?.map((part) => part.trim()).filter(Boolean) || [];
   const steps = sentences.map((part, index) => '<li class="analysis-step"><span>' + String(index + 1).padStart(2, '0') + '</span><p>' + escapeHTML(part) + '</p></li>').join('');
-  const tags = (paper.tags || []).map((tag) => '<span class="detail-chip">' + escapeHTML(tag) + '</span>').join('');
-  const datasets = (paper.datasets || []).map((item) => '<span class="detail-chip">' + escapeHTML(item) + '</span>').join('');
+  const tags = paperTopics(paper).map((tag) => '<span class="detail-chip">' + escapeHTML(tag) + '</span>').join('');
+  const review = paper.datasetReview;
+  const datasets = groupData(paper).map(({ label, items }) =>
+    `<h4>${escapeHTML(label)}</h4><ul class="paper-data-list">${items.map(item =>
+      `<li>${externalLink(item.source, escapeHTML(item.name))}<small>${escapeHTML(item.location)}</small></li>`
+    ).join('')}</ul>`
+  ).join('');
+  const datasetNote = review && (review.notes || review.status !== 'documented')
+    ? `<p class="analysis-footnote">${escapeHTML(review.notes || dataStatuses[review.status])}</p>` : '';
   const questions = (prompts[paper.track] || prompts.humanoid).concat([
     'Do ablations isolate the claimed contribution, and are comparison settings consistent?',
     'Which assumptions, failure cases, and compute costs are discussed, and how do they limit transfer?'
@@ -188,7 +197,7 @@ function analysisMarkup(paper) {
     '<div class="detail-navigation"><button type="button" data-adjacent-paper="-1">← Previous paper</button><span>Shareable detail page</span><button type="button" data-adjacent-paper="1">Next paper →</button></div></div>' +
     '<div class="paper-detail-grid"><div class="analysis-main">' + curatedAnalysisMarkup(paper) +
       '<section class="analysis-card analysis-lead"><div class="analysis-section-label"><span>01</span> RESEARCH FRAMING</div><h2>What problem does this paper address?</h2>' +
-        '<p class="analysis-framing">' + escapeHTML(framing[paper.track] || framing.humanoid) + '</p><p class="analysis-source-summary">' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p>' +
+        '<p class="analysis-framing">' + escapeHTML(paper.focus || framing[paper.track] || framing.humanoid) + '</p><p class="analysis-source-summary">' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p>' +
         '<p class="analysis-footnote">Evidence: primary metadata and abstracts. These are introductory notes, not full-text reviews or reproduced experiments. Consult the original paper for the precise problem definition.</p></section>' +
       '<section class="analysis-card"><div class="analysis-section-label"><span>02</span> ARGUMENT FLOW</div><h2>Follow the technical approach</h2>' +
         '<p class="section-help">These points follow the sentences in the curated summary to help trace the method.</p><ol class="analysis-steps">' + steps + '</ol></section>' +
@@ -199,7 +208,7 @@ function analysisMarkup(paper) {
         '<section class="analysis-card fact-card"><div class="analysis-section-label"><span>04</span> PAPER FACTS</div>' +
           '<dl class="paper-facts"><div><dt>Research track</dt><dd>' + escapeHTML(track) + '</dd></div><div><dt>Year / Venue</dt><dd>' + escapeHTML(paper.venue || paper.year) + '</dd></div><div><dt>Catalog ID</dt><dd>' + escapeHTML(paper.id) + '</dd></div></dl>' +
           '<h3>Authors</h3><p>' + escapeHTML((paper.authors || []).join(', ')) + '</p><h3>Topics</h3><div class="detail-chip-list">' + (tags || '<span class="muted-copy">No topic tags recorded</span>') + '</div>' +
-          '<h3>Datasets and evaluation</h3><div class="detail-chip-list">' + (datasets || '<span class="muted-copy">No datasets recorded in this catalog</span>') + '</div></section>' +
+          '<h3>Datasets and evaluation</h3>' + datasets + datasetNote + '</section>' +
         '<section class="analysis-card evidence-card"><div class="analysis-section-label"><span>05</span> EVIDENCE AND REPRODUCTION</div><h2>What the catalog records</h2>' +
           '<p>' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p><div class="resource-status"><strong>Public implementation</strong>' + code + (paper.codeNote ? '<span class="resource-state">' + escapeHTML(paper.codeNote) + '</span>' : '') + '</div>' +
           '<p class="analysis-footnote">Open the original paper to verify specific metrics, limitations, ablations, and page references.</p></section>' +

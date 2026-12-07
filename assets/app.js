@@ -1,3 +1,5 @@
+import { paperTopics } from './paper-data.js';
+
 const paths = {
   papers: 'data/papers.json',
   datasets: 'data/datasets.json',
@@ -50,7 +52,7 @@ function renderMetrics() {
 }
 
 function paperCard(paper) {
-  const trackLabel = { humanoid: 'HUMANOID', 'world-model': 'WORLD MODEL', vla: 'VLA', rsi: 'LEARNING / RSI', 'data-perception': 'DATA & PERCEPTION' }[paper.track];
+  const trackLabel = { humanoid: 'HUMANOID', 'world-model': 'WORLD MODEL', vla: 'VISION-LANGUAGE-ACTION', rsi: 'ROBOT LEARNING', 'data-perception': 'DATA & PERCEPTION' }[paper.track];
   const sourceStatus = paper.codeStatus === 'pending' ? 'CODE PENDING' : paper.openSource ? (paper.codeScope === 'partial' ? 'PARTIAL CODE' : 'PUBLIC CODE') : 'NO VERIFIED CODE LINK';
   const links = [
     paper.paper ? `<a href="${paper.paper}" title="Paper" aria-label="Paper" target="_blank" rel="noopener">📄</a>` : '',
@@ -60,8 +62,8 @@ function paperCard(paper) {
   return `<article class="paper-card" data-paper-id="${escapeHTML(paper.id)}" data-track="${paper.track}">
     <div class="paper-meta"><span class="track-pill ${paper.track}">${trackLabel}</span><span>${paper.year}${paper.venue !== String(paper.year) ? ` · ${escapeHTML(paper.venue)}` : ''}</span></div>
     <h3>${escapeHTML(paper.name)}</h3><p class="paper-title">${escapeHTML(paper.title)}</p>
-    <p class="paper-summary"><span>SUMMARY</span> ${escapeHTML(paper.summary)}</p>
-    <div class="tag-list">${paper.tags.map((tag) => `<span>${escapeHTML(tag)}</span>`).join('')}</div>
+    <p class="paper-summary"><span>FOCUS</span> ${escapeHTML(paper.focus || paper.summary)}</p>
+    <div class="tag-list">${paperTopics(paper).map((tag) => `<span>${escapeHTML(tag)}</span>`).join('')}</div>
     <div class="paper-footer"><span class="source-status ${paper.openSource ? 'available' : ''}">${sourceStatus}</span><div>${links}</div></div>
   </article>`;
 }
@@ -70,7 +72,7 @@ function renderPapers() {
   const query = state.query.trim().toLowerCase();
   const filtered = state.papers.filter((paper) => {
     const trackMatch = state.track === 'all' || paper.track === state.track;
-    const text = [paper.name, paper.title, paper.summary, paper.venue, ...(paper.tags || []), ...(paper.datasets || [])].join(' ').toLowerCase();
+    const text = [paper.name, paper.title, paper.focus, paper.summary, paper.venue, ...paperTopics(paper), ...(paper.datasets || [])].join(' ').toLowerCase();
     return trackMatch && (!query || text.includes(query));
   });
   $('#paperGrid').innerHTML = filtered.map(paperCard).join('');

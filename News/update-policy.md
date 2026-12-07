@@ -13,6 +13,8 @@ Run `npm run collect`, then search ADFeed, Heart of Embodied Intelligence, Heart
 - Confirm official code links through author sources. Mark code released only after inspecting implementation files; documentation placeholders do not qualify.
 - Never infer datasets, metrics, or scores. Separate embodiments, splits, simulation/real-world settings, sensors, and test budgets.
 
+Record a paper-specific English focus and a dataset review for every catalog entry. Use full names for research terms such as vision-language-action, while preserving official paper, model, and dataset names. Link each documented data use to its primary paper or official documentation and record the section, table, or page. Distinguish training, evaluation, simulation, analysis inputs, and new data releases. If the authors do not name or disclose a dataset, state the evidence gap.
+
 ## Company News: complete technical reports only
 
 News covers 2026-01-01 through the run date. Include complete reports formally released by major technology companies or established embodied-AI companies, including full model, system, platform, and safety technical reports. A qualifying document must have an official organizational release, accessible report body, substantive technical methods/system description, and evaluation or measured evidence with conditions. Record these checks in `reportEvidence`.

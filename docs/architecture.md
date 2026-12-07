@@ -28,7 +28,7 @@ python scripts/collect.py --source adfeed
 
 The collector stages candidates only. The daily Codex task reviews primary sources, updates the catalog and news, validates and publishes. Public WeChat mirrors are partial sources; authenticated/private WeChat APIs are not configured. A failure is recorded instead of inventing a successful update. Local scheduling requires Codex and the computer to be available; missed/offline runs need catch-up using the saved windows.
 
-GitHub Actions validates every main push and pull request. A manual Pages workflow is supplied; enable GitHub Pages with Actions before deploying. The repository homepage remains usable as a GitHub README without Pages.
+GitHub Actions validates every main push and pull request. GitHub Pages uses GitHub Actions and republishes website and catalog changes on main after validation. The deployment workflow can also run manually. The repository homepage remains usable as a GitHub README without Pages.
 
 ## Data limitations
 
