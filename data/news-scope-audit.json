@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-07",
-  "previousEntryCount": 58,
-  "includedCount": 41,
+  "checkedAt": "2026-12-08",
+  "previousEntryCount": 59,
+  "includedCount": 42,
   "catalogOnlyCount": 17,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
@@ -28,6 +28,31 @@
         "scope": "Robotics-native multimodal foundation model; primarily perception, understanding and generation.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2612-04352",
+      "name": "Praxis-1",
+      "paper": "https://arxiv.org/abs/2612.04352",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.04352",
+        "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+        "https://arxiv.org/pdf/2612.04352"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+        "documentUrl": "https://arxiv.org/pdf/2612.04352",
+        "sections": [
+          "Introduction",
+          "Model",
+          "Results"
+        ],
+        "scope": "Video pretraining, action prediction, closed-loop robot evaluation, and adaptation across robot embodiments.",
+        "checkedAt": "2026-12-08",
+        "verificationScope": "Company ownership, complete report and experimental sections checked. Reported results were not reproduced."
       }
     },
     {

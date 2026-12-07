@@ -1,10 +1,12 @@
 import { paperTopics } from './paper-data.js';
+import { codeRelease } from './code-release.js';
 
 const savedKey = 'embodied-saved-papers-v1';
 const labels = {
   humanoid: 'Humanoid Control',
   'world-model': 'World Model',
   vla: 'Vision-Language-Action Models',
+  'robot-use-agents': 'Robot-Use Agents',
   rsi: 'Robot Learning and Self-Improvement',
   'data-perception': 'Data, Perception and Navigation'
 };
@@ -12,6 +14,7 @@ const framing = {
   humanoid: 'This paper belongs to humanoid control. Focus on how sensor inputs and scene representations support executable robot actions.',
   'world-model': 'This paper belongs to embodied world models. Focus on how it represents scene states, forecasts futures, or supports downstream robot tasks.',
   vla: 'This paper belongs to vision-language-action research. Focus on how reasoning is grounded in visual scenes and translated into executable actions.',
+  'robot-use-agents': 'This paper connects a reasoning model to robot observations and executable skills. Identify which capabilities come from the model, the tools, and execution feedback.',
   rsi: 'This paper studies reinforcement learning, adaptation or self-improvement. Identify the feedback and update mechanism; not every policy update is a recursive self-improvement loop.',
   'data-perception': 'This paper studies perception or a supporting embodied task. Identify its inputs, outputs, evaluation setting, and demonstrated connection to embodied-intelligence systems.'
 };
@@ -30,6 +33,11 @@ const prompts = {
     'How are natural-language instructions grounded in the scene and mapped to the action space?',
     'Does evaluation cover long-tail scenes, ambiguous instructions, and closed-loop interactions?',
     'When decisions fail, can perception, reasoning, and action-decoding errors be distinguished?'
+  ],
+  'robot-use-agents': [
+    'What observations and action interfaces does the agent receive?',
+    'Which improvements come from tools, model training, or execution feedback?',
+    'How does the evaluation separate simulation, physical deployment, latency, and success?'
   ],
   rsi: [
     'What safety constraints, independent regression tests, and stopping rules govern each improvement round?',
@@ -172,11 +180,11 @@ function analysisMarkup(paper) {
     '<strong>' + escapeHTML(item.paper.name) + '</strong>' +
     '<small>' + escapeHTML((item.paper.summary || '').slice(0, 145)) + ((item.paper.summary || '').length > 145 ? '…' : '') + '</small></button></li>'
   ).join('');
-  const code = paper.code
-    ? externalLink(paper.code, paper.codeStatus === 'pending' ? 'Open official repository (code pending) ↗' : paper.codeScope === 'partial' ? 'Open released component ↗' : 'Open implementation ↗', 'detail-resource-link')
-    : (paper.openSource
-      ? '<span class="resource-state">The catalog marks public code as available but does not record a direct repository link.</span>'
-      : '<span class="resource-state">No released implementation link is recorded in the current catalog.</span>');
+  const release = codeRelease(paper);
+  const code = release.url
+    ? externalLink(release.url, `<img src="assets/icons/${release.icon}.svg" alt="" width="28" height="24"> ${escapeHTML(release.label)} ↗`, 'detail-resource-link code-resource-link')
+    : `<span class="resource-state">${escapeHTML(release.label)}</span>`;
+  const license = paper.codeLicense ? `<span class="resource-state">License: ${escapeHTML(paper.codeLicense)}</span>` : '';
   const source = externalLink(paper.paper, 'Read the original paper ↗', 'button primary detail-source');
   const project = externalLink(paper.project, 'Project page ↗', 'button secondary');
   const saved = readSaved().has(paper.id);
@@ -203,7 +211,7 @@ function analysisMarkup(paper) {
           '<h3>Authors</h3><p>' + escapeHTML((paper.authors || []).join(', ')) + '</p><h3>Topics</h3><div class="detail-chip-list">' + (tags || '<span class="muted-copy">No topic tags recorded</span>') + '</div>' +
           (datasets ? '<h3>Datasets</h3><p>' + datasets + '</p>' : '') + '</section>' +
         '<section class="analysis-card evidence-card"><div class="analysis-section-label"><span>05</span> EVIDENCE AND REPRODUCTION</div><h2>What the catalog records</h2>' +
-          '<p>' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p><div class="resource-status"><strong>Public implementation</strong>' + code + (paper.codeNote ? '<span class="resource-state">' + escapeHTML(paper.codeNote) + '</span>' : '') + '</div>' +
+          '<p>' + escapeHTML(paper.summary || 'A summary is not yet available in this catalog.') + '</p><div class="resource-status"><strong>Code availability</strong>' + code + license + (paper.codeNote ? '<span class="resource-state">' + escapeHTML(paper.codeNote) + '</span>' : '') + '</div>' +
           '<p class="analysis-footnote">Open the original paper to verify specific metrics, limitations, ablations, and page references.</p></section>' +
         '<section class="analysis-card related-card"><div class="analysis-section-label"><span>06</span> RELATED PAPERS</div><h2>Explore related topics and datasets</h2>' +
           (related ? '<ul class="related-paper-list">' + related + '</ul>' : '<p class="muted-copy">No papers with shared tags or datasets were found.</p>') +

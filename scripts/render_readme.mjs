@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { codeRelease, codeReleaseLabels } from '../assets/code-release.js';
 
 const root = resolve(fileURLToPath(new URL('.', import.meta.url)), '..');
 const readJson = async (name) => JSON.parse(await readFile(join(root, 'data', name), 'utf8'));
@@ -12,6 +13,7 @@ const tracks = [
   ['humanoid', 'Humanoid and Whole-Body Control'],
   ['vla', 'Vision-Language-Action Models'],
   ['world-model', 'Embodied World Models'],
+  ['robot-use-agents', 'Robot-Use Agents'],
   ['rsi', 'Robot Learning and Self-Improvement'],
   ['data-perception', 'Data, Perception and Navigation']
 ];
@@ -44,20 +46,11 @@ const resourceIcon = (name, url, title) => url
   ? `<a href="${attr(url)}" title="${attr(title)}"><img src="assets/icons/${name}.svg" alt="${attr(title)}" width="28" height="24"></a>`
   : '';
 const paperResources = (paper) => {
-  const repo = paper.githubRepo || paper.code;
-  const state = paper.codeStatus === 'pending' ? 'pending'
-    : paper.codeScope === 'partial' ? 'partial'
-    : paper.codeStatus === 'released' ? 'released' : 'project-only';
-  const glyph = state === 'pending' ? 'github-pending'
-    : state === 'partial' ? 'github-partial' : 'github';
-  const description = {
-    pending: 'GitHub — code pending', partial: 'GitHub — partial code release',
-    released: 'GitHub — code released', 'project-only': 'GitHub — project repository; no verified implementation'
-  }[state];
+  const release = codeRelease(paper);
   const canonical = (url) => (url || '').replace(/\/$/, '').toLowerCase();
-  const project = paper.project && canonical(paper.project) !== canonical(repo) ? paper.project : null;
+  const project = paper.project && canonical(paper.project) !== canonical(release.url) ? paper.project : null;
   return [resourceIcon('paper', paper.paper, 'Read paper'),
-    resourceIcon(glyph, repo, description), resourceIcon('project', project, 'Official project page')]
+    resourceIcon(release.icon, release.url, release.label), resourceIcon('project', project, 'Official project page')]
     .filter(Boolean).join('&nbsp;');
 };
 const resources = (item) => [
@@ -99,17 +92,21 @@ readme += '<sub>[Sources & coverage](data/industry-news.json) · Watchlist membe
 readme += '</details>\n\n';
 readme += '[Current model landscape](docs/model-landscape-2026.md) · [Per-paper technical notes](docs/model-notes.md) · [Three-benchmark paper registry](benchmark/leaderboard.md)\n\n';
 readme += '## Research Tracks\n\n';
-const trackLabels = ['Humanoid Control','Vision-Language-Action Models','World Models','Robot Learning and Self-Improvement','Data and Perception'];
+const trackLabels = ['Humanoid Control','Vision-Language-Action Models','World Models','Robot-Use Agents','Robot Learning and Self-Improvement','Data and Perception'];
 readme += '| ' + tracks.map(([,title],i)=>`[**${trackLabels[i]}**](#${trackAnchor(title)})`).join(' | ') + ' |\n';
-readme += '|:---:|:---:|:---:|:---:|:---:|\n';
+readme += '|'+ tracks.map(() => ':---:|').join('') + '\n';
 readme += '| ' + tracks.map(([track])=>`${papers.filter(p=>p.track===track).length} papers`).join(' | ') + ' |\n\n';
 readme += '<details>\n<summary><strong>Resource Guide</strong> · Datasets, evaluation protocols, and tools</summary>\n\n';
-readme += 'Humanoid control covers locomotion and whole-body skills. Other tracks cover vision-language-action models, robot learning and self-improvement, data, spatial perception, and navigation.\n\n';
+readme += 'Humanoid control covers locomotion and whole-body skills. Other tracks cover vision-language-action models, robot-use agents, robot learning and self-improvement, data, spatial perception, and navigation.\n\n';
 readme += '**Datasets** · ' + datasetCategories.map(title=>`[${title}](#${anchor(title)})`).join(' · ') + '\n\n';
 readme += '**Benchmarks** · ' + benchmarkCategories.filter(category=>benchmarks.some(b=>b.category===category)).map(title=>`[${title}](#${anchor(title)})`).join(' · ') + '\n\n';
 readme += '[Import audit](data/import-audit.json) · [Pending sources](data/pending.json) · [Daily update policy](News/update-policy.md) · [License](#license)\n\n</details>\n\n';
 readme += '## Papers\n\n';
-readme += '![Paper](assets/icons/paper.svg) Paper · ![GitHub](assets/icons/github.svg) GitHub · ![Project](assets/icons/project.svg) Project · ![Pending](assets/icons/github-pending.svg) Pending · ![Partial](assets/icons/github-partial.svg) Partial. Missing links are omitted.\n\n';
+const codeLegend = Object.values(codeReleaseLabels)
+  .filter(item => item.icon)
+  .map(({ icon, label }) => `![${label}](assets/icons/${icon}.svg) ${label}`);
+readme += ['![Paper](assets/icons/paper.svg) Paper', ...codeLegend, '![Project](assets/icons/project.svg) Project page'].join(' · ') + '\n\n';
+readme += '[Code availability audit](data/code-audit.json) records source and implementation checks. License information is recorded when verified.\n\n';
 readme += '<sub>Newest first · 2024 and earlier grouped together · Dataset names verified against papers; unknowns left blank.</sub>\n\n';
 
 for (const [track, title] of tracks) {

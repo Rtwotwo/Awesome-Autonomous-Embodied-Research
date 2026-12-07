@@ -1,11 +1,11 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-07",
-  "verifiedAt": "2026-12-07",
+  "coverageEnd": "2026-12-08",
+  "verifiedAt": "2026-12-08",
   "watchlist": [
-    "AMAP CV Lab",
     "Alibaba / Qwen",
     "Alibaba DAMO",
+    "AMAP CV Lab",
     "Amazon",
     "Ant Group / Robbyant",
     "ByteDance Seed",
@@ -17,10 +17,11 @@
     "NVIDIA",
     "NVIDIA (academic collaboration)",
     "Physical Intelligence",
+    "Runway",
     "Tencent",
     "Tencent Robotics X (collaboration)",
-    "XPeng Robotics",
-    "Xiaomi"
+    "Xiaomi",
+    "XPeng Robotics"
   ],
   "entries": [
     {
@@ -51,6 +52,37 @@
         "scope": "Robotics-native multimodal foundation model; primarily perception, understanding and generation.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2612-04352",
+      "date": "2026-12-02",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-02",
+      "companies": [
+        "Runway"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Adapts a pretrained mixture-of-experts video model to predict robot actions and tests transfer to other robot arms through fine-tuning.",
+      "companyEvidence": "The official Runway Research page labels the release a technical report, and the complete PDF has a Runway Research cover.",
+      "sources": [
+        "https://arxiv.org/abs/2612.04352",
+        "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+        "https://arxiv.org/pdf/2612.04352"
+      ],
+      "verifiedAt": "2026-12-08",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+        "documentUrl": "https://arxiv.org/pdf/2612.04352",
+        "sections": [
+          "Introduction",
+          "Model",
+          "Results"
+        ],
+        "scope": "Video pretraining, action prediction, closed-loop robot evaluation, and adaptation across robot embodiments.",
+        "checkedAt": "2026-12-08",
+        "verificationScope": "Company ownership, complete report and experimental sections checked. Reported results were not reproduced."
       }
     },
     {

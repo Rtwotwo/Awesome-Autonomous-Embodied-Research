@@ -17,6 +17,24 @@
     ]
   },
   {
+    "id": "industry-2612-04352",
+    "paperId": "2612-04352",
+    "title": "Praxis-1",
+    "published": "2026-12-02",
+    "discovered": "2026-12-08",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2612.04352",
+    "summary": "Adapts a pretrained mixture-of-experts video model to predict robot actions and tests transfer to other robot arms through fine-tuning.",
+    "company": "Runway",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2612.04352",
+      "https://runway.com/research/praxis-1-video-pretraining-to-robot-control",
+      "https://arxiv.org/pdf/2612.04352"
+    ]
+  },
+  {
     "id": "industry-2612-01730",
     "paperId": "2612-01730",
     "title": "Xiaomi-Robotics-U1",

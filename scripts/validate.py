@@ -19,7 +19,7 @@ for p in papers:
     key=p['id']
     check(key not in ids,f'Duplicate ID: {key}'); ids.add(key)
     check(p['paper'] not in links,f'Duplicate paper URL: {key}'); links.add(p['paper'])
-    check(p['track'] in {'humanoid','vla','world-model','rsi','data-perception'},f'Unknown track: {key}')
+    check(p['track'] in {'humanoid','vla','world-model','robot-use-agents','rsi','data-perception'},f'Unknown track: {key}')
     check(bool(p['authors']) and all(isinstance(a,str) and a.strip() for a in p['authors']),f'Authors: {key}')
     check(p.get('evidenceLevel') in {'abstract','full-text'},f'Evidence level: {key}')
     check(bool(p.get('summary')) and len(p['summary'])>15,f'Summary: {key}')
@@ -50,7 +50,28 @@ for p in papers:
         check(all(name.strip().casefold() not in {'unknown','unverified','not applicable','not reported','not disclosed','n/a','-','—'} for name in names),f'Leave unknown dataset names blank: {key}')
     for field in ('code','project','githubRepo'):
         if p.get(field): check(url(p[field]),f'Bad URL: {key}/{field}')
-    if p['openSource']: check(bool(p.get('code')) and p['codeStatus']=='released' and bool(p.get('codeEvidence')),f'Unverified released code: {key}')
+    status=p.get('codeStatus')
+    code_evidence=p.get('codeEvidence',[])
+    evidence_roles={entry.get('role') for entry in code_evidence}
+    check(status in {'released','pending','project-only','unverified'} and bool(p.get('codeReviewedAt')),f'Missing code release review: {key}')
+    check(bool(p.get('openSource'))==(status=='released'),f'Code availability disagrees with release status: {key}')
+    check(all(url(entry.get('url')) and entry.get('role') for entry in code_evidence),f'Invalid code evidence: {key}')
+    if status=='released':
+        check(url(p.get('code')) and p.get('codeScope') in {'core','partial'} and {'author-link','implementation-files'}<=evidence_roles,
+              f'Release missing author link or implementation files: {key}')
+    else:
+        check(not p.get('code') and not p.get('codeScope'),f'Unverified implementation link: {key}')
+    if status=='pending':
+        check('release-status' in evidence_roles,f'Pending code needs an explicit release statement: {key}')
+    if status=='project-only':
+        check('author-link' in evidence_roles,f'Project repository needs verified ownership: {key}')
+audit=load('code-audit.json')
+audited={entry['paperId']:entry for entry in audit['entries']}
+check(set(audited)==ids and len(audited)==len(audit['entries']),'Code audit must cover each catalog paper once')
+for paper in papers:
+    entry=audited.get(paper['id'],{})
+    status='partial' if paper.get('codeScope')=='partial' else paper.get('codeStatus')
+    check(entry.get('status')==status and entry.get('implementation')==paper.get('code'),f'Code audit differs from catalog: {paper["id"]}')
 for filename in ('datasets.json','benchmarks.json'):
     rows=load(filename)
     check(len({x['id'] for x in rows})==len(rows),f'Duplicate IDs in {filename}')
@@ -105,7 +126,7 @@ for p in ROOT.rglob('*'):
         text=p.read_text(encoding='utf-8')
         check(not re.search(r'[A-Za-z]:\\(?:Users|DataAPPs)',text),f'Local path in public file: {p.relative_to(ROOT)}')
         relative=p.relative_to(ROOT).as_posix()
-        curated_data={'papers.json','datasets.json','benchmarks.json','industry-news.json','news.json','paper-updates.json','leaderboard.json','model-registry.json','news-scope-audit.json','benchmark-audit.json','libero-table-audit.json'}
+        curated_data={'papers.json','datasets.json','benchmarks.json','industry-news.json','news.json','paper-updates.json','leaderboard.json','model-registry.json','news-scope-audit.json','benchmark-audit.json','libero-table-audit.json','code-audit.json'}
         if p.suffix!='.json' or p.name in curated_data:
             publication_text=json.dumps(json.loads(text),ensure_ascii=False) if p.suffix=='.json' else text
             check(not re.search(r'[\u3400-\u9fff]',publication_text),f'English-only publication policy: {relative}')

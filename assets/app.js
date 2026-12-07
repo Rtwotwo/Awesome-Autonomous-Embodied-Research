@@ -1,4 +1,5 @@
 import { paperTopics } from './paper-data.js';
+import { codeRelease, codeReleaseLabels } from './code-release.js';
 
 const paths = {
   papers: 'data/papers.json',
@@ -52,11 +53,11 @@ function renderMetrics() {
 }
 
 function paperCard(paper) {
-  const trackLabel = { humanoid: 'HUMANOID', 'world-model': 'WORLD MODEL', vla: 'VISION-LANGUAGE-ACTION', rsi: 'ROBOT LEARNING', 'data-perception': 'DATA & PERCEPTION' }[paper.track];
-  const sourceStatus = paper.codeStatus === 'pending' ? 'CODE PENDING' : paper.openSource ? (paper.codeScope === 'partial' ? 'PARTIAL CODE' : 'PUBLIC CODE') : 'NO VERIFIED CODE LINK';
+  const trackLabel = { humanoid: 'HUMANOID', 'world-model': 'WORLD MODEL', vla: 'VISION-LANGUAGE-ACTION', 'robot-use-agents': 'ROBOT-USE AGENT', rsi: 'ROBOT LEARNING', 'data-perception': 'DATA & PERCEPTION' }[paper.track];
+  const release = codeRelease(paper);
   const links = [
     paper.paper ? `<a href="${paper.paper}" title="Paper" aria-label="Paper" target="_blank" rel="noopener">📄</a>` : '',
-    (paper.code || paper.githubRepo) ? `<a href="${paper.githubRepo || paper.code}" title="${paper.codeStatus === 'pending' ? 'Repository (code pending)' : paper.code ? 'Public code resource' : 'Paper-related GitHub repository'}" aria-label="Paper repository or code resource" target="_blank" rel="noopener">💻</a>` : '',
+    release.url ? `<a href="${escapeHTML(release.url)}" title="${escapeHTML(release.label)}" target="_blank" rel="noopener"><img src="assets/icons/${release.icon}.svg" alt="${escapeHTML(release.label)}" width="28" height="24"></a>` : '',
     paper.project ? `<a href="${paper.project}" title="Project page" aria-label="Project page" target="_blank" rel="noopener">🌐</a>` : ''
   ].filter(Boolean).join('');
   return `<article class="paper-card" data-paper-id="${escapeHTML(paper.id)}" data-track="${paper.track}">
@@ -64,7 +65,7 @@ function paperCard(paper) {
     <h3>${escapeHTML(paper.name)}</h3><p class="paper-title">${escapeHTML(paper.title)}</p>
     <p class="paper-summary"><span>FOCUS</span> ${escapeHTML(paper.focus || paper.summary)}</p>
     <div class="tag-list">${paperTopics(paper).map((tag) => `<span>${escapeHTML(tag)}</span>`).join('')}</div>
-    <div class="paper-footer"><span class="source-status ${paper.openSource ? 'available' : ''}">${sourceStatus}</span><div>${links}</div></div>
+    <div class="paper-footer"><span class="source-status ${paper.openSource ? 'available' : ''}">${escapeHTML(release.label)}</span><div>${links}</div></div>
   </article>`;
 }
 
@@ -190,6 +191,9 @@ async function init() {
   $('#themeToggle').setAttribute('aria-pressed', String(document.documentElement.classList.contains('dark')));
   try {
     await loadData();
+    $('#codeLegend').innerHTML = Object.values(codeReleaseLabels).filter(item => item.icon)
+      .map(({ icon, label }) => `<li><img src="assets/icons/${icon}.svg" alt="" width="28" height="24"> ${label}</li>`)
+      .join('');
     renderMetrics(); renderPapers(); renderDatasets(); renderBenchmarks(); renderLeaderboard(); bindEvents();
   } catch (error) {
     document.body.insertAdjacentHTML('afterbegin', `<div class="load-error">${error.message}. Start the local server with <code>npm run serve</code>.</div>`);
