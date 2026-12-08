@@ -3,6 +3,7 @@
   "coverageEnd": "2026-12-08",
   "verifiedAt": "2026-12-08",
   "watchlist": [
+    "AgiBot X-Lab",
     "Alibaba / Qwen",
     "Alibaba DAMO",
     "AMAP CV Lab",
@@ -208,6 +209,40 @@
         "scope": "Navigation model, spatial memory, dataset and evaluation.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-17598",
+      "date": "2026-11-12",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-11-12",
+      "companies": [
+        "AgiBot X-Lab"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped.",
+      "companyEvidence": "AgiBot X-Lab identifies the release on the formal report cover and the linked research-team site.",
+      "sources": [
+        "https://arxiv.org/abs/2611.17598",
+        "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html",
+        "https://arxiv.org/pdf/2611.17598"
+      ],
+      "verifiedAt": "2026-12-08",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html",
+        "documentUrl": "https://arxiv.org/pdf/2611.17598",
+        "sections": [
+          "Section 2, X-Nav Overview",
+          "Section 3, Data Engine",
+          "Section 4, MELIOR",
+          "Section 7, Experiments",
+          "Appendix C, Evaluation Protocol"
+        ],
+        "scope": "AgiBot X-Lab humanoid navigation system, deployment inputs and measured physical outcomes.",
+        "checkedAt": "2026-12-08",
+        "verificationScope": "The company-branded technical report and author-released X-Lab project include the system and primary evaluation."
       }
     },
     {

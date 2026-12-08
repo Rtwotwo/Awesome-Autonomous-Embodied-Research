@@ -1,11 +1,11 @@
 {
-  "retrievedAt": "2026-12-07",
+  "retrievedAt": "2026-12-08",
   "source": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
   "sourceKind": "official",
   "data": {
     "updatedAt": {
-      "iso": "2026-12-05T00:00:00.000Z",
-      "label": "2026.12.05"
+      "iso": "2026-12-07T00:00:00.000Z",
+      "label": "2026.12.07"
     },
     "sim": [
       {
@@ -91,7 +91,7 @@
         "team": "X Square Robot",
         "score": 42.59,
         "successRate": 34.97,
-        "rank": 2,
+        "rank": 3,
         "dimensions": {
           "average": {
             "score": 42.59,
@@ -138,7 +138,7 @@
         "team": "RobotEra",
         "score": 39.26,
         "successRate": 32.26,
-        "rank": 5,
+        "rank": 6,
         "dimensions": {
           "average": {
             "score": 39.26,
@@ -224,7 +224,7 @@
         "team": "Awomo",
         "score": 35.34,
         "successRate": 29.64,
-        "rank": 8,
+        "rank": 9,
         "dimensions": {
           "average": {
             "score": 35.34,
@@ -271,7 +271,7 @@
         "team": "Simate",
         "score": 33.95,
         "successRate": 27.96,
-        "rank": 10,
+        "rank": 11,
         "dimensions": {
           "average": {
             "score": 33.95,
@@ -318,7 +318,7 @@
         "team": "FT Lab & VisIncept",
         "score": 33.79,
         "successRate": 27.44,
-        "rank": 11,
+        "rank": 12,
         "dimensions": {
           "average": {
             "score": 33.79,
@@ -365,7 +365,7 @@
         "team": "RobotEra",
         "score": 31.4,
         "successRate": 25.62,
-        "rank": 13,
+        "rank": 14,
         "dimensions": {
           "average": {
             "score": 31.4,
@@ -412,7 +412,7 @@
         "team": "Shanghai AI Lab",
         "score": 30.77,
         "successRate": 23.91,
-        "rank": 14,
+        "rank": 15,
         "dimensions": {
           "average": {
             "score": 30.77,
@@ -459,7 +459,7 @@
         "team": "LiberAI",
         "score": 30.74,
         "successRate": 25.52,
-        "rank": 15,
+        "rank": 16,
         "dimensions": {
           "average": {
             "score": 30.74,
@@ -506,7 +506,7 @@
         "team": "LiberAI",
         "score": 29.24,
         "successRate": 24.23,
-        "rank": 16,
+        "rank": 17,
         "dimensions": {
           "average": {
             "score": 29.24,
@@ -592,7 +592,7 @@
         "team": "Dexmal",
         "score": 24.9,
         "successRate": 19.34,
-        "rank": 17,
+        "rank": 18,
         "dimensions": {
           "average": {
             "score": 24.9,
@@ -639,7 +639,7 @@
         "team": "Li Auto Inc.",
         "score": 21.67,
         "successRate": 15.99,
-        "rank": 19,
+        "rank": 20,
         "dimensions": {
           "average": {
             "score": 21.67,
@@ -686,7 +686,7 @@
         "team": "Galaxea AI",
         "score": 20.23,
         "successRate": 14.88,
-        "rank": 20,
+        "rank": 21,
         "dimensions": {
           "average": {
             "score": 20.23,
@@ -733,7 +733,7 @@
         "team": "Xiaomi Robotics",
         "score": 20.07,
         "successRate": 13.93,
-        "rank": 21,
+        "rank": 22,
         "dimensions": {
           "average": {
             "score": 20.07,
@@ -780,7 +780,7 @@
         "team": "Li Auto Inc.",
         "score": 17.78,
         "successRate": 11.51,
-        "rank": 22,
+        "rank": 23,
         "dimensions": {
           "average": {
             "score": 17.78,
@@ -827,7 +827,7 @@
         "team": "OpenWAM Team",
         "score": 17.18,
         "successRate": 11.92,
-        "rank": 23,
+        "rank": 24,
         "dimensions": {
           "average": {
             "score": 17.18,
@@ -874,7 +874,7 @@
         "team": "Meituan Robotics",
         "score": 21.68,
         "successRate": 15.73,
-        "rank": 18,
+        "rank": 19,
         "dimensions": {
           "average": {
             "score": 21.68,
@@ -921,7 +921,7 @@
         "team": "Horizon Robotics",
         "score": 14.34,
         "successRate": 10.34,
-        "rank": 25,
+        "rank": 26,
         "dimensions": {
           "average": {
             "score": 14.34,
@@ -968,7 +968,7 @@
         "team": "Tencent Robotics X",
         "score": 13.07,
         "successRate": 8.8,
-        "rank": 26,
+        "rank": 27,
         "dimensions": {
           "average": {
             "score": 13.07,
@@ -1015,7 +1015,7 @@
         "team": "IIGroup",
         "score": 13.02,
         "successRate": 8.8,
-        "rank": 27,
+        "rank": 28,
         "dimensions": {
           "average": {
             "score": 13.02,
@@ -1062,7 +1062,7 @@
         "team": "SimpleMemVLA Team",
         "score": 12.58,
         "successRate": 9.27,
-        "rank": 29,
+        "rank": 30,
         "dimensions": {
           "average": {
             "score": 12.58,
@@ -1109,7 +1109,7 @@
         "team": "OpenHelix Robotics",
         "score": 12.38,
         "successRate": 8.04,
-        "rank": 30,
+        "rank": 31,
         "dimensions": {
           "average": {
             "score": 12.38,
@@ -1156,7 +1156,7 @@
         "team": "RoboDojo Team",
         "score": 11.44,
         "successRate": 6.93,
-        "rank": 31,
+        "rank": 32,
         "dimensions": {
           "average": {
             "score": 11.44,
@@ -1203,7 +1203,7 @@
         "team": "InternVLA Team",
         "score": 11.15,
         "successRate": 7.14,
-        "rank": 32,
+        "rank": 33,
         "dimensions": {
           "average": {
             "score": 11.15,
@@ -1250,7 +1250,7 @@
         "team": "StarVLA Team",
         "score": 10.81,
         "successRate": 7.51,
-        "rank": 33,
+        "rank": 34,
         "dimensions": {
           "average": {
             "score": 10.81,
@@ -1297,7 +1297,7 @@
         "team": "StarVLA Team",
         "score": 10.65,
         "successRate": 7.58,
-        "rank": 34,
+        "rank": 35,
         "dimensions": {
           "average": {
             "score": 10.65,
@@ -1344,7 +1344,7 @@
         "team": "RoboDojo Team",
         "score": 10.13,
         "successRate": 6.52,
-        "rank": 35,
+        "rank": 36,
         "dimensions": {
           "average": {
             "score": 10.13,
@@ -1391,7 +1391,7 @@
         "team": "MolmoAct2 Team",
         "score": 8.99,
         "successRate": 5.03,
-        "rank": 36,
+        "rank": 37,
         "dimensions": {
           "average": {
             "score": 8.99,
@@ -1438,7 +1438,7 @@
         "team": "StarVLA Team",
         "score": 8.25,
         "successRate": 4.67,
-        "rank": 37,
+        "rank": 38,
         "dimensions": {
           "average": {
             "score": 8.25,
@@ -1485,7 +1485,7 @@
         "team": "StarVLA Team",
         "score": 8.18,
         "successRate": 4.82,
-        "rank": 38,
+        "rank": 39,
         "dimensions": {
           "average": {
             "score": 8.18,
@@ -1532,7 +1532,7 @@
         "team": "X-WAM Team",
         "score": 7.69,
         "successRate": 3.83,
-        "rank": 39,
+        "rank": 40,
         "dimensions": {
           "average": {
             "score": 7.69,
@@ -1579,7 +1579,7 @@
         "team": "RoboDojo Team",
         "score": 6.93,
         "successRate": 4.18,
-        "rank": 40,
+        "rank": 41,
         "dimensions": {
           "average": {
             "score": 6.93,
@@ -1626,7 +1626,7 @@
         "team": "RoboDojo Team",
         "score": 6.4,
         "successRate": 3.24,
-        "rank": 41,
+        "rank": 42,
         "dimensions": {
           "average": {
             "score": 6.4,
@@ -1673,7 +1673,7 @@
         "team": "RoboDojo Team",
         "score": 6.2,
         "successRate": 3.27,
-        "rank": 42,
+        "rank": 43,
         "dimensions": {
           "average": {
             "score": 6.2,
@@ -1720,7 +1720,7 @@
         "team": "RoboDojo Team",
         "score": 5.82,
         "successRate": 2.96,
-        "rank": 43,
+        "rank": 44,
         "dimensions": {
           "average": {
             "score": 5.82,
@@ -1767,7 +1767,7 @@
         "team": "RoboDojo Team",
         "score": 5.5,
         "successRate": 2.96,
-        "rank": 44,
+        "rank": 45,
         "dimensions": {
           "average": {
             "score": 5.5,
@@ -1814,7 +1814,7 @@
         "team": "SJTU ScaleLab",
         "score": 4.97,
         "successRate": 2.81,
-        "rank": 45,
+        "rank": 46,
         "dimensions": {
           "average": {
             "score": 4.97,
@@ -1861,7 +1861,7 @@
         "team": "SJTU ScaleLab",
         "score": 4.82,
         "successRate": 2.39,
-        "rank": 46,
+        "rank": 47,
         "dimensions": {
           "average": {
             "score": 4.82,
@@ -1908,7 +1908,7 @@
         "team": "RoboDojo Team",
         "score": 3.67,
         "successRate": 1.73,
-        "rank": 47,
+        "rank": 48,
         "dimensions": {
           "average": {
             "score": 3.67,
@@ -1955,7 +1955,7 @@
         "team": "RoboDojo Team",
         "score": 3.48,
         "successRate": 2.03,
-        "rank": 48,
+        "rank": 49,
         "dimensions": {
           "average": {
             "score": 3.48,
@@ -2002,7 +2002,7 @@
         "team": "RoboDojo Team",
         "score": 3.48,
         "successRate": 1.53,
-        "rank": 49,
+        "rank": 50,
         "dimensions": {
           "average": {
             "score": 3.48,
@@ -2088,7 +2088,7 @@
         "team": "RoboDojo Team",
         "score": 2.85,
         "successRate": 1.31,
-        "rank": 50,
+        "rank": 51,
         "dimensions": {
           "average": {
             "score": 2.85,
@@ -2135,7 +2135,7 @@
         "team": "RoboDojo Team",
         "score": 2.48,
         "successRate": 1.08,
-        "rank": 51,
+        "rank": 52,
         "dimensions": {
           "average": {
             "score": 2.48,
@@ -2182,7 +2182,7 @@
         "team": "RoboDojo Team",
         "score": 1.82,
         "successRate": 0.85,
-        "rank": 52,
+        "rank": 53,
         "dimensions": {
           "average": {
             "score": 1.82,
@@ -2229,7 +2229,7 @@
         "team": "RoboDojo Team",
         "score": 1.66,
         "successRate": 0.54,
-        "rank": 53,
+        "rank": 54,
         "dimensions": {
           "average": {
             "score": 1.66,
@@ -2315,7 +2315,7 @@
         "team": "RoboDojo Team",
         "score": 1.08,
         "successRate": 0.47,
-        "rank": 54,
+        "rank": 55,
         "dimensions": {
           "average": {
             "score": 1.08,
@@ -2362,7 +2362,7 @@
         "team": "RoboDojo Team",
         "score": 0.99,
         "successRate": 0.53,
-        "rank": 55,
+        "rank": 56,
         "dimensions": {
           "average": {
             "score": 0.99,
@@ -2409,7 +2409,7 @@
         "team": "RoboDojo Team",
         "score": 0.67,
         "successRate": 0.12,
-        "rank": 56,
+        "rank": 57,
         "dimensions": {
           "average": {
             "score": 0.67,
@@ -2456,7 +2456,7 @@
         "team": "RoboDojo Team",
         "score": 0.51,
         "successRate": 0.13,
-        "rank": 57,
+        "rank": 58,
         "dimensions": {
           "average": {
             "score": 0.51,
@@ -2503,7 +2503,7 @@
         "team": "RoboDojo Team",
         "score": 0.45,
         "successRate": 0.05,
-        "rank": 58,
+        "rank": 59,
         "dimensions": {
           "average": {
             "score": 0.45,
@@ -2550,7 +2550,7 @@
         "team": "RoboDojo Team",
         "score": 0.38,
         "successRate": 0.02,
-        "rank": 59,
+        "rank": 60,
         "dimensions": {
           "average": {
             "score": 0.38,
@@ -2597,7 +2597,7 @@
         "team": "RoboDojo Team",
         "score": 0.28,
         "successRate": 0.02,
-        "rank": 60,
+        "rank": 61,
         "dimensions": {
           "average": {
             "score": 0.28,
@@ -2644,7 +2644,7 @@
         "team": "RoboDojo Team",
         "score": 0.23,
         "successRate": 0.14,
-        "rank": 61,
+        "rank": 62,
         "dimensions": {
           "average": {
             "score": 0.23,
@@ -2691,7 +2691,7 @@
         "team": "RoboDojo Team",
         "score": 0.22,
         "successRate": 0.07,
-        "rank": 62,
+        "rank": 63,
         "dimensions": {
           "average": {
             "score": 0.22,
@@ -2738,7 +2738,7 @@
         "team": "RoboDojo Team",
         "score": 0.21,
         "successRate": 0.02,
-        "rank": 63,
+        "rank": 64,
         "dimensions": {
           "average": {
             "score": 0.21,
@@ -2863,7 +2863,7 @@
         "team": "EWAM Team",
         "score": 15.2,
         "successRate": 9.37,
-        "rank": 24,
+        "rank": 25,
         "dimensions": {
           "average": {
             "score": 15.2,
@@ -2949,7 +2949,7 @@
         "team": "Horizon Robotics",
         "score": 32.81,
         "successRate": 27.17,
-        "rank": 12,
+        "rank": 13,
         "dimensions": {
           "average": {
             "score": 32.81,
@@ -3113,7 +3113,7 @@
         "team": "RobotEra",
         "score": 38.63,
         "successRate": 33.52,
-        "rank": 7,
+        "rank": 8,
         "dimensions": {
           "average": {
             "score": 38.63,
@@ -3238,7 +3238,7 @@
         "team": "Bagel Labs",
         "score": 38.65,
         "successRate": 31.91,
-        "rank": 6,
+        "rank": 7,
         "dimensions": {
           "average": {
             "score": 38.65,
@@ -3285,7 +3285,7 @@
         "team": "NVIDIA",
         "score": 34.31,
         "successRate": 27.09,
-        "rank": 9,
+        "rank": 10,
         "dimensions": {
           "average": {
             "score": 34.31,
@@ -3332,7 +3332,7 @@
         "team": "Motubrain",
         "score": 41.28,
         "successRate": 33.91,
-        "rank": 4,
+        "rank": 5,
         "dimensions": {
           "average": {
             "score": 41.28,
@@ -3418,7 +3418,7 @@
         "team": "Manifold AI",
         "score": 42.45,
         "successRate": 36.05,
-        "rank": 3,
+        "rank": 4,
         "dimensions": {
           "average": {
             "score": 42.45,
@@ -3504,7 +3504,7 @@
         "team": "RobotEra",
         "score": 43.8,
         "successRate": 38.58,
-        "rank": 1,
+        "rank": 2,
         "dimensions": {
           "average": {
             "score": 43.8,
@@ -3629,7 +3629,7 @@
         "team": "OPTML",
         "score": 12.67,
         "successRate": 8.87,
-        "rank": 28,
+        "rank": 29,
         "dimensions": {
           "average": {
             "score": 12.67,
@@ -3707,6 +3707,53 @@
           "generalizationRand": {
             "score": 56.55,
             "successRate": 52.33
+          }
+        }
+      },
+      {
+        "model": "GigaBrain-0.8-WAM-Preview",
+        "team": "GigaAI",
+        "score": 44.05,
+        "successRate": 38.09,
+        "rank": 1,
+        "dimensions": {
+          "average": {
+            "score": 44.05,
+            "successRate": 38.09
+          },
+          "sft": {
+            "score": 49.25,
+            "successRate": 41.85
+          },
+          "generalization": {
+            "score": 53.51,
+            "successRate": 46.28
+          },
+          "precision": {
+            "score": 42.82,
+            "successRate": 33.25
+          },
+          "longHorizon": {
+            "score": 52.04,
+            "successRate": 39.42
+          },
+          "memory": {
+            "score": 48.62,
+            "successRate": 48.44
+          },
+          "open": {
+            "score": 23.25,
+            "successRate": 23.08
+          }
+        },
+        "genSplits": {
+          "generalizationStd": {
+            "score": 55.74,
+            "successRate": 48.89
+          },
+          "generalizationRand": {
+            "score": 51.27,
+            "successRate": 43.67
           }
         }
       }

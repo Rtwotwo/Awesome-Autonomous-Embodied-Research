@@ -301,7 +301,7 @@
       {
         "benchmark": "robodojo",
         "model": "BennuFork",
-        "context": "80.09 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 73.38%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "80.09 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 73.38%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -414,7 +414,17 @@
       }
     ],
     "codeReviewedAt": "2026-12-08",
-    "codeLicense": null
+    "codeLicense": null,
+    "analysis": {
+      "approach": "Uses a frontier development agent to build a simulator, author a teacher and train a high-frequency student policy.",
+      "limits": "The paper demonstrates several physical tasks with specialized simulated environments; transfer outside the tested configurations remains unverified.",
+      "sources": [
+        "https://arxiv.org/abs/2612.07934",
+        "https://cleo.blog/"
+      ],
+      "scope": "Mechanism and experiment boundaries checked against the paper and linked project.",
+      "reviewedAt": "2026-12-08"
+    }
   },
   {
     "id": "2612-07906",
@@ -684,7 +694,7 @@
     "metadataSource": "https://arxiv.org/abs/2612.07435",
     "discoveredAt": "2026-12-08",
     "discoveredVia": "primary papers checked after arXiv Robotics and Robot-Use Agent discovery",
-    "focus": "Uses prompt-conditioned task authoring and reusable motion skills to compose humanoid-object interactions.",
+    "focus": "Trains a promptable interaction policy with forward–backward representations, then uses an agent to assemble and reuse motion skills.",
     "datasetReview": {
       "reviewedAt": "2026-12-08",
       "source": "https://arxiv.org/html/2612.07435",
@@ -700,7 +710,17 @@
       }
     ],
     "codeReviewedAt": "2026-12-08",
-    "codeLicense": null
+    "codeLicense": null,
+    "analysis": {
+      "approach": "Trains a promptable interaction policy with forward–backward representations, then uses an agent to assemble and reuse motion skills.",
+      "limits": "The underlying interaction policy uses proprioception and object pose. The reported interactive tasks and observation conditions bound the results.",
+      "sources": [
+        "https://arxiv.org/abs/2612.07435",
+        "https://agenthoi.github.io/"
+      ],
+      "scope": "Mechanism and experiment boundaries checked against the paper and linked project.",
+      "reviewedAt": "2026-12-08"
+    }
   },
   {
     "id": "2612-07222",
@@ -1119,7 +1139,16 @@
       }
     ],
     "codeReviewedAt": "2026-12-08",
-    "codeLicense": null
+    "codeLicense": null,
+    "analysis": {
+      "approach": "Connects a coding agent to fast policies through the Embodied Execution Protocol, with persistent task context and visual guidance.",
+      "limits": "The report compares six physical workflows. The 78.67% macro-averaged success and the simulated results use different settings.",
+      "sources": [
+        "https://arxiv.org/abs/2612.06958"
+      ],
+      "scope": "Mechanism and experiment boundaries checked against the paper and linked project.",
+      "reviewedAt": "2026-12-08"
+    }
   },
   {
     "id": "2612-06923",
@@ -1432,6 +1461,1183 @@
     ],
     "codeReviewedAt": "2026-12-08",
     "codeLicense": null
+  },
+  {
+    "id": "2612-07980",
+    "name": "AOPSI",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "authors": [
+      "Park, Jaden",
+      "Mei, Yiqun",
+      "Lee, Yong Jae",
+      "Pramanick, Shraman"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.07980",
+    "summary": "Uses scripted simulator assistance to collect successful current-policy rollouts and then updates the world-action policy on that experience.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07980"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07980",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Uses scripted simulator assistance to collect successful current-policy rollouts and then updates the world-action policy on that experience.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07980",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Uses scripted simulator assistance to collect successful current-policy rollouts and then updates the world-action policy on that experience.",
+      "limits": "Simulator assistance changes the rollout distribution, and the evaluation covers the authors' simulated benchmark.",
+      "sources": [
+        "https://arxiv.org/html/2612.07980"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-07966",
+    "name": "FAR",
+    "title": "A Simple World Action Model",
+    "authors": [
+      "Li, Haodong",
+      "Liu, Shaoteng",
+      "Huang, Wei",
+      "Wang, Tianyu",
+      "Ge, Chongjian",
+      "Yang, Shuai",
+      "Liu, Chenzhi",
+      "Wang, Zanyi",
+      "Chen, Xi",
+      "Qi, Xiaojuan",
+      "Chen, Yukang",
+      "Lin, Zhe",
+      "Chandraker, Manmohan"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "LIBERO",
+      "RoboTwin 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07966",
+    "summary": "Regresses action chunks from frozen current-observation features and task identifiers in one pass without future-frame generation.",
+    "openSource": true,
+    "codeStatus": "released",
+    "code": "https://github.com/adobe-research/ASimpleWAM",
+    "githubRepo": "https://github.com/adobe-research/ASimpleWAM",
+    "project": "https://haodong2000.github.io/FAR/",
+    "stars": null,
+    "codeNote": "The author release contains FAR and its model configurations.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07966"
+      },
+      {
+        "role": "author-link",
+        "url": "https://haodong2000.github.io/FAR/"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/adobe-research/ASimpleWAM/tree/b8e56f59ed49cf2e793535f7cb925e872d516eae",
+        "note": "Public files include FAR, L1FT, assets, configs, .gitignore, LICENSE, README.md."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": "core",
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07966",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Regresses action chunks from frozen current-observation features and task identifiers in one pass without future-frame generation.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07966",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "LIBERO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07966",
+          "location": "Section 4.1 and Tables 2–3"
+        },
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07966",
+          "location": "Section 4.1 and Tables 2–3"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Regresses action chunks from frozen current-observation features and task identifiers in one pass without future-frame generation.",
+      "limits": "The tested recipes use seen tasks. Long-horizon LIBERO trails leading comparison policies, and hardware tests use one conveyor grasping setup.",
+      "sources": [
+        "https://arxiv.org/html/2612.07966",
+        "https://haodong2000.github.io/FAR/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08",
+      "evaluation": "Table 2 reports 98.50% across 40 LIBERO tasks for I-JEPA-H. Table 3 reports 93.00% across RoboTwin Clean and Random for DINOv3-H+. Native eager and accelerated latency are measured separately."
+    },
+    "updated": "2026-12-04",
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero",
+        "model": "FAR (I-JEPA-H)",
+        "context": "98.5 Success (%); Primary · FAR (I-JEPA-H); primary-table-checked; index snapshot 2026-12-04. Original table: Table 2; Section 4.1. One four-suite reported result on 40 seen tasks, with 50 fixed initial states per task. The visual encoder stays frozen. Native eager H100 latency is 46.74 ms per chunk, with input/output included.",
+        "source": "https://arxiv.org/html/2612.07966#S4.T2"
+      },
+      {
+        "benchmark": "robotwin",
+        "model": "FAR (DINOv3-H+)",
+        "context": "93 Average success (%); Primary · FAR (DINOv3-H+); primary-table-checked; board update 2026-12-04. C2C 93.3%, C2R 92.7%. Author-reported results are kept separate from the official board. Native eager H100 latency is 59.82 ms per chunk, including input/output.",
+        "source": "https://arxiv.org/html/2612.07966#S4.T3"
+      }
+    ]
+  },
+  {
+    "id": "2612-07941",
+    "name": "Denoising Predictive Coding",
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "authors": [
+      "Kim, Dongwon",
+      "Gwon, Yeho",
+      "Seo, Gawon",
+      "Wang, Ying",
+      "Zhou, Gaoyue",
+      "Son, Jeany",
+      "Kwak, Suha"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "AgiBot World",
+      "RoboCOIN",
+      "RoboCasa-365",
+      "DROID",
+      "Open X-Embodiment",
+      "MimicGen",
+      "Waymo",
+      "RECON",
+      "RoboTwin 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07941",
+    "summary": "Jointly learns stochastic latent dynamics and an observation representation through denoising predictive supervision.",
+    "openSource": true,
+    "codeStatus": "released",
+    "code": "https://github.com/kdwonn/DPC",
+    "githubRepo": "https://github.com/kdwonn/DPC",
+    "project": "https://kdwonn.github.io/dpc/",
+    "stars": null,
+    "codeNote": "The authors release model, training, planning and evaluation modules.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07941"
+      },
+      {
+        "role": "author-link",
+        "url": "https://kdwonn.github.io/dpc/"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/kdwonn/DPC/tree/1a5a11a7fe570dd84bb9d3f4e4b1e329af5b0c70",
+        "note": "Public files include assets, configs, data, eval, models, planning, scripts, serving, utils."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": "core",
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07941",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Jointly learns stochastic latent dynamics and an observation representation through denoising predictive supervision.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07941",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "AgiBot World",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Table 10 and Section 4.1"
+        },
+        {
+          "name": "RoboCOIN",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Table 10 and Section 4.1"
+        },
+        {
+          "name": "RoboCasa-365",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Table 10 and Section 4.1"
+        },
+        {
+          "name": "DROID",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Table 10 and Section 4.1"
+        },
+        {
+          "name": "Open X-Embodiment",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Table 10 and Section 4.1"
+        },
+        {
+          "name": "MimicGen",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Table 10 and Section 4.1"
+        },
+        {
+          "name": "Waymo",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Tables 1 and 10"
+        },
+        {
+          "name": "RECON",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Tables 1 and 10"
+        },
+        {
+          "name": "RoboTwin 2.0",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07941",
+          "location": "Table 10 and Section 4.1"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Jointly learns stochastic latent dynamics and an observation representation through denoising predictive supervision.",
+      "limits": "Visual-prediction, planning, and policy results use different datasets and evaluation settings.",
+      "sources": [
+        "https://arxiv.org/html/2612.07941",
+        "https://kdwonn.github.io/dpc/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-07779",
+    "name": "Action-Grounded World Models",
+    "title": "Invariance Is Not Enough: Action-Grounding for Distractor-Robust Planning with JEPA World Models",
+    "authors": [
+      "Li, Jing",
+      "Song, Ziying"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "PushT"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07779",
+    "summary": "Grounds latent costs in controllable effects so an action-conditioned world model can plan in the presence of moving distractors.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07779"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07779",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Grounds latent costs in controllable effects so an action-conditioned world model can plan in the presence of moving distractors.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07779",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "PushT",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07779",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Grounds latent costs in controllable effects so an action-conditioned world model can plan in the presence of moving distractors.",
+      "limits": "The intervention and evidence are specific to the examined distractor and planning protocol.",
+      "sources": [
+        "https://arxiv.org/html/2612.07779"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-07450",
+    "name": "AM-TEC",
+    "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+    "authors": [
+      "Fan, Shichao",
+      "Wu, Kun",
+      "Zhou, Zhuo",
+      "Huang, Wenxi",
+      "Liu, Ensong",
+      "Wang, Xinhua",
+      "Shi, Chengshi",
+      "Yan, Hongxi",
+      "Li, Yifei",
+      "Cheng, Xiang",
+      "Che, Zhengping",
+      "Liu, Qingjie",
+      "Wan, Min"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "CALVIN"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07450",
+    "summary": "Routes multimodal tokens by expert choice to retain action-relevant information from different camera and sensor setups.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07450"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07450",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Routes multimodal tokens by expert choice to retain action-relevant information from different camera and sensor setups.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07450",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "CALVIN",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07450",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Routes multimodal tokens by expert choice to retain action-relevant information from different camera and sensor setups.",
+      "limits": "Report the camera and sensor conditions with the policy result.",
+      "sources": [
+        "https://arxiv.org/html/2612.07450"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-07233",
+    "name": "Compositional Embodied World Models",
+    "title": "Compositional Embodied World Models via Implicit Coupling",
+    "authors": [
+      "Yi, Shaopeng",
+      "Wang, Chunyan",
+      "Dong, Wei"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "LAFAN1"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07233",
+    "summary": "Couples independent robot and payload dynamics predictors through a differentiable spatial-wrench interface.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07233"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07233",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Couples independent robot and payload dynamics predictors through a differentiable spatial-wrench interface.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07233",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "LAFAN1",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07233",
+          "location": "Section II-A, Reference motions"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Couples independent robot and payload dynamics predictors through a differentiable spatial-wrench interface.",
+      "limits": "The decomposition assumes a shared interface and the paper tests a specified payload family.",
+      "sources": [
+        "https://arxiv.org/html/2612.07233"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-07133",
+    "name": "Adversarial Force Priors",
+    "title": "Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour",
+    "authors": [
+      "Wang, Haizhou",
+      "He, Yiting",
+      "Xing, Chaoyue",
+      "Ling, Cailan",
+      "Fu, Yulong",
+      "Liu, Daqi",
+      "Ji, Yiding",
+      "Dong, Chencheng"
+    ],
+    "track": "humanoid",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "humanoid"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.07133",
+    "summary": "Learns contact-force priors that help a humanoid adapt parkour motions to obstacle changes.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07133"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07133",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Learns contact-force priors that help a humanoid adapt parkour motions to obstacle changes.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07133",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Learns contact-force priors that help a humanoid adapt parkour motions to obstacle changes.",
+      "limits": "The result depends on the tested obstacle and contact distributions.",
+      "sources": [
+        "https://arxiv.org/html/2612.07133"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-07087",
+    "name": "VLD-WAM",
+    "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+    "authors": [
+      "Huang, Jiangyong",
+      "Hu, Yubin",
+      "Liu, Mengya",
+      "Zhu, Song-Chun",
+      "Jia, Baoxiong",
+      "Huang, Siyuan",
+      "Xue, Nan"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "RoboCasa-GR1",
+      "Fractal",
+      "Bridge",
+      "SimplerEnv",
+      "LIBERO",
+      "LIBERO-Plus",
+      "RoboTwin 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07087",
+    "summary": "Predicts differences between frozen visual embeddings in a feedforward stream and uses that stream to guide robot action denoising.",
+    "openSource": true,
+    "codeStatus": "released",
+    "code": "https://github.com/robbyant-research/VLD-WAM",
+    "githubRepo": "https://github.com/robbyant-research/VLD-WAM",
+    "project": "https://robbyant-research.github.io/VLD-WAM/",
+    "stars": null,
+    "codeNote": "The authors release the latent dynamics policy, training, and evaluation code.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07087"
+      },
+      {
+        "role": "author-link",
+        "url": "https://robbyant-research.github.io/VLD-WAM/"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/robbyant-research/VLD-WAM/tree/446694364111e3302922b53ca97140e92f1d78b1",
+        "note": "Public files include configs, docs, evaluation, model, scripts, training, .gitignore, LICENSE, README.md."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": "core",
+    "codeLicense": "MIT",
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07087",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Predicts differences between frozen visual embeddings in a feedforward stream and uses that stream to guide robot action denoising.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07087",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "RoboCasa-GR1",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07087",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "Fractal",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07087",
+          "location": "Section 4.1, Training"
+        },
+        {
+          "name": "Bridge",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.07087",
+          "location": "Section 4.1, Training"
+        },
+        {
+          "name": "SimplerEnv",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07087",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "LIBERO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07087",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "LIBERO-Plus",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07087",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07087",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Predicts differences between frozen visual embeddings in a feedforward stream and uses that stream to guide robot action denoising.",
+      "limits": "Future frames supply target supervision during training. Inference retains the latent stream and action denoising. Clean-only RoboTwin performance degrades under randomized conditions.",
+      "sources": [
+        "https://arxiv.org/html/2612.07087",
+        "https://robbyant-research.github.io/VLD-WAM/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08",
+      "evaluation": "The paper compares feedforward latent-change targets, visual denoising, and frozen teachers across simulation suites. The DiT-L variant reports 83.3% clean and 27.9% randomized success under the 50-clean-demo RoboTwin protocol."
+    },
+    "updated": "2026-12-04",
+    "benchmarkEvidence": [
+      {
+        "benchmark": "libero",
+        "model": "VLD-WAM (DiT-L)",
+        "context": "98.4 Success (%); Primary · VLD-WAM (DiT-L); primary-table-checked; index snapshot 2026-12-04. Original table: Table 3 and appendix per-suite table. Four-suite standard LIBERO evaluation. Feedforward visual latent-change prediction and iterative action denoising are used. Separate from the robustness protocol.",
+        "source": "https://arxiv.org/html/2612.07087"
+      },
+      {
+        "benchmark": "libero",
+        "model": "VLD-WAM (DiT-L) · LIBERO-Plus",
+        "context": "85.7 Success (%); Primary · VLD-WAM (DiT-L) · LIBERO-Plus; primary-table-checked; index snapshot 2026-12-04. Original table: Table 3 and appendix perturbation table. The robustness result aggregates seven perturbation categories. It is separate from the four-suite standard LIBERO result.",
+        "source": "https://arxiv.org/html/2612.07087"
+      }
+    ]
+  },
+  {
+    "id": "2612-07064",
+    "name": "Exact Stopping Diagnostics",
+    "title": "Which Errors Change the Stop? Exact Stopping Diagnostics for Vision-and-Language Navigation",
+    "authors": [
+      "Zhang, Shilin"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "Room-Across-Room"
+    ],
+    "paper": "https://arxiv.org/abs/2612.07064",
+    "summary": "Separates never reaching the goal region, stopping outside it after entry, and stopping after excess travel on fixed navigation trajectories.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07064"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07064",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Separates never reaching the goal region, stopping outside it after entry, and stopping after excess travel on fixed navigation trajectories.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07064",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "Room-Across-Room",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.07064",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Separates never reaching the goal region, stopping outside it after entry, and stopping after excess travel on fixed navigation trajectories.",
+      "limits": "The diagnostic holds the recorded trajectory fixed and isolates stopping behavior.",
+      "sources": [
+        "https://arxiv.org/html/2612.07064"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-07016",
+    "name": "EleNav",
+    "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
+    "authors": [
+      "Li, Yitong",
+      "Luo, Zhen",
+      "Mei, Luyang",
+      "Zhang, Jinchuan",
+      "Lan, Ziquan",
+      "Li, Wanyu",
+      "Tang, Xincheng",
+      "Hu, Wenkang",
+      "Jiang, Lai",
+      "Shu, Zhengjie",
+      "Yang, Ruigang"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.07016",
+    "summary": "Uses a code-defined world model to generate social elevator scenes and train navigation around doors and people.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": "https://li-yitong.github.io/EleNav/",
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.07016"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.07016",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Uses a code-defined world model to generate social elevator scenes and train navigation around doors and people.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.07016",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Uses a code-defined world model to generate social elevator scenes and train navigation around doors and people.",
+      "limits": "The physical tests are tied to the reported elevator scenes and robot setup.",
+      "sources": [
+        "https://arxiv.org/html/2612.07016",
+        "https://li-yitong.github.io/EleNav/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-06981",
+    "name": "Perspective-Aware Harm Anticipation",
+    "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+    "authors": [
+      "Kiemel, Jonas",
+      "Asada, Minoru",
+      "Öztop, Erhan",
+      "Asfour, Tamim"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.06981",
+    "summary": "Estimates collision consequences from scene observations and compares risks from robot and human perspectives.",
+    "openSource": false,
+    "codeStatus": "project-only",
+    "code": null,
+    "githubRepo": "https://github.com/translearn/damageRisk",
+    "project": null,
+    "stars": null,
+    "codeNote": "The paper repository exposes dataset files and documentation. No paper implementation was verified.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.06981"
+      },
+      {
+        "role": "author-link",
+        "url": "https://arxiv.org/abs/2612.06981"
+      },
+      {
+        "role": "repository-files",
+        "url": "https://github.com/translearn/damageRisk/tree/87ced7a751dd01a5c12188b854b4185cdb1c6331",
+        "note": "Public files include datasets, README.md."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.06981",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Estimates collision consequences from scene observations and compares risks from robot and human perspectives.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.06981",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Estimates collision consequences from scene observations and compares risks from robot and human perspectives.",
+      "limits": "The results concern the risk estimates in the reported evaluation, not certified operation.",
+      "sources": [
+        "https://arxiv.org/html/2612.06981"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-06802",
+    "name": "GRACE-VLA",
+    "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+    "authors": [
+      "Zhong, Zhuolun",
+      "Wang, Yaolin",
+      "Zuo, Fengyuan",
+      "Zhang, Minquan",
+      "Lin, Runchen",
+      "Jiang, Qixiang",
+      "Li, Hao"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "LIBERO"
+    ],
+    "paper": "https://arxiv.org/abs/2612.06802",
+    "summary": "Combines geometry-guided perception with adaptive action execution for flow-matching robot policies.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.06802"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.06802",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Combines geometry-guided perception with adaptive action execution for flow-matching robot policies.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.06802",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "LIBERO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.06802",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Combines geometry-guided perception with adaptive action execution for flow-matching robot policies.",
+      "limits": "Geometry and execution effects depend on the tested backbone and hardware conditions.",
+      "sources": [
+        "https://arxiv.org/html/2612.06802"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-06747",
+    "name": "DrillMem",
+    "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+    "authors": [
+      "Zhang, Haoyue",
+      "Feng, Xuanzhi",
+      "Wang, Hanyong",
+      "Jiao, Ruolan",
+      "Gao, Weiheng",
+      "Liu, Yongjiang",
+      "Pang, Xiaoyi",
+      "Guo, Jingcai",
+      "Zhang, Jie",
+      "Guo, Song"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [
+      "RoboMemArena",
+      "LIBERO-Pro-Long",
+      "RoboMME"
+    ],
+    "paper": "https://arxiv.org/abs/2612.06747",
+    "summary": "Retrieves progressively more detailed history when a manipulation decision needs evidence absent from the present observation.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.06747"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.06747",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Retrieves progressively more detailed history when a manipulation decision needs evidence absent from the present observation.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.06747",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "RoboMemArena",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.06747",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "LIBERO-Pro-Long",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.06747",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "RoboMME",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.06747",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Retrieves progressively more detailed history when a manipulation decision needs evidence absent from the present observation.",
+      "limits": "Memory and latency comparisons depend on the evaluated history-dependent tasks.",
+      "sources": [
+        "https://arxiv.org/html/2612.06747"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-06735",
+    "name": "World Model Predictive Safety Filtering",
+    "title": "World Model Predictive Safety Filtering",
+    "authors": [
+      "Bland, Madison",
+      "Lin, Albert",
+      "Bruno, Joseph",
+      "Bansal, Somil",
+      "Fisac, Jaime"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-04",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.06735",
+    "summary": "Uses action-conditioned predictions to evaluate the consequences of proposed actions before execution.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.06735"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.06735",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Uses action-conditioned predictions to evaluate the consequences of proposed actions before execution.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.06735",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Uses action-conditioned predictions to evaluate the consequences of proposed actions before execution.",
+      "limits": "Reliability depends on predicted trajectories and the safety judgments of the tested filter.",
+      "sources": [
+        "https://arxiv.org/html/2612.06735"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
   },
   {
     "id": "2612-06431",
@@ -2004,7 +3210,17 @@
       }
     ],
     "codeReviewedAt": "2026-12-08",
-    "codeLicense": "Apache-2.0"
+    "codeLicense": "Apache-2.0",
+    "analysis": {
+      "approach": "Post-trains a local language model with concise three-dimensional tool calls and simulation reinforcement learning.",
+      "limits": "The abstract reports a LIBERO training-curve result and held-out RoboLab tests separately. Real-robot results use a different supervised checkpoint.",
+      "sources": [
+        "https://arxiv.org/abs/2612.06021",
+        "https://roboterax.github.io/Fast-RUA/"
+      ],
+      "scope": "Mechanism and experiment boundaries checked against the paper and linked project.",
+      "reviewedAt": "2026-12-08"
+    }
   },
   {
     "id": "2612-05833",
@@ -2745,6 +3961,341 @@
     "codeLicense": null
   },
   {
+    "id": "2612-06518",
+    "name": "Physical Consistency-Guided Token Compression",
+    "title": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+    "authors": [
+      "Cheng, Jintao",
+      "Wang, Haozhe",
+      "Li, Weibin",
+      "Xiang, Qiuchi",
+      "Zhang, Yipu",
+      "Wang, Gang",
+      "Wu, Jin",
+      "Chen, Xieyuanli",
+      "Liu, Yunhui",
+      "Zhang, Wei"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-03",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [
+      "CALVIN",
+      "LIBERO"
+    ],
+    "paper": "https://arxiv.org/abs/2612.06518",
+    "summary": "Retains visual tokens relevant to physical interactions while reducing the number of tokens passed to the policy.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.06518"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.06518",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Retains visual tokens relevant to physical interactions while reducing the number of tokens passed to the policy.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.06518",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "CALVIN",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.06518",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "LIBERO",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2612.06518",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Retains visual tokens relevant to physical interactions while reducing the number of tokens passed to the policy.",
+      "limits": "Speed and success depend on token budget, backbone and evaluated tasks.",
+      "sources": [
+        "https://arxiv.org/html/2612.06518"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "2612-06306",
+    "name": "DexNDF",
+    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "authors": [
+      "Liu, Zuhao",
+      "Birdal, Tolga"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-03",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "DexManipNet",
+      "SPIDER",
+      "CMapDataset",
+      "HRDexDB",
+      "DexYCB",
+      "HOT3D",
+      "OakInk",
+      "OakInk-v2",
+      "HOI4D"
+    ],
+    "paper": "https://arxiv.org/abs/2612.06306",
+    "summary": "Represents object-conditioned dexterous hand priors with a continuous geometric field over revolute-joint configurations.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": "https://circle-group.github.io/research/DexNDF/",
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.06306"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.06306",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Represents object-conditioned dexterous hand priors with a continuous geometric field over revolute-joint configurations.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.06306",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "DexManipNet",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "SPIDER",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "CMapDataset",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "HRDexDB",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "DexYCB",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "HOT3D",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "OakInk",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "OakInk-v2",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        },
+        {
+          "name": "HOI4D",
+          "role": "training",
+          "source": "https://arxiv.org/html/2612.06306",
+          "location": "Section 4, Datasets, and Appendix S3"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Represents object-conditioned dexterous hand priors with a continuous geometric field over revolute-joint configurations.",
+      "limits": "The learned geometry and grasp priors cover the hands and objects represented in the experiments.",
+      "sources": [
+        "https://arxiv.org/html/2612.06306",
+        "https://circle-group.github.io/research/DexNDF/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-03"
+  },
+  {
+    "id": "2612-05701",
+    "name": "Levels of Embodied Intelligence",
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "authors": [
+      "Huang, Shiyu",
+      "He, Junjie",
+      "Fan, Lianrui",
+      "Yu, Qize",
+      "Song, Zetian",
+      "Song, Wenxuan",
+      "U, Ieng Hou",
+      "Li, Peiyan",
+      "Xie, Yifan",
+      "Liu, Jinkun",
+      "Chen, Wen-Tse",
+      "Xie, Ji",
+      "Chen, Yue",
+      "Wang, Yuran",
+      "Wang, Kaixuan",
+      "Chen, Hongming",
+      "You, Jiadi",
+      "Qin, Yiming",
+      "Ping, Bowen",
+      "Sun, Qiao",
+      "Wang, Weijie",
+      "Zhang, Wenbo",
+      "Chen, Feng",
+      "Liu, Akide",
+      "Wu, Biao",
+      "Wang, Haoxiao",
+      "Zhang, Chenyangguang",
+      "Tian, Feng",
+      "Zhou, Huichi",
+      "Huang, Yuxuan",
+      "Niu, Lihui",
+      "Zhu, Jiangyou",
+      "Xu, Junjia",
+      "Chen, Shuai",
+      "Liu, Hanwu",
+      "Zhang, Jiaqi",
+      "Zhang, Zeyu",
+      "Liu, Chang",
+      "Li, Zexi",
+      "Sun, Yifei",
+      "Xu, Zizhe",
+      "Hu, Jie",
+      "Chen, Donny Y.",
+      "Bian, Jiawang",
+      "Bai, Chenjia",
+      "Xu, Mengdi",
+      "Huang, Yan",
+      "Fang, Bin",
+      "Mu, Yao",
+      "Li, Zhongyu",
+      "Zheng, Xinhu",
+      "Li, Haoang",
+      "Li, Hongsheng",
+      "Schneider, Jeff",
+      "Ding, Wenbo",
+      "Luo, Ping",
+      "Cui, Baoqiu"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-03",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.05701",
+    "summary": "Defines a six-level taxonomy of how deployed systems acquire and retain capabilities and tracks task breadth separately.",
+    "openSource": false,
+    "codeStatus": "project-only",
+    "code": null,
+    "githubRepo": "https://github.com/Roban-AI/levels-of-embodied-intelligence",
+    "project": "https://roban-ai.github.io/blog/levels-of-embodied-intelligence",
+    "stars": null,
+    "codeNote": "The roadmap repository contains documentation and figure reproduction. No robot policy implementation is claimed.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.05701"
+      },
+      {
+        "role": "author-link",
+        "url": "https://roban-ai.github.io/blog/levels-of-embodied-intelligence"
+      },
+      {
+        "role": "repository-files",
+        "url": "https://github.com/Roban-AI/levels-of-embodied-intelligence/tree/68c0125ba0cf25cd4688b12414922faf41c26b45",
+        "note": "Public files include .github, assets, data, docs, figures, scripts, templates, .gitignore, CHANGELOG.md."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.05701",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Defines a six-level taxonomy of how deployed systems acquire and retain capabilities and tracks task breadth separately.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.05701",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Defines a six-level taxonomy of how deployed systems acquire and retain capabilities and tracks task breadth separately.",
+      "limits": "The paper is a framework and roadmap. Discussed benchmarks do not constitute new author runs.",
+      "sources": [
+        "https://arxiv.org/html/2612.05701",
+        "https://roban-ai.github.io/blog/levels-of-embodied-intelligence"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
     "id": "2612-04352",
     "name": "Praxis-1",
     "title": "Praxis-1: From Video Pretraining to Robot Control",
@@ -3171,6 +4722,89 @@
     ],
     "codeReviewedAt": "2026-12-08",
     "codeLicense": null
+  },
+  {
+    "id": "2612-04162",
+    "name": "DexScale",
+    "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
+    "authors": [
+      "Mady, Sam",
+      "Bhardwaj, Mohak",
+      "Rana, Asif",
+      "Blauch, Nicholas",
+      "Yin, Jessica",
+      "Lee, Jayjun",
+      "Yin, Patrick",
+      "Van Wyk, Karl",
+      "Handa, Ankur",
+      "Ratliff, Nathan"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-02",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.04162",
+    "summary": "Separates simulation, experience storage and optimization so new skills can be edited during a running training job.",
+    "openSource": false,
+    "codeStatus": "pending",
+    "code": null,
+    "githubRepo": "https://github.com/dex-scale-framework/dex-scale-framework.github.io",
+    "project": "https://dex-scale-framework.github.io/",
+    "stars": null,
+    "codeNote": "The authors announce a future code release. The current repository contains the project website.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.04162"
+      },
+      {
+        "role": "author-link",
+        "url": "https://dex-scale-framework.github.io/"
+      },
+      {
+        "role": "repository-files",
+        "url": "https://github.com/dex-scale-framework/dex-scale-framework.github.io/tree/a68440a073f71a4754f24a3027bcd12ae3a7bac9",
+        "note": "Public files include media, .nojekyll, app.js, index.html, paper.pdf, replay-flow.css, replay-flow.js, styles.css."
+      },
+      {
+        "role": "release-status",
+        "url": "https://dex-scale-framework.github.io/",
+        "note": "The authors announce a future code release. The current repository contains the project website."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.04162",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Separates simulation, experience storage and optimization so new skills can be edited during a running training job.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.04162",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Separates simulation, experience storage and optimization so new skills can be edited during a running training job.",
+      "limits": "The scaling evidence depends on the reported compute and simulator configuration.",
+      "sources": [
+        "https://arxiv.org/html/2612.04162",
+        "https://dex-scale-framework.github.io/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
   },
   {
     "id": "2612-01730",
@@ -4024,6 +5658,293 @@
     ],
     "codeReviewedAt": "2026-12-08",
     "codeLicense": null
+  },
+  {
+    "id": "2612-02910",
+    "name": "EXOperation",
+    "title": "EXOperation: Teaching a Dexterous Robot Hand from Within",
+    "authors": [
+      "Wong, Hughson",
+      "Fan, Hongyi",
+      "Yang, Yue",
+      "Chang, Thomas",
+      "Ghodasara, Siddharth",
+      "Xie, Quanliang",
+      "Hu, Luyang",
+      "Xie, Quanting"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.02910",
+    "summary": "Uses the same dexterous hand as the human teaching interface and deployed execution hardware.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.02910"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.02910",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Uses the same dexterous hand as the human teaching interface and deployed execution hardware.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.02910",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Uses the same dexterous hand as the human teaching interface and deployed execution hardware.",
+      "limits": "Evidence concerns the released design and reported physical manipulation tasks.",
+      "sources": [
+        "https://arxiv.org/html/2612.02910"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-01"
+  },
+  {
+    "id": "2612-02316",
+    "name": "Supervise, Intervene, Improve",
+    "title": "Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators",
+    "authors": [
+      "Dincer, Enes Ulas",
+      "Toga, Gokay",
+      "Yavuz, Atilla Alp",
+      "Nick, Alexandra",
+      "Deml, Barbara",
+      "Neumann, Gerhard"
+    ],
+    "track": "rsi",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "rsi"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.02316",
+    "summary": "Evaluates a risk-aware interface for allocating human oversight and correction among autonomous robot manipulators.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": "https://supervise-intervene-improve.github.io/",
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.02316"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.02316",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Evaluates a risk-aware interface for allocating human oversight and correction among autonomous robot manipulators.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.02316",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Evaluates a risk-aware interface for allocating human oversight and correction among autonomous robot manipulators.",
+      "limits": "The tested interface, baseline policy and operator setup condition the findings.",
+      "sources": [
+        "https://arxiv.org/html/2612.02316",
+        "https://supervise-intervene-improve.github.io/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
+    "id": "2612-01430",
+    "name": "Action Field Policy",
+    "title": "A Policy That Has Never Seen Its Robot: Action Fields for Visuomotor Imitation",
+    "authors": [
+      "Zhong, Qilin",
+      "Zhang, Xuji",
+      "Zhang, Zichen",
+      "Di, Jian",
+      "Li, Kun",
+      "Li, Zerui",
+      "Lv, Wenjun"
+    ],
+    "track": "vla",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "vla"
+    ],
+    "datasets": [],
+    "paper": "https://arxiv.org/abs/2612.01430",
+    "summary": "Uses spatial action fields to transfer visual imitation policies across robot arms and grippers without depicting those embodiments in the policy input.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": null,
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.01430"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.01430",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Uses spatial action fields to transfer visual imitation policies across robot arms and grippers without depicting those embodiments in the policy input.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.01430",
+      "status": "unverified",
+      "notes": "No named dataset was confirmed in this review.",
+      "entries": []
+    },
+    "analysis": {
+      "approach": "Uses spatial action fields to transfer visual imitation policies across robot arms and grippers without depicting those embodiments in the policy input.",
+      "limits": "Cross-embodiment claims apply to the tested simulated and physical robot combinations.",
+      "sources": [
+        "https://arxiv.org/html/2612.01430"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-01"
+  },
+  {
+    "id": "2612-00957",
+    "name": "RoboSimReady",
+    "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+    "authors": [
+      "Li, Bingxuan",
+      "Song, Siqi",
+      "Yang, Rui",
+      "Yao, Jiarui",
+      "Wu, Yizhuo",
+      "Chen, Hanyang",
+      "Wan, Chenyu",
+      "Chen, Ziwen",
+      "Zhu, Mingru",
+      "Deshpande, Chinar",
+      "Huang, Nan",
+      "Shen, Yifan",
+      "Zhang, Huan",
+      "Zhang, Tong"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-12",
+    "submitted": "2026-12-01",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "RoboSimReady"
+    ],
+    "paper": "https://arxiv.org/abs/2612.00957",
+    "summary": "Tests whether agent-built simulation assets load, settle, sustain contact and support robot interaction across three real-to-simulation tracks.",
+    "openSource": true,
+    "codeStatus": "released",
+    "code": "https://github.com/RoboSimReady/code",
+    "githubRepo": "https://github.com/RoboSimReady/code",
+    "project": "https://robosimready.github.io/",
+    "stars": null,
+    "codeNote": "The benchmark release includes evaluators, configurations, task assets and tests.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2612.00957"
+      },
+      {
+        "role": "author-link",
+        "url": "https://robosimready.github.io/"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/RoboSimReady/code/tree/7f2aa14ccc7b4cc00722b3872acb6c705f3f307f",
+        "note": "Public files include configs, data, docs, src/robosimready, tests, .gitignore, README.md, environment.yml, pyproject.toml."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": "core",
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2612.00957",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Tests whether agent-built simulation assets load, settle, sustain contact and support robot interaction across three real-to-simulation tracks.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2612.00957",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "RoboSimReady",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2612.00957",
+          "location": "Sections 3–4 and Appendix B"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Tests whether agent-built simulation assets load, settle, sustain contact and support robot interaction across three real-to-simulation tracks.",
+      "limits": "Physical readiness and reconstruction fidelity are scored separately. Private captured cases are held out.",
+      "sources": [
+        "https://arxiv.org/html/2612.00957",
+        "https://robosimready.github.io/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-01"
   },
   {
     "id": "2611-41337",
@@ -5657,7 +7578,7 @@
       {
         "benchmark": "robodojo",
         "model": "SOLVE",
-        "context": "79.5 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 74.96%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "79.5 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 74.96%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -6062,6 +7983,96 @@
     "codeLicense": null
   },
   {
+    "id": "2611-32786",
+    "name": "SimPWM",
+    "title": "Simulator-as-Proxy World Model for Robot Manipulation",
+    "authors": [
+      "Liao, Tingting",
+      "Huo, Mingjia",
+      "Li, Hao",
+      "Liu, Zhengzhong",
+      "Xing, Eric P.",
+      "Liu, Guangyi"
+    ],
+    "track": "world-model",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-24",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "world-model"
+    ],
+    "datasets": [
+      "DROID",
+      "RoboTwin 2.0"
+    ],
+    "paper": "https://arxiv.org/abs/2611.32786",
+    "summary": "Uses an explicit simulator proxy as a conditioning signal for video prediction and tests sensitivity to proxy perturbations.",
+    "openSource": true,
+    "codeStatus": "released",
+    "code": "https://github.com/TingtingLiao/SimPWM",
+    "githubRepo": "https://github.com/TingtingLiao/SimPWM",
+    "project": "https://tingtingliao.github.io/SimPWM/",
+    "stars": null,
+    "codeNote": "The authors publish the proxy-world model source, evaluation scripts and configurations.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2611.32786"
+      },
+      {
+        "role": "author-link",
+        "url": "https://tingtingliao.github.io/SimPWM/"
+      },
+      {
+        "role": "implementation-files",
+        "url": "https://github.com/TingtingLiao/SimPWM/tree/2e0b99819f1405b9f57a8a5191e7dfe87cc3bf16",
+        "note": "Public files include configs, docs, examples, patches, resources, scripts, simpwm, .gitignore, LICENSE."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": "core",
+    "codeLicense": "MIT",
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2611.32786",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Uses an explicit simulator proxy as a conditioning signal for video prediction and tests sensitivity to proxy perturbations.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2611.32786",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "DROID",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2611.32786",
+          "location": "Experimental setup and evaluation"
+        },
+        {
+          "name": "RoboTwin 2.0",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2611.32786",
+          "location": "Experimental setup and evaluation"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Uses an explicit simulator proxy as a conditioning signal for video prediction and tests sensitivity to proxy perturbations.",
+      "limits": "The paper studies proxy sensitivity under specified conditions rather than robustness to arbitrary simulator error.",
+      "sources": [
+        "https://arxiv.org/html/2611.32786",
+        "https://tingtingliao.github.io/SimPWM/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-04"
+  },
+  {
     "id": "2611-28943",
     "name": "SANA-Robot",
     "title": "SANA-Robot: Efficient World Action Model with Hybrid Memory",
@@ -6132,7 +8143,7 @@
       {
         "benchmark": "robodojo",
         "model": "SANA-Robot",
-        "context": "34.31 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 27.09%. Score measures task progress; SR measures complete-task success.",
+        "context": "34.31 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 27.09%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -6706,7 +8717,7 @@
       {
         "benchmark": "robodojo",
         "model": "MWA-Phoenix",
-        "context": "41.61 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 30%.",
+        "context": "41.61 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 30%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       },
       {
@@ -7160,7 +9171,7 @@
       {
         "benchmark": "robodojo",
         "model": "ResWAM",
-        "context": "12.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.87%. Score measures task progress; SR measures complete-task success.",
+        "context": "12.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 8.87%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -7344,6 +9355,104 @@
     "codeLicense": "Apache-2.0"
   },
   {
+    "id": "2611-17598",
+    "name": "X-Nav",
+    "title": "X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot",
+    "authors": [
+      "Huang, Jiaxin",
+      "Lin, Chengxing",
+      "Luo, Xiaoyu",
+      "Chen, Sirui",
+      "Guo, Jingyu",
+      "Li, Aolin",
+      "Chen, Kairui",
+      "Zhen, Rui",
+      "Wen, Cheng",
+      "Gu, Kerui",
+      "Wang, Shunyao",
+      "Peng, Zhihui",
+      "Huang, Shaoli"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-12",
+    "datePrecision": "day",
+    "venue": "Technical Report 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "R2R-CE",
+      "RxR-CE"
+    ],
+    "paper": "https://arxiv.org/abs/2611.17598",
+    "summary": "Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped.",
+    "openSource": false,
+    "codeStatus": "project-only",
+    "code": null,
+    "githubRepo": "https://github.com/jingyu198/jingyu.github.io/tree/master/x-nav",
+    "project": "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html",
+    "stars": null,
+    "codeNote": "The paper links the project website and its source. No navigation implementation was verified.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2611.17598"
+      },
+      {
+        "role": "author-link",
+        "url": "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html"
+      },
+      {
+        "role": "repository-files",
+        "url": "https://github.com/jingyu198/jingyu.github.io/tree/7d9ba19746d8383afed6c12233ea488ffd142bac",
+        "note": "Public files include _data, _drafts, _includes, _layouts, _pages, _portfolio, _posts, _publications, _sass."
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2611.17598",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2611.17598v2",
+      "status": "documented",
+      "notes": "Table 4 reports validation-unseen results with one forward RGB stream.",
+      "entries": [
+        {
+          "name": "R2R-CE",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2611.17598v2",
+          "location": "Section 7.3, Table 4, and Appendix C"
+        },
+        {
+          "name": "RxR-CE",
+          "role": "evaluation",
+          "source": "https://arxiv.org/html/2611.17598v2",
+          "location": "Section 7.3, Table 4, and Appendix C"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped.",
+      "limits": "The reported long mission is on Lingxi X2. Target approach and low-level control also use lidar and odometry.",
+      "sources": [
+        "https://arxiv.org/html/2611.17598",
+        "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08",
+      "evaluation": "MELIOR-N reports 75.5% success on R2R-CE and 74.4% on RxR-CE with one forward RGB stream. Table 4 and the physical missions use different protocols."
+    },
+    "updated": "2026-12-04"
+  },
+  {
     "id": "2611-16009",
     "name": "JustRUA",
     "title": "JustRUA: A Controlled Study of GPT-6 Robot-Use Agents",
@@ -7435,6 +9544,82 @@
     ],
     "codeReviewedAt": "2026-12-08",
     "codeLicense": "Apache-2.0"
+  },
+  {
+    "id": "2611-15981",
+    "name": "DexRemo",
+    "title": "DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation",
+    "authors": [
+      "Wang, Liman",
+      "Zhong, Hanyang",
+      "Zhaole, Sun",
+      "Cao, Wenting",
+      "Jamil, Babar",
+      "Tyrrell, Andy",
+      "Luo, Shan",
+      "Zhu, Jihong"
+    ],
+    "track": "data-perception",
+    "year": 2026,
+    "published": "2026-11",
+    "submitted": "2026-11-11",
+    "datePrecision": "day",
+    "venue": "arXiv 2026",
+    "tags": [
+      "data-perception"
+    ],
+    "datasets": [
+      "DexRemo"
+    ],
+    "paper": "https://arxiv.org/abs/2611.15981",
+    "summary": "Introduces fingertip force sensing and a shared wrist-frame representation for nine physical removal and retrieval scenarios.",
+    "openSource": false,
+    "codeStatus": "unverified",
+    "code": null,
+    "githubRepo": null,
+    "project": "https://dexremo.github.io/",
+    "stars": null,
+    "codeNote": "No official implementation repository was confirmed in the sources checked.",
+    "codeEvidence": [
+      {
+        "role": "paper",
+        "url": "https://arxiv.org/abs/2611.15981"
+      }
+    ],
+    "codeReviewedAt": "2026-12-08",
+    "codeScope": null,
+    "codeLicense": null,
+    "evidenceLevel": "full-text",
+    "verifiedAt": "2026-12-08",
+    "metadataSource": "https://arxiv.org/abs/2611.15981",
+    "discoveredAt": "2026-12-08",
+    "discoveredVia": "arXiv Robotics daily listing and primary-paper review",
+    "focus": "Introduces fingertip force sensing and a shared wrist-frame representation for nine physical removal and retrieval scenarios.",
+    "datasetReview": {
+      "reviewedAt": "2026-12-08",
+      "source": "https://arxiv.org/html/2611.15981",
+      "status": "partial",
+      "notes": "Names verified in the paper methods and evaluation.",
+      "entries": [
+        {
+          "name": "DexRemo",
+          "role": "dataset-introduced",
+          "source": "https://arxiv.org/html/2611.15981",
+          "location": "Section V-A"
+        }
+      ]
+    },
+    "analysis": {
+      "approach": "Introduces fingertip force sensing and a shared wrist-frame representation for nine physical removal and retrieval scenarios.",
+      "limits": "The protocol starts from a locally positioned hand and evaluates specified contact-rich removal tasks.",
+      "sources": [
+        "https://arxiv.org/html/2611.15981",
+        "https://dexremo.github.io/"
+      ],
+      "scope": "The authors’ evaluation and methods were checked against the cited text.",
+      "reviewedAt": "2026-12-08"
+    },
+    "updated": "2026-12-03"
   },
   {
     "id": "gr00t-2-2026",
@@ -7968,7 +10153,7 @@
       {
         "benchmark": "robodojo",
         "model": "Meituan-Robotics-0",
-        "context": "21.68 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 15.73%. Score measures task progress; SR measures complete-task success.",
+        "context": "21.68 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 15.73%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -8123,7 +10308,7 @@
       {
         "benchmark": "robodojo",
         "model": "SLA-Preview",
-        "context": "42.33 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 33.89%.",
+        "context": "42.33 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 33.89%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       },
       {
@@ -8572,7 +10757,7 @@
       {
         "benchmark": "robodojo",
         "model": "PyRUA-REAL",
-        "context": "81.41 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 76.75%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "81.41 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 76.75%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -10357,13 +12542,13 @@
       {
         "benchmark": "robodojo",
         "model": "HexaShell-Preview",
-        "context": "51.98 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 44.75%. Version-specific report: https://arxiv.org/abs/2610.23479v2. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "51.98 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 44.75%. Version-specific report: https://arxiv.org/abs/2610.23479v2. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "HexaShell",
-        "context": "89.8 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 87.52%. Version-specific report: https://arxiv.org/abs/2610.23479v3. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "89.8 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 87.52%. Version-specific report: https://arxiv.org/abs/2610.23479v3. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -10628,7 +12813,7 @@
       {
         "benchmark": "robodojo",
         "model": "EmbodiedEvo",
-        "context": "43.4 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 36.38%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "43.4 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 36.38%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -11156,13 +13341,13 @@
       {
         "benchmark": "robodojo",
         "model": "VPP2",
-        "context": "39.26 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 32.26%. Score measures task progress; SR measures complete-task success.",
+        "context": "39.26 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 32.26%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "VPP2-Preview",
-        "context": "31.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 25.62%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
+        "context": "31.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 25.62%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -12251,7 +14436,7 @@
       {
         "benchmark": "robodojo",
         "model": "PyRUA-Lean",
-        "context": "53.93 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 48.37%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "53.93 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 48.37%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -12473,7 +14658,7 @@
       {
         "benchmark": "robodojo",
         "model": "EWAM",
-        "context": "15.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 9.37%. Score measures task progress; SR measures complete-task success.",
+        "context": "15.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 9.37%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -13482,13 +15667,13 @@
       {
         "benchmark": "robodojo",
         "model": "InternW0-Δ",
-        "context": "30.77 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 23.91%. Score measures task progress; SR measures complete-task success.",
+        "context": "30.77 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 23.91%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "InternW0-Δ",
-        "context": "38.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 31.7%.",
+        "context": "38.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 31.7%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       }
     ],
@@ -14207,7 +16392,7 @@
       {
         "benchmark": "robodojo",
         "model": "MachEmbodied-U0",
-        "context": "17.78 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 11.51%. Score measures task progress; SR measures complete-task success.",
+        "context": "17.78 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 11.51%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -14541,7 +16726,7 @@
       {
         "benchmark": "robodojo",
         "model": "ME-Brain-1.0",
-        "context": "21.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 15.99%. Score measures task progress; SR measures complete-task success.",
+        "context": "21.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 15.99%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -14878,7 +17063,7 @@
       {
         "benchmark": "robodojo",
         "model": "Agent-as-Policy",
-        "context": "63.46 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-05. Full success rate: 54.42%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
+        "context": "63.46 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-07. Full success rate: 54.42%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -15107,13 +17292,13 @@
       {
         "benchmark": "robodojo",
         "model": "OpenWAM-α",
-        "context": "17.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 11.92%. Score measures task progress; SR measures complete-task success.",
+        "context": "17.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 11.92%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "OpenWAM-α",
-        "context": "37.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 24.4%.",
+        "context": "37.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 24.4%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       }
     ],
@@ -15254,7 +17439,7 @@
       {
         "benchmark": "robodojo",
         "model": "SimpleMemVLA",
-        "context": "12.58 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 9.27%. Score measures task progress; SR measures complete-task success.",
+        "context": "12.58 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 9.27%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -15773,7 +17958,7 @@
       {
         "benchmark": "robodojo",
         "model": "GalaxeaVLA (G0.5)",
-        "context": "20.23 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 14.88%. Score measures task progress; SR measures complete-task success.",
+        "context": "20.23 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 14.88%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -16440,7 +18625,7 @@
       {
         "benchmark": "robodojo",
         "model": "KinRT",
-        "context": "13.02 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success.",
+        "context": "13.02 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -16857,7 +19042,7 @@
       {
         "benchmark": "robodojo",
         "model": "Xiaomi-Robotics-1",
-        "context": "20.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 13.93%. Score measures task progress; SR measures complete-task success.",
+        "context": "20.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 13.93%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -18082,7 +20267,7 @@
       {
         "benchmark": "robodojo",
         "model": "InternVLA-A1.5",
-        "context": "11.15 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.14%. Score measures task progress; SR measures complete-task success.",
+        "context": "11.15 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 7.14%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -18700,7 +20885,7 @@
       {
         "benchmark": "robodojo",
         "model": "EventVLA",
-        "context": "4.97 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.81%. Score measures task progress; SR measures complete-task success.",
+        "context": "4.97 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 2.81%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -19555,7 +21740,7 @@
       {
         "benchmark": "robodojo",
         "model": "Hy-Embodied-0.5-VLA",
-        "context": "13.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success.",
+        "context": "13.07 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 8.8%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -19778,7 +21963,7 @@
       {
         "benchmark": "robodojo",
         "model": "AHA-WAM",
-        "context": "4.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.39%. Score measures task progress; SR measures complete-task success.",
+        "context": "4.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 2.39%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -21027,7 +23212,7 @@
       {
         "benchmark": "robodojo",
         "model": "Dexora-1B",
-        "context": "0.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -21763,7 +23948,7 @@
       {
         "benchmark": "robodojo",
         "model": "MolmoAct2",
-        "context": "8.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 5.03%. Score measures task progress; SR measures complete-task success.",
+        "context": "8.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 5.03%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -22158,7 +24343,7 @@
       {
         "benchmark": "robodojo",
         "model": "X-WAM",
-        "context": "7.69 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.83%. Score measures task progress; SR measures complete-task success.",
+        "context": "7.69 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 3.83%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -23705,7 +25890,7 @@
       {
         "benchmark": "robodojo",
         "model": "A1",
-        "context": "0.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -23851,37 +26036,37 @@
       {
         "benchmark": "robodojo",
         "model": "StarVLA-PI_v3",
-        "context": "10.81 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.51%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
+        "context": "10.81 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 7.51%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "VLAct",
-        "context": "10.65 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.58%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
+        "context": "10.65 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 7.58%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "StarVLA-GR00T",
-        "context": "8.25 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.67%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
+        "context": "8.25 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 4.67%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "StarVLA-OFT",
-        "context": "8.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.82%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
+        "context": "8.18 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 4.82%. Family reference only; not the exact checkpoint described in this paper. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "StarVLA",
-        "context": "6.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.24%. Score measures task progress; SR measures complete-task success.",
+        "context": "6.4 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 3.24%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "StarVLA",
-        "context": "4.1 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.7%.",
+        "context": "4.1 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 1.7%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       },
       {
@@ -24652,7 +26837,7 @@
       {
         "benchmark": "robodojo",
         "model": "GigaWorld-Policy-0",
-        "context": "6.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.27%. Score measures task progress; SR measures complete-task success.",
+        "context": "6.2 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 3.27%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -24827,7 +27012,7 @@
       {
         "benchmark": "robodojo",
         "model": "Fast-WAM",
-        "context": "3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.03%. Score measures task progress; SR measures complete-task success.",
+        "context": "3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 2.03%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -26437,13 +28622,13 @@
       {
         "benchmark": "robodojo",
         "model": "DM0",
-        "context": "0.45 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.05%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.45 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.05%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "DM0",
-        "context": "0 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0%.",
+        "context": "0 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       }
     ],
@@ -27111,13 +29296,13 @@
       {
         "benchmark": "robodojo",
         "model": "Xiaomi-Robotics-0",
-        "context": "6.93 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.18%. Score measures task progress; SR measures complete-task success.",
+        "context": "6.93 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 4.18%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "Xiaomi-Robotics-0",
-        "context": "7.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.9%.",
+        "context": "7.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 3.9%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       },
       {
@@ -27315,7 +29500,7 @@
       {
         "benchmark": "robodojo",
         "model": "LDA-1B",
-        "context": "1.66 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.54%. Score measures task progress; SR measures complete-task success.",
+        "context": "1.66 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.54%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -27587,7 +29772,7 @@
       {
         "benchmark": "robodojo",
         "model": "ABot-M0",
-        "context": "3.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.73%. Score measures task progress; SR measures complete-task success.",
+        "context": "3.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 1.73%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -28408,7 +30593,7 @@
       {
         "benchmark": "robodojo",
         "model": "LingBot-VLA",
-        "context": "5.5 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success.",
+        "context": "5.5 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -29715,13 +31900,13 @@
       {
         "benchmark": "robodojo",
         "model": "InternVLA-A1",
-        "context": "2.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.08%. Score measures task progress; SR measures complete-task success.",
+        "context": "2.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 1.08%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "InternVLA-A1",
-        "context": "12 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 7.2%.",
+        "context": "12 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 7.2%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       }
     ],
@@ -29851,7 +32036,7 @@
       {
         "benchmark": "robodojo",
         "model": "Motubrain 2.0",
-        "context": "41.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 33.91%. Score measures task progress; SR measures complete-task success.",
+        "context": "41.28 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 33.91%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -30197,7 +32382,7 @@
       {
         "benchmark": "robodojo",
         "model": "Awomo-0.5",
-        "context": "35.34 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 29.64%. Score measures task progress; SR measures complete-task success.",
+        "context": "35.34 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 29.64%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -31991,7 +34176,7 @@
       {
         "benchmark": "robodojo",
         "model": "Spatial Forcing",
-        "context": "12.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 8.04%. Score measures task progress; SR measures complete-task success.",
+        "context": "12.38 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 8.04%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -32133,13 +34318,13 @@
       {
         "benchmark": "robodojo",
         "model": "X-VLA",
-        "context": "10.13 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 6.52%. Score measures task progress; SR measures complete-task success.",
+        "context": "10.13 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 6.52%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "X-VLA",
-        "context": "7.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 3.3%.",
+        "context": "7.6 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 3.3%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       },
       {
@@ -33128,13 +35313,13 @@
       {
         "benchmark": "robodojo",
         "model": "GalaxeaVLA (G0)",
-        "context": "5.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success.",
+        "context": "5.82 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 2.96%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "GalaxeaVLA (G0)",
-        "context": "9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 4.4%.",
+        "context": "9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 4.4%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       }
     ],
@@ -33419,7 +35604,7 @@
       {
         "benchmark": "robodojo",
         "model": "H-RDT",
-        "context": "0.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.12%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.67 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.12%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -34291,7 +36476,7 @@
       {
         "benchmark": "robodojo",
         "model": "SmolVLA (Single Task)",
-        "context": "1.82 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-05. Full success rate: 0.85%. Score measures task progress; SR measures complete-task success.",
+        "context": "1.82 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-07. Full success rate: 0.85%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -34655,13 +36840,13 @@
       {
         "benchmark": "robodojo",
         "model": "Pi-05",
-        "context": "11.44 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 6.93%. Score measures task progress; SR measures complete-task success.",
+        "context": "11.44 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 6.93%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "Pi-05",
-        "context": "22.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 12.8%.",
+        "context": "22.9 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 12.8%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       },
       {
@@ -35080,7 +37265,7 @@
       {
         "benchmark": "robodojo",
         "model": "GO-1",
-        "context": "0.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.53%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.99 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.53%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -35178,7 +37363,7 @@
       {
         "benchmark": "robodojo",
         "model": "OpenVLA-OFT",
-        "context": "0.21 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.21 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.02%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -35921,13 +38106,13 @@
       {
         "benchmark": "robodojo",
         "model": "Pi-0",
-        "context": "3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.53%. Score measures task progress; SR measures complete-task success.",
+        "context": "3.48 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 1.53%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
         "benchmark": "robodojo",
         "model": "Pi-0",
-        "context": "5.8 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-05. Full success rate: 1.7%.",
+        "context": "5.8 Task progress score; realworld · Policy; official-snapshot; board update 2026-12-07. Full success rate: 1.7%.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=realworld"
       },
       {
@@ -36070,7 +38255,7 @@
       {
         "benchmark": "robodojo",
         "model": "RDT",
-        "context": "0.51 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.13%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.51 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.13%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {
@@ -36319,7 +38504,7 @@
       {
         "benchmark": "robodojo",
         "model": "TinyVLA",
-        "context": "0.22 Task progress score; sim · Policy; official-snapshot; board update 2026-12-05. Full success rate: 0.07%. Score measures task progress; SR measures complete-task success.",
+        "context": "0.22 Task progress score; sim · Policy; official-snapshot; board update 2026-12-07. Full success rate: 0.07%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       }
     ],
@@ -38339,7 +40524,7 @@
       {
         "benchmark": "robodojo",
         "model": "ACT (Single Task)",
-        "context": "1.08 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-05. Full success rate: 0.47%. Score measures task progress; SR measures complete-task success.",
+        "context": "1.08 Task progress score; sim · Policy · task-specific; official-snapshot; board update 2026-12-07. Full success rate: 0.47%. Score measures task progress; SR measures complete-task success.",
         "source": "https://robodojo-benchmark.com/leaderboard?bench=sim"
       },
       {

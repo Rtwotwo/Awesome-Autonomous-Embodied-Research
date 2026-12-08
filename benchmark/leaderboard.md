@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-07. RoboDojo: 82 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31, including 27 checked against primary paper tables.
+Checked: 2026-12-08. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31, including 30 checked against primary paper tables.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -8,30 +8,11 @@ Checked: 2026-12-07. RoboDojo: 82 simulation / 14 real-world records; RoboTwin: 
 
 ## ROBODOJO
 
-### sim · Agent · official exception
-
-| Model | Reported result | Paper / report | Status / conditions |
-|---|---|---|---|
-| GO-3 Nano Preview | [61.95 Score / 56.71% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| EmbodiedEvo | [43.4 Score / 36.38% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [EmbodiedEvo](https://arxiv.org/abs/2610.18867) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| PhysicalRSI | [38.12 Score / 33% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| HexaShell-Preview | [51.98 Score / 44.75% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [HexaShell](https://arxiv.org/abs/2610.23479v2) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| PyRUA-Lean | [53.93 Score / 48.37% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [PyRUA-Lean](https://arxiv.org/abs/2610.01939) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| Q0-Preview | [73.2 Score / 67.34% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| SOLVE | [79.5 Score / 74.96% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [SOLVE](https://arxiv.org/abs/2611.34750) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| Agent-as-Policy | [63.46 Score / 54.42% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [Agent-as-Policy](https://arxiv.org/abs/2609.12541) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| SenseNova-RoboRSI | [57.1 Score / 49.17% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| JoyAI-VL | [48.67 Score / 41.21% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| Mibot-RUA | [83.94 Score / 79.33% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| HexaShell | [89.8 Score / 87.52% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [HexaShell](https://arxiv.org/abs/2610.23479v3) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| BennuFork | [80.09 Score / 73.38% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [BennuFork](https://arxiv.org/abs/2612.07080) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| ME_Brain_RSI | [77.15 Score / 68.71% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-| PyRUA-REAL | [81.41 Score / 76.75% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [PyRUA-REAL](https://arxiv.org/abs/2611.06768) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
-
 ### sim · Policy
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
+| GigaBrain-0.8-WAM-Preview | [44.05 Score / 38.09% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The Policy track includes Open. Task progress and full-task success are separate metrics. No full report for this exact preview was verified. |
 | WALL-OSS-1.0-lite | [42.59 Score / 34.97% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | VPP2 | [39.26 Score / 32.26% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [VPP2](https://arxiv.org/abs/2610.10270) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | Awomo-0.5 | [35.34 Score / 29.64% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [Awomo-0.5](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) | official-snapshot; Score measures task progress; SR measures complete-task success. |
@@ -93,6 +74,26 @@ Checked: 2026-12-07. RoboDojo: 82 simulation / 14 real-world records; RoboTwin: 
 | WorldScape Policy 2.5-Preview | [42.45 Score / 36.05% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | Era0 | [43.8 Score / 38.58% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | ResWAM | [12.67 Score / 8.87% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [ResWAM](https://arxiv.org/abs/2611.19559) | official-snapshot; Score measures task progress; SR measures complete-task success. |
+
+### sim · Agent · official exception
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| GO-3 Nano Preview | [61.95 Score / 56.71% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| EmbodiedEvo | [43.4 Score / 36.38% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [EmbodiedEvo](https://arxiv.org/abs/2610.18867) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| PhysicalRSI | [38.12 Score / 33% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| HexaShell-Preview | [51.98 Score / 44.75% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [HexaShell](https://arxiv.org/abs/2610.23479v2) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| PyRUA-Lean | [53.93 Score / 48.37% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [PyRUA-Lean](https://arxiv.org/abs/2610.01939) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| Q0-Preview | [73.2 Score / 67.34% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| SOLVE | [79.5 Score / 74.96% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [SOLVE](https://arxiv.org/abs/2611.34750) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| Agent-as-Policy | [63.46 Score / 54.42% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [Agent-as-Policy](https://arxiv.org/abs/2609.12541) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| SenseNova-RoboRSI | [57.1 Score / 49.17% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| JoyAI-VL | [48.67 Score / 41.21% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| Mibot-RUA | [83.94 Score / 79.33% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| HexaShell | [89.8 Score / 87.52% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [HexaShell](https://arxiv.org/abs/2610.23479v3) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| BennuFork | [80.09 Score / 73.38% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [BennuFork](https://arxiv.org/abs/2612.07080) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| ME_Brain_RSI | [77.15 Score / 68.71% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
+| PyRUA-REAL | [81.41 Score / 76.75% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [PyRUA-REAL](https://arxiv.org/abs/2611.06768) | official-snapshot; Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. |
 
 ### realworld · Policy
 
@@ -163,7 +164,7 @@ Checked: 2026-12-07. RoboDojo: 82 simulation / 14 real-world records; RoboTwin: 
 | SLA | [79.15% avg; 85.96% C2C / 72.34% C2R](https://robotwin-platform.github.io/leaderboard) | [SLA](https://arxiv.org/abs/2611.08373) | official-snapshot; Auxiliary geometric modules are used only in training; inference retains the original VLA and does not require measured depth input. |
 | Awomo-0.6 | [86.47% avg; 88.16% C2C / 84.78% C2R](https://robotwin-platform.github.io/leaderboard) | Exact paper unverified / see mapping below | official-snapshot; Only the formal Awomo-0.5 report was located. Its report or results must not be presented as Awomo-0.6; the exact 0.6 report remains unverified. |
 | CloudRobo-WM | [88.98% avg; 95.28% C2C / 82.68% C2R](https://robotwin-platform.github.io/leaderboard) | [CloudRobo-WM](https://github.com/Barry-Liang/CloudRobo-WM/blob/main/Cloudrobo_WM_20261113.pdf) | official-snapshot; A formal PDF was found, but affiliation and method had not yet been checked in full. The official board ID is CloudRobo_WM_1_2, distinct from Preview. |
-| Noe-0-Preview | [90.87% avg; 94.3% C2C / 87.44% C2R](https://github.com/XPolicyLab/XPolicyLab/pull/271) | Exact paper unverified / see mapping below | submitter-reported; Submitter-reported: of 2,500 clean demonstrations, 31 were excluded, 50 held out for validation, and 2,419 used for training. Evaluation uses a specified RoboTwin commit and cuRobo patch, taking the first 100 valid episodes per task in seed order. The exact version's formal paper remains unverified. |
+| Noe-0-Preview | [90.87% avg; 94.3% C2C / 87.44% C2R](https://github.com/XPolicyLab/XPolicyLab/pull/271) | Exact paper unverified / see mapping below | submitter-reported; Of 2,500 generated clean demonstrations, 31 were excluded during preparation, 50 were held out for validation, and 2,419 were used for posttraining. Submitter-reported results on RoboTwin 6e75b8b using the released cuRobo reproducibility patch and the first 100 valid episodes per task and condition in seed order. The exact checkpoint has no verified formal paper. |
 
 ### cotrain · RGB · tactile replay
 
@@ -199,6 +200,12 @@ Checked: 2026-12-07. RoboDojo: 82 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | HumanWAM-Goal | [89.58% avg; 92.66% C2C / 86.5% C2R](https://github.com/XPolicyLab/XPolicyLab/pull/232) | [HumanWAM-Goal](https://arxiv.org/abs/2611.06817) | submitter-reported; The board configuration uses external goal images from GPT Image 2.5 at inference and task-specific agent-generated reference annotations. The paper's 92.70/84.60 and the board's 92.66/86.50 are separate records. |
+
+### Primary · FAR (DINOv3-H+)
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| FAR (DINOv3-H+) | [93% avg; 93.3% C2C / 92.7% C2R](https://arxiv.org/html/2612.07966#S4.T3) | [FAR](https://arxiv.org/abs/2612.07966) | primary-table-checked; Author-reported results are kept separate from the official board. Native eager H100 latency is 59.82 ms per chunk, including input/output. |
 
 ## LIBERO
 
@@ -388,6 +395,24 @@ Checked: 2026-12-07. RoboDojo: 82 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | SV-VLA | [90.9% · goal / object / spatial](https://arxiv.org/html/2604.02965v1) | [SV-VLA](https://arxiv.org/abs/2604.02965) | primary-table-checked; Original evaluation table checked on 2026-12-07. Three suites excluding Long; macro-action chunk 64 with online speculative verification. The 2.17x speedup is relative to a K=8 baseline with 96.0% success in this setup. |
 
+### Primary · FAR (I-JEPA-H)
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| FAR (I-JEPA-H) | [98.5% · spatial / object / goal / long](https://arxiv.org/html/2612.07966#S4.T2) | [FAR](https://arxiv.org/abs/2612.07966) | primary-table-checked; Original table: Table 2; Section 4.1. One four-suite reported result on 40 seen tasks, with 50 fixed initial states per task. The visual encoder stays frozen. Native eager H100 latency is 46.74 ms per chunk, with input/output included. |
+
+### Primary · VLD-WAM (DiT-L)
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| VLD-WAM (DiT-L) | [98.4% · spatial / object / goal / long](https://arxiv.org/html/2612.07087) | [VLD-WAM](https://arxiv.org/abs/2612.07087) | primary-table-checked; Original table: Table 3 and appendix per-suite table. Four-suite standard LIBERO evaluation. Feedforward visual latent-change prediction and iterative action denoising are used. Separate from the robustness protocol. |
+
+### Primary · VLD-WAM (DiT-L) · LIBERO-Plus
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| VLD-WAM (DiT-L) · LIBERO-Plus | [85.7% · LIBERO-Plus · seven perturbation categories](https://arxiv.org/html/2612.07087) | [VLD-WAM](https://arxiv.org/abs/2612.07087) | primary-table-checked; Original table: Table 3 and appendix perturbation table. The robustness result aggregates seven perturbation categories. It is separate from the four-suite standard LIBERO result. |
+
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
 ## Complete model-to-paper mapping
@@ -396,9 +421,10 @@ Exact papers, family references, and unresolved versions are recorded separately
 
 | Benchmark | Model | Paper relationship | Source / open issue |
 |---|---|---|---|
+| robodojo | GigaBrain-0.8-WAM-Preview | unresolved | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
 | robodojo | GO-3 Nano Preview | unresolved | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
 | robodojo | EmbodiedEvo | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.18867) |
-| robodojo | WALL-OSS-1.0-lite | unresolved | Official reports were verified for WALL-OSS and WALL-OSS-0.5, but not for 1.0-lite. The 0.5 report must not be presented as a 1.0 report. |
+| robodojo | WALL-OSS-1.0-lite | unresolved | The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified. |
 | robodojo | VPP2 | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.10270) |
 | robodojo | PhysicalRSI | unresolved | The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified. |
 | robodojo | Awomo-0.5 | exact_model_report | [Paper / report](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) |
@@ -550,5 +576,9 @@ Exact papers, family references, and unresolved versions are recorded separately
 | libero | SimpleVLA-RL (OpenVLA-OFT) | model_paper | [Paper / report](https://arxiv.org/abs/2509.09674) |
 | libero | π0-PLD | model_paper | [Paper / report](https://arxiv.org/abs/2511.00091) |
 | libero | SV-VLA | model_paper | [Paper / report](https://arxiv.org/abs/2604.02965) |
+| libero | FAR (I-JEPA-H) | model_paper | [Paper / report](https://arxiv.org/html/2612.07966#S4.T2) |
+| libero | VLD-WAM (DiT-L) | model_paper | [Paper / report](https://arxiv.org/html/2612.07087) |
+| libero | VLD-WAM (DiT-L) · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/html/2612.07087) |
+| robotwin | FAR (DINOv3-H+) | model_paper | [Paper / report](https://arxiv.org/abs/2612.07966) |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

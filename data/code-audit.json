@@ -2,11 +2,11 @@
   "checkedAt": "2026-12-08",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "project-only": 27,
+    "project-only": 30,
     "partial": 50,
-    "unverified": 57,
-    "released": 162,
-    "pending": 10
+    "unverified": 73,
+    "released": 167,
+    "pending": 11
   },
   "entries": [
     {
@@ -291,6 +291,238 @@
       "note": "No official implementation link was verified in the paper and project sources checked."
     },
     {
+      "paperId": "2612-07980",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07980"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-07966",
+      "status": "released",
+      "repository": "https://github.com/adobe-research/ASimpleWAM",
+      "implementation": "https://github.com/adobe-research/ASimpleWAM",
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07966"
+        },
+        {
+          "role": "author-link",
+          "url": "https://haodong2000.github.io/FAR/"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/adobe-research/ASimpleWAM/tree/b8e56f59ed49cf2e793535f7cb925e872d516eae",
+          "note": "Public files include FAR, L1FT, assets, configs, .gitignore, LICENSE, README.md."
+        }
+      ],
+      "note": "The author release contains FAR and its model configurations."
+    },
+    {
+      "paperId": "2612-07941",
+      "status": "released",
+      "repository": "https://github.com/kdwonn/DPC",
+      "implementation": "https://github.com/kdwonn/DPC",
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07941"
+        },
+        {
+          "role": "author-link",
+          "url": "https://kdwonn.github.io/dpc/"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/kdwonn/DPC/tree/1a5a11a7fe570dd84bb9d3f4e4b1e329af5b0c70",
+          "note": "Public files include assets, configs, data, eval, models, planning, scripts, serving, utils."
+        }
+      ],
+      "note": "The authors release model, training, planning and evaluation modules."
+    },
+    {
+      "paperId": "2612-07779",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07779"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-07450",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07450"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-07233",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07233"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-07133",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07133"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-07087",
+      "status": "released",
+      "repository": "https://github.com/robbyant-research/VLD-WAM",
+      "implementation": "https://github.com/robbyant-research/VLD-WAM",
+      "license": "MIT",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07087"
+        },
+        {
+          "role": "author-link",
+          "url": "https://robbyant-research.github.io/VLD-WAM/"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/robbyant-research/VLD-WAM/tree/446694364111e3302922b53ca97140e92f1d78b1",
+          "note": "Public files include configs, docs, evaluation, model, scripts, training, .gitignore, LICENSE, README.md."
+        }
+      ],
+      "note": "The authors release the latent dynamics policy, training, and evaluation code."
+    },
+    {
+      "paperId": "2612-07064",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07064"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-07016",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.07016"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-06981",
+      "status": "project-only",
+      "repository": "https://github.com/translearn/damageRisk",
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.06981"
+        },
+        {
+          "role": "author-link",
+          "url": "https://arxiv.org/abs/2612.06981"
+        },
+        {
+          "role": "repository-files",
+          "url": "https://github.com/translearn/damageRisk/tree/87ced7a751dd01a5c12188b854b4185cdb1c6331",
+          "note": "Public files include datasets, README.md."
+        }
+      ],
+      "note": "The paper repository exposes dataset files and documentation. No paper implementation was verified."
+    },
+    {
+      "paperId": "2612-06802",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.06802"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-06747",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.06747"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-06735",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.06735"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
       "paperId": "2612-06431",
       "status": "unverified",
       "repository": null,
@@ -543,6 +775,57 @@
       "note": "No official implementation link was verified in the paper and project sources checked."
     },
     {
+      "paperId": "2612-06518",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.06518"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-06306",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.06306"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-05701",
+      "status": "project-only",
+      "repository": "https://github.com/Roban-AI/levels-of-embodied-intelligence",
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.05701"
+        },
+        {
+          "role": "author-link",
+          "url": "https://roban-ai.github.io/blog/levels-of-embodied-intelligence"
+        },
+        {
+          "role": "repository-files",
+          "url": "https://github.com/Roban-AI/levels-of-embodied-intelligence/tree/68c0125ba0cf25cd4688b12414922faf41c26b45",
+          "note": "Public files include .github, assets, data, docs, figures, scripts, templates, .gitignore, CHANGELOG.md."
+        }
+      ],
+      "note": "The roadmap repository contains documentation and figure reproduction. No robot policy implementation is claimed."
+    },
+    {
       "paperId": "2612-04352",
       "status": "partial",
       "repository": "https://github.com/runwayml/praxis-1-oss",
@@ -638,6 +921,34 @@
         }
       ],
       "note": "No official implementation link was verified in the paper and project sources checked."
+    },
+    {
+      "paperId": "2612-04162",
+      "status": "pending",
+      "repository": "https://github.com/dex-scale-framework/dex-scale-framework.github.io",
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.04162"
+        },
+        {
+          "role": "author-link",
+          "url": "https://dex-scale-framework.github.io/"
+        },
+        {
+          "role": "repository-files",
+          "url": "https://github.com/dex-scale-framework/dex-scale-framework.github.io/tree/a68440a073f71a4754f24a3027bcd12ae3a7bac9",
+          "note": "Public files include media, .nojekyll, app.js, index.html, paper.pdf, replay-flow.css, replay-flow.js, styles.css."
+        },
+        {
+          "role": "release-status",
+          "url": "https://dex-scale-framework.github.io/",
+          "note": "The authors announce a future code release. The current repository contains the project website."
+        }
+      ],
+      "note": "The authors announce a future code release. The current repository contains the project website."
     },
     {
       "paperId": "2612-01730",
@@ -792,6 +1103,71 @@
         }
       ],
       "note": "No official implementation link was verified in the paper and project sources checked."
+    },
+    {
+      "paperId": "2612-02910",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.02910"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-02316",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.02316"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-01430",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.01430"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
+    },
+    {
+      "paperId": "2612-00957",
+      "status": "released",
+      "repository": "https://github.com/RoboSimReady/code",
+      "implementation": "https://github.com/RoboSimReady/code",
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.00957"
+        },
+        {
+          "role": "author-link",
+          "url": "https://robosimready.github.io/"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/RoboSimReady/code/tree/7f2aa14ccc7b4cc00722b3872acb6c705f3f307f",
+          "note": "Public files include configs, data, docs, src/robosimready, tests, .gitignore, README.md, environment.yml, pyproject.toml."
+        }
+      ],
+      "note": "The benchmark release includes evaluators, configurations, task assets and tests."
     },
     {
       "paperId": "2611-41337",
@@ -1110,6 +1486,29 @@
       "note": "No official implementation link was verified in the paper and project sources checked."
     },
     {
+      "paperId": "2611-32786",
+      "status": "released",
+      "repository": "https://github.com/TingtingLiao/SimPWM",
+      "implementation": "https://github.com/TingtingLiao/SimPWM",
+      "license": "MIT",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.32786"
+        },
+        {
+          "role": "author-link",
+          "url": "https://tingtingliao.github.io/SimPWM/"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/TingtingLiao/SimPWM/tree/2e0b99819f1405b9f57a8a5191e7dfe87cc3bf16",
+          "note": "Public files include configs, docs, examples, patches, resources, scripts, simpwm, .gitignore, LICENSE."
+        }
+      ],
+      "note": "The authors publish the proxy-world model source, evaluation scripts and configurations."
+    },
+    {
       "paperId": "2611-28943",
       "status": "partial",
       "repository": "https://github.com/NVlabs/Sana/tree/robot",
@@ -1303,6 +1702,29 @@
       "note": "Publishes reinforcement learning, simulation and evaluation components."
     },
     {
+      "paperId": "2611-17598",
+      "status": "project-only",
+      "repository": "https://github.com/jingyu198/jingyu.github.io/tree/master/x-nav",
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.17598"
+        },
+        {
+          "role": "author-link",
+          "url": "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html"
+        },
+        {
+          "role": "repository-files",
+          "url": "https://github.com/jingyu198/jingyu.github.io/tree/7d9ba19746d8383afed6c12233ea488ffd142bac",
+          "note": "Public files include _data, _drafts, _includes, _layouts, _pages, _portfolio, _posts, _publications, _sass."
+        }
+      ],
+      "note": "The paper links the project website and its source. No navigation implementation was verified."
+    },
+    {
       "paperId": "2611-16009",
       "status": "released",
       "repository": "https://github.com/ZefanW/JustRUA",
@@ -1324,6 +1746,20 @@
         }
       ],
       "note": "Publishes the experimental agent harness and the study code."
+    },
+    {
+      "paperId": "2611-15981",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.15981"
+        }
+      ],
+      "note": "No official implementation repository was confirmed in the sources checked."
     },
     {
       "paperId": "gr00t-2-2026",

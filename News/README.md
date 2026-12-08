@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-08**. **42** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-08**. **43** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -19,6 +19,7 @@ Coverage: **2026-01-01—2026-12-08**. **42** complete company technical reports
 | 2026-11-27 | Microsoft | [CogACT2](https://arxiv.org/pdf/2611.37948) | Combines a simple 2.4B VLM and an action Transformer, unifying action spaces and expanding effective supervision to improve generalist manipulation. |
 | 2026-11-26 | Ant Group / Robbyant | [LingBot-Map 2.0](https://arxiv.org/pdf/2611.36099) | Lower layers retain streaming processing; upper layers switch between causal and bidirectional attention, reprocess keyframes, and refresh the cache to correct accumulated drift. |
 | 2026-11-26 | Ant Group / Robbyant | [LingBot-Navi](https://arxiv.org/pdf/2611.35914) | Uses scene representations with spatial memory to support navigation, maintaining environmental structure and action context across observations. |
+| 2026-11-12 | AgiBot X-Lab | [X-Nav](https://arxiv.org/pdf/2611.17598) | Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped. |
 | 2026-11-09 (report release) | NVIDIA | [GR00T 2](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) | A world-action model jointly predicts future video and actions, using human video, UMI, and multi-robot data for skill transfer, dexterous manipulation, and few-shot adaptation. |
 | 2026-11-09 | Ant Group / Robbyant | [LingBot-Touch](https://arxiv.org/pdf/2611.12806) | Encodes piezoresistive, magnetic, and visuotactile sensors into shared tactile tokens, then integrates them with diffusion policies or VLAs for contact-rich manipulation. |
 | 2026-11-05 | Meituan | [Meituan-Robotics-0](https://arxiv.org/pdf/2611.08577) | Discrete-action pretraining connects multimodal semantics to continuous flow-matching control; Rollback pairs replaced policy segments with human corrections for post-training. |

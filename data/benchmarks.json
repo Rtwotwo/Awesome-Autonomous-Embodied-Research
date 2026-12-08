@@ -575,5 +575,49 @@
     "verifiedAt": "2026-12-07",
     "access": "Provider code and asset terms apply",
     "higherIsBetter": true
+  },
+  {
+    "id": "robosimready",
+    "name": "RoboSimReady",
+    "category": "Simulation and Robustness",
+    "track": "Real-to-simulation evaluation",
+    "setting": "Scene, object, and demonstration inputs. MuJoCo and Isaac Sim. Public items and private captures are reported separately.",
+    "primaryMetric": "Simulation readiness and robot interaction pass rates",
+    "homepage": "https://robosimready.github.io/",
+    "paper": "https://arxiv.org/abs/2612.00957",
+    "code": "https://github.com/RoboSimReady/code",
+    "scale": "3 tracks across 2 simulation engines",
+    "access": "Public benchmark code and public cases; private captures held out",
+    "description": "Tests whether world assets reconstructed from observations can start at rest, tolerate contact, and support interaction.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Treat per-engine outcomes, public and private splits, and visual fidelity separately. A pass depends on the fixed readiness and robot interaction gates.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.00957",
+      "https://robosimready.github.io/"
+    ],
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "dexremo",
+    "name": "DexRemo",
+    "category": "Real-World Evaluation",
+    "track": "Contact-rich removal",
+    "setting": "A fingertip force-sensing hand above a local tabletop workspace, with synchronized wrist and external RGB views.",
+    "primaryMetric": "Task-specific physical removal or retrieval success",
+    "homepage": "https://dexremo.github.io/",
+    "paper": "https://arxiv.org/abs/2611.15981",
+    "code": null,
+    "scale": "9 physical tasks across 3 constraint families",
+    "access": "Paper and project documentation",
+    "description": "Adhesive detachment, surface cleaning and self-cleaning, and retrieval from particulate media.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Task preparation and physical success checks are scenario-specific. The hand starts inside the task workspace and the results do not cover mobile approach.",
+    "protocolSources": [
+      "https://arxiv.org/html/2611.15981v2",
+      "https://dexremo.github.io/"
+    ],
+    "verifiedAt": "2026-12-08"
   }
 ]

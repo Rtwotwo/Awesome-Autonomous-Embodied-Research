@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-07. This catalog covers **26 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-08. This catalog covers **28 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 82 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 83 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 34 LIBERO community-discovered records, 30 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -57,6 +57,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LIBERO-Plus](https://sylvestf.github.io/LIBERO-plus/) | Repository: 10,030 tasks; CVPR 2026 paper: expanded 56K scenarios | Success by perturbation dimension / aggregate |
 | [LIBERO-PRO](https://github.com/Zxy-MLlab/LIBERO-PRO) | Controlled object, state, instruction and environment perturbations | Success under specified perturbations |
 | [LIBERO-Pro2.0](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0) | 1,648 shifted instances; 22 static perturbations / 20 runtime interventions | Task success under static and runtime shifts |
+| [RoboSimReady](https://robosimready.github.io/) | 3 tracks across 2 simulation engines | Simulation readiness and robot interaction pass rates |
 
 ### Household and Mobile Manipulation
 
@@ -72,6 +73,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 |---|---|---|
 | [RoboArena](https://robo-arena.github.io/) | Distributed evaluator-selected real-world tasks | Pairwise preference rating |
 | [RoboChallenge Table30 V2](https://robochallenge.ai/challenges) | 30 real-robot tasks | Task-progress score / full success rate |
+| [DexRemo](https://dexremo.github.io/) | 9 physical tasks across 3 constraint families | Task-specific physical removal or retrieval success |
 
 ## Evaluation details
 
@@ -387,14 +389,39 @@ Instruction-guided continuous navigation in Matterport3D environments through Ha
 
 [Source 1](https://jacobkrantz.github.io/vlnce/data) · [Source 2](https://arxiv.org/html/2004.02857v2) · [Source 3](https://raw.githubusercontent.com/jacobkrantz/VLN-CE/master/habitat_extensions/config/vlnce_task.yaml)
 
+### RoboSimReady
+
+[Paper / report](https://arxiv.org/abs/2612.00957) · [Official code](https://github.com/RoboSimReady/code) · benchmark
+
+Tests whether world assets reconstructed from observations can start at rest, tolerate contact, and support interaction.
+
+**Protocol.** Scene, object, and demonstration inputs. MuJoCo and Isaac Sim. Public items and private captures are reported separately.
+
+**Limits.** Treat per-engine outcomes, public and private splits, and visual fidelity separately. A pass depends on the fixed readiness and robot interaction gates.
+
+[Source 1](https://arxiv.org/html/2612.00957) · [Source 2](https://robosimready.github.io/)
+
+### DexRemo
+
+[Paper / report](https://arxiv.org/abs/2611.15981) · benchmark
+
+Adhesive detachment, surface cleaning and self-cleaning, and retrieval from particulate media.
+
+**Protocol.** A fingertip force-sensing hand above a local tabletop workspace, with synchronized wrist and external RGB views.
+
+**Limits.** Task preparation and physical success checks are scenario-specific. The hand starts inside the task workspace and the results do not cover mobile approach.
+
+[Source 1](https://arxiv.org/html/2611.15981v2) · [Source 2](https://dexremo.github.io/)
+
 ## Remaining exact-report gaps
 
-34 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+35 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
+| robodojo | GigaBrain-0.8-WAM-Preview | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
 | robodojo | GO-3 Nano Preview | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
-| robodojo | WALL-OSS-1.0-lite | Official reports were verified for WALL-OSS and WALL-OSS-0.5, but not for 1.0-lite. The 0.5 report must not be presented as a 1.0 report. |
+| robodojo | WALL-OSS-1.0-lite | The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified. |
 | robodojo | PhysicalRSI | The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified. |
 | robodojo | Simate-beta | The official adapter README does not provide a paper. |
 | robodojo | Rex-M1 Preview | The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model. |

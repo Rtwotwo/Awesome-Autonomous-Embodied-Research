@@ -1,19 +1,20 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "coverage": {
-    "robodojo-sim": 82,
+    "robodojo-sim": 83,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 27,
-    "benchmark-resources": 26,
-    "unresolved-model-reports": 34
+    "libero-primary-tables": 30,
+    "benchmark-resources": 28,
+    "unresolved-model-reports": 35
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
     "Awomo adapter incorrectly cites PatchWAM arXiv 2609.25961; use its official report PDF.",
     "Family references do not establish exact checkpoint identity.",
-    "Official board inclusion does not imply independent reproduction by this repository."
+    "Official board inclusion does not imply independent reproduction by this repository.",
+    "The new GigaBrain-0.8-WAM-Preview simulation result has no verified exact paper. Keep it separate from GigaWorld-Policy-0.6."
   ],
   "sources": [
     {
@@ -147,7 +148,7 @@
       "benchmark": "robodojo",
       "model": "WALL-OSS-1.0-lite",
       "relation": "unresolved",
-      "reason": "Official reports were verified for WALL-OSS and WALL-OSS-0.5, but not for 1.0-lite. The 0.5 report must not be presented as a 1.0 report."
+      "reason": "The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified."
     },
     {
       "benchmark": "robodojo",
@@ -382,6 +383,18 @@
       "model": "3DWMT-ABC (Full)",
       "relation": "unresolved",
       "reason": "No exact formal paper verified; do not infer company affiliation from community metadata"
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "GigaBrain-0.8-WAM-Preview",
+      "relation": "unresolved",
+      "reason": "Official board entry. No report for the exact preview checkpoint was verified."
     }
-  ]
+  ],
+  "latestSourceReview": {
+    "checkedAt": "2026-12-08",
+    "robodojo": "All 97 official rows checked against the preceding snapshot. One policy entry was added; prior scores are unchanged.",
+    "robotwin": "All 39 official entries checked. Two submitter protocol notes changed without any score changes. FAR Table 3 is reported separately.",
+    "libero": "Three primary table rows added across standard four-suite LIBERO and LIBERO-Plus, with separate protocols."
+  }
 }

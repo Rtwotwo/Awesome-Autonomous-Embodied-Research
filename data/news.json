@@ -107,6 +107,24 @@
     ]
   },
   {
+    "id": "industry-2611-17598",
+    "paperId": "2611-17598",
+    "title": "X-Nav",
+    "published": "2026-11-12",
+    "discovered": "2026-12-08",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/pdf/2611.17598",
+    "summary": "Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped.",
+    "company": "AgiBot X-Lab",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.17598",
+      "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html",
+      "https://arxiv.org/pdf/2611.17598"
+    ]
+  },
+  {
     "id": "industry-gr00t-2-2026",
     "paperId": "gr00t-2-2026",
     "title": "GR00T 2",

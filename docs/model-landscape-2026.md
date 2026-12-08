@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-07. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-08. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -15,6 +15,10 @@ In the current snapshot, RoboTwin lists Noe-0-Preview at 90.87% mean success, bu
 Fast-WAM records 77.76% C2C and 1.92% C2R in this RoboTwin snapshot; AHA-WAM records 64.32% and 3.20%. Inspecting the drop under distribution shift is more informative than clean success alone. These are benchmark-adapted results, not a refutation of the authors' results under other training settings. [Official data](https://robotwin-platform.github.io/data/robotwin_leaderboard.json)
 
 Examples checked against original LIBERO tables include SimpleVLA-RL 99.1% (online RL after SFT), ImageWAM 98.4% (no additional policy pretraining), Qwen-VLA-Instruct 97.9% (cross-embodiment generalist policy), and CLAP-RF 97.2% (joint training across four suites). Similar scores still reflect different training experience, supervision, and model counts. [SimpleVLA-RL Table 2](https://arxiv.org/html/2509.09674v1#S4.T2), [ImageWAM Table 2](https://arxiv.org/html/2606.19531#S4.T2), [Qwen-VLA Table 4](https://arxiv.org/html/2605.30280v1#S5.T4), [CLAP Table IV](https://arxiv.org/html/2601.04061v2#S5.T4)
+
+FAR regresses an action chunk from frozen current-observation features and task identifiers. VLD-WAM uses cross-frame differences as training targets and retains a feedforward latent stream alongside action denoising during inference. Their four-suite LIBERO results are 98.50% and 98.4% in their respective papers. VLD-WAM's 85.7% LIBERO-Plus result uses separate perturbation cases. [FAR Table 2](https://arxiv.org/html/2612.07966#S4.T2) · [VLD-WAM Table 3 and Table S4](https://arxiv.org/html/2612.07087)
+
+The December 7 RoboDojo snapshot adds GigaBrain-0.8-WAM-Preview to the simulation Policy track. Its reported 44.05 progress score and 38.09% full success describe that submission. An exact technical report remains unverified. [Official source](https://robodojo-benchmark.com/data/leaderboard.generated.json)
 
 ## Main technical directions
 

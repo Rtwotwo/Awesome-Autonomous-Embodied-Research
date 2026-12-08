@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -391,6 +391,46 @@
       },
       "checkedAt": "2026-12-07",
       "protocol": "Independent suite-specific fine-tuning; static third-person camera only; 256x256 replay, 180-degree image rotation, no-op and failed-demo filtering. Ten tasks per suite, 500 trials per seed, three seeds."
+    },
+    {
+      "resultId": "libero:primary:far-ijepa",
+      "outcome": "primary-table-checked",
+      "protocol": "One four-suite reported result on 40 seen tasks, with 50 fixed initial states per task. The visual encoder stays frozen. Native eager H100 latency is 46.74 ms per chunk, with input/output included.",
+      "source": "https://arxiv.org/html/2612.07966#S4.T2",
+      "location": "Table 2; Section 4.1",
+      "score": 98.5,
+      "details": {
+        "spatial": 99,
+        "object": 100,
+        "goal": 99,
+        "long": 96
+      },
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "resultId": "libero:primary:vld-wam-dit-l",
+      "outcome": "primary-table-checked",
+      "protocol": "Four-suite standard LIBERO evaluation. Feedforward visual latent-change prediction and iterative action denoising are used. Separate from the robustness protocol.",
+      "source": "https://arxiv.org/html/2612.07087",
+      "location": "Table 3 and appendix per-suite table",
+      "score": 98.4,
+      "details": {
+        "spatial": 98,
+        "object": 100,
+        "goal": 99.2,
+        "long": 96.4
+      },
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "resultId": "libero:primary:vld-wam-dit-l-plus",
+      "outcome": "primary-table-checked",
+      "protocol": "The robustness result aggregates seven perturbation categories. It is separate from the four-suite standard LIBERO result.",
+      "source": "https://arxiv.org/html/2612.07087",
+      "location": "Table 3 and appendix perturbation table",
+      "score": 85.7,
+      "details": {},
+      "checkedAt": "2026-12-08"
     }
   ]
 }

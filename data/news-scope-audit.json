@@ -1,8 +1,8 @@
 {
   "checkedAt": "2026-12-08",
-  "previousEntryCount": 59,
-  "includedCount": 42,
-  "catalogOnlyCount": 17,
+  "previousEntryCount": 63,
+  "includedCount": 43,
+  "catalogOnlyCount": 20,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -1279,6 +1279,69 @@
       ],
       "decision": "catalog-only",
       "reason": "Academic/industry 3D world-model method study; partial company affiliation is insufficient release evidence."
+    },
+    {
+      "paperId": "2611-17598",
+      "name": "X-Nav",
+      "paper": "https://arxiv.org/abs/2611.17598",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2611.17598",
+        "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html",
+        "https://arxiv.org/pdf/2611.17598"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://jingyu198.github.io/jingyu.github.io/x-nav/en/index.html",
+        "documentUrl": "https://arxiv.org/pdf/2611.17598",
+        "sections": [
+          "Section 2, X-Nav Overview",
+          "Section 3, Data Engine",
+          "Section 4, MELIOR",
+          "Section 7, Experiments",
+          "Appendix C, Evaluation Protocol"
+        ],
+        "scope": "AgiBot X-Lab humanoid navigation system, deployment inputs and measured physical outcomes.",
+        "checkedAt": "2026-12-08",
+        "verificationScope": "The company-branded technical report and author-released X-Lab project include the system and primary evaluation."
+      }
+    },
+    {
+      "paperId": "2612-07966",
+      "name": "FAR",
+      "paper": "https://arxiv.org/abs/2612.07966",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.07966",
+        "https://haodong2000.github.io/FAR/"
+      ],
+      "decision": "catalog-only",
+      "reason": "The project and paper do not establish a complete institutional technical report under the News criteria."
+    },
+    {
+      "paperId": "2612-07087",
+      "name": "VLD-WAM",
+      "paper": "https://arxiv.org/abs/2612.07087",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.07087",
+        "https://robbyant-research.github.io/VLD-WAM/"
+      ],
+      "decision": "catalog-only",
+      "reason": "The project and paper do not establish a complete institutional technical report under the News criteria."
+    },
+    {
+      "paperId": "2612-05701",
+      "name": "Levels of Embodied Intelligence",
+      "paper": "https://arxiv.org/abs/2612.05701",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.05701",
+        "https://roban-ai.github.io/blog/levels-of-embodied-intelligence"
+      ],
+      "decision": "catalog-only",
+      "reason": "The project and paper do not establish a complete institutional technical report under the News criteria."
     }
   ]
 }

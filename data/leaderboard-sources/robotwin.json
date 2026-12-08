@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-07",
+  "retrievedAt": "2026-12-08",
   "source": "https://robotwin-platform.github.io/data/robotwin_leaderboard.json",
   "sourceKind": "official",
   "data": {
@@ -4232,6 +4232,7 @@
         "ranking_eligible": true,
         "result_status": "submitter-reported",
         "guidance": "External goal-image guidance (visual steering)",
+        "evaluation_note": "Visual steering: uses externally generated goal images from GPT Image 2.5 at inference. The published generation procedure includes task-specific agent-generated reference annotations.",
         "source_url": "https://github.com/XPolicyLab/XPolicyLab/pull/232",
         "weights_url": "https://huggingface.co/DAGroup-PKU/HumanWAM-Goal-RoboTwin/tree/aba630f926a8aaab994ac7a7b232b54036b7a3c0",
         "report_url": "https://arxiv.org/html/2611.06817v2",
@@ -4574,7 +4575,9 @@
         "source_url": "https://github.com/XPolicyLab/XPolicyLab/pull/271",
         "weights_url": "https://huggingface.co/NoematrixTeam/Noe-0-Preview-RoboTwin2.0/tree/main",
         "report_url": "https://huggingface.co/NoematrixTeam/Noe-0-Preview-RoboTwin2.0#training",
-        "project_url": "https://lab.noematrix.ai/blog/1-noe-0-research-preview/"
+        "project_url": "https://lab.noematrix.ai/blog/1-noe-0-research-preview/",
+        "training_note": "Of 2,500 generated clean demonstrations, 31 were excluded during preparation, 50 were held out for validation, and 2,419 were used for posttraining.",
+        "evaluation_note": "Submitter-reported results on RoboTwin 6e75b8b using the released cuRobo reproducibility patch and the first 100 valid episodes per task and condition in seed order."
       }
     ],
     "news": [

@@ -1,5 +1,25 @@
 [
   {
+    "id": "robodojo:GigaBrain-0.8-WAM-Preview",
+    "benchmarkId": "robodojo",
+    "model": "GigaBrain-0.8-WAM-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "The official board identifies this preview by name. No matching 0.8 preview report was verified.",
+    "method": "Official simulation Policy entry from GigaAI.",
+    "limits": "The board reports task progress and full success separately. Exact training recipe and physical evaluation are unverified.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim"
+    ],
+    "verifiedAt": "2026-12-08"
+  },
+  {
     "id": "robodojo:GO-3 Nano Preview",
     "benchmarkId": "robodojo",
     "model": "GO-3 Nano Preview",
@@ -51,15 +71,16 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "Official reports were verified for WALL-OSS and WALL-OSS-0.5, but not for 1.0-lite. The 0.5 report must not be presented as a 1.0 report.",
+    "unresolvedReason": "The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified.",
     "method": null,
     "limits": null,
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WallX/README.md",
-      "https://github.com/X-Square-Robot/wall-x"
+      "https://github.com/X-Square-Robot/wall-x",
+      "https://x2robot.com/en/blog/wall-oss-1"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-08"
   },
   {
     "id": "robodojo:VPP2",
@@ -2991,5 +3012,77 @@
       "https://arxiv.org/html/2604.02965v1"
     ],
     "verifiedAt": "2026-12-07"
+  },
+  {
+    "id": "libero:primary:far-ijepa",
+    "benchmarkId": "libero",
+    "model": "FAR (I-JEPA-H)",
+    "paperId": "2612-07966",
+    "paper": "https://arxiv.org/html/2612.07966#S4.T2",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "One four-suite reported result on 40 seen tasks, with 50 fixed initial states per task. The visual encoder stays frozen. Native eager H100 latency is 46.74 ms per chunk, with input/output included.",
+    "limits": "Paper-reported results are tied to this configuration and cannot be compared across different protocols as an official ranking.",
+    "sources": [
+      "https://arxiv.org/html/2612.07966#S4.T2"
+    ],
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "libero:primary:vld-wam-dit-l",
+    "benchmarkId": "libero",
+    "model": "VLD-WAM (DiT-L)",
+    "paperId": "2612-07087",
+    "paper": "https://arxiv.org/html/2612.07087",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Four-suite standard LIBERO evaluation. Feedforward visual latent-change prediction and iterative action denoising are used. Separate from the robustness protocol.",
+    "limits": "Paper-reported results are tied to this configuration and cannot be compared across different protocols as an official ranking.",
+    "sources": [
+      "https://arxiv.org/html/2612.07087"
+    ],
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "libero:primary:vld-wam-dit-l-plus",
+    "benchmarkId": "libero",
+    "model": "VLD-WAM (DiT-L) · LIBERO-Plus",
+    "paperId": "2612-07087",
+    "paper": "https://arxiv.org/html/2612.07087",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "The robustness result aggregates seven perturbation categories. It is separate from the four-suite standard LIBERO result.",
+    "limits": "Paper-reported results are tied to this configuration and cannot be compared across different protocols as an official ranking.",
+    "sources": [
+      "https://arxiv.org/html/2612.07087"
+    ],
+    "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "robotwin:primary:far-dinov3-h-plus",
+    "benchmarkId": "robotwin",
+    "model": "FAR (DINOv3-H+)",
+    "paperId": "2612-07966",
+    "paper": "https://arxiv.org/abs/2612.07966",
+    "paperRelation": "model_paper",
+    "project": "https://haodong2000.github.io/FAR/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Paper Table 3 reports 50 tasks, with 100 fixed cases per task in each of Clean and Random. This is an author-reported setting.",
+    "limits": "The policy uses the specified DINOv3-H+ configuration. This paper row has no official leaderboard rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.07966#S4.T3"
+    ],
+    "verifiedAt": "2026-12-08"
   }
 ]
