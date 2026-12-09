@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-08. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31, including 30 checked against primary paper tables.
+Checked: 2026-12-09. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31, including 36 checked against primary paper tables.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -12,7 +12,7 @@ Checked: 2026-12-08. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
-| GigaBrain-0.8-WAM-Preview | [44.05 Score / 38.09% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The Policy track includes Open. Task progress and full-task success are separate metrics. No full report for this exact preview was verified. |
+| GigaBrain-0.8-WAM-Preview | [45.38 Score / 39.43% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The Policy track includes Open. Task progress and full-task success are separate metrics. No full report for this exact preview was verified. |
 | WALL-OSS-1.0-lite | [42.59 Score / 34.97% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | VPP2 | [39.26 Score / 32.26% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [VPP2](https://arxiv.org/abs/2610.10270) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | Awomo-0.5 | [35.34 Score / 29.64% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [Awomo-0.5](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) | official-snapshot; Score measures task progress; SR measures complete-task success. |
@@ -121,7 +121,7 @@ Checked: 2026-12-08. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 | GPT-6-Astra | [27.63 Score / 20.36% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Agent averages exclude Open, whereas standard policy averages include Open. |
 | DeepSeek-Flash | [2.12 Score / 0.83% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Agent averages exclude Open, whereas standard policy averages include Open. |
 | GPT-5.5 | [0.7 Score / 0.42% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Agent averages exclude Open, whereas standard policy averages include Open. |
-| WorldScape-R²SI | [45.93 Score / 37.31% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Agent averages exclude Open, whereas standard policy averages include Open. |
+| WorldScape-R²SI | [45.93 Score / 37.31% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [WorldScape-R²SI](https://r2si.worldscape.io/report.pdf) | official-snapshot; The October report names the exact system and includes Open in Table 4 (46.58 progress, 39.35% full success). The December Agent board excludes Open (45.93 progress, 37.31% full success). |
 
 ### sim · Policy · task-specific
 
@@ -206,6 +206,24 @@ Checked: 2026-12-08. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | FAR (DINOv3-H+) | [93% avg; 93.3% C2C / 92.7% C2R](https://arxiv.org/html/2612.07966#S4.T3) | [FAR](https://arxiv.org/abs/2612.07966) | primary-table-checked; Author-reported results are kept separate from the official board. Native eager H100 latency is 59.82 ms per chunk, including input/output. |
+
+### Primary · Kairos 3.2 standalone
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Kairos 3.2 standalone | [82.8% avg; 86.1% C2C / 79.5% C2R](https://arxiv.org/html/2612.00978) | [Kairos 3.2](https://arxiv.org/abs/2612.00978) | primary-table-checked; Original table 6. Standalone shared-checkpoint evaluation. Author-reported configuration outside the official board. |
+
+### Primary · Kairos 3.2 + agent
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Kairos 3.2 + agent | [90.6% avg; 92.3% C2C / 88.9% C2R](https://arxiv.org/html/2612.00978) | [Kairos 3.2](https://arxiv.org/abs/2612.00978) | primary-table-checked; Original table 6. Sparse agent intervention. This result precedes the additional world-model action-selection result. |
+
+### Primary · JAM Base (0.37B)
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| JAM Base (0.37B) | [84.64% avg; 85.44% C2C / 83.84% C2R](https://arxiv.org/html/2612.10944) | [JAM](https://arxiv.org/abs/2612.10944) | primary-table-checked; Original table 2. Bimanual evaluation for the Base model using the authors’ separate simulation setting. |
 
 ## LIBERO
 
@@ -413,6 +431,42 @@ Checked: 2026-12-08. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | VLD-WAM (DiT-L) · LIBERO-Plus | [85.7% · LIBERO-Plus · seven perturbation categories](https://arxiv.org/html/2612.07087) | [VLD-WAM](https://arxiv.org/abs/2612.07087) | primary-table-checked; Original table: Table 3 and appendix perturbation table. The robustness result aggregates seven perturbation categories. It is separate from the four-suite standard LIBERO result. |
 
+### Primary · Kairos 3.2 · standard LIBERO
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Kairos 3.2 · standard LIBERO | [98.3% · standard LIBERO](https://arxiv.org/html/2612.00978) | [Kairos 3.2](https://arxiv.org/abs/2612.00978) | primary-table-checked; Original table 6. Standalone shared-checkpoint model. The aggregate is reported separately from the LIBERO-Plus conditions. |
+
+### Primary · Kairos 3.2 · LIBERO-Plus
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Kairos 3.2 · LIBERO-Plus | [92.9% · LIBERO-Plus](https://arxiv.org/html/2612.00978) | [Kairos 3.2](https://arxiv.org/abs/2612.00978) | primary-table-checked; Original table 6. Standalone shared-checkpoint policy. No external sparse-intervention agent in this row. |
+
+### Primary · Kairos 3.2 + agent · LIBERO-Plus
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Kairos 3.2 + agent · LIBERO-Plus | [96.5% · LIBERO-Plus](https://arxiv.org/html/2612.00978) | [Kairos 3.2](https://arxiv.org/abs/2612.00978) | primary-table-checked; Original table 6. Sparse Judgment-in-the-Loop agent intervention. The paper reports 1.09 agent calls per episode on average. |
+
+### Primary · JAM (0.09B)
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| JAM (0.09B) | [98.4% · spatial / object / goal / long](https://arxiv.org/html/2612.10944) | [JAM](https://arxiv.org/abs/2612.10944) | primary-table-checked; Original table 1. Forty tasks with visual and language inputs. The policy excludes external embodied pretraining and reports A100 model-query latency. |
+
+### Primary · K9D-v2 · LIBERO-PRO
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| K9D-v2 · LIBERO-PRO | [93.8% · LIBERO-PRO · 4 suites and 5 perturbation types](https://arxiv.org/html/2612.08663) | [K9D-v2](https://arxiv.org/abs/2612.08663) | primary-table-checked; Original table 3. The authors run 500 episodes for each suite and perturbation type, 10,000 total. Results use geometry-based tool-assisted execution. |
+
+### Primary · RAPID-WAM action-only · LIBERO-Plus
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| RAPID-WAM action-only · LIBERO-Plus | [70.7% · LIBERO-Plus](https://arxiv.org/html/2612.08628) | [RAPID-WAM](https://arxiv.org/abs/2612.08628) | primary-table-checked; Original table A2. Locally trained by the authors under their matched action-only comparison, after 21,700 updates. Distinct from inverse-dynamics and joint variants. |
+
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
 ## Complete model-to-paper mapping
@@ -482,7 +536,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | Spirit v1.5 | unresolved | The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source. |
 | robodojo | TinyVLA | exact_model_report | [Paper / report](https://arxiv.org/abs/2409.12514) |
 | robodojo | OpenVLA-OFT | exact_model_report | [Paper / report](https://arxiv.org/abs/2502.19645) |
-| robodojo | WorldScape-R²SI | unresolved | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
+| robodojo | WorldScape-R²SI | model_paper | [Paper / report](https://r2si.worldscape.io/report.pdf) |
 | robodojo | HexaShell-Preview | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.23479v2) |
 | robodojo | EWAM | exact_model_report | [Paper / report](https://arxiv.org/abs/2609.39973) |
 | robodojo | PyRUA-Lean | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.01939) |
@@ -580,5 +634,14 @@ Exact papers, family references, and unresolved versions are recorded separately
 | libero | VLD-WAM (DiT-L) | model_paper | [Paper / report](https://arxiv.org/html/2612.07087) |
 | libero | VLD-WAM (DiT-L) · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/html/2612.07087) |
 | robotwin | FAR (DINOv3-H+) | model_paper | [Paper / report](https://arxiv.org/abs/2612.07966) |
+| libero | Kairos 3.2 · standard LIBERO | model_paper | [Paper / report](https://arxiv.org/abs/2612.00978) |
+| libero | Kairos 3.2 · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.00978) |
+| libero | Kairos 3.2 + agent · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.00978) |
+| robotwin | Kairos 3.2 standalone | model_paper | [Paper / report](https://arxiv.org/abs/2612.00978) |
+| robotwin | Kairos 3.2 + agent | model_paper | [Paper / report](https://arxiv.org/abs/2612.00978) |
+| libero | JAM (0.09B) | model_paper | [Paper / report](https://arxiv.org/abs/2612.10944) |
+| robotwin | JAM Base (0.37B) | model_paper | [Paper / report](https://arxiv.org/abs/2612.10944) |
+| libero | K9D-v2 · LIBERO-PRO | model_paper | [Paper / report](https://arxiv.org/abs/2612.08663) |
+| libero | RAPID-WAM action-only · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.08628) |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

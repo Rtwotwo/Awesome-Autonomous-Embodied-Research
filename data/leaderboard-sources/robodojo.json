@@ -1,11 +1,11 @@
 {
-  "retrievedAt": "2026-12-08",
+  "retrievedAt": "2026-12-09",
   "source": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
   "sourceKind": "official",
   "data": {
     "updatedAt": {
-      "iso": "2026-12-07T00:00:00.000Z",
-      "label": "2026.12.07"
+      "iso": "2026-12-09T00:00:00.000Z",
+      "label": "2026.12.09"
     },
     "sim": [
       {
@@ -3713,17 +3713,17 @@
       {
         "model": "GigaBrain-0.8-WAM-Preview",
         "team": "GigaAI",
-        "score": 44.05,
-        "successRate": 38.09,
+        "score": 45.38,
+        "successRate": 39.43,
         "rank": 1,
         "dimensions": {
           "average": {
-            "score": 44.05,
-            "successRate": 38.09
+            "score": 45.38,
+            "successRate": 39.43
           },
           "sft": {
-            "score": 49.25,
-            "successRate": 41.85
+            "score": 50.91,
+            "successRate": 43.52
           },
           "generalization": {
             "score": 53.51,
@@ -3738,8 +3738,8 @@
             "successRate": 39.42
           },
           "memory": {
-            "score": 48.62,
-            "successRate": 48.44
+            "score": 55.28,
+            "successRate": 55.11
           },
           "open": {
             "score": 23.25,

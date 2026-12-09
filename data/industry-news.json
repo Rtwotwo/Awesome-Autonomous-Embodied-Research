@@ -1,8 +1,9 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-08",
-  "verifiedAt": "2026-12-08",
+  "coverageEnd": "2026-12-09",
+  "verifiedAt": "2026-12-09",
   "watchlist": [
+    "ACE Robotics",
     "AgiBot X-Lab",
     "Alibaba / Qwen",
     "Alibaba DAMO",
@@ -11,7 +12,9 @@
     "Ant Group / Robbyant",
     "ByteDance Seed",
     "Google DeepMind",
+    "Kairos Team",
     "Li Auto",
+    "Manifold AI",
     "Meituan",
     "Meta",
     "Microsoft",
@@ -19,6 +22,7 @@
     "NVIDIA (academic collaboration)",
     "Physical Intelligence",
     "Runway",
+    "StellarEdge AI",
     "Tencent",
     "Tencent Robotics X (collaboration)",
     "Xiaomi",
@@ -118,6 +122,38 @@
       }
     },
     {
+      "paperId": "2612-00978",
+      "date": "2026-12-01",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-12-01",
+      "companies": [
+        "Kairos Team"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Scales hierarchical instruction supervision and transfers latent motions into embodiment-specific control with single-pass visual forecasting.",
+      "companyEvidence": "The Kairos Team technical report identifies its organizational publishing resources and gives the training, system and experimental evidence.",
+      "sources": [
+        "https://arxiv.org/abs/2612.00978",
+        "https://github.com/kairos-agi/kairos32",
+        "https://arxiv.org/pdf/2612.00978"
+      ],
+      "verifiedAt": "2026-12-09",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/kairos-agi/kairos32",
+        "documentUrl": "https://arxiv.org/pdf/2612.00978",
+        "sections": [
+          "Steerability-Centric Pretraining",
+          "Latent2Real",
+          "Experiments"
+        ],
+        "scope": "Scales hierarchical instruction supervision and transfers latent motions into embodiment-specific control with single-pass visual forecasting.",
+        "checkedAt": "2026-12-09",
+        "verificationScope": "The official publication, technical method and measured evaluation were checked."
+      }
+    },
+    {
       "paperId": "2611-37948",
       "date": "2026-11-27",
       "dateType": "arxiv-first-submission",
@@ -209,6 +245,38 @@
         "scope": "Navigation model, spatial memory, dataset and evaluation.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2611-26519",
+      "date": "2026-11-19",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-11-19",
+      "companies": [
+        "ACE Robotics"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Learns execution-grounded reasoning from questions about progress and outcomes across video prefixes.",
+      "companyEvidence": "The ACE Robotics developer index and company-owned version-specific release identify the report and evaluation artifacts.",
+      "sources": [
+        "https://arxiv.org/abs/2611.26519",
+        "https://github.com/DAXIAORobotics/ACE-Brain-0.7",
+        "https://arxiv.org/pdf/2611.26519"
+      ],
+      "verifiedAt": "2026-12-09",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/DAXIAORobotics/ACE-Brain-0.7",
+        "documentUrl": "https://arxiv.org/pdf/2611.26519",
+        "sections": [
+          "Execution-Grounded Reasoning",
+          "Data Construction",
+          "Experiments"
+        ],
+        "scope": "Learns execution-grounded reasoning from questions about progress and outcomes across video prefixes.",
+        "checkedAt": "2026-12-09",
+        "verificationScope": "The official publication, technical method and measured evaluation were checked."
       }
     },
     {
@@ -403,6 +471,38 @@
       }
     },
     {
+      "paperId": "2611-01112",
+      "date": "2026-10-31",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-10-31",
+      "companies": [
+        "StellarEdge AI"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Uses one robot execution interface to connect a persistent coding agent to trajectory preview, action and measured feedback.",
+      "companyEvidence": "The StellarEdge Team official project provides the complete labeled technical report and the evaluation protocol.",
+      "sources": [
+        "https://arxiv.org/abs/2611.01112",
+        "https://auriga.stelledge.com/",
+        "https://auriga.stelledge.com/assets/docs/Auriga-Technical-Report.pdf"
+      ],
+      "verifiedAt": "2026-12-09",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://auriga.stelledge.com/",
+        "documentUrl": "https://auriga.stelledge.com/assets/docs/Auriga-Technical-Report.pdf",
+        "sections": [
+          "Harness Architecture",
+          "Execution Gateway",
+          "Evaluation"
+        ],
+        "scope": "Uses one robot execution interface to connect a persistent coding agent to trajectory preview, action and measured feedback.",
+        "checkedAt": "2026-12-09",
+        "verificationScope": "The official publication, technical method and measured evaluation were checked."
+      }
+    },
+    {
       "paperId": "2610-34356",
       "date": "2026-10-25",
       "dateType": "arxiv-first-submission",
@@ -434,6 +534,36 @@
       }
     },
     {
+      "paperId": "worldscape-r2si-2026",
+      "date": "2026-10-24",
+      "datePrecision": "day",
+      "dateType": "formal-report-date",
+      "companies": [
+        "Manifold AI"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Improves a robot agent by revising reusable skills and retraining a reactive controller from selected execution records.",
+      "companyEvidence": "The version-specific Manifold AI project links the complete dated report credited to the Manifold AI Team.",
+      "sources": [
+        "https://r2si.worldscape.io/",
+        "https://r2si.worldscape.io/report.pdf"
+      ],
+      "verifiedAt": "2026-12-09",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://r2si.worldscape.io/",
+        "documentUrl": "https://r2si.worldscape.io/report.pdf",
+        "sections": [
+          "Architecture",
+          "Execution and Improvement",
+          "Benchmark Results"
+        ],
+        "scope": "Improves a robot agent by revising reusable skills and retraining a reactive controller from selected execution records.",
+        "checkedAt": "2026-12-09",
+        "verificationScope": "The organizational page links the dated Manifold AI Team report, method, and measured results in Table 4."
+      }
+    },
+    {
       "paperId": "2610-32965",
       "date": "2026-10-23",
       "dateType": "arxiv-first-submission",
@@ -462,6 +592,38 @@
         "scope": "Complete 41-page unified embodied reasoner/generator report; the PDF supplements truncated HTML.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2610-27040",
+      "date": "2026-10-19",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-10-19",
+      "companies": [
+        "ACE Robotics"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Constructs verifiable spatial grounding supervision at scale to improve a compact embodied reasoning model.",
+      "companyEvidence": "The ACE Robotics developer index and version-specific company repository identify the full technical report and its public and robot-scene evaluations.",
+      "sources": [
+        "https://arxiv.org/abs/2610.27040",
+        "https://github.com/DAXIAORobotics/ACE-Brain-0.6",
+        "https://arxiv.org/pdf/2610.27040"
+      ],
+      "verifiedAt": "2026-12-09",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/DAXIAORobotics/ACE-Brain-0.6",
+        "documentUrl": "https://arxiv.org/pdf/2610.27040",
+        "sections": [
+          "Method and Architecture",
+          "Performance",
+          "Data Scaling"
+        ],
+        "scope": "Constructs verifiable spatial grounding supervision at scale to improve a compact embodied reasoning model.",
+        "checkedAt": "2026-12-09",
+        "verificationScope": "The official publication, technical method and measured evaluation were checked."
       }
     },
     {
@@ -903,6 +1065,38 @@
         "scope": "Language-conditioned embodied world foundation model.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2606-16533",
+      "date": "2026-06-15",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-06-15",
+      "companies": [
+        "ACE Robotics / Kairos Team"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Shares a cross-embodiment world-action architecture for predicting video and robot control from aligned observations and actions.",
+      "companyEvidence": "The ACE Robotics developer index and official Kairos repository link the formal report supporting the 3.1 release.",
+      "sources": [
+        "https://arxiv.org/abs/2606.16533",
+        "https://www.acerobotics.com/developer",
+        "https://arxiv.org/pdf/2606.16533"
+      ],
+      "verifiedAt": "2026-12-09",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://www.acerobotics.com/developer",
+        "documentUrl": "https://arxiv.org/pdf/2606.16533",
+        "sections": [
+          "World-Action Model",
+          "Cross-Embodiment Training",
+          "Evaluation"
+        ],
+        "scope": "Shares a cross-embodiment world-action architecture for predicting video and robot control from aligned observations and actions.",
+        "checkedAt": "2026-12-09",
+        "verificationScope": "The official publication, technical method and measured evaluation were checked."
       }
     },
     {

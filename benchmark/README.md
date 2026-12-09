@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-08. This catalog covers **28 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-09. This catalog covers **31 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 83 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 34 LIBERO community-discovered records, 30 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 83 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 40 LIBERO community-discovered records, 36 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -32,6 +32,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RMBench](https://rmbench.github.io/) | 9 simulation tasks with multiple memory-complexity levels | Task success rate |
 | [CALVIN](https://github.com/mees/calvin) | Language-conditioned multiskill task chains across environments | Completed chain length / sequence success |
 | [VLABench](https://vlabench.github.io/) | 100 task categories / over 2,000 objects | Interactive task success / task-specific reasoning metrics |
+| [RoboDeliberator](https://shawnlee0910.github.io/embodiedscope/) | 240 interactive tasks and 24 agent configurations in BEHAVIOR-based simulation | Task success by difficulty level and cognitive capability |
 
 ### Embodied Navigation
 
@@ -47,6 +48,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 |---|---|---|
 | [HumanoidBench](https://humanoid-bench.github.io/) | 27 core tasks: 12 locomotion and 15 manipulation | Per-task episodic return and success criterion |
 | [HUMANO / HUMANO-Plus](https://symbiosis-robotics.github.io/HUMANO/) | 100 tasks, 8 suites, 90 scenes; 5K ID demonstrations | Mean task success (%) / mean OOD success (%) |
+| [Humanoid World](https://humanoidworld.github.io/) | 100 tasks in 50 reconstructed scenes | Task success rate |
 
 ### Simulation and Robustness
 
@@ -58,6 +60,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LIBERO-PRO](https://github.com/Zxy-MLlab/LIBERO-PRO) | Controlled object, state, instruction and environment perturbations | Success under specified perturbations |
 | [LIBERO-Pro2.0](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0) | 1,648 shifted instances; 22 static perturbations / 20 runtime interventions | Task success under static and runtime shifts |
 | [RoboSimReady](https://robosimready.github.io/) | 3 tracks across 2 simulation engines | Simulation readiness and robot interaction pass rates |
+| [DemoShift-Bench](https://demoshift.github.io/) | 5 axes of demonstration and instruction shift | Task success and instruction compliance |
 
 ### Household and Mobile Manipulation
 
@@ -413,9 +416,45 @@ Adhesive detachment, surface cleaning and self-cleaning, and retrieval from part
 
 [Source 1](https://arxiv.org/html/2611.15981v2) · [Source 2](https://dexremo.github.io/)
 
+### RoboDeliberator
+
+[Paper / report](https://arxiv.org/abs/2612.10561) · benchmark
+
+Separates basic interactions, single-capability tasks and coordination across interdependent steps.
+
+**Protocol.** Egocentric vision and execution feedback in BEHAVIOR-based simulation, using a shared mid-level action interface.
+
+**Limits.** The shared mid-level action interface abstracts motor control. The twenty highest-difficulty tasks have separate human and agent scores.
+
+[Source 1](https://arxiv.org/html/2612.10561)
+
+### Humanoid World
+
+[Paper / report](https://arxiv.org/abs/2612.11498) · benchmark
+
+Includes 40 foundational interaction tasks, 20 dexterous manipulation tasks and 40 long-horizon compositions.
+
+**Protocol.** Within-scene, cross-scene and sim-to-real comparisons across humanoid embodiments and materials.
+
+**Limits.** Keep distinct the simulated and physical setups, unseen scene evaluations, and real-demonstration fine-tuning for long tasks.
+
+[Source 1](https://arxiv.org/html/2612.11498) · [Source 2](https://humanoidworld.github.io/)
+
+### DemoShift-Bench
+
+[Paper / report](https://arxiv.org/abs/2612.08887) · [Official code](https://github.com/MYMY-young/DemoShift-Bench) · benchmark
+
+Compares demonstration-conditioned policies and reasoning agents on behavioral fidelity under controlled shifts.
+
+**Protocol.** Simulation with human or robot demonstrations, changed instructions and shifted execution conditions.
+
+**Limits.** Report single and combined shifts separately, and retain each policy’s available demonstration and agent interface.
+
+[Source 1](https://arxiv.org/html/2612.08887) · [Source 2](https://demoshift.github.io/)
+
 ## Remaining exact-report gaps
 
-35 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+34 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
@@ -434,7 +473,6 @@ Adhesive detachment, surface cleaning and self-cleaning, and retrieval from part
 | robodojo | GROOT-N1.7 | The current official README's Paper link points to GR00T N1 (2503.14734), not a dedicated N1.7 report. |
 | robodojo | GPT-5.5 | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Spirit v1.5 | The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source. |
-| robodojo | WorldScape-R²SI | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | HWM-0 Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Q0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Era0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |

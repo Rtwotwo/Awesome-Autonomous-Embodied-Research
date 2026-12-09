@@ -53,6 +53,24 @@
     ]
   },
   {
+    "id": "industry-2612-00978",
+    "paperId": "2612-00978",
+    "title": "Kairos 3.2",
+    "published": "2026-12-01",
+    "discovered": "2026-12-09",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2612.00978",
+    "summary": "Scales hierarchical instruction supervision and transfers latent motions into embodiment-specific control with single-pass visual forecasting.",
+    "company": "Kairos Team",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2612.00978",
+      "https://github.com/kairos-agi/kairos32",
+      "https://arxiv.org/pdf/2612.00978"
+    ]
+  },
+  {
     "id": "industry-2611-37948",
     "paperId": "2611-37948",
     "title": "CogACT2",
@@ -104,6 +122,24 @@
       "https://arxiv.org/abs/2611.35914",
       "https://technology.robbyant.com/lingbot-navi",
       "https://arxiv.org/pdf/2611.35914"
+    ]
+  },
+  {
+    "id": "industry-2611-26519",
+    "paperId": "2611-26519",
+    "title": "ACE-Brain-0.7",
+    "published": "2026-11-19",
+    "discovered": "2026-12-09",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2611.26519",
+    "summary": "Learns execution-grounded reasoning from questions about progress and outcomes across video prefixes.",
+    "company": "ACE Robotics",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.26519",
+      "https://github.com/DAXIAORobotics/ACE-Brain-0.7",
+      "https://arxiv.org/pdf/2611.26519"
     ]
   },
   {
@@ -197,6 +233,24 @@
     ]
   },
   {
+    "id": "industry-2611-01112",
+    "paperId": "2611-01112",
+    "title": "Auriga",
+    "published": "2026-10-31",
+    "discovered": "2026-12-09",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://auriga.stelledge.com/assets/docs/Auriga-Technical-Report.pdf",
+    "summary": "Uses one robot execution interface to connect a persistent coding agent to trajectory preview, action and measured feedback.",
+    "company": "StellarEdge AI",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2611.01112",
+      "https://auriga.stelledge.com/",
+      "https://auriga.stelledge.com/assets/docs/Auriga-Technical-Report.pdf"
+    ]
+  },
+  {
     "id": "industry-2610-34356",
     "paperId": "2610-34356",
     "title": "RynnVLA-Latent",
@@ -215,6 +269,23 @@
     ]
   },
   {
+    "id": "industry-worldscape-r2si-2026",
+    "paperId": "worldscape-r2si-2026",
+    "title": "WorldScape-R²SI",
+    "published": "2026-10-24",
+    "discovered": "2026-12-09",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://r2si.worldscape.io/report.pdf",
+    "summary": "Improves a robot agent by revising reusable skills and retraining a reactive controller from selected execution records.",
+    "company": "Manifold AI",
+    "dateType": "formal-report-date",
+    "sources": [
+      "https://r2si.worldscape.io/",
+      "https://r2si.worldscape.io/report.pdf"
+    ]
+  },
+  {
     "id": "industry-2610-32965",
     "paperId": "2610-32965",
     "title": "RynnUnify",
@@ -230,6 +301,24 @@
       "https://arxiv.org/abs/2610.32965",
       "https://alibaba-damo-academy.github.io/RynnUnify.github.io/",
       "https://arxiv.org/pdf/2610.32965"
+    ]
+  },
+  {
+    "id": "industry-2610-27040",
+    "paperId": "2610-27040",
+    "title": "ACE-Brain-0.6",
+    "published": "2026-10-19",
+    "discovered": "2026-12-09",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2610.27040",
+    "summary": "Constructs verifiable spatial grounding supervision at scale to improve a compact embodied reasoning model.",
+    "company": "ACE Robotics",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2610.27040",
+      "https://github.com/DAXIAORobotics/ACE-Brain-0.6",
+      "https://arxiv.org/pdf/2610.27040"
     ]
   },
   {
@@ -481,6 +570,24 @@
       "https://arxiv.org/abs/2606.17030",
       "https://qwen.ai/blog?id=qwen-robotworld",
       "https://arxiv.org/pdf/2606.17030"
+    ]
+  },
+  {
+    "id": "industry-2606-16533",
+    "paperId": "2606-16533",
+    "title": "Kairos 3.1",
+    "published": "2026-06-15",
+    "discovered": "2026-12-09",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://arxiv.org/pdf/2606.16533",
+    "summary": "Shares a cross-embodiment world-action architecture for predicting video and robot control from aligned observations and actions.",
+    "company": "ACE Robotics / Kairos Team",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2606.16533",
+      "https://www.acerobotics.com/developer",
+      "https://arxiv.org/pdf/2606.16533"
     ]
   },
   {

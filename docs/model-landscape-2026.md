@@ -43,6 +43,12 @@ The December 7 RoboDojo snapshot adds GigaBrain-0.8-WAM-Preview to the simulatio
 
 **Classify the scope of each report.** FAR-1's main evidence concerns perception, understanding, and generation. Gemini Robotics 2 Safety focuses on semantic safety and stopping orchestration. Neither should be presented as evidence for capabilities outside its evaluated scope. [FAR-1](https://far.amazon/FAR_1_tech_report.pdf), [Gemini Robotics 2 Safety](https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf)
 
+## December 9 evidence update
+
+The fixed-weight December R²SI preprint revises a shared harness after previous robot episodes. SnowBall retains applicability conditions with each lesson, and RoboEden practices in reconstructed scenes before deployment. The October WorldScape-R²SI system revises skills and updates its reactive model. WASD tests both runtime edits to predicted futures and a separate post-trained policy. These changes affect what can transfer between tasks, models and embodiments. [December R²SI](https://arxiv.org/abs/2612.11024) · [SnowBall](https://arxiv.org/abs/2612.05284) · [RoboEden](https://arxiv.org/abs/2612.08837) · [WorldScape-R²SI](https://r2si.worldscape.io/report.pdf) · [WASD](https://arxiv.org/abs/2612.02446)
+
+On LIBERO-Plus, Kairos 3.2 Table 6 reports 92.9% for its standalone policy and 96.5% with sparse agent intervention. Standard LIBERO results of 98.3% for Kairos 3.2 and 98.4% for the 0.09B JAM model use the standard suite. The RoboDojo standard simulation Policy snapshot records 45.38 progress and 39.43% full success for GigaBrain-0.8-WAM-Preview. The evaluation scope and exact model identity remain attached to each score. [Kairos 3.2](https://arxiv.org/html/2612.00978) · [JAM](https://arxiv.org/html/2612.10944) · [RoboDojo snapshot](../data/leaderboard-sources/robodojo.json)
+
 ## Evidence issues and follow-up
 
 - Awomo-0.5's repository incorrectly cited `2609.25961`, which belongs to PatchWAM. The catalog now uses the [official Awomo PDF](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) and retains its separate identity.

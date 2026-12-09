@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-08**. **43** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-09**. **49** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -11,6 +11,7 @@ Coverage: **2026-01-01—2026-12-08**. **43** complete company technical reports
 | 2026-12-04 (report release) | Amazon | [FAR-1](https://far.amazon/FAR_1_tech_report.pdf) | An autoregressive any-to-any model with native support for text, images, depth, segmentation, and robot actions, providing a shared foundation for embodied perception, understanding, and world generation. |
 | 2026-12-02 | Runway | [Praxis-1](https://arxiv.org/pdf/2612.04352) | Adapts a pretrained mixture-of-experts video model to predict robot actions and tests transfer to other robot arms through fine-tuning. |
 | 2026-12-01 | Xiaomi | [Xiaomi-Robotics-U1](https://arxiv.org/pdf/2612.01730) | Generates and edits controllable multiple views for embodied scenarios, modeling scene changes and relationships across views. |
+| 2026-12-01 | Kairos Team | [Kairos 3.2](https://arxiv.org/pdf/2612.00978) | Scales hierarchical instruction supervision and transfers latent motions into embodiment-specific control with single-pass visual forecasting. |
 
 ## 2026-11
 
@@ -19,6 +20,7 @@ Coverage: **2026-01-01—2026-12-08**. **43** complete company technical reports
 | 2026-11-27 | Microsoft | [CogACT2](https://arxiv.org/pdf/2611.37948) | Combines a simple 2.4B VLM and an action Transformer, unifying action spaces and expanding effective supervision to improve generalist manipulation. |
 | 2026-11-26 | Ant Group / Robbyant | [LingBot-Map 2.0](https://arxiv.org/pdf/2611.36099) | Lower layers retain streaming processing; upper layers switch between causal and bidirectional attention, reprocess keyframes, and refresh the cache to correct accumulated drift. |
 | 2026-11-26 | Ant Group / Robbyant | [LingBot-Navi](https://arxiv.org/pdf/2611.35914) | Uses scene representations with spatial memory to support navigation, maintaining environmental structure and action context across observations. |
+| 2026-11-19 | ACE Robotics | [ACE-Brain-0.7](https://arxiv.org/pdf/2611.26519) | Learns execution-grounded reasoning from questions about progress and outcomes across video prefixes. |
 | 2026-11-12 | AgiBot X-Lab | [X-Nav](https://arxiv.org/pdf/2611.17598) | Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped. |
 | 2026-11-09 (report release) | NVIDIA | [GR00T 2](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) | A world-action model jointly predicts future video and actions, using human video, UMI, and multi-robot data for skill transfer, dexterous manipulation, and few-shot adaptation. |
 | 2026-11-09 | Ant Group / Robbyant | [LingBot-Touch](https://arxiv.org/pdf/2611.12806) | Encodes piezoresistive, magnetic, and visuotactile sensors into shared tactile tokens, then integrates them with diffusion policies or VLAs for contact-rich manipulation. |
@@ -29,8 +31,11 @@ Coverage: **2026-01-01—2026-12-08**. **43** complete company technical reports
 
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
+| 2026-10-31 | StellarEdge AI | [Auriga](https://auriga.stelledge.com/assets/docs/Auriga-Technical-Report.pdf) | Uses one robot execution interface to connect a persistent coding agent to trajectory preview, action and measured feedback. |
 | 2026-10-25 | Alibaba DAMO | [RynnVLA-Latent](https://arxiv.org/pdf/2610.34356) | Learns latent actions from 3D motion cues and camera-motion compensation, scaling the transfer of human-video pretraining to robot control. |
+| 2026-10-24 | Manifold AI | [WorldScape-R²SI](https://r2si.worldscape.io/report.pdf) | Improves a robot agent by revising reusable skills and retraining a reactive controller from selected execution records. |
 | 2026-10-23 | Alibaba DAMO | [RynnUnify](https://arxiv.org/pdf/2610.32965) | Interleaved video-language reasoning connects spatial understanding to long-horizon visual planning, with extensions for agent decisions and world-action modeling. |
+| 2026-10-19 | ACE Robotics | [ACE-Brain-0.6](https://arxiv.org/pdf/2610.27040) | Constructs verifiable spatial grounding supervision at scale to improve a compact embodied reasoning model. |
 
 ## 2026-07
 
@@ -55,6 +60,7 @@ Coverage: **2026-01-01—2026-12-08**. **43** complete company technical reports
 | 2026-06-16 | Alibaba / Qwen | [Qwen-RobotNav](https://arxiv.org/pdf/2606.18112) | Exposes task modes, visual-history settings, and camera budgets to a higher-level agent, using a shared navigation backbone for instruction following, object search, and tracking. |
 | 2026-06-16 | Alibaba / Qwen | [Qwen-RobotManip](https://arxiv.org/pdf/2606.17846) | Aligns representations, motion, and behavior, combining public robot data with human hand-video synthesis into multi-embodiment trajectories suitable for joint training. |
 | 2026-06-15 | Alibaba / Qwen | [Qwen-RobotWorld](https://arxiv.org/pdf/2606.17030) | Uses language as an action interface and a two-stream diffusion backbone to couple vision-language semantics with video latents for embodied future generation. |
+| 2026-06-15 | ACE Robotics / Kairos Team | [Kairos 3.1](https://arxiv.org/pdf/2606.16533) | Shares a cross-embodiment world-action architecture for predicting video and robot control from aligned observations and actions. |
 | 2026-06-12 | Tencent | [Hy-Embodied-0.5-VLA](https://arxiv.org/pdf/2606.14409) | Places VLA policies within a complete robot-learning workflow covering data collection, training, memory, and physical deployment. |
 | 2026-06-01 | NVIDIA | [Cosmos 3](https://research.nvidia.com/labs/cosmos-lab/cosmos3/technical-report.pdf) | Unifies text, images, video, audio, and actions to connect physical reasoning, video generation, robot policies, and forward/inverse dynamics. |
 

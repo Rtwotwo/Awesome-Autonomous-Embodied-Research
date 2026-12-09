@@ -1292,20 +1292,21 @@
     "id": "robodojo:WorldScape-R²SI",
     "benchmarkId": "robodojo",
     "model": "WorldScape-R²SI",
-    "paperId": null,
-    "paper": null,
-    "paperRelation": "unresolved",
-    "project": null,
+    "paperId": "worldscape-r2si-2026",
+    "paper": "https://r2si.worldscape.io/report.pdf",
+    "paperRelation": "model_paper",
+    "project": "https://r2si.worldscape.io/",
     "type": "agent-wam",
     "isAgent": true,
     "officialStarred": false,
-    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
-    "method": null,
-    "limits": null,
+    "method": "Improves a robot agent by revising reusable skills and retraining a reactive controller from selected execution records.",
+    "limits": "The October report names the exact system and includes Open in Table 4 (46.58 progress, 39.35% full success). The December Agent board excludes Open (45.93 progress, 37.31% full success).",
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://r2si.worldscape.io/report.pdf",
+      "https://r2si.worldscape.io/"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-09"
   },
   {
     "id": "robodojo:HexaShell-Preview",
@@ -3084,5 +3085,167 @@
       "https://arxiv.org/html/2612.07966#S4.T3"
     ],
     "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "libero:primary:kairos32-standard",
+    "benchmarkId": "libero",
+    "model": "Kairos 3.2 · standard LIBERO",
+    "paperId": "2612-00978",
+    "paper": "https://arxiv.org/abs/2612.00978",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/kairos-agi/kairos32",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Standalone shared-checkpoint model. The aggregate is reported separately from the LIBERO-Plus conditions.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.00978"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "libero:primary:kairos32-plus",
+    "benchmarkId": "libero",
+    "model": "Kairos 3.2 · LIBERO-Plus",
+    "paperId": "2612-00978",
+    "paper": "https://arxiv.org/abs/2612.00978",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/kairos-agi/kairos32",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Standalone shared-checkpoint policy. No external sparse-intervention agent in this row.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.00978"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "libero:primary:kairos32-agent-plus",
+    "benchmarkId": "libero",
+    "model": "Kairos 3.2 + agent · LIBERO-Plus",
+    "paperId": "2612-00978",
+    "paper": "https://arxiv.org/abs/2612.00978",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/kairos-agi/kairos32",
+    "type": "agent-wam",
+    "isAgent": true,
+    "officialStarred": false,
+    "method": "Sparse Judgment-in-the-Loop agent intervention. The paper reports 1.09 agent calls per episode on average.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.00978"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "robotwin:primary:kairos32-standalone",
+    "benchmarkId": "robotwin",
+    "model": "Kairos 3.2 standalone",
+    "paperId": "2612-00978",
+    "paper": "https://arxiv.org/abs/2612.00978",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/kairos-agi/kairos32",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Standalone shared-checkpoint evaluation. Author-reported configuration outside the official board.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.00978"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "robotwin:primary:kairos32-agent",
+    "benchmarkId": "robotwin",
+    "model": "Kairos 3.2 + agent",
+    "paperId": "2612-00978",
+    "paper": "https://arxiv.org/abs/2612.00978",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/kairos-agi/kairos32",
+    "type": "agent-wam",
+    "isAgent": true,
+    "officialStarred": false,
+    "method": "Sparse agent intervention. This result precedes the additional world-model action-selection result.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.00978"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "libero:primary:jam",
+    "benchmarkId": "libero",
+    "model": "JAM (0.09B)",
+    "paperId": "2612-10944",
+    "paper": "https://arxiv.org/abs/2612.10944",
+    "paperRelation": "model_paper",
+    "project": "https://mengmouxu.github.io/Jam/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Forty tasks with visual and language inputs. The policy excludes external embodied pretraining and reports A100 model-query latency.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.10944"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "robotwin:primary:jam-base",
+    "benchmarkId": "robotwin",
+    "model": "JAM Base (0.37B)",
+    "paperId": "2612-10944",
+    "paper": "https://arxiv.org/abs/2612.10944",
+    "paperRelation": "model_paper",
+    "project": "https://mengmouxu.github.io/Jam/",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Bimanual evaluation for the Base model using the authors’ separate simulation setting.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.10944"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "libero:primary:k9d-v2-pro",
+    "benchmarkId": "libero",
+    "model": "K9D-v2 · LIBERO-PRO",
+    "paperId": "2612-08663",
+    "paper": "https://arxiv.org/abs/2612.08663",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "agent",
+    "isAgent": true,
+    "officialStarred": false,
+    "method": "The authors run 500 episodes for each suite and perturbation type, 10,000 total. Results use geometry-based tool-assisted execution.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.08663"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "libero:primary:rapid-wam-action-only",
+    "benchmarkId": "libero",
+    "model": "RAPID-WAM action-only · LIBERO-Plus",
+    "paperId": "2612-08628",
+    "paper": "https://arxiv.org/abs/2612.08628",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Locally trained by the authors under their matched action-only comparison, after 21,700 updates. Distinct from inverse-dynamics and joint variants.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.08628"
+    ],
+    "verifiedAt": "2026-12-09"
   }
 ]

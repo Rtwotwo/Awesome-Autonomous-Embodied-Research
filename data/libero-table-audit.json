@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -431,6 +431,76 @@
       "score": 85.7,
       "details": {},
       "checkedAt": "2026-12-08"
+    },
+    {
+      "resultId": "libero:primary:kairos32-standard",
+      "outcome": "primary-table-checked",
+      "protocol": "Standalone shared-checkpoint model. The aggregate is reported separately from the LIBERO-Plus conditions.",
+      "source": "https://arxiv.org/html/2612.00978",
+      "location": "6",
+      "score": 98.3,
+      "details": {},
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "resultId": "libero:primary:kairos32-plus",
+      "outcome": "primary-table-checked",
+      "protocol": "Standalone shared-checkpoint policy. No external sparse-intervention agent in this row.",
+      "source": "https://arxiv.org/html/2612.00978",
+      "location": "6",
+      "score": 92.9,
+      "details": {},
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "resultId": "libero:primary:kairos32-agent-plus",
+      "outcome": "primary-table-checked",
+      "protocol": "Sparse Judgment-in-the-Loop agent intervention. The paper reports 1.09 agent calls per episode on average.",
+      "source": "https://arxiv.org/html/2612.00978",
+      "location": "6",
+      "score": 96.5,
+      "details": {},
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "resultId": "libero:primary:jam",
+      "outcome": "primary-table-checked",
+      "protocol": "Forty tasks with visual and language inputs. The policy excludes external embodied pretraining and reports A100 model-query latency.",
+      "source": "https://arxiv.org/html/2612.10944",
+      "location": "1",
+      "score": 98.4,
+      "details": {
+        "spatial": 99.2,
+        "object": 99.6,
+        "goal": 99.6,
+        "long": 95
+      },
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "resultId": "libero:primary:k9d-v2-pro",
+      "outcome": "primary-table-checked",
+      "protocol": "The authors run 500 episodes for each suite and perturbation type, 10,000 total. Results use geometry-based tool-assisted execution.",
+      "source": "https://arxiv.org/html/2612.08663",
+      "location": "3",
+      "score": 93.8,
+      "details": {
+        "goal": 96.2,
+        "spatial": 95.4,
+        "long": 86.0,
+        "object": 97.6
+      },
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "resultId": "libero:primary:rapid-wam-action-only",
+      "outcome": "primary-table-checked",
+      "protocol": "Locally trained by the authors under their matched action-only comparison, after 21,700 updates. Distinct from inverse-dynamics and joint variants.",
+      "source": "https://arxiv.org/html/2612.08628",
+      "location": "A2",
+      "score": 70.7,
+      "details": {},
+      "checkedAt": "2026-12-09"
     }
   ]
 }

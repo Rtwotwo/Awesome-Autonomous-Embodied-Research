@@ -619,5 +619,70 @@
       "https://dexremo.github.io/"
     ],
     "verifiedAt": "2026-12-08"
+  },
+  {
+    "id": "robodeliberator",
+    "name": "RoboDeliberator",
+    "category": "Long-Horizon and Memory",
+    "paper": "https://arxiv.org/abs/2612.10561",
+    "homepage": "https://shawnlee0910.github.io/embodiedscope/",
+    "scale": "240 interactive tasks and 24 agent configurations in BEHAVIOR-based simulation",
+    "access": "Paper and project materials",
+    "description": "Separates basic interactions, single-capability tasks and coordination across interdependent steps.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "The shared mid-level action interface abstracts motor control. The twenty highest-difficulty tasks have separate human and agent scores.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.10561"
+    ],
+    "verifiedAt": "2026-12-09",
+    "track": "Humanoid agent reasoning and verification",
+    "setting": "Egocentric vision and execution feedback in BEHAVIOR-based simulation, using a shared mid-level action interface.",
+    "primaryMetric": "Task success by difficulty level and cognitive capability",
+    "code": null
+  },
+  {
+    "id": "humanoid-world",
+    "name": "Humanoid World",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Humanoid loco-manipulation",
+    "setting": "Within-scene, cross-scene and sim-to-real comparisons across humanoid embodiments and materials.",
+    "primaryMetric": "Task success rate",
+    "homepage": "https://humanoidworld.github.io/",
+    "paper": "https://arxiv.org/abs/2612.11498",
+    "code": null,
+    "scale": "100 tasks in 50 reconstructed scenes",
+    "access": "Paper and project documentation",
+    "description": "Includes 40 foundational interaction tasks, 20 dexterous manipulation tasks and 40 long-horizon compositions.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Keep distinct the simulated and physical setups, unseen scene evaluations, and real-demonstration fine-tuning for long tasks.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.11498",
+      "https://humanoidworld.github.io/"
+    ],
+    "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "demoshift-bench",
+    "name": "DemoShift-Bench",
+    "category": "Simulation and Robustness",
+    "track": "Demonstration-conditioned manipulation",
+    "setting": "Simulation with human or robot demonstrations, changed instructions and shifted execution conditions.",
+    "primaryMetric": "Task success and instruction compliance",
+    "homepage": "https://demoshift.github.io/",
+    "paper": "https://arxiv.org/abs/2612.08887",
+    "code": "https://github.com/MYMY-young/DemoShift-Bench",
+    "scale": "5 axes of demonstration and instruction shift",
+    "access": "Public benchmark code and project materials",
+    "description": "Compares demonstration-conditioned policies and reasoning agents on behavioral fidelity under controlled shifts.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Report single and combined shifts separately, and retain each policy’s available demonstration and agent interface.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.08887",
+      "https://demoshift.github.io/"
+    ],
+    "verifiedAt": "2026-12-09"
   }
 ]

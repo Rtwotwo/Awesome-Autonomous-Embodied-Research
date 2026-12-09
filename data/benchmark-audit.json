@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "coverage": {
     "robodojo-sim": 83,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 30,
-    "benchmark-resources": 28,
-    "unresolved-model-reports": 35
+    "libero-primary-tables": 36,
+    "benchmark-resources": 31,
+    "unresolved-model-reports": 34
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -135,6 +135,17 @@
         "https://dagroup-pku.github.io/PyRUA-Lean/real/"
       ],
       "scope": "The paper reports 91.1% across eight real tasks and 84.4% across 42 simulated tasks. These are not the December official simulation Agent row. The model name does not make that row real-world."
+    },
+    {
+      "model": "WorldScape-R²SI",
+      "paperId": "worldscape-r2si-2026",
+      "paper": "https://r2si.worldscape.io/report.pdf",
+      "sources": [
+        "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+        "https://r2si.worldscape.io/report.pdf",
+        "https://r2si.worldscape.io/"
+      ],
+      "scope": "The October report names the exact system and includes Open in Table 4 (46.58 progress, 39.35% full success). The December Agent board excludes Open (45.93 progress, 37.31% full success)."
     }
   ],
   "remainingMappings": [
@@ -251,12 +262,6 @@
       "model": "Spirit v1.5",
       "relation": "unresolved",
       "reason": "The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source."
-    },
-    {
-      "benchmark": "robodojo",
-      "model": "WorldScape-R²SI",
-      "relation": "unresolved",
-      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
     },
     {
       "benchmark": "robodojo",
@@ -392,9 +397,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-08",
-    "robodojo": "All 97 official rows checked against the preceding snapshot. One policy entry was added; prior scores are unchanged.",
-    "robotwin": "All 39 official entries checked. Two submitter protocol notes changed without any score changes. FAR Table 3 is reported separately.",
-    "libero": "Three primary table rows added across standard four-suite LIBERO and LIBERO-Plus, with separate protocols."
+    "checkedAt": "2026-12-09",
+    "robodojo": "All 97 official rows checked. The GigaBrain-0.8-WAM-Preview simulation Policy entry changes from 44.05 to 45.38 progress score and from 38.09% to 39.43% full success. No other row changes.",
+    "robotwin": "All 39 official rows match the preceding snapshot. Paper-reported Kairos and JAM rows are separate from the official board.",
+    "libero": "The original tables add separate standard, Plus, PRO, standalone and Agent conditions."
   }
 }
