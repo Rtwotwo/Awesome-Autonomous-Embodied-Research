@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -501,6 +501,16 @@
       "score": 70.7,
       "details": {},
       "checkedAt": "2026-12-09"
+    },
+    {
+      "resultId": "libero:primary:duowam-plus",
+      "outcome": "primary-table-checked",
+      "protocol": "Seven perturbation categories, 2,000 LIBERO demonstrations, and 10,030 evaluation episodes in the matched training comparison.",
+      "source": "https://arxiv.org/html/2612.12636",
+      "location": "Table I",
+      "score": 85.2,
+      "details": {},
+      "checkedAt": "2026-12-10"
     }
   ]
 }

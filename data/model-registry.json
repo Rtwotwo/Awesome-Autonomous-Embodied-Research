@@ -71,16 +71,17 @@
     "type": "vla",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified.",
+    "unresolvedReason": "The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified.",
     "method": null,
     "limits": null,
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://github.com/XPolicyLab/XPolicyLab/blob/main/policy/WallX/README.md",
       "https://github.com/X-Square-Robot/wall-x",
-      "https://x2robot.com/en/blog/wall-oss-1"
+      "https://x2robot.com/en/blog/wall-oss-1",
+      "https://huggingface.co/x-square-robot/wall-oss-1.0-lite-robodojo"
     ],
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "id": "robodojo:VPP2",
@@ -3247,5 +3248,95 @@
       "https://arxiv.org/html/2612.08628"
     ],
     "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "robotwin:primary:apexio-m",
+    "benchmarkId": "robotwin",
+    "model": "Hy-Embodied-Apexio-1.0 (m) without generative tier",
+    "paperId": "hy-embodied-apexio-1-0-2026",
+    "paper": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Fifty-task clean-only co-training. The base first-tier cognition and perception-action policy run without an edited goal view.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf"
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "robotwin:primary:apexio-m-generative",
+    "benchmarkId": "robotwin",
+    "model": "Hy-Embodied-Apexio-1.0 (m) with generative tier",
+    "paperId": "hy-embodied-apexio-1-0-2026",
+    "paper": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+    "paperRelation": "model_paper",
+    "project": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+    "type": "agent-wam",
+    "isAgent": true,
+    "officialStarred": false,
+    "method": "Fifty-task clean-only co-training. A generative second tier edits the opening camera view to remove distractors.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf"
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "robotwin:primary:statewam-clean",
+    "benchmarkId": "robotwin",
+    "model": "StateWAM · Clean",
+    "paperId": "2612-11841",
+    "paper": "https://arxiv.org/abs/2612.11841",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Fifty tasks in the author-reported Clean simulation condition.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.11841"
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "robotwin:primary:statewam-random",
+    "benchmarkId": "robotwin",
+    "model": "StateWAM · Random",
+    "paperId": "2612-11841",
+    "paper": "https://arxiv.org/abs/2612.11841",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Fifty tasks in the author-reported Random simulation condition.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.11841"
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "libero:primary:duowam-plus",
+    "benchmarkId": "libero",
+    "model": "DuoWAM · LIBERO-Plus",
+    "paperId": "2612-12636",
+    "paper": "https://arxiv.org/abs/2612.12636",
+    "paperRelation": "model_paper",
+    "project": null,
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "method": "Seven perturbation categories, 2,000 LIBERO demonstrations, and 10,030 evaluation episodes in the matched training comparison.",
+    "limits": "Author-reported protocol with no official board rank.",
+    "sources": [
+      "https://arxiv.org/html/2612.12636"
+    ],
+    "verifiedAt": "2026-12-10"
   }
 ]

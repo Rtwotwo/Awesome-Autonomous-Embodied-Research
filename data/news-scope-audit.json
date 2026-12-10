@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-09",
-  "previousEntryCount": 74,
-  "includedCount": 49,
-  "catalogOnlyCount": 25,
+  "checkedAt": "2026-12-10",
+  "previousEntryCount": 80,
+  "includedCount": 53,
+  "catalogOnlyCount": 27,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -1549,6 +1549,129 @@
       ],
       "decision": "catalog-only",
       "reason": "Organizational roadmap and position paper. No standalone measured system evaluation qualifies it for News."
+    },
+    {
+      "paperId": "hy-embodied-apexio-1-0-2026",
+      "name": "Hy-Embodied-Apexio-1.0",
+      "paper": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+      "previousPublicationType": null,
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+        "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+        "documentUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+        "sections": [
+          "Architecture",
+          "Pre-training and Post-training",
+          "Experiments and Table 6"
+        ],
+        "scope": "Runs perception and action continuously while invoking higher-level reasoning in response to prediction errors, task progress, or external events.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
+      }
+    },
+    {
+      "paperId": "2610-23479",
+      "name": "HexaShell",
+      "paper": "https://arxiv.org/abs/2610.23479",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2610.23479",
+        "https://hexafuture.ai/blog/hexashell-universal/",
+        "https://hexafuture.ai/blog/hexashell-universal/assets/HexaShell-Universal-20261104.pdf"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://hexafuture.ai/blog/hexashell-universal/",
+        "documentUrl": "https://hexafuture.ai/blog/hexashell-universal/assets/HexaShell-Universal-20261104.pdf",
+        "sections": [
+          "HexaShell",
+          "Experiments",
+          "Limitations"
+        ],
+        "scope": "Provides robot coding agents with a shared perception, state, and motion interface and studies how reusable task skills affect performance.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
+      }
+    },
+    {
+      "paperId": "2612-13193",
+      "name": "Robota-RSI",
+      "paper": "https://arxiv.org/abs/2612.13193",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.13193",
+        "https://github.com/robota-ai/robota",
+        "https://arxiv.org/pdf/2612.13193"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/robota-ai/robota",
+        "documentUrl": "https://arxiv.org/pdf/2612.13193",
+        "sections": [
+          "Learning and Reusing a Unified Harness",
+          "Experimental Setup",
+          "Experiments and Transfer"
+        ],
+        "scope": "Consolidates agent-authored tools into reusable skills and adapts harness strategies through execution feedback while holding model weights fixed.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
+      }
+    },
+    {
+      "paperId": "2612-07080",
+      "name": "BennuFork",
+      "paper": "https://arxiv.org/abs/2612.07080",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.07080",
+        "https://github.com/Embodion/BennuFork",
+        "https://arxiv.org/pdf/2612.07080"
+      ],
+      "decision": "include-complete-report",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/Embodion/BennuFork",
+        "documentUrl": "https://arxiv.org/pdf/2612.07080",
+        "sections": [
+          "Sprout-and-Graft Method",
+          "RoboDojo Simulation Evaluation",
+          "Real Robot Transfer"
+        ],
+        "scope": "Forks and selects agent-developed robot programs against held-out layouts to produce controllers that run without language-model inference.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
+      }
+    },
+    {
+      "paperId": "2612-06958",
+      "name": "Genie Master-Harness",
+      "paper": "https://arxiv.org/abs/2612.06958",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.06958",
+        "https://arxiv.org/html/2612.06958"
+      ],
+      "decision": "catalog-only",
+      "reason": "The full paper identifies AgiBot authorship and evaluated systems. A separate official company publication for this exact paper was not verified."
+    },
+    {
+      "paperId": "2612-12448",
+      "name": "Kinex",
+      "paper": "https://arxiv.org/abs/2612.12448",
+      "previousPublicationType": null,
+      "sources": [
+        "https://arxiv.org/abs/2612.12448",
+        "https://arxiv.org/html/2612.12448"
+      ],
+      "decision": "catalog-only",
+      "reason": "The Georgia Tech and Harvard technical report has measured results. It is an academic release."
     }
   ]
 }

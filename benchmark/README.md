@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-09. This catalog covers **31 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-10. This catalog covers **34 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 83 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 40 LIBERO community-discovered records, 36 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 83 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 41 LIBERO community-discovered records, 37 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -24,6 +24,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboLab-120](https://research.nvidia.com/labs/srl/projects/robolab/) | 120 tasks / 3 competency axes / 3 difficulty levels | Success rate / task-progress score |
 | [LIBERO-Gen](https://behavior-prompting.github.io/) | Procedurally generated held-out combinations and chained tasks | Success on unseen combinations / chains |
 | [Meta-World](https://metaworld.farama.org/) | 50 manipulation tasks; MT10/50 and ML10/45 suites | Mean episode success rate |
+| [RoboCommons](https://robo-commons.github.io/) | More than 300 generated tasks, 8 policies and 35,000 episodes in the published evaluation | Task success and difficulty-calibrated ratings |
 
 ### Long-Horizon and Memory
 
@@ -49,6 +50,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [HumanoidBench](https://humanoid-bench.github.io/) | 27 core tasks: 12 locomotion and 15 manipulation | Per-task episodic return and success criterion |
 | [HUMANO / HUMANO-Plus](https://symbiosis-robotics.github.io/HUMANO/) | 100 tasks, 8 suites, 90 scenes; 5K ID demonstrations | Mean task success (%) / mean OOD success (%) |
 | [Humanoid World](https://humanoidworld.github.io/) | 100 tasks in 50 reconstructed scenes | Task success rate |
+| [HumanoidDojo](https://humanoiddojo.github.io/) | 40 Main tasks, 4 Dex tasks, 8 Tac tasks, 4 Real tasks, and 2,800 demonstrations | Success and stage progress |
 
 ### Simulation and Robustness
 
@@ -61,6 +63,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LIBERO-Pro2.0](https://github.com/LIBERO-Pro-Team/LIBERO-Pro2.0) | 1,648 shifted instances; 22 static perturbations / 20 runtime interventions | Task success under static and runtime shifts |
 | [RoboSimReady](https://robosimready.github.io/) | 3 tracks across 2 simulation engines | Simulation readiness and robot interaction pass rates |
 | [DemoShift-Bench](https://demoshift.github.io/) | 5 axes of demonstration and instruction shift | Task success and instruction compliance |
+| [PhysVarBench](https://arxiv.org/html/2612.13239) | 8 simulated manipulation tasks | Task success |
 
 ### Household and Mobile Manipulation
 
@@ -452,6 +455,42 @@ Compares demonstration-conditioned policies and reasoning agents on behavioral f
 
 [Source 1](https://arxiv.org/html/2612.08887) · [Source 2](https://demoshift.github.io/)
 
+### HumanoidDojo
+
+[Paper / report](https://arxiv.org/abs/2612.11989) · benchmark
+
+Evaluates long-horizon whole-body coordination in four simulated environments plus dedicated physical tasks.
+
+**Protocol.** Separate simulated main, dexterity, tactile, and physical evaluations.
+
+**Limits.** Main difficulty tiers, hand embodiment, tactile observations, and physical tasks define separate evidence scopes.
+
+[Source 1](https://arxiv.org/abs/2612.11989) · [Source 2](https://humanoiddojo.github.io/)
+
+### RoboCommons
+
+[Paper / report](https://arxiv.org/abs/2612.12064) · benchmark-platform
+
+Adds validated tasks described in language and estimates policy ability and task difficulty from overlapping results.
+
+**Protocol.** Generated tasks verified in three manipulation frameworks, with evaluation coverage varying per policy.
+
+**Limits.** Ratings are calibrated separately by framework. A mutable task repository requires recording the task subset and snapshot.
+
+[Source 1](https://arxiv.org/abs/2612.12064) · [Source 2](https://robo-commons.github.io/)
+
+### PhysVarBench
+
+[Paper / report](https://arxiv.org/abs/2612.13239) · benchmark
+
+Tests whether robot policies use evidence about physical properties to solve manipulation tasks.
+
+**Protocol.** Simulation varies individual and coupled physical properties under synchronized interaction and manipulation data.
+
+**Limits.** Keep simulator comparisons distinct from the four separate real-robot tasks and the physical estimator validation.
+
+[Source 1](https://arxiv.org/abs/2612.13239) · [Source 2](https://arxiv.org/html/2612.13239)
+
 ## Remaining exact-report gaps
 
 34 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -460,7 +499,7 @@ Compares demonstration-conditioned policies and reasoning agents on behavioral f
 |---|---|---|
 | robodojo | GigaBrain-0.8-WAM-Preview | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
 | robodojo | GO-3 Nano Preview | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
-| robodojo | WALL-OSS-1.0-lite | The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified. |
+| robodojo | WALL-OSS-1.0-lite | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |
 | robodojo | PhysicalRSI | The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified. |
 | robodojo | Simate-beta | The official adapter README does not provide a paper. |
 | robodojo | Rex-M1 Preview | The official adapter README says the paper is unpublished. Referencing Xiaomi-Robotics-1 code does not establish a paper for this model. |

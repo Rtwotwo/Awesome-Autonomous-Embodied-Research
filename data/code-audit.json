@@ -1,14 +1,348 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 130,
-    "released": 181,
-    "pending": 16,
-    "project-only": 30,
-    "partial": 55
+    "unverified": 155,
+    "released": 182,
+    "pending": 17,
+    "partial": 57,
+    "project-only": 30
   },
   "entries": [
+    {
+      "paperId": "2612-13613",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13613"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-13611",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13611"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-13580",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13580"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-13532",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13532"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-13474",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13474"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-13438",
+      "status": "released",
+      "repository": "https://github.com/LeapWM/leapbot-ce",
+      "implementation": "https://github.com/LeapWM/leapbot-ce",
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13438"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/LeapWM/leapbot-ce"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/LeapWM/leapbot-ce/tree/main/src/fastwam",
+          "note": "The author release contains the source package, cloud-edge deployment code and benchmark evaluation scripts."
+        }
+      ],
+      "note": "The author release contains the source package, cloud-edge deployment code and benchmark evaluation scripts."
+    },
+    {
+      "paperId": "2612-13239",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13239"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-13193",
+      "status": "pending",
+      "repository": "https://github.com/robota-ai/robota",
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13193"
+        },
+        {
+          "role": "author-link",
+          "url": "https://robota-ai.github.io/robota-rsi/"
+        },
+        {
+          "role": "release-status",
+          "url": "https://github.com/robota-ai/robota#release"
+        }
+      ],
+      "note": "The official report repository contains material about the project and announces its harness implementation as forthcoming."
+    },
+    {
+      "paperId": "2612-13192",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.13192"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12981",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12981"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12968",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12968"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12927",
+      "status": "partial",
+      "repository": "https://github.com/NJU-RL/StED",
+      "implementation": "https://github.com/NJU-RL/StED",
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12927"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/NJU-RL/StED"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/NJU-RL/StED/tree/main/sted_robotwin",
+          "note": "Official RoboTwin implementation includes search, an evaluator and policy refinement. Other benchmark implementations were not verified."
+        }
+      ],
+      "note": "Official RoboTwin implementation includes search, an evaluator and policy refinement. Other benchmark implementations were not verified."
+    },
+    {
+      "paperId": "2612-12919",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12919"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12911",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12911"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12774",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12774"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12760",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12760"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12668",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12668"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12636",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12636"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12448",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12448"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12429",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12429"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12304",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12304"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-12289",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12289"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
     {
       "paperId": "2612-11705",
       "status": "unverified",
@@ -327,6 +661,48 @@
       "note": "No exact implementation was verified in the paper and project sources checked."
     },
     {
+      "paperId": "2612-12064",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.12064"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-11989",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.11989"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-11911",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.11911"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
       "paperId": "2612-09980",
       "status": "pending",
       "repository": null,
@@ -432,6 +808,20 @@
         }
       ],
       "note": "No exact implementation was verified in the paper and project sources checked."
+    },
+    {
+      "paperId": "2612-11841",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.11841"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
     },
     {
       "paperId": "2612-09185",
@@ -744,6 +1134,34 @@
         }
       ],
       "note": "No exact implementation was verified in the paper and project sources checked."
+    },
+    {
+      "paperId": "2612-09072",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.09072"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
+    },
+    {
+      "paperId": "2612-08766",
+      "status": "unverified",
+      "repository": null,
+      "implementation": null,
+      "license": null,
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.08766"
+        }
+      ],
+      "note": "No exact implementation was verified in the original paper and checked author sources."
     },
     {
       "paperId": "far-1-2026",
@@ -1774,6 +2192,29 @@
         }
       ],
       "note": "No exact implementation was verified in the paper and project sources checked."
+    },
+    {
+      "paperId": "hy-embodied-apexio-1-0-2026",
+      "status": "partial",
+      "repository": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "implementation": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "license": "Apache-2.0",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/tree/main/packages",
+          "note": "Official code, post-training, evaluation documentation and configuration."
+        }
+      ],
+      "note": "Tencent publishes the PerAction model code, post-training, simulation evaluation, and checkpoints. The native reflexive execution tier is outside the reported implementation."
     },
     {
       "paperId": "2612-04352",

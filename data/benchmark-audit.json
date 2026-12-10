@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "coverage": {
     "robodojo-sim": 83,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 36,
-    "benchmark-resources": 31,
+    "libero-primary-tables": 37,
+    "benchmark-resources": 34,
     "unresolved-model-reports": 34
   },
   "knownIssues": [
@@ -159,7 +159,10 @@
       "benchmark": "robodojo",
       "model": "WALL-OSS-1.0-lite",
       "relation": "unresolved",
-      "reason": "The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified."
+      "reason": "The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified.",
+      "sources": [
+        "https://huggingface.co/x-square-robot/wall-oss-1.0-lite-robodojo"
+      ]
     },
     {
       "benchmark": "robodojo",
@@ -397,9 +400,9 @@
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-09",
-    "robodojo": "All 97 official rows checked. The GigaBrain-0.8-WAM-Preview simulation Policy entry changes from 44.05 to 45.38 progress score and from 38.09% to 39.43% full success. No other row changes.",
-    "robotwin": "All 39 official rows match the preceding snapshot. Paper-reported Kairos and JAM rows are separate from the official board.",
-    "libero": "The original tables add separate standard, Plus, PRO, standalone and Agent conditions."
+    "checkedAt": "2026-12-10",
+    "robodojo": "All 97 official rows checked. WALL-OSS-1.0-lite changes from 42.59 progress and 34.97% full success to 37.78 and 30.42%. Five other standard simulation policy ranks change without metric changes.",
+    "robotwin": "All 39 official entries match the previous snapshot. Four separately labeled primary-table results were reviewed.",
+    "libero": "DuoWAM Table I adds its seven-perturbation LIBERO-Plus aggregate in its own protocol."
   }
 }

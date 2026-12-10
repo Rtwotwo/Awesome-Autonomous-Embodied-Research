@@ -1,5 +1,23 @@
 [
   {
+    "id": "industry-2612-13193",
+    "paperId": "2612-13193",
+    "title": "Robota-RSI",
+    "published": "2026-12-08",
+    "discovered": "2026-12-10",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/pdf/2612.13193",
+    "summary": "Consolidates agent-authored tools into reusable skills and adapts harness strategies through execution feedback while holding model weights fixed.",
+    "company": "NVIDIA",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://arxiv.org/abs/2612.13193",
+      "https://github.com/robota-ai/robota",
+      "https://arxiv.org/pdf/2612.13193"
+    ]
+  },
+  {
     "id": "industry-far-1-2026",
     "paperId": "far-1-2026",
     "title": "FAR-1",
@@ -14,6 +32,41 @@
     "sources": [
       "https://far.amazon/FAR_1_tech_report.pdf",
       "https://far.amazon/"
+    ]
+  },
+  {
+    "id": "industry-2612-07080",
+    "paperId": "2612-07080",
+    "title": "BennuFork",
+    "published": "2026-12-04",
+    "discovered": "2026-12-10",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://arxiv.org/pdf/2612.07080",
+    "summary": "Forks and selects agent-developed robot programs against held-out layouts to produce controllers that run without language-model inference.",
+    "company": "RoboScience",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://arxiv.org/abs/2612.07080",
+      "https://github.com/Embodion/BennuFork",
+      "https://arxiv.org/pdf/2612.07080"
+    ]
+  },
+  {
+    "id": "industry-hy-embodied-apexio-1-0-2026",
+    "paperId": "hy-embodied-apexio-1-0-2026",
+    "title": "Hy-Embodied-Apexio-1.0",
+    "published": "2026-12-03",
+    "discovered": "2026-12-10",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+    "summary": "Runs perception and action continuously while invoking higher-level reasoning in response to prediction errors, task progress, or external events.",
+    "company": "Tencent Robotics X / Futian Laboratory / Tencent Hy Team",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+      "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
     ]
   },
   {
@@ -212,6 +265,24 @@
       "https://arxiv.org/abs/2611.08577",
       "https://github.com/Meituan-Robotics/Meituan-Robotics-0",
       "https://arxiv.org/pdf/2611.08577"
+    ]
+  },
+  {
+    "id": "industry-2610-23479",
+    "paperId": "2610-23479",
+    "title": "HexaShell",
+    "published": "2026-11-05",
+    "discovered": "2026-12-10",
+    "type": "technical-report",
+    "reportKind": "system-report",
+    "url": "https://hexafuture.ai/blog/hexashell-universal/assets/HexaShell-Universal-20261104.pdf",
+    "summary": "Provides robot coding agents with a shared perception, state, and motion interface and studies how reusable task skills affect performance.",
+    "company": "HexaFuture",
+    "dateType": "official-report-release",
+    "sources": [
+      "https://arxiv.org/abs/2610.23479",
+      "https://hexafuture.ai/blog/hexashell-universal/",
+      "https://hexafuture.ai/blog/hexashell-universal/assets/HexaShell-Universal-20261104.pdf"
     ]
   },
   {

@@ -1,6 +1,6 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-09. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31, including 36 checked against primary paper tables.
+Checked: 2026-12-10. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31, including 37 checked against primary paper tables.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
@@ -13,7 +13,7 @@ Checked: 2026-12-09. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | GigaBrain-0.8-WAM-Preview | [45.38 Score / 39.43% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; The Policy track includes Open. Task progress and full-task success are separate metrics. No full report for this exact preview was verified. |
-| WALL-OSS-1.0-lite | [42.59 Score / 34.97% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
+| WALL-OSS-1.0-lite | [37.78 Score / 30.42% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | VPP2 | [39.26 Score / 32.26% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [VPP2](https://arxiv.org/abs/2610.10270) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | Awomo-0.5 | [35.34 Score / 29.64% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [Awomo-0.5](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | Simate-beta | [33.95 Score / 27.96% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
@@ -224,6 +224,30 @@ Checked: 2026-12-09. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | JAM Base (0.37B) | [84.64% avg; 85.44% C2C / 83.84% C2R](https://arxiv.org/html/2612.10944) | [JAM](https://arxiv.org/abs/2612.10944) | primary-table-checked; Original table 2. Bimanual evaluation for the Base model using the authors’ separate simulation setting. |
+
+### Primary · Hy-Embodied-Apexio-1.0 (m) without generative tier
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Hy-Embodied-Apexio-1.0 (m) without generative tier | [72.6% avg; 87.4% C2C / 57.8% C2R](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) | [Hy-Embodied-Apexio-1.0](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) | primary-table-checked; Original Table 6. Fifty-task clean-only co-training. The base first-tier cognition and perception-action policy run without an edited goal view. |
+
+### Primary · Hy-Embodied-Apexio-1.0 (m) with generative tier
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Hy-Embodied-Apexio-1.0 (m) with generative tier | [79.4% avg; 87.4% C2C / 71.3% C2R](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) | [Hy-Embodied-Apexio-1.0](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) | primary-table-checked; Original Table 6. Fifty-task clean-only co-training. A generative second tier edits the opening camera view to remove distractors. |
+
+### Primary · StateWAM · Clean
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| StateWAM · Clean | [93.6% avg; 93.6% C2C / undefined% C2R](https://arxiv.org/html/2612.11841) | [StateWAM](https://arxiv.org/abs/2612.11841) | primary-table-checked; Original Table 1. Fifty tasks in the author-reported Clean simulation condition. |
+
+### Primary · StateWAM · Random
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| StateWAM · Random | [93.1% avg; undefined% C2C / 93.1% C2R](https://arxiv.org/html/2612.11841) | [StateWAM](https://arxiv.org/abs/2612.11841) | primary-table-checked; Original Table 1. Fifty tasks in the author-reported Random simulation condition. |
 
 ## LIBERO
 
@@ -467,6 +491,12 @@ Checked: 2026-12-09. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | RAPID-WAM action-only · LIBERO-Plus | [70.7% · LIBERO-Plus](https://arxiv.org/html/2612.08628) | [RAPID-WAM](https://arxiv.org/abs/2612.08628) | primary-table-checked; Original table A2. Locally trained by the authors under their matched action-only comparison, after 21,700 updates. Distinct from inverse-dynamics and joint variants. |
 
+### Primary · DuoWAM · LIBERO-Plus
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| DuoWAM · LIBERO-Plus | [85.2% · LIBERO-Plus](https://arxiv.org/html/2612.12636) | [DuoWAM](https://arxiv.org/abs/2612.12636) | primary-table-checked; Original Table I. Seven perturbation categories, 2,000 LIBERO demonstrations, and 10,030 evaluation episodes in the matched training comparison. |
+
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
 ## Complete model-to-paper mapping
@@ -478,7 +508,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | GigaBrain-0.8-WAM-Preview | unresolved | The official board identifies this preview by name. No matching 0.8 preview report was verified. |
 | robodojo | GO-3 Nano Preview | unresolved | The adapter lists GE-Act 2.0 only as a method reference; no formal GO-3 Nano paper was verified. The Agent entry has an official protocol-exception marker and must be displayed separately. |
 | robodojo | EmbodiedEvo | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.18867) |
-| robodojo | WALL-OSS-1.0-lite | unresolved | The company article and official benchmark adapter name the Lite submission and its configuration. A full standalone report for the exact checkpoint was not verified. |
+| robodojo | WALL-OSS-1.0-lite | unresolved | The exact checkpoint card documents a Qwen3.5-based policy with keyframe retention and a residual action refiner. The complete report for this checkpoint remains unverified. |
 | robodojo | VPP2 | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.10270) |
 | robodojo | PhysicalRSI | unresolved | The official adapter README marks the paper as TBD. Original code and a board entry are available, but no formal report was verified. |
 | robodojo | Awomo-0.5 | exact_model_report | [Paper / report](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) |
@@ -643,5 +673,10 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robotwin | JAM Base (0.37B) | model_paper | [Paper / report](https://arxiv.org/abs/2612.10944) |
 | libero | K9D-v2 · LIBERO-PRO | model_paper | [Paper / report](https://arxiv.org/abs/2612.08663) |
 | libero | RAPID-WAM action-only · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.08628) |
+| robotwin | Hy-Embodied-Apexio-1.0 (m) without generative tier | model_paper | [Paper / report](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) |
+| robotwin | Hy-Embodied-Apexio-1.0 (m) with generative tier | model_paper | [Paper / report](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) |
+| robotwin | StateWAM · Clean | model_paper | [Paper / report](https://arxiv.org/abs/2612.11841) |
+| robotwin | StateWAM · Random | model_paper | [Paper / report](https://arxiv.org/abs/2612.11841) |
+| libero | DuoWAM · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.12636) |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

@@ -4,6 +4,249 @@ Each record separates methods, evaluation conditions, and interpretation limits.
 
 [Model landscape](model-landscape-2026.md) · [Complete paper catalog](../README.md#papers)
 
+## VLA-HIL
+
+[VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms](https://arxiv.org/abs/2612.13613) · 2026-12-08 · Method and evaluation sections
+
+Measures how embedded compute limits and in-loop action timing affect manipulation policies in hardware-in-the-loop tests.
+
+**Interpretation limits.** The source uses simulated manipulation with real edge compute. Jetson frequency settings and the high-performance baseline are separate conditions.
+
+
+[Source 1](https://arxiv.org/html/2612.13613) · [Source 2](https://anonymous.4open.science/r/VLA_HIL-4886/)
+
+## VAGA
+
+[VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611) · 2026-12-08 · Method and evaluation sections
+
+Identifies changes in robot motion to locate subtask boundaries and grounds subtask labels in video evidence.
+
+**Interpretation limits.** The benchmark evaluates temporal boundaries and annotation quality separately from downstream robot learning.
+
+
+[Source 1](https://arxiv.org/html/2612.13611) · [Source 2](https://hu-zijing.github.io/VAGA/)
+
+## FlashRUA
+
+[FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues and Quick Preemption](https://arxiv.org/abs/2612.13580) · 2026-12-08 · Method and evaluation sections (version 2)
+
+Amortizes robot code generation across action queues and separates planning from visual interruption and repair.
+
+**Interpretation limits.** The revised report separates multi-action timing, physical Tower of Hanoi, and the binary-stop simulation experiment.
+
+
+[Source 1](https://arxiv.org/html/2612.13580)
+
+## TouchCompass
+
+[Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13532) · 2026-12-08 · Method and evaluation sections
+
+Uses tactile and visual forecasts to select contact-aware actions in a hierarchical world-action model.
+
+**Interpretation limits.** The paper separates common real-robot comparisons from further pretraining on 32,081 trajectories, and uses task scores rather than episode success as its main aggregate.
+
+
+[Source 1](https://arxiv.org/html/2612.13532) · [Source 2](https://bl9cksheep.github.io/touch-in-the-loop/)
+
+## CoEvoDAgger
+
+[CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation](https://arxiv.org/abs/2612.13474) · 2026-12-08 · Method and evaluation sections
+
+Evolves an agent teacher from failure feedback and trains a separate manipulation student on corrective actions.
+
+**Interpretation limits.** Student weight updates, iterative teacher revisions, and physical transfer from digital twins are reported separately.
+
+
+[Source 1](https://arxiv.org/html/2612.13474)
+
+## LeapBot-CE
+
+[LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models](https://arxiv.org/abs/2612.13438) · 2026-12-08 · Method and evaluation sections
+
+Compresses remote visual planning into tokens that a local policy can adapt using current observations.
+
+**Interpretation limits.** Communication payload and robot success under imposed delay are separate. Hardware profiling uses an RTX 4090D and Jetson AGX Orin.
+
+
+[Source 1](https://arxiv.org/html/2612.13438) · [Source 2](https://daojiepeng.github.io/LeapBot-CE/)
+
+## PhysGuide
+
+[PhysGuide: Steering Robotic Actions through Active Physical Perception](https://arxiv.org/abs/2612.13239) · 2026-12-08 · Method and evaluation sections
+
+Combines active visual and tactile measurements with a reasoning agent that chooses manipulation actions from estimated physical properties.
+
+**Interpretation limits.** Eight simulated property-sensitive tasks and four physical tasks use distinct protocols. Estimation accuracy is separate from control success.
+
+
+[Source 1](https://arxiv.org/html/2612.13239)
+
+## Robota-RSI
+
+[Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents](https://arxiv.org/abs/2612.13193) · 2026-12-08 · Method and evaluation sections
+
+Consolidates agent-authored tools into reusable skills and adapts harness strategies through execution feedback while holding model weights fixed.
+
+**Interpretation limits.** The paper distinguishes 34 RoboDojo development configurations, held-out LIBERO initial states, task-specific RoboWild updates, and physical dual-arm transfer.
+
+
+[Source 1](https://arxiv.org/html/2612.13193) · [Source 2](https://robota-ai.github.io/robota-rsi/)
+
+## GraphGit
+
+[GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192) · 2026-12-08 · Method and evaluation sections
+
+Records object and relation changes as versioned scene graphs and verifies world-model subgoals against later observations.
+
+**Interpretation limits.** The study tests memory-dependent tasks in simulation and on a Piper X arm against a memoryless policy. The readout and policy interface shape what can be verified.
+
+
+[Source 1](https://arxiv.org/html/2612.13192)
+
+## AeroWAM
+
+[AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981) · 2026-12-08 · Method and evaluation sections
+
+Uses progress-conditioned future representations to support long-horizon instruction following by aerial robots.
+
+**Interpretation limits.** Onboard flight demonstrations, simulated success, and Jetson inference throughput measure distinct capabilities.
+
+
+[Source 1](https://arxiv.org/html/2612.12981)
+
+## Motion Atlas
+
+[Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search](https://arxiv.org/abs/2612.12968) · 2026-12-08 · Method and evaluation sections
+
+Predicts near-term motion execution outcomes to choose commands and safer whole-body transitions for humanoids.
+
+**Interpretation limits.** Most quantitative results are simulated. Physical Unitree G1 deployment is qualitative.
+
+
+[Source 1](https://arxiv.org/html/2612.12968)
+
+## StED
+
+[Structured Experience Distillation for VLA Self-Improvement](https://arxiv.org/abs/2612.12927) · 2026-12-08 · Method and evaluation sections
+
+Distills diverse successful trajectories and their relative action values into a robot policy that improves over successive interaction rounds.
+
+**Interpretation limits.** Comparisons preserve the interaction budget and training round. The physical study uses six AgileX PiPER-X manipulation tasks.
+
+
+[Source 1](https://arxiv.org/html/2612.12927) · [Source 2](https://github.com/NJU-RL/StED)
+
+## PreFlight
+
+[PreFlight: Agent Review and Inference-Time Guidance for Frozen Vision-Language-Action Policies](https://arxiv.org/abs/2612.12919) · 2026-12-08 · Method and evaluation sections
+
+Steers frozen action policies with spatial references supplied by an agent reviewer before selecting an action sample.
+
+**Interpretation limits.** The ten-pair comparison, paired native rollouts, and hindsight best-of-six analysis use different protocols.
+
+
+[Source 1](https://arxiv.org/html/2612.12919)
+
+## Embodied Veto
+
+[Embodied Veto for Vision-Language-Action Policies: Training-Free Runtime Subtask Selection via Low-Level Trajectory Previews](https://arxiv.org/abs/2612.12911) · 2026-12-08 · Method and evaluation sections
+
+Previews action trajectories from a frozen policy to reject obstructed subtasks and select feasible alternatives.
+
+**Interpretation limits.** The results are simulated and compare controlled geometry with perception-based bounding boxes.
+
+
+[Source 1](https://arxiv.org/html/2612.12911)
+
+## Forget-Me-Not
+
+[Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning](https://arxiv.org/abs/2612.12774) · 2026-12-08 · Method and evaluation sections
+
+Maintains long-horizon visual memory for reinforcement-trained humanoid control under occlusion.
+
+**Interpretation limits.** The Unitree G1 tests cover specified walking, carrying, and obstacle avoidance scenarios.
+
+
+[Source 1](https://arxiv.org/html/2612.12774)
+
+## ViTacDex
+
+[ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation](https://arxiv.org/abs/2612.12760) · 2026-12-08 · Method and evaluation sections
+
+Fuses visual and tactile observations to control in-hand reorientation of diverse objects.
+
+**Interpretation limits.** The evidence comes from the evaluated dexterous hand and the reported sensing conditions.
+
+
+[Source 1](https://arxiv.org/html/2612.12760) · [Source 2](https://he-relier.github.io/ViTacDex/)
+
+## RAEM
+
+[RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2612.12668) · 2026-12-08 · Method and evaluation sections
+
+Uses hindsight training signals to retain and retrieve task-specific visual episodes for a high-level manipulation policy.
+
+**Interpretation limits.** Task and conditional success on RoboMemArena measure different outcomes. RoboMME conditions are reported separately.
+
+
+[Source 1](https://arxiv.org/html/2612.12668)
+
+## DuoWAM
+
+[DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation](https://arxiv.org/abs/2612.12636) · 2026-12-08 · Method and evaluation sections
+
+Learns dense latent changes within demonstrations and aligns representations of related behaviors across demonstrations.
+
+**Interpretation limits.** Future information supervises representation learning. The Plus result combines seven perturbation categories; the RoboCasa result uses 24 tasks.
+
+- **libero / DuoWAM · LIBERO-Plus**: 85.2 Success (%); Primary · DuoWAM · LIBERO-Plus; primary-table-checked; index snapshot 2026-12-08. Original Table I. Seven perturbation categories, 2,000 LIBERO demonstrations, and 10,030 evaluation episodes in the matched training comparison. [Original results](https://arxiv.org/html/2612.12636)
+
+[Source 1](https://arxiv.org/html/2612.12636)
+
+## Kinex
+
+[Kinex: One Self-Improving Agent for Every Robot](https://arxiv.org/abs/2612.12448) · 2026-12-08 · Method and evaluation sections
+
+Provides a shared robot runtime and distills coding-agent experience into standalone control programs or reusable runtime skills.
+
+**Interpretation limits.** Raw primitive, Code-as-Policy, and Code-as-Skill results are separate. Simulated and physical latency and cost comparisons use their own baselines.
+
+
+[Source 1](https://arxiv.org/html/2612.12448)
+
+## ContactWM
+
+[Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction](https://arxiv.org/abs/2612.12429) · 2026-12-08 · Method and evaluation sections
+
+Represents contact as a shared predictive interface for humanoid tracking and interaction with movable objects.
+
+**Interpretation limits.** The contact ablation and full training comparison use different task sets. Geometry inputs are varied explicitly.
+
+
+[Source 1](https://arxiv.org/html/2612.12429)
+
+## EXPLORE
+
+[Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.12304) · 2026-12-08 · Method and evaluation sections
+
+Searches beyond common pretrained actions and uses dense physical feedback to improve policies during test-time interaction.
+
+**Interpretation limits.** Autoregressive and diffusion backbones use separate adaptation experiments and interaction budgets.
+
+
+[Source 1](https://arxiv.org/html/2612.12304) · [Source 2](https://swilder7.github.io/explore-vla/)
+
+## AgentMimic
+
+[AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289) · 2026-12-08 · Method and evaluation sections
+
+Directly edits a pretrained humanoid tracking policy's weights to transfer the controller to a different morphology.
+
+**Interpretation limits.** The weight edits are distinct from gradient retraining. Physical transfer is demonstrated on the Unitree H2.
+
+
+[Source 1](https://arxiv.org/html/2612.12289) · [Source 2](https://agentmimic.github.io/)
+
 ## ContactForge
 
 [ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model](https://arxiv.org/abs/2612.11705) · 2026-12-07 · Primary text reviewed for method and evaluation boundary.
@@ -235,6 +478,39 @@ Runs an autonomous practice cycle to discover tasks, collect behavior and update
 
 [Source 1](https://arxiv.org/html/2612.10197) · [Source 2](https://metarobo.github.io/NeuRobot/)
 
+## RoboCommons
+
+[RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies](https://arxiv.org/abs/2612.12064) · 2026-12-07 · Method and evaluation sections
+
+Turns natural-language evaluation requests into executable manipulation tests and calibrates policies across growing task sets.
+
+**Interpretation limits.** Task provenance and difficulty matter when different policies have only partly overlapping evaluation coverage.
+
+
+[Source 1](https://arxiv.org/html/2612.12064) · [Source 2](https://robo-commons.github.io/)
+
+## HumanoidDojo
+
+[HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks](https://arxiv.org/abs/2612.11989) · 2026-12-07 · Method and evaluation sections
+
+Benchmarks whole-body coordination, dexterity, tactile feedback, and long-horizon task progress across simulated and physical environments.
+
+**Interpretation limits.** Main, Dex, Tac, and Real use separate task sets, controls, and sensing.
+
+
+[Source 1](https://arxiv.org/html/2612.11989) · [Source 2](https://humanoiddojo.github.io/)
+
+## RoboKata
+
+[Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models](https://arxiv.org/abs/2612.11911) · 2026-12-07 · Method and evaluation sections
+
+Uses demonstrations to constrain the object, order, and waypoint sequence predicted by an in-context world-action model.
+
+**Interpretation limits.** Strict imitation success requires waypoint agreement and is separate from terminal success.
+
+
+[Source 1](https://arxiv.org/html/2612.11911) · [Source 2](https://gulucaptain.github.io/RoboKata/)
+
 ## RoboShadow
 
 [RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench](https://arxiv.org/abs/2612.09980) · 2026-12-06 · Primary text reviewed for method and evaluation boundary.
@@ -300,6 +576,19 @@ Tests robot policies on metric spatial understanding and changing three-dimensio
 
 
 [Source 1](https://arxiv.org/html/2612.09378) · [Source 2](https://robo3dsg.github.io/)
+
+## StateWAM
+
+[StateWAM: Persistent World State for World Action Models](https://arxiv.org/abs/2612.11841) · 2026-12-06 · Method and evaluation sections
+
+Retains spatial and temporal state across action decisions while training a decoder to supervise future world-state representations.
+
+**Interpretation limits.** State-to-world decoding is used as training supervision. Standard simulated success, all-view blackouts, and physical long-horizon tasks have distinct protocols.
+
+- **robotwin / StateWAM · Clean**: 93.6 Success (%); Primary · StateWAM · Clean; primary-table-checked; board update 2026-12-06. C2C 93.6%, C2R undefined%. Original Table 1. Fifty tasks in the author-reported Clean simulation condition. [Original results](https://arxiv.org/html/2612.11841)
+- **robotwin / StateWAM · Random**: 93.1 Success (%); Primary · StateWAM · Random; primary-table-checked; board update 2026-12-06. C2C undefined%, C2R 93.1%. Original Table 1. Fifty tasks in the author-reported Random simulation condition. [Original results](https://arxiv.org/html/2612.11841)
+
+[Source 1](https://arxiv.org/html/2612.11841)
 
 ## RoboMOPD
 
@@ -523,6 +812,28 @@ Adds policy experts during lifelong reinforcement learning as existing capacity 
 
 [Source 1](https://arxiv.org/html/2612.08445)
 
+## GRIP
+
+[From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics](https://arxiv.org/abs/2612.09072) · 2026-12-05 · Method and evaluation sections (version 2)
+
+Uses future geometry, object motion, and kinematics as supervision for learning manipulation dynamics from onboard observations.
+
+**Interpretation limits.** Global-view targets and annotations are training signals. Physical deployment uses onboard observations without added supervision.
+
+
+[Source 1](https://arxiv.org/html/2612.09072)
+
+## Social Harness
+
+[Social Harness: Continual Self-Improvement for Robot Social Intelligence](https://arxiv.org/abs/2612.08766) · 2026-12-05 · Method and evaluation sections (version 2)
+
+Uses recorded human-robot interactions to revise a robot's behavior and compare proposed changes through replay.
+
+**Interpretation limits.** The five-day study includes six returning participants and eighteen sessions. Perceived social competence is a different outcome from manipulation success.
+
+
+[Source 1](https://arxiv.org/html/2612.08766)
+
 ## FAR-1
 
 [FAR-1: a robotics-native omni-model](https://far.amazon/FAR_1_tech_report.pdf) · 2026-12-04 · Methods and evaluation scope were checked against the report and official descriptions; results were not independently reproduced.
@@ -536,7 +847,7 @@ Uses a multimodal MoE Transformer, visual encoders, and multiple decoders, evalu
 
 ## BennuFork
 
-[BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](https://arxiv.org/abs/2612.07080) · 2026-12-04 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+[BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies](https://arxiv.org/abs/2612.07080) · 2026-12-04 · Primary report and RoboScience release checked for development-time scaling and final frozen policy.
 
 Forks coding-agent sessions from frozen task controllers at development time and merges improvements using predefined paired evaluation gates; deployed controllers make no LLM/VLM calls.
 
@@ -544,7 +855,7 @@ Forks coding-agent sessions from frozen task controllers at development time and
 
 - **robodojo / BennuFork**: 80.09 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-09. Full success rate: 73.38%. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[Source 1](https://arxiv.org/abs/2612.07080)
+[Source 1](https://arxiv.org/html/2612.07080) · [Source 2](https://github.com/Embodion/BennuFork)
 
 ## Cléo
 
@@ -570,14 +881,14 @@ Trains a promptable interaction policy with forward–backward representations, 
 
 ## Genie Master-Harness
 
-[Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](https://arxiv.org/abs/2612.06958) · 2026-12-04 · Mechanism and experiment boundaries checked against the paper and linked project.
+[Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work](https://arxiv.org/abs/2612.06958) · 2026-12-04 · Physical workflows and the RoboDojo and LIBERO-PRO experiments were checked in the primary report.
 
 Connects a coding agent to fast policies through the Embodied Execution Protocol, with persistent task context and visual guidance.
 
 **Interpretation limits.** The report compares six physical workflows. The 78.67% macro-averaged success and the simulated results use different settings.
 
 
-[Source 1](https://arxiv.org/abs/2612.06958)
+[Source 1](https://arxiv.org/html/2612.06958)
 
 ## AOPSI
 
@@ -925,6 +1236,19 @@ Reconstructs a scene from depth and color observations and tests alternative act
 
 
 [Source 1](https://arxiv.org/html/2612.04911) · [Source 2](https://mxiteam.github.io/simworld/)
+
+## Hy-Embodied-Apexio-1.0
+
+[Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) · 2026-12-03 · Sections 3–5 and Limitations
+
+Runs perception and action continuously while invoking higher-level reasoning in response to prediction errors, task progress, or external events.
+
+**Interpretation limits.** Continuous operation starts from calibrated poses and uses external low-level control. Standalone navigation uses perturbed starts and strict final-pose tolerances.
+
+- **robotwin / Hy-Embodied-Apexio-1.0 (m) without generative tier**: 72.6 Success (%); Primary · Hy-Embodied-Apexio-1.0 (m) without generative tier; primary-table-checked; board update 2026-12-03. C2C 87.4%, C2R 57.8%. Original Table 6. Fifty-task clean-only co-training. The base first-tier cognition and perception-action policy run without an edited goal view. [Original results](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf)
+- **robotwin / Hy-Embodied-Apexio-1.0 (m) with generative tier**: 79.4 Success (%); Primary · Hy-Embodied-Apexio-1.0 (m) with generative tier; primary-table-checked; board update 2026-12-03. C2C 87.4%, C2R 71.3%. Original Table 6. Fifty-task clean-only co-training. A generative second tier edits the opening camera view to remove distractors. [Original results](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf)
+
+[Source 1](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) · [Source 2](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0)
 
 ## DexScale
 
@@ -1508,7 +1832,7 @@ Six robustness dimensions and 39,390 trajectories for robustness training. Separ
 
 ## HexaShell
 
-[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) · 2026-10-16 · Primary metadata, abstract and specified project/protocol evidence; not independent experiment reproduction.
+[HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World](https://arxiv.org/abs/2610.23479) · 2026-10-16 · Universal v3 method and results reviewed in the company report.
 
 Exposes perception, motion and state tools through Python cells, connecting VLM reasoning with calibrated geometry and a common robot execution interface.
 
@@ -1517,7 +1841,7 @@ Exposes perception, motion and state tools through Python cells, connecting VLM 
 - **robodojo / HexaShell-Preview**: 51.98 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-09. Full success rate: 44.75%. Version-specific report: https://arxiv.org/abs/2610.23479v2. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 - **robodojo / HexaShell**: 89.8 Task progress score; sim · Agent · official exception; official-snapshot; board update 2026-12-09. Full success rate: 87.52%. Version-specific report: https://arxiv.org/abs/2610.23479v3. Official asterisk: additional programs, information, or task experience create protocol exceptions; see the source audit. Agent averages exclude Open, whereas standard policy averages include Open. [Original results](https://robodojo-benchmark.com/leaderboard?bench=sim)
 
-[Source 1](https://arxiv.org/abs/2610.23479) · [Source 2](https://hexafuture.ai/blog/hexashell-universal/)
+[Source 1](https://arxiv.org/html/2610.23479v3) · [Source 2](https://hexafuture.ai/blog/hexashell-universal/) · [Source 3](https://hexafuture.ai/blog/hexashell-universal/assets/HexaShell-Universal-20261104.pdf)
 
 ## EmbodiedEvo
 

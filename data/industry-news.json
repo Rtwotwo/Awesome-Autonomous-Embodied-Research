@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-09",
-  "verifiedAt": "2026-12-09",
+  "coverageEnd": "2026-12-10",
+  "verifiedAt": "2026-12-10",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -12,6 +12,7 @@
     "Ant Group / Robbyant",
     "ByteDance Seed",
     "Google DeepMind",
+    "HexaFuture",
     "Kairos Team",
     "Li Auto",
     "Manifold AI",
@@ -21,6 +22,7 @@
     "NVIDIA",
     "NVIDIA (academic collaboration)",
     "Physical Intelligence",
+    "RoboScience",
     "Runway",
     "StellarEdge AI",
     "Tencent",
@@ -29,6 +31,38 @@
     "XPeng Robotics"
   ],
   "entries": [
+    {
+      "paperId": "2612-13193",
+      "date": "2026-12-08",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "companies": [
+        "NVIDIA"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Consolidates agent-authored tools into reusable skills and adapts harness strategies through execution feedback while holding model weights fixed.",
+      "companyEvidence": "The NVIDIA-branded release dates the system launch December 8 and the public arXiv announcement December 9. The complete report details development and cross-backbone evaluation.",
+      "sources": [
+        "https://arxiv.org/abs/2612.13193",
+        "https://github.com/robota-ai/robota",
+        "https://arxiv.org/pdf/2612.13193"
+      ],
+      "verifiedAt": "2026-12-10",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/robota-ai/robota",
+        "documentUrl": "https://arxiv.org/pdf/2612.13193",
+        "sections": [
+          "Learning and Reusing a Unified Harness",
+          "Experimental Setup",
+          "Experiments and Transfer"
+        ],
+        "scope": "Consolidates agent-authored tools into reusable skills and adapts harness strategies through execution feedback while holding model weights fixed.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
+      },
+      "firstSubmission": "2026-12-08"
+    },
     {
       "paperId": "far-1-2026",
       "date": "2026-12-04",
@@ -57,6 +91,70 @@
         "scope": "Robotics-native multimodal foundation model; primarily perception, understanding and generation.",
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
+      }
+    },
+    {
+      "paperId": "2612-07080",
+      "date": "2026-12-04",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "companies": [
+        "RoboScience"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Forks and selects agent-developed robot programs against held-out layouts to produce controllers that run without language-model inference.",
+      "companyEvidence": "The RoboScience-branded author repository releases the frozen policy and links the complete RoboScience Technical Report.",
+      "sources": [
+        "https://arxiv.org/abs/2612.07080",
+        "https://github.com/Embodion/BennuFork",
+        "https://arxiv.org/pdf/2612.07080"
+      ],
+      "verifiedAt": "2026-12-10",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/Embodion/BennuFork",
+        "documentUrl": "https://arxiv.org/pdf/2612.07080",
+        "sections": [
+          "Sprout-and-Graft Method",
+          "RoboDojo Simulation Evaluation",
+          "Real Robot Transfer"
+        ],
+        "scope": "Forks and selects agent-developed robot programs against held-out layouts to produce controllers that run without language-model inference.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
+      },
+      "firstSubmission": "2026-12-04"
+    },
+    {
+      "paperId": "hy-embodied-apexio-1-0-2026",
+      "date": "2026-12-03",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "companies": [
+        "Tencent Robotics X",
+        "Futian Laboratory",
+        "Tencent Hy Team"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Runs perception and action continuously while invoking higher-level reasoning in response to prediction errors, task progress, or external events.",
+      "companyEvidence": "The company repository announces the December 3 release, provides the versioned report and publishes the corresponding implementation and checkpoints.",
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+        "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+      ],
+      "verifiedAt": "2026-12-10",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+        "documentUrl": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf",
+        "sections": [
+          "Architecture",
+          "Pre-training and Post-training",
+          "Experiments and Table 6"
+        ],
+        "scope": "Runs perception and action continuously while invoking higher-level reasoning in response to prediction errors, task progress, or external events.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
       }
     },
     {
@@ -438,6 +536,38 @@
         "checkedAt": "2026-12-07",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
       }
+    },
+    {
+      "paperId": "2610-23479",
+      "date": "2026-11-05",
+      "datePrecision": "day",
+      "dateType": "official-report-release",
+      "companies": [
+        "HexaFuture"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Provides robot coding agents with a shared perception, state, and motion interface and studies how reusable task skills affect performance.",
+      "companyEvidence": "HexaFuture publishes the complete Universal system report and its code on the company research release dated November 5.",
+      "sources": [
+        "https://arxiv.org/abs/2610.23479",
+        "https://hexafuture.ai/blog/hexashell-universal/",
+        "https://hexafuture.ai/blog/hexashell-universal/assets/HexaShell-Universal-20261104.pdf"
+      ],
+      "verifiedAt": "2026-12-10",
+      "reportEvidence": {
+        "kind": "system-report",
+        "officialUrl": "https://hexafuture.ai/blog/hexashell-universal/",
+        "documentUrl": "https://hexafuture.ai/blog/hexashell-universal/assets/HexaShell-Universal-20261104.pdf",
+        "sections": [
+          "HexaShell",
+          "Experiments",
+          "Limitations"
+        ],
+        "scope": "Provides robot coding agents with a shared perception, state, and motion interface and studies how reusable task skills affect performance.",
+        "checkedAt": "2026-12-10",
+        "verificationScope": "The organizational release links the complete report and its measured evaluation."
+      },
+      "firstSubmission": "2026-10-16"
     },
     {
       "paperId": "2611-06627",

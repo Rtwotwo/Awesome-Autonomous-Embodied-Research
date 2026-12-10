@@ -684,5 +684,71 @@
       "https://demoshift.github.io/"
     ],
     "verifiedAt": "2026-12-09"
+  },
+  {
+    "id": "humanoid-dojo",
+    "name": "HumanoidDojo",
+    "category": "Humanoid and Whole-Body Control",
+    "track": "Whole-body loco-manipulation",
+    "setting": "Separate simulated main, dexterity, tactile, and physical evaluations.",
+    "primaryMetric": "Success and stage progress",
+    "homepage": "https://humanoiddojo.github.io/",
+    "paper": "https://arxiv.org/abs/2612.11989",
+    "code": null,
+    "scale": "40 Main tasks, 4 Dex tasks, 8 Tac tasks, 4 Real tasks, and 2,800 demonstrations",
+    "access": "Open project documentation",
+    "description": "Evaluates long-horizon whole-body coordination in four simulated environments plus dedicated physical tasks.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Main difficulty tiers, hand embodiment, tactile observations, and physical tasks define separate evidence scopes.",
+    "protocolSources": [
+      "https://arxiv.org/abs/2612.11989",
+      "https://humanoiddojo.github.io/"
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "robo-commons",
+    "name": "RoboCommons",
+    "category": "Manipulation and Generalization",
+    "track": "Extensible manipulation evaluation",
+    "setting": "Generated tasks verified in three manipulation frameworks, with evaluation coverage varying per policy.",
+    "primaryMetric": "Task success and difficulty-calibrated ratings",
+    "homepage": "https://robo-commons.github.io/",
+    "paper": "https://arxiv.org/abs/2612.12064",
+    "code": null,
+    "scale": "More than 300 generated tasks, 8 policies and 35,000 episodes in the published evaluation",
+    "access": "Open project documentation",
+    "description": "Adds validated tasks described in language and estimates policy ability and task difficulty from overlapping results.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark-platform",
+    "limitations": "Ratings are calibrated separately by framework. A mutable task repository requires recording the task subset and snapshot.",
+    "protocolSources": [
+      "https://arxiv.org/abs/2612.12064",
+      "https://robo-commons.github.io/"
+    ],
+    "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "physvarbench",
+    "name": "PhysVarBench",
+    "category": "Simulation and Robustness",
+    "track": "Physical property-dependent manipulation",
+    "setting": "Simulation varies individual and coupled physical properties under synchronized interaction and manipulation data.",
+    "primaryMetric": "Task success",
+    "homepage": "https://arxiv.org/html/2612.13239",
+    "paper": "https://arxiv.org/abs/2612.13239",
+    "code": null,
+    "scale": "8 simulated manipulation tasks",
+    "access": "Open project documentation",
+    "description": "Tests whether robot policies use evidence about physical properties to solve manipulation tasks.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Keep simulator comparisons distinct from the four separate real-robot tasks and the physical estimator validation.",
+    "protocolSources": [
+      "https://arxiv.org/abs/2612.13239",
+      "https://arxiv.org/html/2612.13239"
+    ],
+    "verifiedAt": "2026-12-10"
   }
 ]

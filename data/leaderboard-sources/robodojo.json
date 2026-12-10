@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-09",
+  "retrievedAt": "2026-12-10",
   "source": "https://robodojo-benchmark.com/data/leaderboard.generated.json",
   "sourceKind": "official",
   "data": {
@@ -89,17 +89,17 @@
       {
         "model": "WALL-OSS-1.0-lite",
         "team": "X Square Robot",
-        "score": 42.59,
-        "successRate": 34.97,
-        "rank": 3,
+        "score": 37.78,
+        "successRate": 30.42,
+        "rank": 8,
         "dimensions": {
           "average": {
-            "score": 42.59,
-            "successRate": 34.97
+            "score": 37.78,
+            "successRate": 30.42
           },
           "sft": {
-            "score": 48.05,
-            "successRate": 38.82
+            "score": 42.04,
+            "successRate": 33.12
           },
           "generalization": {
             "score": 46.66,
@@ -114,8 +114,8 @@
             "successRate": 32.25
           },
           "memory": {
-            "score": 57.42,
-            "successRate": 56
+            "score": 33.39,
+            "successRate": 33.22
           },
           "open": {
             "score": 20.76,
@@ -138,7 +138,7 @@
         "team": "RobotEra",
         "score": 39.26,
         "successRate": 32.26,
-        "rank": 6,
+        "rank": 5,
         "dimensions": {
           "average": {
             "score": 39.26,
@@ -3113,7 +3113,7 @@
         "team": "RobotEra",
         "score": 38.63,
         "successRate": 33.52,
-        "rank": 8,
+        "rank": 7,
         "dimensions": {
           "average": {
             "score": 38.63,
@@ -3238,7 +3238,7 @@
         "team": "Bagel Labs",
         "score": 38.65,
         "successRate": 31.91,
-        "rank": 7,
+        "rank": 6,
         "dimensions": {
           "average": {
             "score": 38.65,
@@ -3332,7 +3332,7 @@
         "team": "Motubrain",
         "score": 41.28,
         "successRate": 33.91,
-        "rank": 5,
+        "rank": 4,
         "dimensions": {
           "average": {
             "score": 41.28,
@@ -3418,7 +3418,7 @@
         "team": "Manifold AI",
         "score": 42.45,
         "successRate": 36.05,
-        "rank": 4,
+        "rank": 3,
         "dimensions": {
           "average": {
             "score": 42.45,

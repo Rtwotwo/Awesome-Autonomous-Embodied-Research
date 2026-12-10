@@ -49,6 +49,12 @@ The fixed-weight December R²SI preprint revises a shared harness after previous
 
 On LIBERO-Plus, Kairos 3.2 Table 6 reports 92.9% for its standalone policy and 96.5% with sparse agent intervention. Standard LIBERO results of 98.3% for Kairos 3.2 and 98.4% for the 0.09B JAM model use the standard suite. The RoboDojo standard simulation Policy snapshot records 45.38 progress and 39.43% full success for GigaBrain-0.8-WAM-Preview. The evaluation scope and exact model identity remain attached to each score. [Kairos 3.2](https://arxiv.org/html/2612.00978) · [JAM](https://arxiv.org/html/2612.10944) · [RoboDojo snapshot](../data/leaderboard-sources/robodojo.json)
 
+## December 10 evidence update
+
+Kinex separates reusable agent-invoked skills from standalone programs. Robota-RSI keeps reasoning model weights fixed while editing and consolidating harnesses across development tasks. BennuFork runs a frozen controller after development-time agent search, while AgentMimic directly edits weights for humanoid transfer. Their development budgets and deployment inputs are part of the comparison. [Kinex](https://arxiv.org/abs/2612.12448) · [Robota-RSI](https://arxiv.org/abs/2612.13193) · [BennuFork](https://arxiv.org/abs/2612.07080) · [AgentMimic](https://arxiv.org/abs/2612.12289)
+
+Apexio's second reasoning tier edits the opening camera view in its assisted RoboTwin condition. StateWAM uses state-to-world decoding as supervision during training and retains state tokens during deployment. DuoWAM combines dense latent dynamics and cross-demonstration alignment to improve its Plus perturbation results. The official board, report conditions, and memory-specific ablations retain their individual protocols. [Apexio report](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) · [StateWAM](https://arxiv.org/abs/2612.11841) · [DuoWAM](https://arxiv.org/abs/2612.12636)
+
 ## Evidence issues and follow-up
 
 - Awomo-0.5's repository incorrectly cited `2609.25961`, which belongs to PatchWAM. The catalog now uses the [official Awomo PDF](https://awomo-westlakedi.github.io/Awomo-0.5-page/assets/awomo-0.5-report.pdf) and retains its separate identity.
