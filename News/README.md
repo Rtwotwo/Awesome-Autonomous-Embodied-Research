@@ -1,6 +1,6 @@
 # Industry Research News · 2026
 
-Coverage: **2026-01-01—2026-12-10**. **53** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
+Coverage: **2026-01-01—2026-12-11**. **56** complete company technical reports. Dates default to initial publication, with formal report releases labeled separately; month-only dates retain their actual precision. Inclusion requires an official company release and a complete technical document; affiliation alone is insufficient.
 
 [Model landscape](../docs/model-landscape-2026.md) · [Model reading notes](../docs/model-notes.md) · [Benchmark-to-paper mapping](../benchmark/leaderboard.md) · [Daily update policy](update-policy.md)
 
@@ -13,16 +13,19 @@ Coverage: **2026-01-01—2026-12-10**. **53** complete company technical reports
 | 2026-12-04 | RoboScience | [BennuFork](https://arxiv.org/pdf/2612.07080) | Forks and selects agent-developed robot programs against held-out layouts to produce controllers that run without language-model inference. |
 | 2026-12-03 (report release) | Tencent Robotics X / Futian Laboratory / Tencent Hy Team | [Hy-Embodied-Apexio-1.0](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) | Runs perception and action continuously while invoking higher-level reasoning in response to prediction errors, task progress, or external events. |
 | 2026-12-02 | Runway | [Praxis-1](https://arxiv.org/pdf/2612.04352) | Adapts a pretrained mixture-of-experts video model to predict robot actions and tests transfer to other robot arms through fine-tuning. |
-| 2026-12-01 | Xiaomi | [Xiaomi-Robotics-U1](https://arxiv.org/pdf/2612.01730) | Generates and edits controllable multiple views for embodied scenarios, modeling scene changes and relationships across views. |
+| 2026-12-02 (report release) | Xiaomi | [Xiaomi-Robotics-U1](https://arxiv.org/pdf/2612.01730) | Generates and edits controllable multiple views for embodied scenarios, modeling scene changes and relationships across views. |
 | 2026-12-01 | Kairos Team | [Kairos 3.2](https://arxiv.org/pdf/2612.00978) | Scales hierarchical instruction supervision and transfers latent motions into embodiment-specific control with single-pass visual forecasting. |
+| 2026-12-01 (report release) | Horizon Robotics | [HoloMotion-2](https://arxiv.org/html/2611.41643v1) | Distills dense demonstrations into sparse-command whole-body control and optimizes a flow policy through a differentiable dynamics model. |
 
 ## 2026-11
 
 | Date | Company | Technical report | Technical focus |
 |---|---|---|---|
+| 2026-11-30 (report release) | Horizon Robotics | [HoloMotion-1.5](https://arxiv.org/html/2611.39976v2) | Separates shared tracking, parallel residual specialists and reference-conditioned global routing while streaming compact motion targets. |
 | 2026-11-27 | Microsoft | [CogACT2](https://arxiv.org/pdf/2611.37948) | Combines a simple 2.4B VLM and an action Transformer, unifying action spaces and expanding effective supervision to improve generalist manipulation. |
 | 2026-11-26 | Ant Group / Robbyant | [LingBot-Map 2.0](https://arxiv.org/pdf/2611.36099) | Lower layers retain streaming processing; upper layers switch between causal and bidirectional attention, reprocess keyframes, and refresh the cache to correct accumulated drift. |
 | 2026-11-26 | Ant Group / Robbyant | [LingBot-Navi](https://arxiv.org/pdf/2611.35914) | Uses scene representations with spatial memory to support navigation, maintaining environmental structure and action context across observations. |
+| 2026-11-25 | Horizon Robotics | [HoloBrain-0.5](https://horizonrobotics.github.io/holobrain-0.5-homepage/assets/paper.pdf) | Uses calibrated cameras and standardized robot kinematic graphs to train continuous and discrete policies in a shared action space. |
 | 2026-11-19 | ACE Robotics | [ACE-Brain-0.7](https://arxiv.org/pdf/2611.26519) | Learns execution-grounded reasoning from questions about progress and outcomes across video prefixes. |
 | 2026-11-12 | AgiBot X-Lab | [X-Nav](https://arxiv.org/pdf/2611.17598) | Combines navigation goals, a skill interface, and obstacle avoidance for language-directed indoor-to-outdoor missions on a biped. |
 | 2026-11-09 (report release) | NVIDIA | [GR00T 2](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) | A world-action model jointly predicts future video and actions, using human video, UMI, and multi-robot data for skill transfer, dexterous manipulation, and few-shot adaptation. |

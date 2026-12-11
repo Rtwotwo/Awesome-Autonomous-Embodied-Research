@@ -1,12 +1,12 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-10. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31, including 37 checked against primary paper tables.
+Checked: 2026-12-11. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 44.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
 **Comparability.** Separate simulation/real-world, Agent/policy, single-task/cotraining, RGB/RGB-D, external goal images, and tactile replay. Preserve RoboDojo Score and SR separately; Agent averages exclude Open. Four-suite, three-suite, Long-only LIBERO and LIBERO-Plus results remain distinct. No aggregate ranking across incompatible protocols is constructed.
 
-## ROBODOJO
+## RoboDojo
 
 ### sim · Policy
 
@@ -74,6 +74,8 @@ Checked: 2026-12-10. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 | WorldScape Policy 2.5-Preview | [42.45 Score / 36.05% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | Era0 | [43.8 Score / 38.58% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | ResWAM | [12.67 Score / 8.87% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [ResWAM](https://arxiv.org/abs/2611.19559) | official-snapshot; Score measures task progress; SR measures complete-task success. |
+| Logic-S0.5 | [48.4 Score / 42.35% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
+| WALL-WM-2.0-Preview | [44.8 Score / 38.51% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | Exact paper unverified / see mapping below | official-snapshot; Score measures task progress; SR measures complete-task success. |
 
 ### sim · Agent · official exception
 
@@ -130,7 +132,19 @@ Checked: 2026-12-10. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 | SmolVLA (Single Task) | [1.82 Score / 0.85% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [SmolVLA](https://arxiv.org/abs/2506.01844) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 | ACT (Single Task) | [1.08 Score / 0.47% SR](https://robodojo-benchmark.com/leaderboard?bench=sim) | [ACT](https://arxiv.org/abs/2304.13705) | official-snapshot; Score measures task progress; SR measures complete-task success. |
 
-## ROBOTWIN
+### Primary · Guided world-action policy
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Steer-S1 · guided | [41.67 Score / 34.24% SR](https://arxiv.org/html/2612.15277) | [Steer-S1](https://arxiv.org/abs/2612.15277) | primary-table-checked; Checked Section 4 and Table 2. External GPT-6.1 Terra System 2 supplies guidance with medium reasoning effort. Five categories have equal weight. |
+
+### Primary · HWM-0 technical-report policy
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| HWM-0 | [48.2 Score / 40.89% SR](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 2. Report checkpoint policy with five equally weighted categories and three seeds. Distinct from the board label HWM-0 Preview. |
+
+## RoboTwin 2.0
 
 ### cotrain · RGB
 
@@ -241,13 +255,26 @@ Checked: 2026-12-10. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
-| StateWAM · Clean | [93.6% avg; 93.6% C2C / undefined% C2R](https://arxiv.org/html/2612.11841) | [StateWAM](https://arxiv.org/abs/2612.11841) | primary-table-checked; Original Table 1. Fifty tasks in the author-reported Clean simulation condition. |
+| StateWAM · Clean | [93.6% · Clean](https://arxiv.org/html/2612.11841) | [StateWAM](https://arxiv.org/abs/2612.11841) | primary-table-checked; Original Table 1. Fifty tasks in the author-reported Clean simulation condition. |
 
 ### Primary · StateWAM · Random
 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
-| StateWAM · Random | [93.1% avg; undefined% C2C / 93.1% C2R](https://arxiv.org/html/2612.11841) | [StateWAM](https://arxiv.org/abs/2612.11841) | primary-table-checked; Original Table 1. Fifty tasks in the author-reported Random simulation condition. |
+| StateWAM · Random | [93.1% · Random](https://arxiv.org/html/2612.11841) | [StateWAM](https://arxiv.org/abs/2612.11841) | primary-table-checked; Original Table 1. Fifty tasks in the author-reported Random simulation condition. |
+
+### Primary · SpecRUA paired Agent split
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SpecRUA | [80.7% · 150 paired RoboTwin cases](https://arxiv.org/html/2612.14929) | [SpecRUA](https://arxiv.org/abs/2612.14929) | primary-table-checked; Checked Section 3 and Table 1. Matched case and seed comparison with ORA. This robot-use agent split is separate from the official challenge board. Estimated latency is 941.6 seconds. |
+
+### Primary · HWM-0 clean-demonstration fine-tune
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| HWM-0 | [93.08% · Clean](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 6. Training on Clean demonstrations. The Clean and Random evaluation splits are separate. |
+| HWM-0 | [89.62% · Random](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 6. Training on Clean demonstrations. Random layout and appearance evaluation. |
 
 ## LIBERO
 
@@ -497,6 +524,52 @@ Checked: 2026-12-10. RoboDojo: 83 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | DuoWAM · LIBERO-Plus | [85.2% · LIBERO-Plus](https://arxiv.org/html/2612.12636) | [DuoWAM](https://arxiv.org/abs/2612.12636) | primary-table-checked; Original Table I. Seven perturbation categories, 2,000 LIBERO demonstrations, and 10,030 evaluation episodes in the matched training comparison. |
 
+### Primary · PAD four-suite policy
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PAD-WAM | [98.2% · Spatial / Object / Goal / Long](https://arxiv.org/html/2612.14844) | [PAD-WAM](https://arxiv.org/abs/2612.14844) | primary-table-checked; Checked Table 2. Four nominal suites. The PAD entry uses selective prediction and no embodied pretraining. |
+
+### Primary · Four-suite robot-use agent
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Phycoder | [75% · Spatial / Object / Goal / Long](https://arxiv.org/html/2612.15470) | [Phycoder](https://arxiv.org/abs/2612.15470) | primary-table-checked; Checked Section 4 and Table 1. Robot-use agent trained jointly on 40 tasks with binary simulation rewards. Evaluated on held-out initial states with an equal-suite macro average. |
+
+### Primary · Spatial suite joint pose shift
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Gaia-VLA | [83% · LIBERO-Spatial · unseen objects and cameras](https://arxiv.org/html/2612.14139) | [Gaia-VLA](https://arxiv.org/abs/2612.14139) | primary-table-checked; Checked Section 5 and Table 1. LIBERO-Spatial only with joint unseen object and camera poses. The three-simulator mean is 59.3%. |
+
+## LIBERO-Pro
+
+### Primary · SpecRUA paired Agent split
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| SpecRUA | [87.9% · 240 paired LIBERO-Pro cases](https://arxiv.org/html/2612.14929) | [SpecRUA](https://arxiv.org/abs/2612.14929) | primary-table-checked; Checked Section 3 and Table 1. Matched case and seed comparison with ORA. Estimated latency is 644.2 seconds; raw wall-clock time is reported separately. |
+
+## LIBERO-Plus
+
+### Primary · PAD seven perturbations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PAD-WAM | [73.7% · Seven perturbations](https://arxiv.org/html/2612.14844) | [PAD-WAM](https://arxiv.org/abs/2612.14844) | primary-table-checked; Checked Table 1. Seven distribution shifts, using the PAD policy without embodied pretraining. |
+
+### Primary · Zero-shot robot-use agent
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Phycoder | [72.5% · LIBERO-Plus overall](https://arxiv.org/html/2612.15470) | [Phycoder](https://arxiv.org/abs/2612.15470) | primary-table-checked; Checked Table 1. Zero-shot robustness evaluation of the same robot-use agent trained in nominal LIBERO. |
+
+### Primary · HWM-0 seven-category macro average
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| HWM-0 | [94.5% · Seven perturbations](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 8. Equal-weight mean across seven perturbations. The report also records a source-reported aggregate of 94.2% with different weighting. |
+
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
 ## Complete model-to-paper mapping
@@ -570,7 +643,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robodojo | HexaShell-Preview | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.23479v2) |
 | robodojo | EWAM | exact_model_report | [Paper / report](https://arxiv.org/abs/2609.39973) |
 | robodojo | PyRUA-Lean | exact_model_report | [Paper / report](https://arxiv.org/abs/2610.01939) |
-| robodojo | HWM-0 Preview | unresolved | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
+| robodojo | HWM-0 Preview | unresolved | The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved. |
 | robodojo | Q0-Preview | unresolved | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | SOLVE | exact_model_report | [Paper / report](https://arxiv.org/abs/2611.34750) |
 | robodojo | Agent-as-Policy | exact_model_report | [Paper / report](https://arxiv.org/abs/2609.12541) |
@@ -678,5 +751,7 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robotwin | StateWAM · Clean | model_paper | [Paper / report](https://arxiv.org/abs/2612.11841) |
 | robotwin | StateWAM · Random | model_paper | [Paper / report](https://arxiv.org/abs/2612.11841) |
 | libero | DuoWAM · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.12636) |
+| robodojo | Logic-S0.5 | unresolved | The official chart identifies the checkpoint and contributor. No exact formal report has been verified. |
+| robodojo | WALL-WM-2.0-Preview | unresolved | The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified. |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

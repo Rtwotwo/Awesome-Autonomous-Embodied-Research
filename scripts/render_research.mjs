@@ -28,15 +28,21 @@ for(const p of papers.filter(p=>p.analysis)) {
 }
 await writeFile(new URL('docs/model-notes.md',root),notes.trimEnd() + '\n');
 let board='# Public Benchmark Results and Paper Registry\n\n';
-board+=`Checked: ${audit.checkedAt}. RoboDojo: ${audit.coverage['robodojo-sim']} simulation / ${audit.coverage['robodojo-real']} real-world records; RoboTwin: ${audit.coverage.robotwin}; LIBERO community index: ${audit.coverage['libero-community']}, including ${audit.coverage['libero-primary-tables']} checked against primary paper tables.\n\n`;
+board+=`Checked: ${audit.checkedAt}. RoboDojo: ${audit.coverage['robodojo-sim']} simulation / ${audit.coverage['robodojo-real']} real-world records; RoboTwin: ${audit.coverage.robotwin}; LIBERO community index: ${audit.coverage['libero-community']} records. LIBERO-family results checked against primary paper tables: ${audit.coverage['libero-primary-tables']}.\n\n`;
 board+='**Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.\n\n**Comparability.** Separate simulation/real-world, Agent/policy, single-task/cotraining, RGB/RGB-D, external goal images, and tactile replay. Preserve RoboDojo Score and SR separately; Agent averages exclude Open. Four-suite, three-suite, Long-only LIBERO and LIBERO-Plus results remain distinct. No aggregate ranking across incompatible protocols is constructed.\n\n';
-for(const benchmark of ['robodojo','robotwin','libero']) {
-  board+=`## ${benchmark.toUpperCase()}\n\n`;
+const boardTitles = {robodojo: 'RoboDojo', robotwin: 'RoboTwin 2.0', libero: 'LIBERO', 'libero-pro': 'LIBERO-Pro', 'libero-plus': 'LIBERO-Plus'};
+for(const [benchmark, title] of Object.entries(boardTitles)) {
+  if (!rows.some(row => row.benchmarkId === benchmark)) continue;
+  board+=`## ${title}\n\n`;
   for(const group of [...new Set(rows.filter(x=>x.benchmarkId===benchmark).map(x=>x.protocolGroup))]) {
     board+=`### ${group}\n\n| Model | Reported result | Paper / report | Status / conditions |\n|---|---|---|---|\n`;
     for(const e of rows.filter(x=>x.benchmarkId===benchmark && x.protocolGroup===group)) {
       const p=byId.get(e.paperId);
-      const metrics=benchmark==='robodojo' ? `${e.score} Score / ${e.successRate}% SR` : benchmark==='robotwin' ? `${e.score}% avg; ${e.details.clean}% C2C / ${e.details.randomized}% C2R` : `${e.score}% · ${e.split}`;
+      let metrics = `${e.score}% · ${e.split}`;
+      if (benchmark === 'robodojo') metrics = `${e.score} Score / ${e.successRate}% SR`;
+      if (benchmark === 'robotwin' && Number.isFinite(e.details?.clean) && Number.isFinite(e.details?.randomized)) {
+        metrics = `${e.score}% avg; ${e.details.clean}% C2C / ${e.details.randomized}% C2R`;
+      }
       board+=`| ${esc(e.method)} | ${link(metrics,e.evidence)} | ${p ? link(p.name,e.paper || p.paper)+(e.paperRelation==='family_report' ? ' (family reference)' : '') : 'Exact paper unverified / see mapping below'} | ${esc(e.status)}; ${esc(e.notes)} |\n`;
     }
     board+='\n';

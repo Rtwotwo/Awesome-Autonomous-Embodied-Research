@@ -1380,17 +1380,19 @@
     "paperId": null,
     "paper": null,
     "paperRelation": "unresolved",
-    "project": null,
+    "project": "https://horizonrobotics.github.io/HWM/",
     "type": "vlm-wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper.",
+    "unresolvedReason": "The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved.",
     "method": null,
     "limits": null,
     "sources": [
-      "https://robodojo-benchmark.com/data/leaderboard.generated.json"
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
+      "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2"
     ],
-    "verifiedAt": "2026-12-07"
+    "verifiedAt": "2026-12-11"
   },
   {
     "id": "robodojo:Q0-Preview",
@@ -3338,5 +3340,46 @@
       "https://arxiv.org/html/2612.12636"
     ],
     "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "robodojo:Logic-S0.5",
+    "benchmarkId": "robodojo",
+    "model": "Logic-S0.5",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": null,
+    "type": "unknown",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "The official chart identifies the checkpoint and contributor. No exact formal report has been verified.",
+    "method": "Official simulation Policy entry from LogicOrigin.",
+    "limits": "Progress and complete-task success are separate board metrics. Simulation evidence does not establish physical performance.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim"
+    ],
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "robodojo:WALL-WM-2.0-Preview",
+    "benchmarkId": "robodojo",
+    "model": "WALL-WM-2.0-Preview",
+    "paperId": null,
+    "paper": null,
+    "paperRelation": "unresolved",
+    "project": "https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo",
+    "type": "wam",
+    "isAgent": false,
+    "officialStarred": false,
+    "unresolvedReason": "The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified.",
+    "method": "Official simulation Policy entry from X Square Robot.",
+    "limits": "Progress and complete-task success are separate board metrics. Simulation evidence does not establish physical performance.",
+    "sources": [
+      "https://robodojo-benchmark.com/data/leaderboard.generated.json",
+      "https://robodojo-benchmark.com/leaderboard?bench=sim",
+      "https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo"
+    ],
+    "verifiedAt": "2026-12-11"
   }
 ]

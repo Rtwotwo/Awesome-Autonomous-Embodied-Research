@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "coverage": {
-    "robodojo-sim": 83,
+    "robodojo-sim": 85,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 37,
-    "benchmark-resources": 34,
-    "unresolved-model-reports": 34
+    "libero-primary-tables": 44,
+    "benchmark-resources": 39,
+    "unresolved-model-reports": 36
   },
   "knownIssues": [
     "LIBERO entries retain distinct training recipes, source-conflict records, and any still-unverified community values; see libero-table-audit.json.",
@@ -270,7 +270,7 @@
       "benchmark": "robodojo",
       "model": "HWM-0 Preview",
       "relation": "unresolved",
-      "reason": "No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper."
+      "reason": "The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved."
     },
     {
       "benchmark": "robodojo",
@@ -397,12 +397,24 @@
       "model": "GigaBrain-0.8-WAM-Preview",
       "relation": "unresolved",
       "reason": "Official board entry. No report for the exact preview checkpoint was verified."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "Logic-S0.5",
+      "relation": "unresolved",
+      "reason": "The official chart identifies the checkpoint and contributor. No exact formal report has been verified."
+    },
+    {
+      "benchmark": "robodojo",
+      "model": "WALL-WM-2.0-Preview",
+      "relation": "unresolved",
+      "reason": "The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified."
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-10",
-    "robodojo": "All 97 official rows checked. WALL-OSS-1.0-lite changes from 42.59 progress and 34.97% full success to 37.78 and 30.42%. Five other standard simulation policy ranks change without metric changes.",
-    "robotwin": "All 39 official entries match the previous snapshot. Four separately labeled primary-table results were reviewed.",
-    "libero": "DuoWAM Table I adds its seven-perturbation LIBERO-Plus aggregate in its own protocol."
+    "checkedAt": "2026-12-11",
+    "robodojo": "All 99 official rows compared. Two new simulation policy rows and 64 rank-only changes; physical rows unchanged.",
+    "robotwin": "All 39 official entries matched. Three original-table results remain in separate paper-specific settings.",
+    "libero": "Original tables checked for PAD-WAM, Phycoder, Gaia-VLA, SpecRUA and HWM-0. Nominal, robustness, Spatial shifts and agent subsets remain separate."
   }
 }

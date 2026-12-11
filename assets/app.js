@@ -150,10 +150,11 @@ function renderLeaderboard() {
   const labels = {'official-snapshot':'Official snapshot', 'submitter-reported':'Submitter reported', 'primary-table-checked':'Primary table checked', 'community-unverified':'Community score unverified', 'source-conflict':'Source score conflict'};
   $('#leaderboardBody').innerHTML = entries.map(entry => {
     const paper = state.papers.find(p => p.id === entry.paperId);
-    const detail = entry.benchmarkId === 'robotwin'
-      ? `C2C ${entry.details.clean}% / C2R ${entry.details.randomized}%`
-      : entry.benchmarkId === 'robodojo' ? `SR ${entry.successRate}%`
-      : Object.entries(entry.details || {}).map(([k,v])=>`${k}: ${v}%`).join(' / ');
+    let detail = Object.entries(entry.details || {}).map(([k,v])=>`${k}: ${v}%`).join(' / ');
+    if (entry.benchmarkId === 'robodojo') detail = `SR ${entry.successRate}%`;
+    if (entry.benchmarkId === 'robotwin' && Number.isFinite(entry.details?.clean) && Number.isFinite(entry.details?.randomized)) {
+      detail = `C2C ${entry.details.clean}% / C2R ${entry.details.randomized}%`;
+    }
     return `<tr>
       <td><span class="rank">${entry.officialRank ?? '—'}</span></td>
       <td><strong>${escapeHTML(entry.method)}</strong><small>${escapeHTML(entry.date)}</small>${paper ? `<a href="#paper/${encodeURIComponent(paper.id)}">${entry.paperRelation === 'family_report' ? 'Family reference' : 'Paper analysis'} ↗</a>` : '<small>Exact-version paper unverified</small>'}</td>

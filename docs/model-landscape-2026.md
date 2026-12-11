@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-08. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-11. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -54,6 +54,12 @@ On LIBERO-Plus, Kairos 3.2 Table 6 reports 92.9% for its standalone policy and 9
 Kinex separates reusable agent-invoked skills from standalone programs. Robota-RSI keeps reasoning model weights fixed while editing and consolidating harnesses across development tasks. BennuFork runs a frozen controller after development-time agent search, while AgentMimic directly edits weights for humanoid transfer. Their development budgets and deployment inputs are part of the comparison. [Kinex](https://arxiv.org/abs/2612.12448) · [Robota-RSI](https://arxiv.org/abs/2612.13193) · [BennuFork](https://arxiv.org/abs/2612.07080) · [AgentMimic](https://arxiv.org/abs/2612.12289)
 
 Apexio's second reasoning tier edits the opening camera view in its assisted RoboTwin condition. StateWAM uses state-to-world decoding as supervision during training and retains state tokens during deployment. DuoWAM combines dense latent dynamics and cross-demonstration alignment to improve its Plus perturbation results. The official board, report conditions, and memory-specific ablations retain their individual protocols. [Apexio report](https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0/blob/main/docs/Hy-Embodied-Apexio-1.0.pdf) · [StateWAM](https://arxiv.org/abs/2612.11841) · [DuoWAM](https://arxiv.org/abs/2612.12636)
+
+## December 11 evidence update
+
+PAD-WAM routes a subset of action chunks through future visual prediction. Steer-S1 conditions learned control on bounding boxes and end-effector paths from an external vision-language model in the guided setting. SpecRUA overlaps read-only tool preparation and deliberation while the target model commits the robot actions. These evaluations compare policy routing, externally guided control and agent latency on distinct protocols. [PAD-WAM](https://arxiv.org/html/2612.14844) · [Steer-S1](https://arxiv.org/html/2612.15277) · [SpecRUA](https://arxiv.org/html/2612.14929)
+
+Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Policy track at 48.40 / 42.35% and 44.80 / 38.51%. The HWM-0 preview report's 48.20 / 40.89% uses its report checkpoint and five equally weighted categories. Its separate official HWM-0 Preview row has no verified exact report mapping. In LIBERO, the Phycoder result comes from a robot-use agent trained on binary feedback with held-out initial states. Its 72.5% LIBERO-Plus result is a separate robustness measurement. [Official snapshot](../data/leaderboard-sources/robodojo.json) · [HWM-0 technical preview](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) · [Phycoder Table 1](https://arxiv.org/html/2612.15470#S4.T1)
 
 ## Evidence issues and follow-up
 

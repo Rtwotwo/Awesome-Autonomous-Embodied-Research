@@ -4,7 +4,8 @@ const read = async name => JSON.parse(await readFile(new URL(`data/${name}.json`
 const [benchmarks, registry, rows, audit] = await Promise.all(['benchmarks', 'model-registry', 'leaderboard', 'benchmark-audit'].map(read));
 const escape = value => String(value ?? '').replaceAll('|', '\\|').replaceAll('\n', ' ');
 const unresolved = registry.filter(m => m.paperRelation === 'unresolved');
-const libero = rows.filter(r => r.benchmarkId === 'libero');
+const liberoCommunitySource = (await read('leaderboard-sources/libero-community')).source;
+const libero = rows.filter(r => r.benchmarkId === 'libero' && r.sourceData === liberoCommunitySource);
 let output = '# Benchmark Guide\n\n';
 output += `Checked ${audit.checkedAt}. This catalog covers **${benchmarks.length} evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.\n\n`;
 output += '[Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)\n\n';

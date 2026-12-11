@@ -1,12 +1,12 @@
 # Benchmark Guide
 
-Checked 2026-12-10. This catalog covers **34 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-11. This catalog covers **39 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
 ## What the results cover
 
-The published snapshots contain 83 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 41 LIBERO community-discovered records, 37 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
+The published snapshots contain 85 RoboDojo simulation records, 14 real-world records, and 39 RoboTwin records. All rows in the retrieved official snapshots are represented. Of 31 LIBERO community-discovered records, 27 have primary experimental table checks, 3 retain source conflicts, and 1 remain unverified.
 
 RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark protocols; the community index used for discovery is not an official overall model ranking. Other resources below have protocol documentation, but no new model-score snapshot is claimed for them. A benchmark resource, simulator platform, challenge edition, and model-score index are distinct objects.
 
@@ -25,6 +25,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [LIBERO-Gen](https://behavior-prompting.github.io/) | Procedurally generated held-out combinations and chained tasks | Success on unseen combinations / chains |
 | [Meta-World](https://metaworld.farama.org/) | 50 manipulation tasks; MT10/50 and ML10/45 suites | Mean episode success rate |
 | [RoboCommons](https://robo-commons.github.io/) | More than 300 generated tasks, 8 policies and 35,000 episodes in the published evaluation | Task success and difficulty-calibrated ratings |
+| [RoboExam](https://arxiv.org/html/2612.15228) | 24 tasks, 2,400 demonstrations and 600 shared simulation cases | Track-specific task completion, progress and prediction accuracy |
 
 ### Long-Horizon and Memory
 
@@ -34,6 +35,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [CALVIN](https://github.com/mees/calvin) | Language-conditioned multiskill task chains across environments | Completed chain length / sequence success |
 | [VLABench](https://vlabench.github.io/) | 100 task categories / over 2,000 objects | Interactive task success / task-specific reasoning metrics |
 | [RoboDeliberator](https://shawnlee0910.github.io/embodiedscope/) | 240 interactive tasks and 24 agent configurations in BEHAVIOR-based simulation | Task success by difficulty level and cognitive capability |
+| [Robot Daily Exam](https://arxiv.org/html/2612.15352) | 6 workplaces × 10 consecutive days | Physical verification and cross-day subtask completion |
+| [RoboEscape](https://arxiv.org/html/2612.14646) | 11 core puzzles in the reported policy evaluation | Success and progress by planner, executor and end-to-end track |
 
 ### Embodied Navigation
 
@@ -64,6 +67,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboSimReady](https://robosimready.github.io/) | 3 tracks across 2 simulation engines | Simulation readiness and robot interaction pass rates |
 | [DemoShift-Bench](https://demoshift.github.io/) | 5 axes of demonstration and instruction shift | Task success and instruction compliance |
 | [PhysVarBench](https://arxiv.org/html/2612.13239) | 8 simulated manipulation tasks | Task success |
+| [RobotArena∞ 360](https://arxiv.org/html/2612.15479) | 20 DROID environments and 6 evaluated policies | Binary success and continuous task progress |
+| [FairACT](https://arxiv.org/abs/2612.14847) | 200 questions across 7 categories | Demographic association in observed robot actions |
 
 ### Household and Mobile Manipulation
 
@@ -491,9 +496,69 @@ Tests whether robot policies use evidence about physical properties to solve man
 
 [Source 1](https://arxiv.org/abs/2612.13239) · [Source 2](https://arxiv.org/html/2612.13239)
 
+### Robot Daily Exam
+
+[Paper / report](https://arxiv.org/abs/2612.15352) · benchmark
+
+Measures persistent state, interactive feedback and skill reuse over repeated workdays.
+
+**Protocol.** Persistent simulated workdays and simulated human users
+
+**Limits.** Compare interfaces separately. User simulation can overestimate subtask completion. The evidence is from simulation.
+
+[Source 1](https://arxiv.org/html/2612.15352) · [Source 2](https://arxiv.org/abs/2612.15352)
+
+### RoboExam
+
+[Paper / report](https://arxiv.org/abs/2612.15228) · benchmark
+
+Measures different component capabilities on a common dual-arm manipulation task set.
+
+**Protocol.** Three simulator tracks plus a real-robot deployment track
+
+**Limits.** Compare the tracks with their own metrics. Visual, semantic and behavioral variation and failure recovery use distinct conditions.
+
+[Source 1](https://arxiv.org/html/2612.15228) · [Source 2](https://arxiv.org/abs/2612.15228)
+
+### RoboEscape
+
+[Paper / report](https://arxiv.org/abs/2612.14646) · benchmark
+
+Diagnoses hidden prerequisites and separates planning and manipulation failure.
+
+**Protocol.** Chained escape-room tasks in Isaac Sim with a mobile manipulator
+
+**Limits.** Track conditions use different information about puzzle order and subgoals. Original physical-escape-room analogy is evaluated in simulation.
+
+[Source 1](https://arxiv.org/html/2612.14646) · [Source 2](https://arxiv.org/abs/2612.14646)
+
+### RobotArena∞ 360
+
+[Paper / report](https://arxiv.org/abs/2612.15479) · benchmark
+
+Uses simulator state to evaluate deterministic task milestones synthesized from natural-language descriptions.
+
+**Protocol.** Simulation reconstruction of manipulation scenes from robot observations
+
+**Limits.** Shadow rendering, control dynamics and latency can affect simulation alignment. Tests are on reconstructed Franka FR3 scenes.
+
+[Source 1](https://arxiv.org/html/2612.15479) · [Source 2](https://arxiv.org/abs/2612.15479)
+
+### FairACT
+
+[Paper / report](https://arxiv.org/abs/2612.14847) · benchmark
+
+Measures demographic associations at the action level and compares the underlying vision-language models.
+
+**Protocol.** Simulator execution and image-only matched questions
+
+**Limits.** Question interpretation and action scoring are different channels. Evidence is scoped to simulated scenarios.
+
+[Source 1](https://arxiv.org/abs/2612.14847)
+
 ## Remaining exact-report gaps
 
-34 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
+36 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
 
 | Benchmark | Model | Open evidence question |
 |---|---|---|
@@ -512,7 +577,7 @@ Tests whether robot policies use evidence about physical properties to solve man
 | robodojo | GROOT-N1.7 | The current official README's Paper link points to GR00T N1 (2503.14734), not a dedicated N1.7 report. |
 | robodojo | GPT-5.5 | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Spirit v1.5 | The official adapter README marks the paper as TBD. Retain the board row while awaiting verification of a formal source. |
-| robodojo | HWM-0 Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
+| robodojo | HWM-0 Preview | The HWM-0 report Table 2 describes HWM-0 and reports 48.20 progress / 40.89% success. The official HWM-0 Preview row is a different checkpoint or protocol and remains unresolved. |
 | robodojo | Q0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | Era0-Preview | No original paper or formal report for the exact version has been verified. Retain the official model row as unresolved; marketing material does not substitute for a paper. |
 | robodojo | SenseNova-RoboRSI | The official repository distinguishes the 27B model release from a forthcoming RoboRSI technical report. The cited 2610.22471 empirical study does not establish an exact report for the later checkpoint. |
@@ -531,5 +596,7 @@ Tests whether robot policies use evidence about physical properties to solve man
 | robotwin | Noe-0-Preview | No formal PDF or arXiv paper was located, and the blog does not establish an exact match to the December leaderboard version. Treat this as a research preview awaiting a paper, not formal paper News. |
 | libero | GR00TN1.6 | No exact formal paper verified; do not infer company affiliation from community metadata |
 | libero | 3DWMT-ABC (Full) | No exact formal paper verified; do not infer company affiliation from community metadata |
+| robodojo | Logic-S0.5 | The official chart identifies the checkpoint and contributor. No exact formal report has been verified. |
+| robodojo | WALL-WM-2.0-Preview | The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.

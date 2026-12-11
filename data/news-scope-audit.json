@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-10",
-  "previousEntryCount": 80,
-  "includedCount": 53,
-  "catalogOnlyCount": 27,
+  "checkedAt": "2026-12-11",
+  "previousEntryCount": 88,
+  "includedCount": 56,
+  "catalogOnlyCount": 32,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -62,12 +62,14 @@
       "previousPublicationType": "company-paper",
       "sources": [
         "https://arxiv.org/abs/2612.01730",
-        "https://robotics.xiaomi.com/xiaomi-robotics-u1.html"
+        "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+        "https://arxiv.org/pdf/2612.01730",
+        "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1"
       ],
       "decision": "include-complete-report",
       "reportEvidence": {
         "kind": "model-report",
-        "officialUrl": "https://robotics.xiaomi.com/xiaomi-robotics-u1.html",
+        "officialUrl": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
         "documentUrl": "https://arxiv.org/pdf/2612.01730",
         "sections": [
           "Method",
@@ -75,9 +77,10 @@
           "Experiments"
         ],
         "scope": "U1 multiview model, training, inference and policy augmentation.",
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-11",
         "verificationScope": "Institutional release, full document availability and technical section structure checked; not a full claim-by-claim audit or reproduction."
-      }
+      },
+      "reason": "Xiaomi dates the technical-report, code and model release December 2. First arXiv submission was December 1."
     },
     {
       "paperId": "2611-39194",
@@ -1672,6 +1675,145 @@
       ],
       "decision": "catalog-only",
       "reason": "The Georgia Tech and Harvard technical report has measured results. It is an academic release."
+    },
+    {
+      "paperId": "2611-41643",
+      "name": "HoloMotion-2",
+      "paper": "https://arxiv.org/abs/2611.41643",
+      "previousPublicationType": null,
+      "decision": "include-complete-report",
+      "reason": "Horizon Robotics dates the v2.1 report release December 1 in its repository. The full report specifies method, simulation benchmarks and measured tracking results.",
+      "sources": [
+        "https://github.com/HorizonRobotics/HoloMotion",
+        "https://arxiv.org/html/2611.41643v1",
+        "https://arxiv.org/abs/2611.41643"
+      ],
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/HorizonRobotics/HoloMotion",
+        "documentUrl": "https://arxiv.org/html/2611.41643v1",
+        "sections": [
+          "Dense-to-Sparse Flow Distillation",
+          "Differentiable World-Model Policy Optimization",
+          "Experiments"
+        ],
+        "scope": "Unified sparse-command whole-body control, including dense and sparse tracking, control response and physical demonstrations.",
+        "checkedAt": "2026-12-11",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2611-39976",
+      "name": "HoloMotion-1.5",
+      "paper": "https://arxiv.org/abs/2611.39976",
+      "previousPublicationType": null,
+      "decision": "include-complete-report",
+      "reason": "Horizon Robotics dates its report announcement November 30. The complete current revision reports training stages, prepared-reference compute and tracking measurements.",
+      "sources": [
+        "https://github.com/HorizonRobotics/HoloMotion",
+        "https://arxiv.org/html/2611.39976v2",
+        "https://arxiv.org/abs/2611.39976"
+      ],
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://github.com/HorizonRobotics/HoloMotion",
+        "documentUrl": "https://arxiv.org/html/2611.39976v2",
+        "sections": [
+          "Efficient Training of a Sparse Mixture-of-Experts Transformer",
+          "Scalable Motion Data and Training Infrastructure",
+          "Evaluation",
+          "Compute Accounting"
+        ],
+        "scope": "Whole-body tracking with a sparse mixture-of-experts policy. The compute scope starts from prepared motion references.",
+        "checkedAt": "2026-12-11",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2611-34449",
+      "name": "HoloBrain-0.5",
+      "paper": "https://arxiv.org/abs/2611.34449",
+      "previousPublicationType": null,
+      "decision": "include-complete-report",
+      "reason": "Horizon Robotics hosts the complete report on its organizational project site. The date is the primary first arXiv submission.",
+      "sources": [
+        "https://horizonrobotics.github.io/holobrain-0.5-homepage/",
+        "https://horizonrobotics.github.io/holobrain-0.5-homepage/assets/paper.pdf",
+        "https://arxiv.org/abs/2611.34449"
+      ],
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://horizonrobotics.github.io/holobrain-0.5-homepage/",
+        "documentUrl": "https://horizonrobotics.github.io/holobrain-0.5-homepage/assets/paper.pdf",
+        "sections": [
+          "Kinematic Representation",
+          "Cross-Embodiment Pretraining",
+          "Manipulation Experiments"
+        ],
+        "scope": "Cross-embodiment manipulation from calibrated observations and standardized robot descriptions.",
+        "checkedAt": "2026-12-11",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "hwm-0-2026",
+      "name": "HWM-0",
+      "paper": "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "Horizon Robotics explicitly marked the organizational PDF as a preview in its release history. The paper catalog records the technical draft; company News awaits the complete formal release.",
+      "sources": [
+        "https://horizonrobotics.github.io/HWM/",
+        "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
+        "https://github.com/HorizonRobotics/HWM/commit/c250044d22c196454d925ee6c8e5ad701993c8fa",
+        "https://github.com/HorizonRobotics/HWM/commit/1a7f3770a58c3701a25dd1177054421b55a381e2"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "Spirit v1.8",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The company release and implementation establish availability. The reviewed evidence does not establish a separate complete technical report.",
+      "sources": [
+        "https://github.com/Spirit-AI-Tech/spirit-v1.8",
+        "https://www.prnewswire.com/news-releases/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count-302959854.html"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "Gemini Robotics 2.5",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The corporate announcement presents measured pilot results. A complete version-specific technical report was not verified.",
+      "sources": [
+        "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "RM-1",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The developer blog identifies the product release. A complete technical report was not verified.",
+      "sources": [
+        "https://reflectionrobotics.co/blog"
+      ]
+    },
+    {
+      "paperId": "2612-14929",
+      "name": "SpecRUA",
+      "paper": "https://arxiv.org/abs/2612.14929",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The paper presents a research method for speculative agent execution. The checked project and repository do not establish a formal company model or system report.",
+      "sources": [
+        "https://lamda-effml.github.io/blogs/specrua/",
+        "https://arxiv.org/abs/2612.14929"
+      ]
     }
   ]
 }

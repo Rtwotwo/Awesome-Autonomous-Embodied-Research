@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "scope": "Original result tables checked; not independent experiment reproduction. Community source snapshots are preserved unchanged.",
   "entries": [
     {
@@ -511,6 +511,105 @@
       "score": 85.2,
       "details": {},
       "checkedAt": "2026-12-10"
+    },
+    {
+      "resultId": "libero:primary:pad-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.14844",
+      "location": "Table 2",
+      "score": 98.2,
+      "details": {
+        "spatial": 99.0,
+        "object": 99.0,
+        "goal": 99.2,
+        "long": 95.6
+      },
+      "checkedAt": "2026-12-11",
+      "protocol": "Four nominal suites. The PAD entry uses selective prediction and no embodied pretraining."
+    },
+    {
+      "resultId": "libero-plus:primary:pad-wam",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.14844",
+      "location": "Table 1",
+      "score": 73.7,
+      "details": {
+        "camera": 46.1,
+        "robot": 80.3,
+        "language": 93.4,
+        "light": 93.8,
+        "background": 64.4,
+        "noise": 59.9,
+        "layout": 81.8
+      },
+      "checkedAt": "2026-12-11",
+      "protocol": "Seven distribution shifts, using the PAD policy without embodied pretraining."
+    },
+    {
+      "resultId": "libero:primary:phycoder",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.15470",
+      "location": "Section 4 and Table 1",
+      "score": 75.0,
+      "details": {
+        "spatial": 87.5,
+        "object": 95.0,
+        "goal": 70.0,
+        "long": 47.5
+      },
+      "checkedAt": "2026-12-11",
+      "protocol": "Robot-use agent trained jointly on 40 tasks with binary simulation rewards. Evaluated on held-out initial states with an equal-suite macro average."
+    },
+    {
+      "resultId": "libero-plus:primary:phycoder",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.15470",
+      "location": "Table 1",
+      "score": 72.5,
+      "details": {},
+      "checkedAt": "2026-12-11",
+      "protocol": "Zero-shot robustness evaluation of the same robot-use agent trained in nominal LIBERO."
+    },
+    {
+      "resultId": "libero:primary:gaia-joint-shift",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.14139",
+      "location": "Section 5 and Table 1",
+      "score": 83.0,
+      "details": {},
+      "checkedAt": "2026-12-11",
+      "protocol": "LIBERO-Spatial only with joint unseen object and camera poses. The three-simulator mean is 59.3%."
+    },
+    {
+      "resultId": "libero-pro:primary:specrua",
+      "outcome": "primary-table-checked",
+      "source": "https://arxiv.org/html/2612.14929",
+      "location": "Section 3 and Table 1",
+      "score": 87.9,
+      "details": {
+        "oraSuccess": 82.1
+      },
+      "checkedAt": "2026-12-11",
+      "protocol": "Matched case and seed comparison with ORA. Estimated latency is 644.2 seconds; raw wall-clock time is reported separately."
+    },
+    {
+      "resultId": "libero-plus:primary:hwm-0",
+      "outcome": "primary-table-checked",
+      "source": "https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf",
+      "location": "Table 8",
+      "score": 94.5,
+      "details": {
+        "camera": 88.9,
+        "robot": 97.2,
+        "language": 92.1,
+        "light": 99.0,
+        "background": 98.4,
+        "noise": 94.9,
+        "layout": 91.3,
+        "reportedAggregate": 94.2
+      },
+      "checkedAt": "2026-12-11",
+      "protocol": "Equal-weight mean across seven perturbations. The report also records a source-reported aggregate of 94.2% with different weighting."
     }
   ]
 }

@@ -33,6 +33,16 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(len(c.load(root/'data/candidates.json',[])),1)
             self.assertEqual(c.load(root/'data/papers.json',None),[])
             self.assertEqual(c.load(root/'data/discovery-state.json',{})['test']['lastSuccess'],'2026-12-07')
+    def test_arxiv_alias_preserves_company_report_identity(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            c.write(root/'config/sources.json',{'sources':[{'id':'test','name':'Test','kind':'arxiv','query':'cat:cs.RO','maxPages':1}]})
+            report={'id':'company-report-2026','arxivId':'2612.00001'}
+            c.write(root/'data/papers.json',[report])
+            c.run(root,lambda _:ATOM,lambda _:None,'2026-12-07')
+            self.assertEqual(c.load(root/'data/candidates.json',None),[])
+            self.assertEqual(c.load(root/'data/papers.json',None),[report])
+
     def test_nonrobotics_topic_is_filtered(self):
         self.assertFalse(c.relevant('Gravitational wave inference'))
         self.assertTrue(c.relevant('Humanoid locomotion'))

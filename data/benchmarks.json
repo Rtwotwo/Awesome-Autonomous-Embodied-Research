@@ -750,5 +750,114 @@
       "https://arxiv.org/html/2612.13239"
     ],
     "verifiedAt": "2026-12-10"
+  },
+  {
+    "id": "robot-daily-exam",
+    "name": "Robot Daily Exam",
+    "category": "Long-Horizon and Memory",
+    "track": "Robot-Use Agents",
+    "setting": "Persistent simulated workdays and simulated human users",
+    "primaryMetric": "Physical verification and cross-day subtask completion",
+    "homepage": "https://arxiv.org/html/2612.15352",
+    "paper": "https://arxiv.org/abs/2612.15352",
+    "code": null,
+    "scale": "6 workplaces × 10 consecutive days",
+    "access": "See primary source",
+    "description": "Measures persistent state, interactive feedback and skill reuse over repeated workdays.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Compare interfaces separately. User simulation can overestimate subtask completion. The evidence is from simulation.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.15352",
+      "https://arxiv.org/abs/2612.15352"
+    ],
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "roboexam",
+    "name": "RoboExam",
+    "category": "Manipulation and Generalization",
+    "track": "Agent / world model / policy",
+    "setting": "Three simulator tracks plus a real-robot deployment track",
+    "primaryMetric": "Track-specific task completion, progress and prediction accuracy",
+    "homepage": "https://arxiv.org/html/2612.15228",
+    "paper": "https://arxiv.org/abs/2612.15228",
+    "code": null,
+    "scale": "24 tasks, 2,400 demonstrations and 600 shared simulation cases",
+    "access": "See primary source",
+    "description": "Measures different component capabilities on a common dual-arm manipulation task set.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Compare the tracks with their own metrics. Visual, semantic and behavioral variation and failure recovery use distinct conditions.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.15228",
+      "https://arxiv.org/abs/2612.15228"
+    ],
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "roboescape",
+    "name": "RoboEscape",
+    "category": "Long-Horizon and Memory",
+    "track": "Planner and policy",
+    "setting": "Chained escape-room tasks in Isaac Sim with a mobile manipulator",
+    "primaryMetric": "Success and progress by planner, executor and end-to-end track",
+    "homepage": "https://arxiv.org/html/2612.14646",
+    "paper": "https://arxiv.org/abs/2612.14646",
+    "code": null,
+    "scale": "11 core puzzles in the reported policy evaluation",
+    "access": "See primary source",
+    "description": "Diagnoses hidden prerequisites and separates planning and manipulation failure.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Track conditions use different information about puzzle order and subgoals. Original physical-escape-room analogy is evaluated in simulation.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.14646",
+      "https://arxiv.org/abs/2612.14646"
+    ],
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "robotarena-infinity-360",
+    "name": "RobotArena∞ 360",
+    "category": "Simulation and Robustness",
+    "track": "Robot policies",
+    "setting": "Simulation reconstruction of manipulation scenes from robot observations",
+    "primaryMetric": "Binary success and continuous task progress",
+    "homepage": "https://arxiv.org/html/2612.15479",
+    "paper": "https://arxiv.org/abs/2612.15479",
+    "code": null,
+    "scale": "20 DROID environments and 6 evaluated policies",
+    "access": "See primary source",
+    "description": "Uses simulator state to evaluate deterministic task milestones synthesized from natural-language descriptions.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Shadow rendering, control dynamics and latency can affect simulation alignment. Tests are on reconstructed Franka FR3 scenes.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.15479",
+      "https://arxiv.org/abs/2612.15479"
+    ],
+    "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "fairact",
+    "name": "FairACT",
+    "category": "Simulation and Robustness",
+    "track": "Vision-Language-Action Policies",
+    "setting": "Simulator execution and image-only matched questions",
+    "primaryMetric": "Demographic association in observed robot actions",
+    "homepage": "https://arxiv.org/abs/2612.14847",
+    "paper": "https://arxiv.org/abs/2612.14847",
+    "code": null,
+    "scale": "200 questions across 7 categories",
+    "access": "See primary source",
+    "description": "Measures demographic associations at the action level and compares the underlying vision-language models.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Question interpretation and action scoring are different channels. Evidence is scoped to simulated scenarios.",
+    "protocolSources": [
+      "https://arxiv.org/abs/2612.14847"
+    ],
+    "verifiedAt": "2026-12-11"
   }
 ]

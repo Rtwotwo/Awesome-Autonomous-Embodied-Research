@@ -125,7 +125,9 @@ def run(root=ROOT,fetch=get,pause=time.sleep,today=None,only=None):
     state=load(root/'data/discovery-state.json',{})
     old=load(root/'data/candidates.json',[])
     candidates={r['id']:r for r in old}
-    papers={r['id'] for r in load(root/'data/papers.json',[])}
+    catalog=load(root/'data/papers.json',[])
+    papers={r['id'] for r in catalog}
+    papers.update(r['arxivId'].replace('.','-') for r in catalog if r.get('arxivId'))
     audits=[]; added=0; duplicates=0
     for source in settings['sources']:
         if only and source['id']!=only: continue
