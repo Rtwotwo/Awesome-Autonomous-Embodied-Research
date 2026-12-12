@@ -17,9 +17,13 @@ const news = industry.entries.map(item => {
 });
 for (const paper of papers) {
   const evidence = rows.filter(r => r.paperId === paper.id).map(row => {
-    let context = `${row.score} ${row.metric}; ${row.protocolGroup}; ${row.status}; ${row.benchmarkId === 'libero' ? 'index snapshot' : 'board update'} ${row.date}.`;
+    const dateLabel = row.id.includes(':primary:') ? 'paper date'
+      : row.benchmarkId === 'libero' ? 'index snapshot' : 'board update';
+    let context = `${row.score} ${row.metric}; ${row.protocolGroup}; ${row.status}; ${dateLabel} ${row.date}.`;
     if (row.benchmarkId === 'robodojo') context += ` Full success rate: ${row.successRate}%.`;
-    if (row.benchmarkId === 'robotwin') context += ` C2C ${row.details.clean}%, C2R ${row.details.randomized}%.`;
+    if (row.benchmarkId === 'robotwin' && Number.isFinite(row.details?.clean) && Number.isFinite(row.details?.randomized)) {
+      context += ` C2C ${row.details.clean}%, C2R ${row.details.randomized}%.`;
+    }
     if (row.paperRelation === 'family_report') context += ' Family reference only; not the exact checkpoint described in this paper.';
     if (row.paper && /v\d+$/.test(row.paper)) context += ` Version-specific report: ${row.paper}.`;
     if (row.notes) context += ` ${row.notes}`;

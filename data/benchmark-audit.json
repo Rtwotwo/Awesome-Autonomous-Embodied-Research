@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "coverage": {
     "robodojo-sim": 85,
     "robodojo-real": 14,
     "robotwin": 39,
     "libero-community": 31,
-    "libero-primary-tables": 44,
-    "benchmark-resources": 39,
+    "libero-primary-tables": 52,
+    "benchmark-resources": 43,
     "unresolved-model-reports": 36
   },
   "knownIssues": [
@@ -408,13 +408,13 @@
       "benchmark": "robodojo",
       "model": "WALL-WM-2.0-Preview",
       "relation": "unresolved",
-      "reason": "The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified."
+      "reason": "The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified."
     }
   ],
   "latestSourceReview": {
-    "checkedAt": "2026-12-11",
-    "robodojo": "All 99 official rows compared. Two new simulation policy rows and 64 rank-only changes; physical rows unchanged.",
-    "robotwin": "All 39 official entries matched. Three original-table results remain in separate paper-specific settings.",
-    "libero": "Original tables checked for PAD-WAM, Phycoder, Gaia-VLA, SpecRUA and HWM-0. Nominal, robustness, Spatial shifts and agent subsets remain separate."
+    "checkedAt": "2026-12-12",
+    "robodojo": "Compared all 85 simulation and 14 physical entries including ranks, generalization splits and dimensions. No changes. STARFlow is a paper-only evaluation. The LoopROS abstract has no exact official row.",
+    "robotwin": "All 39 entries, 50 tasks and 26 timeline notes match the previous official snapshot. Preserved separate STARFlow demonstrations and plan conditions, PyRUA-Coder transfer and LingBot-VA paired subsets.",
+    "libero": "Reviewed original tables from Unified-RUA, STARFlow, GeoAlign-WAM and the LIBERO-Occ paper. Kept occlusion, Plus perturbations, imagined complementary views and nominal tests separate."
   }
 }

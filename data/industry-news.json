@@ -1,7 +1,7 @@
 {
   "coverageStart": "2026-01-01",
-  "coverageEnd": "2026-12-11",
-  "verifiedAt": "2026-12-11",
+  "coverageEnd": "2026-12-12",
+  "verifiedAt": "2026-12-12",
   "watchlist": [
     "ACE Robotics",
     "AgiBot X-Lab",
@@ -444,7 +444,43 @@
         "scope": "Cross-embodiment manipulation from calibrated observations and standardized robot descriptions.",
         "checkedAt": "2026-12-11",
         "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
-      }
+      },
+      "arxivRevision": "2026-12-10"
+    },
+    {
+      "paperId": "2611-31822",
+      "date": "2026-11-24",
+      "datePrecision": "day",
+      "dateType": "arxiv-first-submission",
+      "firstSubmission": "2026-11-24",
+      "companies": [
+        "Galaxea"
+      ],
+      "publicationType": "company-technical-report",
+      "highlight": "Caches observation latents for up to five minutes and trains on future video and actions. Fast mode skips video generation at deployment. Inverse dynamics mode can generate future video from the same weights.",
+      "companyEvidence": "Galaxea hosts a complete technical report with the architecture, training protocol, physical evaluations and simulation results. The report masthead gives November 2026. The exact day records the first arXiv submission, also the day of the company announcement.",
+      "sources": [
+        "https://www.galaxea-ai.com/en/model-g07.html",
+        "https://www.galaxea-ai.com/images/g07-model-v1/Galaxea_G0_7.pdf",
+        "https://arxiv.org/abs/2611.31822",
+        "https://www.galaxea-ai.com/en/news/galaxea-g07.html"
+      ],
+      "verifiedAt": "2026-12-12",
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://www.galaxea-ai.com/en/model-g07.html",
+        "documentUrl": "https://www.galaxea-ai.com/images/g07-model-v1/Galaxea_G0_7.pdf",
+        "sections": [
+          "Sections 1–2: long-context observation cache and two inference modes",
+          "Section 3: pretraining mixtures and optimization",
+          "Section 4: manipulation tests and benchmark-specific adaptation",
+          "Figure 7: simulation outcomes by suite"
+        ],
+        "scope": "Galaxea G0.7 with conditional video generation and fast action inference. The simulation comparisons use separate post-training protocols.",
+        "checkedAt": "2026-12-12",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      },
+      "arxivRevision": "2026-11-25"
     },
     {
       "paperId": "2611-26519",
@@ -2044,6 +2080,41 @@
       "project": "https://lamda-effml.github.io/blogs/specrua/",
       "reason": "The paper presents a research method for speculative agent execution. The checked project and repository do not establish a formal company model or system report.",
       "checkedAt": "2026-12-11",
+      "sources": []
+    },
+    {
+      "name": "PhAIL",
+      "paper": "https://arxiv.org/abs/2612.16633",
+      "project": "https://positronic.ro/",
+      "reason": "The paper reports a physical evaluation platform. The company site links a different May paper. A formal organizational release of the December document remains unverified.",
+      "checkedAt": "2026-12-12",
+      "sources": [
+        "https://arxiv.org/abs/2605.29710",
+        "https://phail.ai/"
+      ]
+    },
+    {
+      "name": "Ash",
+      "paper": null,
+      "project": "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics",
+      "reason": "The corporate announcement describes model optimization. The checked materials did not establish a complete standalone technical report.",
+      "checkedAt": "2026-12-12",
+      "sources": []
+    },
+    {
+      "name": "WorldTruth",
+      "paper": "https://arxiv.org/abs/2612.11851",
+      "project": "https://github.com/worldtruth-benchmark/WorldTruth",
+      "reason": "This benchmark paper and its evaluation code establish a research protocol. No formal company report release was verified.",
+      "checkedAt": "2026-12-12",
+      "sources": []
+    },
+    {
+      "name": "PyRUA-Coder 1.0",
+      "paper": "https://arxiv.org/abs/2612.17172",
+      "project": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+      "reason": "The research project documents a robot-use agent and publishes implementation components. A qualifying corporate report release was not established.",
+      "checkedAt": "2026-12-12",
       "sources": []
     }
   ],

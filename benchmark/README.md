@@ -1,6 +1,6 @@
 # Benchmark Guide
 
-Checked 2026-12-11. This catalog covers **39 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
+Checked 2026-12-12. This catalog covers **43 evaluation resources** across manipulation, household tasks, memory, navigation, humanoid control, robustness, and real-world evaluation. It is a source-linked coverage map, not an exhaustive claim about every robotics benchmark.
 
 [Protocol-separated results and model mappings](leaderboard.md) · [Model landscape](../docs/model-landscape-2026.md) · [Verification audit](../data/benchmark-audit.json)
 
@@ -26,6 +26,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [Meta-World](https://metaworld.farama.org/) | 50 manipulation tasks; MT10/50 and ML10/45 suites | Mean episode success rate |
 | [RoboCommons](https://robo-commons.github.io/) | More than 300 generated tasks, 8 policies and 35,000 episodes in the published evaluation | Task success and difficulty-calibrated ratings |
 | [RoboExam](https://arxiv.org/html/2612.15228) | 24 tasks, 2,400 demonstrations and 600 shared simulation cases | Track-specific task completion, progress and prediction accuracy |
+| [MIRACLE](https://arxiv.org/html/2612.16936) | 3 core tasks × 3 target bodies, plus 600 main physical trials | Task success by embodiment and starting condition |
 
 ### Long-Horizon and Memory
 
@@ -69,6 +70,8 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [PhysVarBench](https://arxiv.org/html/2612.13239) | 8 simulated manipulation tasks | Task success |
 | [RobotArena∞ 360](https://arxiv.org/html/2612.15479) | 20 DROID environments and 6 evaluated policies | Binary success and continuous task progress |
 | [FairACT](https://arxiv.org/abs/2612.14847) | 200 questions across 7 categories | Demographic association in observed robot actions |
+| [WorldTruth](https://arxiv.org/html/2612.11851) | 506 failure templates across 50 tasks and 14 failure types | Failure-event consistency, physical consistency and visual fidelity |
+| [LIBERO-Occ](https://arxiv.org/html/2606.10862) | 2,000 cases, 40 task templates, 3 severity levels | Success by occlusion target and severity |
 
 ### Household and Mobile Manipulation
 
@@ -85,6 +88,7 @@ RoboDojo and RoboTwin provide official model boards. LIBERO defines benchmark pr
 | [RoboArena](https://robo-arena.github.io/) | Distributed evaluator-selected real-world tasks | Pairwise preference rating |
 | [RoboChallenge Table30 V2](https://robochallenge.ai/challenges) | 30 real-robot tasks | Task-progress score / full success rate |
 | [DexRemo](https://dexremo.github.io/) | 9 physical tasks across 3 constraint families | Task-specific physical removal or retrieval success |
+| [PhAIL](https://phail.ai/) | 289 eligible DROID instructions, 266 represented in the reported physical study | Calibrated completion rate with 95% confidence intervals |
 
 ## Evaluation details
 
@@ -556,6 +560,54 @@ Measures demographic associations at the action level and compares the underlyin
 
 [Source 1](https://arxiv.org/abs/2612.14847)
 
+### PhAIL
+
+[Paper / report](https://arxiv.org/abs/2612.16633) · benchmark-platform
+
+Shared setups and adaptive scheduling compare controllers while estimating task and session effects.
+
+**Protocol.** Physical Franka FR3 tabletop tasks with a four-minute time limit
+
+**Limits.** Calibrated estimates depend on the fitted model and assignment of trials. Simulation calibration and physical results use separate task pools.
+
+[Source 1](https://arxiv.org/html/2612.16633) · [Source 2](https://arxiv.org/abs/2612.16633)
+
+### MIRACLE
+
+[Paper / report](https://arxiv.org/abs/2612.16936) · [Official code](https://github.com/Alonso94/MIRACLE) · benchmark
+
+Tests policies trained from observations across embodiments. MIRACLE-Real transfers policies from a calibrated simulation to a Franka Panda.
+
+**Protocol.** Shared actionless demonstrations, varying control interfaces and initial states
+
+**Limits.** An additional 120 physical stress trials are separate. Performance on reaching does not characterize contact-rich transfer.
+
+[Source 1](https://arxiv.org/html/2612.16936) · [Source 2](https://arxiv.org/abs/2612.16936)
+
+### WorldTruth
+
+[Paper / report](https://arxiv.org/abs/2612.11851) · [Official code](https://github.com/worldtruth-benchmark/WorldTruth) · benchmark
+
+Evaluates whether a model preserves the consequences of a failed action in its simulated future.
+
+**Protocol.** Paired successful and failed simulated manipulations
+
+**Limits.** Text and action conditioning have different applicable metrics. Fidelity scores cannot be read as control success.
+
+[Source 1](https://arxiv.org/html/2612.11851) · [Source 2](https://arxiv.org/abs/2612.11851)
+
+### LIBERO-Occ
+
+[Paper / report](https://arxiv.org/abs/2606.10862) · [Official code](https://github.com/litsh/Libero-Occ) · benchmark
+
+Varies visibility of the manipulated object, receptacle or both across 50 initial states per task.
+
+**Protocol.** Four LIBERO suites with scene-induced occlusion
+
+**Limits.** Use separate comparisons for observed images, imagined complementary views and ground-truth extra views. Preserve the original suite as a reference.
+
+[Source 1](https://arxiv.org/html/2606.10862) · [Source 2](https://arxiv.org/abs/2606.10862)
+
 ## Remaining exact-report gaps
 
 36 model identities still have no verified exact report. Family references and report links with unresolved checkpoint/date metadata are labeled separately in the full registry. A visible board entry or released checkpoint does not establish a formal report.
@@ -597,6 +649,6 @@ Measures demographic associations at the action level and compares the underlyin
 | libero | GR00TN1.6 | No exact formal paper verified; do not infer company affiliation from community metadata |
 | libero | 3DWMT-ABC (Full) | No exact formal paper verified; do not infer company affiliation from community metadata |
 | robodojo | Logic-S0.5 | The official chart identifies the checkpoint and contributor. No exact formal report has been verified. |
-| robodojo | WALL-WM-2.0-Preview | The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified. |
+| robodojo | WALL-WM-2.0-Preview | The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified. |
 
 Follow-up checks prioritize these identities and source conflicts. No missing report is filled with a predecessor solely to make the table look complete.

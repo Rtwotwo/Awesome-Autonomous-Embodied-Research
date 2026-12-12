@@ -3372,14 +3372,14 @@
     "type": "wam",
     "isAgent": false,
     "officialStarred": false,
-    "unresolvedReason": "The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified.",
-    "method": "Official simulation Policy entry from X Square Robot.",
-    "limits": "Progress and complete-task success are separate board metrics. Simulation evidence does not establish physical performance.",
+    "unresolvedReason": "The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified.",
+    "method": "The developer publishes pretrained weights, configuration and normalization statistics for further RoboDojo training.",
+    "limits": "The starting weights do not identify the trained simulation policy. Progress and complete success belong to the official preview row.",
     "sources": [
       "https://robodojo-benchmark.com/data/leaderboard.generated.json",
       "https://robodojo-benchmark.com/leaderboard?bench=sim",
       "https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo"
     ],
-    "verifiedAt": "2026-12-11"
+    "verifiedAt": "2026-12-12"
   }
 ]

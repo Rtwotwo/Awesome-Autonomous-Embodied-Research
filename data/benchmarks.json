@@ -859,5 +859,93 @@
       "https://arxiv.org/abs/2612.14847"
     ],
     "verifiedAt": "2026-12-11"
+  },
+  {
+    "id": "phail",
+    "name": "PhAIL",
+    "category": "Real-World Evaluation",
+    "track": "Robot policies, agents and teleoperators",
+    "setting": "Physical Franka FR3 tabletop tasks with a four-minute time limit",
+    "primaryMetric": "Calibrated completion rate with 95% confidence intervals",
+    "homepage": "https://phail.ai/",
+    "paper": "https://arxiv.org/abs/2612.16633",
+    "code": null,
+    "scale": "289 eligible DROID instructions, 266 represented in the reported physical study",
+    "access": "See primary source",
+    "description": "Shared setups and adaptive scheduling compare controllers while estimating task and session effects.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark-platform",
+    "limitations": "Calibrated estimates depend on the fitted model and assignment of trials. Simulation calibration and physical results use separate task pools.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.16633",
+      "https://arxiv.org/abs/2612.16633"
+    ],
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "id": "miracle",
+    "name": "MIRACLE",
+    "category": "Manipulation and Generalization",
+    "track": "Imitation from observation",
+    "setting": "Shared actionless demonstrations, varying control interfaces and initial states",
+    "primaryMetric": "Task success by embodiment and starting condition",
+    "homepage": "https://arxiv.org/html/2612.16936",
+    "paper": "https://arxiv.org/abs/2612.16936",
+    "code": "https://github.com/Alonso94/MIRACLE",
+    "scale": "3 core tasks × 3 target bodies, plus 600 main physical trials",
+    "access": "See primary source",
+    "description": "Tests policies trained from observations across embodiments. MIRACLE-Real transfers policies from a calibrated simulation to a Franka Panda.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "An additional 120 physical stress trials are separate. Performance on reaching does not characterize contact-rich transfer.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.16936",
+      "https://arxiv.org/abs/2612.16936"
+    ],
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "id": "worldtruth",
+    "name": "WorldTruth",
+    "category": "Simulation and Robustness",
+    "track": "World models",
+    "setting": "Paired successful and failed simulated manipulations",
+    "primaryMetric": "Failure-event consistency, physical consistency and visual fidelity",
+    "homepage": "https://arxiv.org/html/2612.11851",
+    "paper": "https://arxiv.org/abs/2612.11851",
+    "code": "https://github.com/worldtruth-benchmark/WorldTruth",
+    "scale": "506 failure templates across 50 tasks and 14 failure types",
+    "access": "See primary source",
+    "description": "Evaluates whether a model preserves the consequences of a failed action in its simulated future.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Text and action conditioning have different applicable metrics. Fidelity scores cannot be read as control success.",
+    "protocolSources": [
+      "https://arxiv.org/html/2612.11851",
+      "https://arxiv.org/abs/2612.11851"
+    ],
+    "verifiedAt": "2026-12-12"
+  },
+  {
+    "id": "libero-occ",
+    "name": "LIBERO-Occ",
+    "category": "Simulation and Robustness",
+    "track": "Manipulation policies",
+    "setting": "Four LIBERO suites with scene-induced occlusion",
+    "primaryMetric": "Success by occlusion target and severity",
+    "homepage": "https://arxiv.org/html/2606.10862",
+    "paper": "https://arxiv.org/abs/2606.10862",
+    "code": "https://github.com/litsh/Libero-Occ",
+    "scale": "2,000 cases, 40 task templates, 3 severity levels",
+    "access": "See primary source",
+    "description": "Varies visibility of the manipulated object, receptacle or both across 50 initial states per task.",
+    "higherIsBetter": true,
+    "resourceType": "benchmark",
+    "limitations": "Use separate comparisons for observed images, imagined complementary views and ground-truth extra views. Preserve the original suite as a reference.",
+    "protocolSources": [
+      "https://arxiv.org/html/2606.10862",
+      "https://arxiv.org/abs/2606.10862"
+    ],
+    "verifiedAt": "2026-12-12"
   }
 ]

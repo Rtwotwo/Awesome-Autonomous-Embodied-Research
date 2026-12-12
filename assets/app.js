@@ -133,6 +133,8 @@ function renderBenchmarks() {
   if (firstWithResults) select.value = firstWithResults;
 }
 
+const detailUnits = { pairs: '', attempted: '', excluded: '', valid: '', estimatedSeconds: ' s' };
+
 function renderLeaderboard() {
   const benchmarkId = $('#leaderboardBenchmark').value;
   const all = state.leaderboard.filter(entry => entry.benchmarkId === benchmarkId);
@@ -150,7 +152,9 @@ function renderLeaderboard() {
   const labels = {'official-snapshot':'Official snapshot', 'submitter-reported':'Submitter reported', 'primary-table-checked':'Primary table checked', 'community-unverified':'Community score unverified', 'source-conflict':'Source score conflict'};
   $('#leaderboardBody').innerHTML = entries.map(entry => {
     const paper = state.papers.find(p => p.id === entry.paperId);
-    let detail = Object.entries(entry.details || {}).map(([k,v])=>`${k}: ${v}%`).join(' / ');
+    let detail = Object.entries(entry.details || {})
+      .map(([key, value]) => `${key}: ${value}${detailUnits[key] ?? (Number.isFinite(value) ? '%' : '')}`)
+      .join(' / ');
     if (entry.benchmarkId === 'robodojo') detail = `SR ${entry.successRate}%`;
     if (entry.benchmarkId === 'robotwin' && Number.isFinite(entry.details?.clean) && Number.isFinite(entry.details?.randomized)) {
       detail = `C2C ${entry.details.clean}% / C2R ${entry.details.randomized}%`;

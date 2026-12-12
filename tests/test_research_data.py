@@ -54,6 +54,33 @@ class ResearchDataTests(unittest.TestCase):
             self.assertNotEqual(b['scale'],'Protocol-specific')
         categories={b['category'] for b in load('benchmarks.json')}
         self.assertTrue({'Humanoid and Whole-Body Control','Real-World Evaluation','Embodied Navigation'}.issubset(categories))
+    def test_generated_benchmark_context_respects_split_availability(self):
+        rows = load('leaderboard.json')
+        papers = {p['id']: p for p in load('papers.json')}
+        for row in rows:
+            if not row.get('paperId'):
+                continue
+            evidence = papers[row['paperId']]['benchmarkEvidence']
+            match = [e for e in evidence if e['model'] == row['method'] and e['source'] == row['evidence']
+                     and row['protocolGroup'] in e['context']]
+            self.assertTrue(match, row['id'])
+            for entry in match:
+                context = entry['context']
+                self.assertNotIn('undefined%', context)
+                self.assertNotIn('null%', context)
+                if row['benchmarkId'] == 'robotwin' and not {'clean', 'randomized'} <= row['details'].keys():
+                    self.assertNotRegex(context, r'C2C [\d.]+%, C2R [\d.]+%')
+                if ':primary:' in row['id']:
+                    self.assertIn('paper date', context)
+
+    def test_leaderboard_includes_all_scored_resources(self):
+        board = (ROOT / 'benchmark' / 'leaderboard.md').read_text(encoding='utf8')
+        lines = board.splitlines()
+        for row in load('leaderboard.json'):
+            prefix = '| ' + row['method'].replace('|', r'\|') + ' | ['
+            self.assertTrue(any(line.startswith(prefix) and '](' + row['evidence'] + ')' in line
+                                for line in lines), row['id'])
+
     def test_primary_correction_retains_community_values(self):
         bpp=next(r for r in load('leaderboard.json') if r['id']=='libero:behavior-prompting-policy')
         self.assertEqual(bpp['details']['spatial'],97.4)

@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-12",
   "scope": "Paper, author project, repository documentation, and public source tree evidence. Public source availability is checked separately from license terms. Code was not executed. An unverified record may receive a release later.",
   "counts": {
-    "unverified": 186,
-    "released": 183,
+    "unverified": 226,
+    "released": 187,
     "pending": 19,
-    "partial": 57,
+    "partial": 59,
     "project-only": 32
   },
   "entries": [
@@ -8888,6 +8888,750 @@
         }
       ],
       "repository": "https://github.com/HorizonRobotics/HWM"
+    },
+    {
+      "paperId": "2612-16040",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16040"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16041",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16041"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16075",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16075"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16079",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16079"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16123",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16123"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16126",
+      "status": "released",
+      "implementation": "https://github.com/Aneeshers/live-imitation",
+      "repository": "https://github.com/Aneeshers/live-imitation",
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "The author repository provides an online learner, robot actor and episode collection code.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16126"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Aneeshers/live-imitation"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Aneeshers/live-imitation/blob/master/learner/live_imitation.py",
+          "detail": "The author repository provides an online learner, robot actor and episode collection code."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16143",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16143"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16165",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16165"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16207",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16207"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16256",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16256"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16264",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16264"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16265",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16265"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16268",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16268"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16278",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16278"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16334",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16334"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16356",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16356"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16392",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16392"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16436",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16436"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16444",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16444"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16464",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16464"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16579",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16579"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16584",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16584"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16633",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16633"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16642",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16642"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16671",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16671"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16675",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16675"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16706",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16706"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16866",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16866"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16912",
+      "status": "released",
+      "implementation": "https://github.com/123qwedsa123/CodeScaff",
+      "repository": "https://github.com/123qwedsa123/CodeScaff",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-12",
+      "note": "The linked project publishes the scaffold, teacher training, distillation and robot interface modules, including the command line in codescaff/cli.py.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16912"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/123qwedsa123/CodeScaff"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/123qwedsa123/CodeScaff/tree/main/codescaff",
+          "detail": "The linked project publishes the scaffold, teacher training, distillation and robot interface modules, including the command line in codescaff/cli.py."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16918",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16918"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-16936",
+      "status": "released",
+      "implementation": "https://github.com/Alonso94/MIRACLE",
+      "repository": "https://github.com/Alonso94/MIRACLE",
+      "license": "MIT",
+      "checkedAt": "2026-12-12",
+      "note": "The benchmark package contains base_env.py and miracle_gym.py, with scripts and physical arena resources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.16936"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/Alonso94/MIRACLE"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/Alonso94/MIRACLE/tree/main/miracle",
+          "detail": "The benchmark package contains base_env.py and miracle_gym.py, with scripts and physical arena resources."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17024",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17024"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17052",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17052"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17072",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17072"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17132",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17132"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17163",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17163"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17172",
+      "status": "partial",
+      "implementation": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder",
+      "repository": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-12",
+      "note": "The Coder branch contains robot interfaces, backend code, evaluation and serving. The full training pipeline was not verified.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17172"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Coder/src/pyrualean",
+          "detail": "The Coder branch contains robot interfaces, backend code, evaluation and serving. The full training pipeline was not verified."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17206",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17206"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17317",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17317"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17324",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17324"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17334",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17334"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-15683",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.15683"
+        }
+      ]
+    },
+    {
+      "paperId": "2612-11851",
+      "status": "partial",
+      "implementation": "https://github.com/worldtruth-benchmark/WorldTruth",
+      "repository": "https://github.com/worldtruth-benchmark/WorldTruth",
+      "license": "Apache-2.0",
+      "checkedAt": "2026-12-12",
+      "note": "Public benchmark evaluation includes metrics.py, judge.py and the evaluation command line. The full construction pipeline was not established.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.11851"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/worldtruth-benchmark/WorldTruth"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/worldtruth-benchmark/WorldTruth/tree/main/worldtruth/evaluation",
+          "detail": "Public benchmark evaluation includes metrics.py, judge.py and the evaluation command line. The full construction pipeline was not established."
+        }
+      ]
+    },
+    {
+      "paperId": "2612-17077",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2612.17077"
+        }
+      ]
+    },
+    {
+      "paperId": "2611-31822",
+      "status": "unverified",
+      "implementation": null,
+      "repository": null,
+      "license": null,
+      "checkedAt": "2026-12-12",
+      "note": "No exact public implementation established by the reviewed sources.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2611.31822"
+        }
+      ]
+    },
+    {
+      "paperId": "2606-10862",
+      "status": "released",
+      "implementation": "https://github.com/litsh/Libero-Occ",
+      "repository": "https://github.com/litsh/Libero-Occ",
+      "license": "MIT",
+      "checkedAt": "2026-12-12",
+      "note": "The repository provides benchmark assets, two stages of Viewpoint Imagination training scripts and eval_vim_libero_occ.sh.",
+      "evidence": [
+        {
+          "role": "paper",
+          "url": "https://arxiv.org/abs/2606.10862"
+        },
+        {
+          "role": "author-link",
+          "url": "https://github.com/litsh/Libero-Occ"
+        },
+        {
+          "role": "implementation-files",
+          "url": "https://github.com/litsh/Libero-Occ/tree/main/scripts",
+          "detail": "The repository provides benchmark assets, two stages of Viewpoint Imagination training scripts and eval_vim_libero_occ.sh."
+        }
+      ]
     }
   ]
 }

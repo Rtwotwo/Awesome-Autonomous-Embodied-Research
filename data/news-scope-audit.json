@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-11",
-  "previousEntryCount": 88,
-  "includedCount": 56,
-  "catalogOnlyCount": 32,
+  "checkedAt": "2026-12-12",
+  "previousEntryCount": 93,
+  "includedCount": 57,
+  "catalogOnlyCount": 36,
   "criterion": "Complete technical reports formally released by companies, with institutional release evidence, accessible technical body, model/system/platform/safety scope, and evaluation evidence. Ordinary method papers and affiliations alone do not qualify.",
   "identityPolicy": "No inference about authors' internship or employment status is used.",
   "entries": [
@@ -1813,6 +1813,83 @@
       "sources": [
         "https://lamda-effml.github.io/blogs/specrua/",
         "https://arxiv.org/abs/2612.14929"
+      ]
+    },
+    {
+      "paperId": "2611-31822",
+      "name": "G0.7",
+      "paper": "https://arxiv.org/abs/2611.31822",
+      "previousPublicationType": null,
+      "decision": "include-complete-report",
+      "reason": "Galaxea hosts a complete technical report with the architecture, training protocol, physical evaluations and simulation results. The report masthead gives November 2026. The exact day records the first arXiv submission, also the day of the company announcement.",
+      "sources": [
+        "https://www.galaxea-ai.com/en/model-g07.html",
+        "https://www.galaxea-ai.com/images/g07-model-v1/Galaxea_G0_7.pdf",
+        "https://arxiv.org/abs/2611.31822",
+        "https://www.galaxea-ai.com/en/news/galaxea-g07.html"
+      ],
+      "reportEvidence": {
+        "kind": "model-report",
+        "officialUrl": "https://www.galaxea-ai.com/en/model-g07.html",
+        "documentUrl": "https://www.galaxea-ai.com/images/g07-model-v1/Galaxea_G0_7.pdf",
+        "sections": [
+          "Sections 1–2: long-context observation cache and two inference modes",
+          "Section 3: pretraining mixtures and optimization",
+          "Section 4: manipulation tests and benchmark-specific adaptation",
+          "Figure 7: simulation outcomes by suite"
+        ],
+        "scope": "Galaxea G0.7 with conditional video generation and fast action inference. The simulation comparisons use separate post-training protocols.",
+        "checkedAt": "2026-12-12",
+        "verificationScope": "Institutional release, method sections and author-reported evaluation checked."
+      }
+    },
+    {
+      "paperId": "2612-16633",
+      "name": "PhAIL",
+      "paper": "https://arxiv.org/abs/2612.16633",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The paper reports a physical evaluation platform. The company site links a different May paper. A formal organizational release of the December document remains unverified.",
+      "sources": [
+        "https://positronic.ro/",
+        "https://arxiv.org/abs/2612.16633",
+        "https://arxiv.org/abs/2605.29710",
+        "https://phail.ai/"
+      ]
+    },
+    {
+      "paperId": null,
+      "name": "Ash",
+      "paper": null,
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The corporate announcement describes model optimization. The checked materials did not establish a complete standalone technical report.",
+      "sources": [
+        "https://multiversecomputing.com/resources/ash-first-optimized-model-physical-ai-robotics"
+      ]
+    },
+    {
+      "paperId": "2612-11851",
+      "name": "WorldTruth",
+      "paper": "https://arxiv.org/abs/2612.11851",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "This benchmark paper and its evaluation code establish a research protocol. No formal company report release was verified.",
+      "sources": [
+        "https://github.com/worldtruth-benchmark/WorldTruth",
+        "https://arxiv.org/abs/2612.11851"
+      ]
+    },
+    {
+      "paperId": "2612-17172",
+      "name": "PyRUA-Coder 1.0",
+      "paper": "https://arxiv.org/abs/2612.17172",
+      "previousPublicationType": null,
+      "decision": "exclude-from-news",
+      "reason": "The research project documents a robot-use agent and publishes implementation components. A qualifying corporate report release was not established.",
+      "sources": [
+        "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+        "https://arxiv.org/abs/2612.17172"
       ]
     }
   ]

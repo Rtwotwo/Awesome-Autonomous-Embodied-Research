@@ -1,10 +1,10 @@
 # Public Benchmark Results and Paper Registry
 
-Checked: 2026-12-11. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 44.
+Checked: 2026-12-12. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 39; LIBERO community index: 31 records. LIBERO-family results checked against primary paper tables: 52.
 
 **Evidence levels.** RoboDojo and RoboTwin records are official data snapshots, not results reproduced by this repository. The LIBERO community model index used here is not an official LIBERO leaderboard. Primary-table checks, unverified community values, and source conflicts are labeled separately.
 
-**Comparability.** Separate simulation/real-world, Agent/policy, single-task/cotraining, RGB/RGB-D, external goal images, and tactile replay. Preserve RoboDojo Score and SR separately; Agent averages exclude Open. Four-suite, three-suite, Long-only LIBERO and LIBERO-Plus results remain distinct. No aggregate ranking across incompatible protocols is constructed.
+**Comparability.** Separate simulation/real-world, Agent/policy, single-task/cotraining, RGB/RGB-D, external goal images, and tactile replay. Preserve RoboDojo Score and SR separately; Agent averages exclude Open. Four-suite, three-suite, Long-only LIBERO, LIBERO-Plus and LIBERO-Occ results remain distinct. No aggregate ranking across incompatible protocols is constructed.
 
 ## RoboDojo
 
@@ -144,6 +144,12 @@ Checked: 2026-12-11. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | HWM-0 | [48.2 Score / 40.89% SR](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 2. Report checkpoint policy with five equally weighted categories and three seeds. Distinct from the board label HWM-0 Preview. |
 
+### Primary · Paper-only simulation policy
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| STARFlow Policy | [11.31 Score / 6.79% SR](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 17. The authors evaluated their own policy in simulation and cited November 22 reference rows. No board rank assigned. |
+
 ## RoboTwin 2.0
 
 ### cotrain · RGB
@@ -275,6 +281,47 @@ Checked: 2026-12-11. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | HWM-0 | [93.08% · Clean](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 6. Training on Clean demonstrations. The Clean and Random evaluation splits are separate. |
 | HWM-0 | [89.62% · Random](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 6. Training on Clean demonstrations. Random layout and appearance evaluation. |
+
+### Primary · STARFlow Clean training, actions only
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| STARFlow Policy · clean | [67.2% · Easy](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Tables 1 and 3. Clean training, actions only. The authors train jointly on 50 ALOHA-AgileX tasks with 50 clean demonstrations per task. The plan ablation uses ten test episodes per task per split. |
+| STARFlow Policy · clean | [8.8% · Hard](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Tables 1 and 3. Clean training, actions only. The authors train jointly on 50 ALOHA-AgileX tasks with 50 clean demonstrations per task. The plan ablation uses ten test episodes per task per split. |
+
+### Primary · STARFlow Clean training, generated plans
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| STARFlow Policy · plans | [72% · Easy](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 3. Clean training, generated plans. The authors train jointly on 50 ALOHA-AgileX tasks with 50 clean demonstrations per task. The plan ablation uses ten test episodes per task per split. |
+| STARFlow Policy · plans | [10.8% · Hard](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 3. Clean training, generated plans. The authors train jointly on 50 ALOHA-AgileX tasks with 50 clean demonstrations per task. The plan ablation uses ten test episodes per task per split. |
+
+### Primary · STARFlow Clean and randomized training, actions only
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| STARFlow Policy · augmented | [91.8% · Easy](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 1. Clean and randomized training, actions only. The authors train jointly on 50 ALOHA-AgileX tasks with 50 clean demonstrations per task. Training adds 500 randomized demonstrations per task. |
+| STARFlow Policy · augmented | [88.6% · Hard](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 1. Clean and randomized training, actions only. The authors train jointly on 50 ALOHA-AgileX tasks with 50 clean demonstrations per task. Training adds 500 randomized demonstrations per task. |
+
+### Primary · Zero-shot robot-use agent on an unseen robot
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| PyRUA-Coder 1.0 | [57.1% · Randomized · 50 tasks](https://arxiv.org/html/2612.17172) | [PyRUA-Coder 1.0](https://arxiv.org/abs/2612.17172) | primary-table-checked; Checked Tables 3 and 5. No RoboTwin adaptation. Five seeds per Aloha-AgileX task yielded 245 valid episodes after five expert-feasibility exclusions. Baseline policies from other work used different budgets. |
+
+### Primary · Paired step correction, main task set
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LingBot-VA · re-noise-and-label | [91.1% · Randomized · 20 tasks](https://arxiv.org/html/2612.17052) | [Re-noise-and-label](https://arxiv.org/abs/2612.17052) | primary-table-checked; Checked Table 2(a). One unguided video step and two action steps with a corrected noise level and label. 999 matched pairs in the main set. Released and uncorrected settings are reference values. |
+| LingBot-VA · re-noise-and-label | [92.9% · Clean · 20 tasks](https://arxiv.org/html/2612.17052) | [Re-noise-and-label](https://arxiv.org/abs/2612.17052) | primary-table-checked; Checked Table 2(a). One unguided video step and two action steps with a corrected noise level and label. 1,000 matched pairs in the main set. Released and uncorrected settings are reference values. |
+
+### Primary · Paired step correction, further task set
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| LingBot-VA · re-noise-and-label | [86.8% · Randomized · 28 tasks](https://arxiv.org/html/2612.17052) | [Re-noise-and-label](https://arxiv.org/abs/2612.17052) | primary-table-checked; Checked Table 2(a). One unguided video step and two action steps with a corrected noise level and label. 1,400 matched pairs in the further set. Released and uncorrected settings are reference values. |
+| LingBot-VA · re-noise-and-label | [96.4% · Clean · 18 tasks](https://arxiv.org/html/2612.17052) | [Re-noise-and-label](https://arxiv.org/abs/2612.17052) | primary-table-checked; Checked Table 2(a). One unguided video step and two action steps with a corrected noise level and label. 900 matched pairs in the further set. Released and uncorrected settings are reference values. |
 
 ## LIBERO
 
@@ -542,6 +589,30 @@ Checked: 2026-12-11. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 |---|---|---|---|
 | Gaia-VLA | [83% · LIBERO-Spatial · unseen objects and cameras](https://arxiv.org/html/2612.14139) | [Gaia-VLA](https://arxiv.org/abs/2612.14139) | primary-table-checked; Checked Section 5 and Table 1. LIBERO-Spatial only with joint unseen object and camera poses. The three-simulator mean is 59.3%. |
 
+### Primary · Four suites with pointmap inputs
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| GeoAlign-WAM | [97.4% · Spatial / Object / Goal / Long](https://arxiv.org/html/2612.16256) | [GeoAlign-WAM](https://arxiv.org/abs/2612.16256) | primary-table-checked; Checked Tables 2–3. The 6.3B model receives images and pointmaps. The aggregate follows Table 2 and suite values follow Table 3. |
+
+### Primary · Original with imagined complementary view
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Viewpoint Imagination | [90.75% · Spatial / Goal / Object / LIBERO-10](https://arxiv.org/html/2606.10862) | [LIBERO-Occ](https://arxiv.org/abs/2606.10862) | primary-table-checked; Checked Table 2, Ours row. Original evaluation with a generated view. The ground-truth complementary view baseline is excluded. |
+
+### Primary · Single checkpoint across nominal and Plus
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| STARFlow Policy | [98.35% · Spatial / Object / Goal / Long](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Tables 1 and 6. Table 1 reports 1,967 of 2,000 episodes as 98.35%. Table 6 rounds the same result to 98.4%. |
+
+### Primary · Four-suite color-only robot-use agent
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Unified-RUA-4B | [95.4% · Spatial / Object / Goal / LIBERO-10](https://arxiv.org/html/2612.16356) | [Unified-RUA](https://arxiv.org/abs/2612.16356) | primary-table-checked; Checked Section 4 and Table 1. 2,000 episodes with an offline supervised agent using color images, no external 3D tools and direct continuous action chunks. |
+
 ## LIBERO-Pro
 
 ### Primary · SpecRUA paired Agent split
@@ -569,6 +640,32 @@ Checked: 2026-12-11. RoboDojo: 85 simulation / 14 real-world records; RoboTwin: 
 | Model | Reported result | Paper / report | Status / conditions |
 |---|---|---|---|
 | HWM-0 | [94.5% · Seven perturbations](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | [HWM-0](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) | primary-table-checked; Checked Table 8. Equal-weight mean across seven perturbations. The report also records a source-reported aggregate of 94.2% with different weighting. |
+
+### Primary · Pointmap inputs under seven perturbations
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| GeoAlign-WAM | [81% · Seven perturbations](https://arxiv.org/html/2612.16256) | [GeoAlign-WAM](https://arxiv.org/abs/2612.16256) | primary-table-checked; Checked Table 2. Overall LIBERO-Plus result with geometry-action alignment during training. The auxiliary future head is removed for execution. |
+
+### Primary · Seven perturbations, nominal checkpoint
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| STARFlow Policy | [72.6% · Seven perturbations](https://arxiv.org/html/2612.16334) | [STARFlow Policy](https://arxiv.org/abs/2612.16334) | primary-table-checked; Checked Table 7. Same checkpoint as nominal LIBERO. The overall figure is computed across instances. |
+
+## LIBERO-Occ
+
+### Primary · Occlusion with pointmap inputs
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| GeoAlign-WAM | [83.1% · Spatial / Goal / Object / LIBERO-10](https://arxiv.org/html/2612.16256) | [GeoAlign-WAM](https://arxiv.org/abs/2612.16256) | primary-table-checked; Checked Table 4. Four-suite occlusion evaluation using robot-frame pointmaps alongside color images. |
+
+### Primary · Occluded with imagined complementary view
+
+| Model | Reported result | Paper / report | Status / conditions |
+|---|---|---|---|
+| Viewpoint Imagination | [65.05% · Spatial / Goal / Object / LIBERO-10](https://arxiv.org/html/2606.10862) | [LIBERO-Occ](https://arxiv.org/abs/2606.10862) | primary-table-checked; Checked Table 2, Ours row. Occluded evaluation with a generated view. The ground-truth complementary view baseline is excluded. |
 
 [Benchmark guide and remaining gaps](README.md) · [LIBERO table audit](../data/libero-table-audit.json)
 
@@ -752,6 +849,6 @@ Exact papers, family references, and unresolved versions are recorded separately
 | robotwin | StateWAM · Random | model_paper | [Paper / report](https://arxiv.org/abs/2612.11841) |
 | libero | DuoWAM · LIBERO-Plus | model_paper | [Paper / report](https://arxiv.org/abs/2612.12636) |
 | robodojo | Logic-S0.5 | unresolved | The official chart identifies the checkpoint and contributor. No exact formal report has been verified. |
-| robodojo | WALL-WM-2.0-Preview | unresolved | The developer model card identifies a pretrained starting point for RoboDojo training. The exact evaluated weights and report are unverified. |
+| robodojo | WALL-WM-2.0-Preview | unresolved | The author card describes a starting point for fine-tuning. The exact evaluated checkpoint and matching technical report remain unverified. |
 
 [Structured results](../data/leaderboard.json) · [Model registry](../data/model-registry.json) · [Official snapshots](../data/leaderboard-sources/) · [Verification audit](../data/benchmark-audit.json)

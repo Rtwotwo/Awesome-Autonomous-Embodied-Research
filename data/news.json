@@ -234,6 +234,25 @@
     ]
   },
   {
+    "id": "industry-2611-31822",
+    "paperId": "2611-31822",
+    "title": "G0.7",
+    "published": "2026-11-24",
+    "discovered": "2026-12-12",
+    "type": "technical-report",
+    "reportKind": "model-report",
+    "url": "https://www.galaxea-ai.com/images/g07-model-v1/Galaxea_G0_7.pdf",
+    "summary": "Caches observation latents for up to five minutes and trains on future video and actions. Fast mode skips video generation at deployment. Inverse dynamics mode can generate future video from the same weights.",
+    "company": "Galaxea",
+    "dateType": "arxiv-first-submission",
+    "sources": [
+      "https://www.galaxea-ai.com/en/model-g07.html",
+      "https://www.galaxea-ai.com/images/g07-model-v1/Galaxea_G0_7.pdf",
+      "https://arxiv.org/abs/2611.31822",
+      "https://www.galaxea-ai.com/en/news/galaxea-g07.html"
+    ]
+  },
+  {
     "id": "industry-2611-26519",
     "paperId": "2611-26519",
     "title": "ACE-Brain-0.7",

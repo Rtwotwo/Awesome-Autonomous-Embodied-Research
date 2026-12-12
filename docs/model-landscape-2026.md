@@ -1,6 +1,6 @@
 # Embodied Model Landscape and Public Evaluation
 
-Checked on 2026-12-11. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
+Checked on 2026-12-12. This overview connects original papers, formal reports, and public benchmarks to explain methods and evaluation boundaries. See the [per-paper reading notes](model-notes.md) for individual sources and the [model registry](../benchmark/leaderboard.md) for version mappings. Experiments have not been independently reproduced.
 
 ## Reading the three model indexes
 
@@ -60,6 +60,12 @@ Apexio's second reasoning tier edits the opening camera view in its assisted Rob
 PAD-WAM routes a subset of action chunks through future visual prediction. Steer-S1 conditions learned control on bounding boxes and end-effector paths from an external vision-language model in the guided setting. SpecRUA overlaps read-only tool preparation and deliberation while the target model commits the robot actions. These evaluations compare policy routing, externally guided control and agent latency on distinct protocols. [PAD-WAM](https://arxiv.org/html/2612.14844) · [Steer-S1](https://arxiv.org/html/2612.15277) · [SpecRUA](https://arxiv.org/html/2612.14929)
 
 Logic-S0.5 and WALL-WM-2.0-Preview entered the official RoboDojo simulation Policy track at 48.40 / 42.35% and 44.80 / 38.51%. The HWM-0 preview report's 48.20 / 40.89% uses its report checkpoint and five equally weighted categories. Its separate official HWM-0 Preview row has no verified exact report mapping. In LIBERO, the Phycoder result comes from a robot-use agent trained on binary feedback with held-out initial states. Its 72.5% LIBERO-Plus result is a separate robustness measurement. [Official snapshot](../data/leaderboard-sources/robodojo.json) · [HWM-0 technical preview](https://horizonrobotics.github.io/HWM/assets/hwm-0-technical-report-preview.pdf) · [Phycoder Table 1](https://arxiv.org/html/2612.15470#S4.T1)
+
+## December 12 evidence update
+
+- **What reaches the controller?** [GeoAlign-WAM](https://arxiv.org/html/2612.16256) retains pointmaps at deployment while removing its future-prediction branch. [G0.7](https://www.galaxea-ai.com/en/model-g07.html) can skip future video in fast mode or generate it in inverse dynamics mode. [WM4VLA](https://arxiv.org/html/2612.17132) explicitly forecasts the next observation during execution, so forecasting latency contributes to the horizon it must predict.
+- **Where does the agent intervene?** [Unified-RUA](https://arxiv.org/html/2612.16356) directly decodes continuous motion from color observations. [PyRUA-Coder](https://arxiv.org/html/2612.17172) chooses between individual commands and executable multi-step programs. [OpenSauce](https://arxiv.org/abs/2612.17072) transfers written skills across platform interfaces. [ALTER](https://arxiv.org/abs/2612.16706) instead edits the policy parameters after learning a task.
+- **Which comparison isolates the change?** [STARFlow Table 3](https://arxiv.org/html/2612.16334) holds clean training data fixed and adds plans, raising Hard success from 8.8% to 10.8%. The 88.6% result in Table 1 uses 500 extra randomized demonstrations per task and actions alone. Attributing that larger difference to planning would confound the intervention with the training distribution.
 
 ## Evidence issues and follow-up
 
